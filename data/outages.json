@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T18:12Z",
+ "checked": "2026-11-29T21:14Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -70,6 +70,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:nc8jdlpl8br6",
+   "first_seen": "2026-11-29T18:27:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[DC3] Two Public Switch down in room S44 rack C11 & C12",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-29T18:26Z",
+   "url": "https://stspg.io/b8gt4p45tw18",
+   "text": "Switchs has been replaced, all servers have been reconnected properly."
+  },
   {
    "key": "sp:scaleway:zjql86lpd74l",
    "first_seen": "2026-11-29T13:35:20Z",
