@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T21:14Z",
+ "checked": "2026-11-29T00:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -55,16 +55,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:l6xx47tc04v3",
+   "first_seen": "2026-11-28T22:30:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated error rates on subset of R2 requests",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-11-28T22:23Z",
+   "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-11-28T23:15Z",
+   "hours": 0.9
+  },
+  {
    "key": "sp:twilio:g6dk8jxfs0y0",
    "first_seen": "2026-11-28T17:26:20Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-11-28T17:15Z",
    "url": "https://stspg.io/t7ccw4n8px5w",
-   "text": "Due to sustained high traffic on the US carrier networks, we are currently experiencing MMS delivery issues from Twilio Short-Codes. Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - DLR Delayed)\nVeriz"
+   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio  Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:028bbnwt1p52",
@@ -76,7 +90,7 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
@@ -85,10 +99,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-28T15:08Z",
    "url": "https://stspg.io/c31gg6w2lqzz",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Safaricom network subscribers in Kenya. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:6gdf6jpstjp8",
