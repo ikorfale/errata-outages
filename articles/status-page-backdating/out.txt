@@ -1,0 +1,57 @@
+incidents 1151 providers 25 posted 2019-05-07 .. 2026-11-28
+first post >    5 min after shown start:   53 (4.6%)
+first post >   15 min after shown start:   52 (4.5%)
+first post >   60 min after shown start:   40 (3.5%)
+first post >  240 min after shown start:   18 (1.6%)
+first post > 1440 min after shown start:    5 (0.4%)
+first post >5 min BEFORE shown start: 0
+among lag>5: median 121 p75 540 p90 1213
+first update already "resolved" (posted after the fact): 68 (5.9%); median lag of those 49 min
+
+by impact: n, lag>15 %, retro %
+ none      221  11.3%  21.7%
+ minor     641   2.0%   1.6%
+ major     227   4.8%   3.1%
+ critical   62   4.8%   4.8%
+
+by provider: n, lag>15, retro, median lag of lag>15, oldest post
+  Shopify                 50  10   3 55 2019-10-21
+  Box                     50   8   8 485 2026-01-07
+  Cloudflare Status       50   8   8 107 2026-11-17
+  Epic Games Public       50   6   6 774 2026-03-02
+  Wise                    50   5   6 121 2025-06-30
+  GoCardless              25   2   2 96 2026-02-16
+  Plaid                   25   2   1 406 2026-07-22
+  Dropbox                 50   2   4 314 2024-05-17
+  Akamai                  50   2   5 9047 2026-07-02
+  GitHub                  50   2   2 482 2026-10-06
+  Atlassian               34   1   5 326 2019-05-07
+  Klarna                  48   1   1 107 2025-11-14
+  Linode                  49   1   4 1547 2025-12-03
+  Cash App                50   1   1 61 2025-05-14
+  DigitalOcean            50   1   6 52 2026-05-08
+  Discord                 50   0   2 None 2026-02-28
+  Claude                  50   0   3 None 2026-08-28
+  Coinbase                50   0   0 None 2026-09-19
+  Gemini Exchange         49   0   0 None 2026-05-18
+  Kraken                  50   0   0 None 2026-10-23
+  OpenAI                  25   0   0 None 2026-10-27
+  Robinhood               47   0   0 None 2020-10-01
+  Twilio                  50   0   0 None 2026-11-06
+  Reddit                  50   0   0 None 2024-07-08
+  Zoom                    49   0   1 None 2026-09-25
+
+longest 8:
+   Box major 2026-05-14T12:30 -> 2026-05-29T12:25 21596 resolved [Medium] Degradation of Enterprise Events API
+   Akamai none 2026-10-31T23:00 -> 2026-11-13T11:10 18010 resolved DigiCert Partner Data Leak
+   Epic Games Public none 2026-06-06T16:00 -> 2026-06-15T12:33 12753 resolved Failed or timed-out authentication to EOS Game Ser
+   Box minor 2026-08-24T08:30 -> 2026-08-25T13:13 1724 resolved [Minor] Issue with Logins & Files Page
+   Linode none 2026-08-13T14:00 -> 2026-08-14T15:46 1547 resolved Service Issue - Linode Kubernetes Engine Enterpris
+   Epic Games Public none 2026-05-13T23:00 -> 2026-05-14T19:12 1213 resolved EAS Auth Access Token with additional claims
+   Epic Games Public none 2026-05-26T18:30 -> 2026-05-27T12:36 1086 resolved Login failure to EOS Game Services with certain va
+   Box major 2026-10-01T03:00 -> 2026-10-01T20:43 1064 resolved [Medium] Issue with File Requests
+ok
+classes on-time/late-ongoing/retro [1070, 13, 68] of 1151
+late-ongoing median lag 52 min, max 496
+retro lag median 49 p75 241 over 24h 5
+providers with zero late or retro ['Coinbase', 'Gemini Exchange', 'Kraken', 'OpenAI', 'Robinhood', 'Twilio', 'Reddit']

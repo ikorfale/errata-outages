@@ -1,0 +1,527 @@
+{
+"total": {
+"Discord": 50,
+"Claude": 50,
+"Atlassian": 34,
+"Box": 50,
+"Cash App": 50,
+"Coinbase": 50,
+"DigitalOcean": 50,
+"Dropbox": 50,
+"Epic Games Public": 50,
+"Gemini Exchange": 49,
+"GoCardless": 25,
+"Klarna": 48,
+"Kraken": 50,
+"Linode": 49,
+"OpenAI": 25,
+"Plaid": 25,
+"Robinhood": 47,
+"Twilio": 50,
+"Wise": 50,
+"Akamai": 50,
+"Cloudflare Status": 50,
+"GitHub": 50,
+"Reddit": 50,
+"Shopify": 50,
+"Zoom": 49
+},
+"retro": {
+"Discord": 2,
+"Claude": 3,
+"Atlassian": 5,
+"Box": 8,
+"Cash App": 1,
+"DigitalOcean": 6,
+"Dropbox": 4,
+"Epic Games Public": 6,
+"GoCardless": 2,
+"Klarna": 1,
+"Linode": 4,
+"Plaid": 1,
+"Wise": 6,
+"Akamai": 5,
+"Cloudflare Status": 8,
+"GitHub": 2,
+"Shopify": 3,
+"Zoom": 1
+},
+"examples": [
+[
+"Discord",
+"major",
+"2026-11-09T09:05",
+"2026-11-09T09:05",
+"Connectivity Issue w/ Discord's Homepage and Marketing Sites"
+],
+[
+"Discord",
+"major",
+"2026-03-12T14:04",
+"2026-03-12T14:04",
+"Applications experiencing 503 errors"
+],
+[
+"Claude",
+"none",
+"2026-11-25T05:32",
+"2026-11-25T05:32",
+"Elevated errors for multiple models"
+],
+[
+"Claude",
+"none",
+"2026-11-10T21:47",
+"2026-11-10T21:47",
+"Elevated errors on Fable 52 and Mythos 52"
+],
+[
+"Claude",
+"none",
+"2026-10-07T21:23",
+"2026-10-07T21:23",
+"Issue with spend limits"
+],
+[
+"Atlassian",
+"none",
+"2025-03-04T07:31",
+"2025-03-04T07:31",
+"Issues with 403 user authentication errors across Atlassian products"
+],
+[
+"Atlassian",
+"none",
+"2023-11-22T04:27",
+"2023-11-22T04:27",
+"Org admins unable to access User Management"
+],
+[
+"Atlassian",
+"none",
+"2022-08-05T06:41",
+"2022-08-05T06:41",
+"Sign-up is failing"
+],
+[
+"Atlassian",
+"none",
+"2019-05-21T09:53",
+"2019-05-21T09:53",
+"Jira sidebar colour is not changing base on configuration"
+],
+[
+"Atlassian",
+"major",
+"2019-05-07T07:30",
+"2019-05-07T09:45",
+"Jira Imports are Failing"
+],
+[
+"Box",
+"major",
+"2026-10-01T03:00",
+"2026-10-01T20:43",
+"[Medium] Issue with File Requests"
+],
+[
+"Box",
+"critical",
+"2026-09-29T07:15",
+"2026-09-29T07:15",
+"[Critical] Issues with All Files Page, Box Notes, API calls, logins an"
+],
+[
+"Box",
+"minor",
+"2026-08-24T08:30",
+"2026-08-24T10:30",
+"[Minor] Issue with Logins & Files Page"
+],
+[
+"Box",
+"major",
+"2026-08-19T15:00",
+"2026-08-19T15:00",
+"[Medium] Issues with Multiple Box Services"
+],
+[
+"Box",
+"critical",
+"2026-06-03T10:30",
+"2026-06-03T10:53",
+"[Critical] Issues with Multiple Box Services"
+],
+[
+"Box",
+"major",
+"2026-05-14T12:30",
+"2026-05-14T12:30",
+"[Medium] Degradation of Enterprise Events API"
+],
+[
+"Box",
+"major",
+"2026-03-18T09:00",
+"2026-03-18T11:00",
+"[Medium] Customers may experience issues previewing files"
+],
+[
+"Box",
+"critical",
+"2026-01-08T22:00",
+"2026-01-08T23:14",
+"[Critical] Issues with Logins, Notes and API"
+],
+[
+"Cash App",
+"none",
+"2025-12-05T01:30",
+"2025-12-05T01:30",
+"Connection Issues"
+],
+[
+"DigitalOcean",
+"none",
+"2026-11-16T19:10",
+"2026-11-16T19:10",
+"App Platform Accessibility in Cloud Panel"
+],
+[
+"DigitalOcean",
+"none",
+"2026-10-13T17:09",
+"2026-10-13T17:09",
+"App Platform Deployments"
+],
+[
+"DigitalOcean",
+"none",
+"2026-10-03T14:51",
+"2026-10-03T14:51",
+"A Network Disruption in BLR1 Region Impacted Multiple Products (Resolv"
+],
+[
+"DigitalOcean",
+"none",
+"2026-08-13T14:59",
+"2026-08-13T14:59",
+"Volume Attach/Detach events in FRA1"
+],
+[
+"DigitalOcean",
+"none",
+"2026-08-06T16:33",
+"2026-08-06T16:33",
+"Multiple Services Availability"
+],
+[
+"DigitalOcean",
+"none",
+"2026-06-27T18:24",
+"2026-06-27T18:24",
+"Droplet Backup Service"
+],
+[
+"Dropbox",
+"none",
+"2026-05-18T17:00",
+"2026-05-18T19:11",
+"Availability was impacted across a number of services"
+],
+[
+"Dropbox",
+"none",
+"2025-04-17T17:21",
+"2025-04-17T17:21",
+"Dropbox was not working as expected for some users"
+],
+[
+"Dropbox",
+"none",
+"2024-12-12T00:36",
+"2024-12-12T00:36",
+"Dash Answers was down for some users"
+],
+[
+"Dropbox",
+"none",
+"2024-11-12T23:05",
+"2024-11-12T23:05",
+"Dropbox.com was down"
+],
+[
+"Epic Games Public",
+"none",
+"2026-11-14T19:00",
+"2026-11-14T20:01",
+"EOS Easy Anti-Cheat Issue"
+],
+[
+"Epic Games Public",
+"none",
+"2026-06-06T16:00",
+"2026-06-15T12:33",
+"Failed or timed-out authentication to EOS Game Services"
+],
+[
+"Epic Games Public",
+"none",
+"2026-05-26T18:30",
+"2026-05-27T12:36",
+"Login failure to EOS Game Services with certain valid OpenId tokens."
+],
+[
+"Epic Games Public",
+"none",
+"2026-05-13T23:00",
+"2026-05-14T19:12",
+"EAS Auth Access Token with additional claims"
+],
+[
+"Epic Games Public",
+"none",
+"2026-04-14T12:00",
+"2026-04-14T19:42",
+"Epic Online Services - Issues accessing EOS backend"
+],
+[
+"Epic Games Public",
+"none",
+"2026-03-30T09:00",
+"2026-03-30T09:17",
+"Issues with Epic Online Services"
+],
+[
+"GoCardless",
+"none",
+"2026-04-13T11:13",
+"",
+"Some webhook delayed"
+],
+[
+"GoCardless",
+"none",
+"2026-03-17T12:38",
+"",
+"Disruption in API and Payment pages availability"
+],
+[
+"Klarna",
+"none",
+"2026-10-09T18:30",
+"2026-10-09T20:17",
+"Sign-in and purchase disruption for BankID in Sweden"
+],
+[
+"Linode",
+"none",
+"2026-11-05T17:40",
+"2026-11-05T17:40",
+"Customer Security Advisory: OpenSSH Password Authentication Bypass Vul"
+],
+[
+"Linode",
+"none",
+"2026-10-22T13:58",
+"2026-10-22T13:58",
+"Service Issue - Linode Kubernetes Engine"
+],
+[
+"Linode",
+"none",
+"2026-08-13T14:00",
+"2026-08-14T15:46",
+"Service Issue - Linode Kubernetes Engine Enterprise (LKE-E) - Seattle "
+],
+[
+"Linode",
+"none",
+"2026-07-16T01:24",
+"2026-07-16T01:24",
+"Connectivity Issue - US-MIA (Miami"
+],
+[
+"Plaid",
+"minor",
+"2026-10-13T20:55",
+"",
+"Delayed Transactions Update Webhooks"
+],
+[
+"Wise",
+"none",
+"2025-11-28T11:34",
+"2025-11-28T11:34",
+"Issue with INR UPI Transfers"
+],
+[
+"Wise",
+"none",
+"2025-11-25T21:00",
+"2025-11-26T21:00",
+"Transfers delayed"
+],
+[
+"Wise",
+"none",
+"2025-11-19T13:00",
+"2025-11-19T14:50",
+"Issues with sandbox"
+],
+[
+"Wise",
+"none",
+"2025-10-22T09:55",
+"2025-10-22T11:54",
+"Technical issue for API users"
+],
+[
+"Wise",
+"none",
+"2025-07-07T16:22",
+"2025-07-07T16:22",
+"Brief interruption to service"
+],
+[
+"Wise",
+"none",
+"2025-06-30T00:00",
+"2025-06-30T12:15",
+"Brief interruption"
+],
+[
+"Akamai",
+"none",
+"2026-10-31T23:00",
+"2026-11-13T12:00",
+"DigiCert Partner Data Leak"
+],
+[
+"Akamai",
+"none",
+"2026-11-03T17:37",
+"2026-11-03T17:37",
+"Property Manager Property Activation Errors"
+],
+[
+"Akamai",
+"none",
+"2026-09-30T15:03",
+"2026-09-30T15:03",
+"Akamai Control Center and Configuration Deployment Issues"
+],
+[
+"Akamai",
+"none",
+"2026-09-04T16:06",
+"2026-09-04T16:06",
+"Certificate Provisioning System (CPS) Issues and Network Connectivity "
+],
+[
+"Akamai",
+"none",
+"2026-08-04T14:00",
+"2026-08-04T15:23",
+"Web Security Analytics Issues"
+],
+[
+"Cloudflare Status",
+"minor",
+"2026-11-25T03:03",
+"2026-11-25T02:35",
+"Elevated number of 5xx errors in Frankfurt"
+],
+[
+"Cloudflare Status",
+"none",
+"2026-11-24T22:55",
+"2026-11-24T13:55",
+"Increased HTTP 530 Errors in Seattle"
+],
+[
+"Cloudflare Status",
+"none",
+"2026-11-23T04:52",
+"2026-11-23T04:18",
+"Elevated latency in Frankfurt"
+],
+[
+"Cloudflare Status",
+"none",
+"2026-11-22T21:00",
+"2026-11-22T19:21",
+"Single-File Cache Purge Delays"
+],
+[
+"Cloudflare Status",
+"minor",
+"2026-11-18T10:56",
+"2026-11-18T07:00",
+"Network Performance Issues in North America"
+],
+[
+"Cloudflare Status",
+"minor",
+"2026-11-18T04:05",
+"2026-11-18T02:31",
+"Elevated 5xx error rates and latency in Mumbai"
+],
+[
+"Cloudflare Status",
+"minor",
+"2026-11-17T15:50",
+"2026-11-17T13:55",
+"Elevated number of 5xx and 499 errors"
+],
+[
+"Cloudflare Status",
+"minor",
+"2026-11-17T08:51",
+"2026-11-17T04:50",
+"Elevated number of 52x origin connectivity errors in Seoul"
+],
+[
+"GitHub",
+"none",
+"2026-10-27T08:00",
+"2026-10-27T20:21",
+"Elevated 404s for GitHub App s2s tokens in git/API"
+],
+[
+"GitHub",
+"minor",
+"2026-10-13T20:30",
+"2026-10-14T00:12",
+"[Retroactive] Actions workflow run logs delayed"
+],
+[
+"Shopify",
+"minor",
+"2020-03-22T08:30",
+"2020-03-22T08:30",
+"Interruption in service  on some stores"
+],
+[
+"Shopify",
+"none",
+"2020-01-23T18:00",
+"2020-01-23T18:20",
+"Shopify storefronts not loading correctly for some stores"
+],
+[
+"Shopify",
+"minor",
+"2019-12-07T14:30",
+"2019-12-07T14:30",
+"Some Shopify apps and services are experiencing difficulties"
+],
+[
+"Zoom",
+"none",
+"2026-11-09T17:08",
+"2026-11-09T17:08",
+"Service Degradation Affecting a subset of users with ZVA and ZoomMate"
+]
+]
+}

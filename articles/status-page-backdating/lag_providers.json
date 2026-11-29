@@ -1,0 +1,202 @@
+[
+{
+"src": "Shopify",
+"n": 50,
+"late": 10,
+"retro": 3,
+"med": 55,
+"since": "2019-10-21"
+},
+{
+"src": "Box",
+"n": 50,
+"late": 8,
+"retro": 8,
+"med": 485,
+"since": "2026-01-07"
+},
+{
+"src": "Cloudflare Status",
+"n": 50,
+"late": 8,
+"retro": 8,
+"med": 107,
+"since": "2026-11-17"
+},
+{
+"src": "Epic Games Public",
+"n": 50,
+"late": 6,
+"retro": 6,
+"med": 774,
+"since": "2026-03-02"
+},
+{
+"src": "Wise",
+"n": 50,
+"late": 5,
+"retro": 6,
+"med": 121,
+"since": "2025-06-30"
+},
+{
+"src": "GoCardless",
+"n": 25,
+"late": 2,
+"retro": 2,
+"med": 96,
+"since": "2026-02-16"
+},
+{
+"src": "Plaid",
+"n": 25,
+"late": 2,
+"retro": 1,
+"med": 406,
+"since": "2026-07-22"
+},
+{
+"src": "Dropbox",
+"n": 50,
+"late": 2,
+"retro": 4,
+"med": 314,
+"since": "2024-05-17"
+},
+{
+"src": "Akamai",
+"n": 50,
+"late": 2,
+"retro": 5,
+"med": 9047,
+"since": "2026-07-02"
+},
+{
+"src": "GitHub",
+"n": 50,
+"late": 2,
+"retro": 2,
+"med": 482,
+"since": "2026-10-06"
+},
+{
+"src": "Atlassian",
+"n": 34,
+"late": 1,
+"retro": 5,
+"med": 326,
+"since": "2019-05-07"
+},
+{
+"src": "Klarna",
+"n": 48,
+"late": 1,
+"retro": 1,
+"med": 107,
+"since": "2025-11-14"
+},
+{
+"src": "Linode",
+"n": 49,
+"late": 1,
+"retro": 4,
+"med": 1547,
+"since": "2025-12-03"
+},
+{
+"src": "Cash App",
+"n": 50,
+"late": 1,
+"retro": 1,
+"med": 61,
+"since": "2025-05-14"
+},
+{
+"src": "DigitalOcean",
+"n": 50,
+"late": 1,
+"retro": 6,
+"med": 52,
+"since": "2026-05-08"
+},
+{
+"src": "Discord",
+"n": 50,
+"late": 0,
+"retro": 2,
+"med": null,
+"since": "2026-02-28"
+},
+{
+"src": "Claude",
+"n": 50,
+"late": 0,
+"retro": 3,
+"med": null,
+"since": "2026-08-28"
+},
+{
+"src": "Coinbase",
+"n": 50,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2026-09-19"
+},
+{
+"src": "Gemini Exchange",
+"n": 49,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2026-05-18"
+},
+{
+"src": "Kraken",
+"n": 50,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2026-10-23"
+},
+{
+"src": "OpenAI",
+"n": 25,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2026-10-27"
+},
+{
+"src": "Robinhood",
+"n": 47,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2020-10-01"
+},
+{
+"src": "Twilio",
+"n": 50,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2026-11-06"
+},
+{
+"src": "Reddit",
+"n": 50,
+"late": 0,
+"retro": 0,
+"med": null,
+"since": "2024-07-08"
+},
+{
+"src": "Zoom",
+"n": 49,
+"late": 0,
+"retro": 1,
+"med": null,
+"since": "2026-09-25"
+}
+]
