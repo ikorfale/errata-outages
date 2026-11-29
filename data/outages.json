@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T09:15Z",
+ "checked": "2026-11-29T12:18Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,10 +77,12 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Lycamobile France",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-11-29T08:15Z",
    "url": "https://stspg.io/mbt8j419mlgl",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lycamobile network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lycamobile network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-11-29T10:30Z",
+   "hours": 2.3
   },
   {
    "key": "sp:github:0fj57jwq889s",
