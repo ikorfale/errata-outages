@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T05:21Z",
+ "checked": "2026-11-29T06:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -105,10 +105,10 @@
    "sector": "cloud",
    "title": "Service Issue - Object Storage - EU-central (Frankfurt)",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-29T00:52Z",
    "url": "https://stspg.io/5lv9x1tn9t2b",
-   "text": "The SMEs are continuing to investigate the issue. We will provide an update as we make progress."
+   "text": "We have implemented a fix and we can see that the Object Storage functionality has resumed and we are currently not seeing any timeouts or latency. We will continue to monitor the results."
   },
   {
    "key": "sp:kraken:j3t063p434yl",
@@ -174,7 +174,9 @@
    "status": "monitoring",
    "started": "2026-11-28T15:08Z",
    "url": "https://stspg.io/c31gg6w2lqzz",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "ended": "2026-11-29T06:06Z",
+   "hours": 15.0
   },
   {
    "key": "sp:twilio:6gdf6jpstjp8",
