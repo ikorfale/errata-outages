@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T06:21Z",
+ "checked": "2026-11-29T09:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -70,6 +70,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:n1yh8bj6k78l",
+   "first_seen": "2026-11-29T08:29:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Lycamobile France",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-11-29T08:15Z",
+   "url": "https://stspg.io/mbt8j419mlgl",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lycamobile network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:github:0fj57jwq889s",
    "first_seen": "2026-11-29T03:35:18Z",
@@ -162,7 +174,7 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
