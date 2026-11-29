@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T00:17Z",
+ "checked": "2026-11-29T05:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -9,6 +9,7 @@
   "Atlassian",
   "Box",
   "Cash App",
+  "CircleCI",
   "Cloudflare",
   "Coinbase",
   "DigitalOcean",
@@ -23,14 +24,22 @@
   "Kraken",
   "Microsoft Azure",
   "Mollie",
+  "MongoDB Cloud",
+  "Netlify",
   "OpenAI",
   "Plaid",
   "Reddit",
+  "Render",
   "Robinhood",
+  "Scaleway",
+  "Sentry",
   "Shopify",
+  "Supabase",
   "Twilio",
+  "Vercel",
   "Wise",
-  "Zoom"
+  "Zoom",
+  "npm"
  ],
  "with_incidents": [
   "Akamai",
@@ -38,6 +47,7 @@
   "Anthropic",
   "Box",
   "Cash App",
+  "CircleCI",
   "Cloudflare",
   "Coinbase",
   "DigitalOcean",
@@ -47,13 +57,73 @@
   "GitHub",
   "Klarna",
   "Kraken",
+  "MongoDB Cloud",
+  "Netlify",
   "OpenAI",
+  "Scaleway",
+  "Sentry",
   "Shopify",
+  "Supabase",
   "Twilio",
+  "Vercel",
   "Wise",
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:github:0fj57jwq889s",
+   "first_seen": "2026-11-29T03:35:18Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with Actions",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-29T03:22Z",
+   "url": "https://stspg.io/16fzv2z31r0q",
+   "text": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate.",
+   "ended": "2026-11-29T03:50Z",
+   "hours": 0.5
+  },
+  {
+   "key": "sp:cloudflare:l5uf6ck9jgpb",
+   "first_seen": "2026-11-29T03:05:17Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Availability issues affecting Workers AI Deepgram models",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-11-29T02:54Z",
+   "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-11-29T03:35Z",
+   "hours": 0.7
+  },
+  {
+   "key": "sp:linode:bq2s328yfgvl",
+   "first_seen": "2026-11-29T01:03:20Z",
+   "source": "Akamai Linode",
+   "sector": "cloud",
+   "title": "Service Issue - Object Storage - EU-central (Frankfurt)",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-29T00:52Z",
+   "url": "https://stspg.io/5lv9x1tn9t2b",
+   "text": "The SMEs are continuing to investigate the issue. We will provide an update as we make progress."
+  },
+  {
+   "key": "sp:kraken:j3t063p434yl",
+   "first_seen": "2026-11-29T00:32:21Z",
+   "source": "Kraken",
+   "sector": "crypto",
+   "title": "Connectivity Issues - Kraken Prop",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-11-29T00:22Z",
+   "url": "https://stspg.io/5l7n922qbbgs",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-11-29T01:18Z",
+   "hours": 0.9
+  },
   {
    "key": "sp:cloudflare:l6xx47tc04v3",
    "first_seen": "2026-11-28T22:30:20Z",
@@ -78,7 +148,9 @@
    "status": "identified",
    "started": "2026-11-28T17:15Z",
    "url": "https://stspg.io/t7ccw4n8px5w",
-   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio  Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio  Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-11-29T01:18Z",
+   "hours": 8.1
   },
   {
    "key": "sp:twilio:028bbnwt1p52",
@@ -102,7 +174,7 @@
    "status": "monitoring",
    "started": "2026-11-28T15:08Z",
    "url": "https://stspg.io/c31gg6w2lqzz",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:6gdf6jpstjp8",
@@ -467,6 +539,20 @@
    "hours": 3.8
   },
   {
+   "key": "sp:scaleway:cyfrlk0fc6m6",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Serverless Functions/Containers] - [fr-par] - DNS records for newly created functions and containers' default endpoints can take a while to resolve",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-26T15:14Z",
+   "url": "https://stspg.io/pcbtqkrr39s3",
+   "text": "Since ~2PM UTC, we noticed that the default endpoint (functions.fnc.fr-par.scw.cloud) for newly created functions and containers could take a while to resolve.\n\nThis means that, despite the status being ready, users might have to take for a few minutes (15 minutes) for the default endpoint to be reachable.\n\nWe are investigating with the help of DNS team.\n\nSorry about any inconvenience.",
+   "ended": "2026-11-26T17:52Z",
+   "hours": 2.6
+  },
+  {
    "key": "sp:cloudflare:6crqy1zulybd",
    "first_seen": "2026-11-28T14:23:54Z",
    "source": "Cloudflare",
@@ -535,6 +621,18 @@
    "text": "The issue has been identified and a fix is being implemented.",
    "ended": "2026-11-26T10:10Z",
    "hours": 0.7
+  },
+  {
+   "key": "sp:scaleway:75q8z83rqssz",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Serverless Containers] - [nl-ams] - a few requests might end up in 5xx (or connection closed)",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-26T09:23Z",
+   "url": "https://stspg.io/sfkf7c1zpglb",
+   "text": "We are continuing to investigate this issue."
   },
   {
    "key": "sp:twilio:sv0gq9wsgmvl",
@@ -719,6 +817,20 @@
    "hours": 4.7
   },
   {
+   "key": "sp:scaleway:txpt1hvyshc2",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[VPC-DNS] - [fr-par-1] Transient DNS resolution failures on 169.254.169.254",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-11-25T11:17Z",
+   "url": "https://stspg.io/yy47dd0j9yg1",
+   "text": "Transient DNS resolution failures could happen when using 169.254.169.254 as resolver on fr-par-1 between 10h45 AM and 12h00 PM CET. \n\nThis impacted DNS resolution on Serverless Containers attached to a private network.",
+   "ended": "2026-11-25T13:59Z",
+   "hours": 2.7
+  },
+  {
    "key": "sp:twilio:kmqsql9zjkm3",
    "first_seen": "2026-11-25T10:18:20Z",
    "source": "Twilio",
@@ -901,6 +1013,48 @@
    "hours": 0.6
   },
   {
+   "key": "sp:circleci:v6cg1xq1wtq1",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Delays in starting Docker jobs",
+   "impact": "critical",
+   "status": "resolved",
+   "started": "2026-11-24T16:01Z",
+   "url": "https://stspg.io/x01wmr3nq5ft",
+   "text": "We are experiencing delays in starting Docker jobs. We are investigating.",
+   "ended": "2026-11-24T16:25Z",
+   "hours": 0.4
+  },
+  {
+   "key": "sp:scaleway:hsst7vqkblry",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[LB] [World] -Some failure during resize and lb failover operation",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-24T14:25Z",
+   "url": "https://stspg.io/d979c449nrwd",
+   "text": "All Load Balancers transitioning through “migrating” status since 14h30 are stuck in this state.\nThis issue has been identified and our team is currently deploying a fix.",
+   "ended": "2026-11-24T14:38Z",
+   "hours": 0.2
+  },
+  {
+   "key": "sp:scaleway:39p7qz7ytcgq",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[COCKPIT] [FR-PAR] - Ingestion and queries on all Cockpit datasources unavailable",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-24T14:10Z",
+   "url": "https://stspg.io/dh0tf395x63d",
+   "text": "Since 2.30pm, ingestion and queries of all Cockpit datasources (Scaleway or custom, all data types) are unavailable in the FR-PAR region.\nThe issue has been identified and our teams are working on mitigating the issue.",
+   "ended": "2026-11-24T15:10Z",
+   "hours": 1.0
+  },
+  {
    "key": "sp:github:d56dzxzzlw0b",
    "first_seen": "2026-11-24T13:51:20Z",
    "source": "GitHub",
@@ -927,6 +1081,34 @@
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-11-24T22:47Z",
    "hours": 9.1
+  },
+  {
+   "key": "sp:scaleway:sqp309r1w1y0",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[COCKPIT] - [World] - Access to Cockpit via Scaleway console is unavailable",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-24T13:22Z",
+   "url": "https://stspg.io/pjmfdgs571vh",
+   "text": "Cockpit Grafana is not accessible, metrics & ingestion still run smoothly, an issue with IAM permission on this component is wrong.",
+   "ended": "2026-11-24T15:29Z",
+   "hours": 2.1
+  },
+  {
+   "key": "sp:vercel:l0msz49j1f81",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Errors when starting Sandboxes from private Container Registry images",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-11-24T13:00Z",
+   "url": "https://stspg.io/txm5qwd8t2p0",
+   "text": "Sandbox creations or resumes using private VCR images returned a 404 error for teams that previously had access to those images, between 13:10 and 13:56 UTC. This issue has been resolved.",
+   "ended": "2026-11-24T13:00Z",
+   "hours": 0.0
   },
   {
    "key": "sp:cloudflare:no721jcnlrbh",
@@ -1011,6 +1193,34 @@
    "hours": 4.5
   },
   {
+   "key": "sp:supabase:01M85A4AS1YN8A7ZZEFED974TR",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "API endpoint degradation observed Nov 13-16",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-23T22:58Z",
+   "url": "https://status.supabase.com",
+   "text": "Between November 13 at 16:43 UTC and November 16 at 10:37, platform maintenance may have resulted in intermittent delays and timeouts for some customers when interacting with Management API and Data API endpoints. We have identified the cause of the delays and implemented mitigations. We have observed broad improvements, and we are monitoring for any continued user impact.",
+   "ended": "2026-11-26T09:45Z",
+   "hours": 58.8
+  },
+  {
+   "key": "sp:netlify:gp2vrj0fls9x",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Netlify",
+   "sector": "cloud",
+   "title": "Elevated errors for builds",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-11-23T22:20Z",
+   "url": "https://stspg.io/5t1xrtx1x9d9",
+   "text": "We are investigating elevated errors affecting production builds. Some builds are failing during the build step, and affected deploys will show a failed status. Sites that are already deployed are not known to be affected. Our engineering team is actively working on this. We will post another update within 15 minutes.",
+   "ended": "2026-11-23T22:30Z",
+   "hours": 0.2
+  },
+  {
    "key": "sp:twilio:13bsyxhr1v1l",
    "first_seen": "2026-11-23T22:31:20Z",
    "source": "Twilio",
@@ -1023,6 +1233,20 @@
    "text": "After a rollback of recent changes, the Messaging and Email blocking issues have been mitigated. Users should no longer experience failed API requests or 403 errors impacting the Messaging API and Mail Send API. We are now monitoring the system to ensure stability and will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-24T00:35Z",
    "hours": 2.3
+  },
+  {
+   "key": "sp:sentry:9zyn7f748jg5",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Sentry",
+   "sector": "dev",
+   "title": "Delay in task execution",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-23T19:52Z",
+   "url": "https://stspg.io/j8nwt149t86x",
+   "text": "We have identified an issue with task execution that is causing delays. We are currently working to roll out a fix.",
+   "ended": "2026-11-23T20:21Z",
+   "hours": 0.5
   },
   {
    "key": "sp:twilio:ss96fj960ls6",
@@ -1137,6 +1361,20 @@
    "hours": 0.8
   },
   {
+   "key": "sp:circleci:shx3q3z0y3g1",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Issues logging in for BitBucket users",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-23T14:51Z",
+   "url": "https://stspg.io/lsklslsk9s9h",
+   "text": "We are investigating failed logins for BitBucket users.",
+   "ended": "2026-11-23T15:24Z",
+   "hours": 0.5
+  },
+  {
    "key": "sp:kraken:xtqfqd49s6gz",
    "first_seen": "2026-11-23T15:07:17Z",
    "source": "Kraken",
@@ -1191,6 +1429,20 @@
    "text": "We are experiencing some delays with payments and transfers in EUR. The issue has been identified and a fix is being implemented.",
    "ended": "2026-11-23T12:50Z",
    "hours": 0.6
+  },
+  {
+   "key": "sp:scaleway:zlmqpybqq1x9",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Network] [NL-AMS] - Emergency maintenance on one of AMS backbone router",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-23T11:03Z",
+   "url": "https://stspg.io/0zcmprvszvm7",
+   "text": "We are currently experiencing an issue with one of our core routers in the AMS region and are taking the device out of production to resolve it.\n\nAll traffic has been rerouted to our secondary router, so we do not expect any service impact.\n\nPlease note that network redundancy is temporarily reduced during this maintenance, which carries a slight risk of packet loss or traffic blackholing if unexp",
+   "ended": "2026-11-23T11:49Z",
+   "hours": 0.8
   },
   {
    "key": "sp:anthropic:yzs0s90d8fm8",
@@ -1289,6 +1541,20 @@
    "text": "We have observed a recovery in SMS delivery from Twilio to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-22T22:30Z",
    "hours": 6.6
+  },
+  {
+   "key": "sp:scaleway:fw00ybs88zzh",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[BLOCKSTORAGE] - [fr-par-2] - R/W Latency spike on a fr-par-2 block storage cluster for sbs-5k and sbs-15k volumes",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-22T10:27Z",
+   "url": "https://stspg.io/24y7q5b03jw8",
+   "text": "Today from 10h05 CEST to 10h20 CEST, a network event triggered a HA failover. But despite this mecanism, latencies were still impacted\n\nSituation is back to normal.\nOur teams will investigate why the failover had such impact.",
+   "ended": "2026-11-22T10:49Z",
+   "hours": 0.4
   },
   {
    "key": "sp:twilio:ytyy9mbkhchr",
@@ -1783,7 +2049,7 @@
    "first_seen": "2026-11-18T16:05:17Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Silent and One-Way Audio between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "status": "monitoring",
    "started": "2026-11-18T15:56Z",
@@ -2289,8 +2555,20 @@
    "started": "2026-11-02T05:41Z",
    "url": "https://stspg.io/tbsjgc4grpsw",
    "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:mongodb:yhvvsfvwyf1h",
+   "first_seen": "2026-11-29T02:04:02Z",
+   "source": "MongoDB Cloud",
+   "sector": "cloud",
+   "title": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-09-03T16:44Z",
+   "url": "https://stspg.io/jwd31x8yx3q5",
+   "text": "We are continuing to monitor for any further issues."
   }
  ],
  "dropped_war_words": 0,
- "dropped_noise": 11
+ "dropped_noise": 13
 }
