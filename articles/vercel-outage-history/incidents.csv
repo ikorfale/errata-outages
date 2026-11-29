@@ -1,0 +1,702 @@
+month,impact,hours,area,title
+2026-11,major,0.0,Storage/sandbox/AI,Errors when starting Sandboxes from private Container Registry images
+2026-11,major,3.15,Observability/logs,Delays in observability data
+2026-11,minor,0.0,Storage/sandbox/AI,Elevated Sandbox and Blob request latency and errors
+2026-11,minor,0.42,Builds/deploys,Build delays and degraded Vercel Dashboard performance
+2026-10,minor,1.02,Observability/logs,Delays in Logs and Observability data
+2026-10,major,6.6,Builds/deploys,Increased build and deployment failures
+2026-10,major,1.37,Observability/logs,"Delays in Drains, Observability, and Workflow in Washington (iad1)"
+2026-10,major,0.27,Builds/deploys,Vercel Auth login failures for pages with Deployment Protection enabled
+2026-10,minor,0.4,Storage/sandbox/AI,Elevated Sandbox error rates in Paris (cdg1)
+2026-09,minor,0.45,Builds/deploys,Build failures and 500 errors for functions using Edge runtime
+2026-09,minor,0.92,Builds/deploys,Deployment stuck in initializing state
+2026-09,major,0.83,Builds/deploys,Elevated Errors Triggering Deployments
+2026-09,none,0.0,Storage/sandbox/AI,Elevated Vercel KMS and Connect Errors
+2026-09,none,0.0,Observability/logs,Failures delivering Logs to Drains
+2026-09,minor,0.0,Observability/logs,Missing Web Analytics and Speed Insights data
+2026-09,none,0.0,Dashboard/API/account,Invoice Generation Paused
+2026-09,major,1.57,Storage/sandbox/AI,Elevated error rate on Connect and Passport
+2026-09,minor,1.27,Dashboard/API/account,"Elevated latency in VCR, Blob, and Sandbox API"
+2026-09,major,0.98,Builds/deploys,Increased deployment failures
+2026-08,major,1.37,Builds/deploys,Failures logging in with Vercel CLI
+2026-08,minor,0.63,Builds/deploys,Elevated build initialization times
+2026-08,major,0.8,Storage/sandbox/AI,New container functions are failing
+2026-08,major,0.18,Observability/logs,Logs unavailable to query in Dashboard
+2026-08,none,0.0,Storage/sandbox/AI,Elevated errors for Workflow streams
+2026-08,minor,6.92,Observability/logs,"Partial disruption of Observability, Analytics, Firewall, Usage, and Login in Dashboard"
+2026-08,none,0.0,Builds/deploys,Dynamic API routes returned 404 errors for some deployments
+2026-08,minor,1.87,Observability/logs,Delays delivering log drains
+2026-07,major,0.0,Observability/logs,Telemetry data loss for Drains
+2026-07,major,0.75,Observability/logs,Timeouts loading charts and observability data in Dashboard
+2026-07,critical,0.9,Dashboard/API/account,Dashboard authentication errors
+2026-07,minor,1.12,Dashboard/API/account,Increased invocation failures for Hobby Team functions
+2026-07,minor,1.55,Builds/deploys,GitHub-linked deployments and authentication affected
+2026-07,major,2.1,Dashboard/API/account,SAML Single Sign-On (SSO) errors
+2026-07,minor,3.33,Builds/deploys,Missing Build CPU Minutes Usage Data
+2026-07,minor,0.5,Dashboard/API/account,Errors accessing teams that require 2FA
+2026-07,minor,2.1,Builds/deploys,Increased Build failure rates
+2026-07,minor,3.35,Dashboard/API/account,Erroneous budget notifications
+2026-07,none,0.0,Builds/deploys,Delays loading Build Logs
+2026-07,minor,1.13,Builds/deploys,Delays Processing Builds
+2026-07,minor,0.25,Dashboard/API/account,"Degraded performance on CDN, Dashboard, Functions in Washington, Cleveland (iad1, cle1)"
+2026-07,minor,1.55,Storage/sandbox/AI,"Increase in Workflow runs stuck in pending, failed"
+2026-06,major,2.1,Observability/logs,Intermittent Login Failures on Vercel Dashboard
+2026-06,major,5.97,Storage/sandbox/AI,Increase in Workflow runs stuck as pending
+2026-06,minor,0.17,Dashboard/API/account,Degraded Domain Search in Vercel Dashboard
+2026-06,none,0.0,"Serving (sites, functions, edge)",Resolved: Elevated ERR_STREAM_PREMATURE_CLOSE errors in Vercel Functions
+2026-06,minor,2.0,Observability/logs,"Partial disruption of Observability, Analytics, Firewall, and Usage in dashboard"
+2026-06,major,4.35,"Serving (sites, functions, edge)","Elevated latency and errors in FRA1 Vercel Region (Frankfurt, Germany)"
+2026-06,major,0.62,Builds/deploys,Elevated Build Errors for Secure Compute/Static IPs Projects
+2026-06,minor,1.05,"Serving (sites, functions, edge)","Elevated Functions Invocation Errors in DUB1 (Dublin, Ireland) Region"
+2026-06,minor,0.68,Builds/deploys,Elevated Errors Creating New Deployments
+2026-05,minor,0.98,"Serving (sites, functions, edge)",Elevated Function Invocation Errors in Stockholm region (ARN1)
+2026-05,minor,0.2,Dashboard/API/account,Elevated Errors on Vercel Dashboard (Project Overview Page)
+2026-05,minor,1.4,Observability/logs,Delays Loading Runtime Logs
+2026-05,minor,8.02,Builds/deploys,Elevated Build Failures (GitHub connected projects)
+2026-05,none,0.0,Builds/deploys,Build Failures for Some Next.js Deployments
+2026-05,minor,6.5,Builds/deploys,Elevated Build Errors
+2026-05,minor,10.02,Builds/deploys,Missing Build CPU Minutes Usage Data
+2026-05,minor,2.17,"Serving (sites, functions, edge)",Increased Function Invocation Errors - ERR_MODULE_NOT_FOUND
+2026-05,minor,0.68,Dashboard/API/account,Support cases cannot be submitted
+2026-05,minor,5.73,Dashboard/API/account,Workflow usage amounts are incorrectly calculated
+2026-05,minor,0.92,Storage/sandbox/AI,"Vercel Queues, and Vercel Workflow runs were delayed"
+2026-05,none,0.0,Domains/DNS/certs,SSL Certificate Generation Delays
+2026-05,minor,0.18,Builds/deploys,Delays Processing Builds
+2026-05,minor,5.35,"Serving (sites, functions, edge)","Elevated errors across multiple services in IAD1 (Washington, D.C., USA)"
+2026-05,minor,0.57,Builds/deploys,Elevated Errors Creating New Deployments
+2026-05,minor,9.38,Builds/deploys,"Failures to load data across multiple services on the Vercel dashboard, API, and CLI"
+2026-05,major,0.82,Storage/sandbox/AI,Increased error rate in Workflows
+2026-05,major,0.0,"Serving (sites, functions, edge)","Request Failures in ICN1 (Seoul, South Korea)"
+2026-05,none,0.0,"Serving (sites, functions, edge)","Elevated Functions Invocation Errors in ICN1 (Seoul, South Korea) Region"
+2026-04,minor,0.8,Builds/deploys,Elevated Build Errors
+2026-04,minor,0.5,Builds/deploys,Elevated Build Errors for Secure Compute/Static IPs Projects
+2026-04,minor,1.23,Domains/DNS/certs,Elevated Domains Errors
+2026-04,minor,1.12,Builds/deploys,Errors Deploying Templates
+2026-04,minor,0.0,Observability/logs,Delayed Usage Data for Observability Events
+2026-04,minor,3.67,Domains/DNS/certs,"Errors Purchasing Domains, AI Gateway Credits"
+2026-04,minor,6.78,Observability/logs,Delays Loading Logs
+2026-04,minor,0.0,Observability/logs,Partial Observability Outage Affecting Compute Telemetry
+2026-04,minor,0.83,Dashboard/API/account,Elevated errors on Vercel Dashboard
+2026-04,minor,12.67,Observability/logs,Observability Alerts degraded
+2026-04,minor,1.27,Dashboard/API/account,Elevated errors on Vercel Dashboard and API endpoints
+2026-04,major,0.43,Observability/logs,Unaccessible runtime logs in the dashboard
+2026-04,minor,0.93,Observability/logs,"Delays Loading Observability, Analytics and Speed Insights"
+2026-04,minor,0.83,Builds/deploys,Elevated queue times for deployments on the Hobby plan
+2026-04,minor,1.3,Builds/deploys,Builds logs stuck in loading state in iad1
+2026-04,minor,4.5,Builds/deploys,Elevated INTERNAL_UNEXPECTED_ERROR error rates for some deployments
+2026-04,minor,4.72,"Serving (sites, functions, edge)",Elevated errors (SIGSEGV) for Vercel Functions running Node.js 20 in cle1 and dub1 regions
+2026-04,minor,1.48,Builds/deploys,Elevated errors creating deployments with integrations and increased delays in delivering webhooks
+2026-03,major,0.2,Builds/deploys,Elevated Errors Creating Deployments
+2026-03,major,0.32,Dashboard/API/account,Degraded Support Case Submission
+2026-03,minor,0.98,Dashboard/API/account,Elevated Dashboard Errors
+2026-03,minor,1.2,Builds/deploys,Elevated Errors Loading Deployments on Dashboard
+2026-03,minor,1.3,"Serving (sites, functions, edge)",Elevated errors creating Vercel Functions in sin1 (Singapore)
+2026-03,minor,339.25,"Serving (sites, functions, edge)",Dubai region (dxb1) is unavailable and traffic is being re-routed
+2026-03,major,0.72,Builds/deploys,Elevated Build Errors
+2026-03,none,0.0,Builds/deploys,Elevated GitHub Deployment Failures
+2026-03,minor,6.22,"Serving (sites, functions, edge)",Elevated Errors on Middleware Invocations
+2026-03,minor,0.48,Storage/sandbox/AI,"Elevated Latency on Queue Messages, Increased Message Retry Latency in iad1"
+2026-03,minor,4.0,Observability/logs,"Delays Loading Observability, Usage, Analytics, and Speed Insights Data"
+2026-03,minor,9.23,Builds/deploys,Elevated deployment and function invocations failures
+2026-03,minor,5.23,Observability/logs,Degraded Logs and Traces in Dubai region (dxb1)
+2026-03,major,3.08,Builds/deploys,Deployments are failing for customers using Static IPs in Dubai region (dxb1)
+2026-02,none,0.7,Observability/logs,"Delays Loading Observability, Analytics and Speed Insights Data"
+2026-02,minor,4.25,Observability/logs,Delayed Firewall Observability Data
+2026-02,none,0.0,Storage/sandbox/AI,Elevated Error Rate on AI Gateway in cle1 and fra1
+2026-02,major,2.67,Builds/deploys,Problems Loading Dashboard & Elevated Builds Error Rate
+2026-02,minor,4.67,Observability/logs,"Delays Loading Firewall, Billing, and Observability Data"
+2026-02,minor,3.27,Storage/sandbox/AI,Elevated Error Rates on Sandboxes
+2026-02,minor,0.8,Builds/deploys,Elevated latency creating new deployments
+2026-02,major,2.13,Builds/deploys,"Elevated Errors on API & Dashboard, Delayed Builds"
+2026-02,none,0.0,"Serving (sites, functions, edge)",Elevated error rates in sin1 (Singapore) Edge Region
+2026-01,minor,19.13,Builds/deploys,Elevated git clone duration at build time
+2026-01,minor,3.03,Storage/sandbox/AI,"Elevated Connection Latency in dub1 (Dublin, Ireland) Edge Region"
+2026-01,minor,3.12,Dashboard/API/account,Delayed Dashboard Data Across Multiple Services
+2026-01,minor,0.88,Dashboard/API/account,Some domain purchases are failing
+2026-01,major,12.08,Builds/deploys,Elevated build failure rates
+2025-12,minor,2.37,Dashboard/API/account,Errors creating Support Center cases
+2025-12,minor,1.5,Observability/logs,Web Analytics and Speed insights data not recorded on some projects
+2025-12,major,0.1,Builds/deploys,Elevated error rates across new deployments and Vercel API
+2025-12,minor,5.33,Builds/deploys,Elevated errors creating deployments with Neon and Supabase integrations
+2025-12,none,0.0,Observability/logs,Elevated errors loading Vercel Logs and Speed Insights
+2025-12,minor,0.25,Observability/logs,Speed Insights elevated errors
+2025-12,major,1.25,Domains/DNS/certs,Elevated Error Rates for Domain Registrations
+2025-11,minor,0.52,Builds/deploys,Elevated errors creating deployments
+2025-11,minor,2.38,Domains/DNS/certs,Elevated error rate for domain search and registration
+2025-11,minor,0.0,Builds/deploys,Builds and Deployments were Temporarily in a Queued State
+2025-11,minor,0.58,Builds/deploys,Builds and Deployments are Currently in a Queued State
+2025-11,minor,0.22,"Serving (sites, functions, edge)",Elevated errors serving traffic in dub1 Edge Region
+2025-11,none,0.0,Observability/logs,Runtime logs not showing in Dashboard
+2025-11,critical,0.7,Builds/deploys,Builds and Deployments are Currently in a Queued State
+2025-11,major,0.78,Storage/sandbox/AI,AI Gateway is unavailable
+2025-11,none,0.38,Storage/sandbox/AI,Elevated errors for Edge Config
+2025-10,minor,0.75,Builds/deploys,Intermittent errors affecting APIs and new builds
+2025-10,none,1.6,Builds/deploys,Intermittent failures for builds using Secure Compute or Static IPs
+2025-10,none,51.53,Dashboard/API/account,On-Demand Usage Invoices Delayed
+2025-10,major,0.12,Storage/sandbox/AI,Issues upgrading v0 plans and adding v0 credits
+2025-10,none,8.32,Observability/logs,Drains delayed in iad1
+2025-10,major,24.03,"Serving (sites, functions, edge)",Elevated errors across multiple services
+2025-10,critical,4.07,Builds/deploys,"Major outage on API, Dashboard, and Builds"
+2025-10,minor,3.92,Dashboard/API/account,Domain details for domains owned by account scopes can't be accessed
+2025-10,minor,0.55,Dashboard/API/account,AI SDK and Next.js Learn are unable to sign in to Vercel
+2025-10,minor,0.0,Builds/deploys,Delay in builds for deployments
+2025-09,critical,3.02,Builds/deploys,Build and Deployment Errors When Creating New Deployments
+2025-09,major,2.98,Dashboard/API/account,Elevated Dashboard and API Errors
+2025-09,minor,19.47,Domains/DNS/certs,DNS record updates are delayed for domains using Vercel Nameservers
+2025-09,none,0.0,"Serving (sites, functions, edge)","Elevated 5xx errors and latency in gru1 (São Paulo, Brazil)"
+2025-09,minor,0.58,Storage/sandbox/AI,Edge Config Service Degradation
+2025-09,minor,2.8,"Serving (sites, functions, edge)",User Registration Service Degradation
+2025-08,major,1.38,Builds/deploys,Secure Compute builds failing to start
+2025-08,minor,0.9,Builds/deploys,npm package installs failing
+2025-08,minor,3.68,Builds/deploys,Deployment Creation Errors from GitLab commits
+2025-08,minor,0.32,Builds/deploys,Intermittent deployment failures and elevated dashboard latency
+2025-08,major,1.02,Builds/deploys,Elevated error rate for builds
+2025-08,minor,0.65,Dashboard/API/account,"Issues accessing Documentation, Guides, and Support Forms"
+2025-08,minor,3.37,Builds/deploys,GitLab integration authentication and deployment issues
+2025-07,minor,0.9,Builds/deploys,Elevated MODULE_NOT_FOUND Errors While Deploying
+2025-07,minor,7.05,Builds/deploys,Delay in issuing SSL certificates for new deployments.
+2025-07,critical,0.55,Dashboard/API/account,"Increased 5xx errors in Vercel API, vercel.com, and v0.dev"
+2025-07,minor,0.68,Builds/deploys,Reports of queued builds
+2025-07,minor,1.17,Dashboard/API/account,Degraded External API Calls and Edge Config usage
+2025-07,none,4.2,Dashboard/API/account,Pro usage within allocation is incorrectly being reported as an on-demand charge
+2025-06,major,0.35,Dashboard/API/account,Intermittent Issues Affecting Team Creation and Billing Details Access
+2025-06,none,0.0,Builds/deploys,GitHub deployments degraded
+2025-06,minor,1.27,"Serving (sites, functions, edge)",Increased 5xx errors in multiple regions
+2025-06,major,1.02,Dashboard/API/account,"Service Disruption: Billing, Team Management, and Plan Upgrades"
+2025-06,minor,2.83,Builds/deploys,npm package installs failing with 5xx errors
+2025-06,critical,0.58,Dashboard/API/account,Vercel Dashboard not accessible
+2025-06,none,0.0,Observability/logs,Incorrect Edge Functions data shown in Observability
+2025-06,minor,3.62,Dashboard/API/account,Vercel Dashboard Errors
+2025-05,minor,1.92,Builds/deploys,GitHub Deployment and API Errors
+2025-05,minor,1.1,Dashboard/API/account,Errors loading dashboard
+2025-05,minor,2.07,Domains/DNS/certs,DNS Verification Issue
+2025-05,minor,0.87,Builds/deploys,Elevated errors while deploying
+2025-05,minor,1.23,Builds/deploys,Builds degraded
+2025-05,minor,1.3,Builds/deploys,Builds degraded
+2025-05,minor,0.57,Builds/deploys,Elevated errors while deploying
+2025-04,minor,1.45,Builds/deploys,Builds with functions in iad1 are failing
+2025-04,none,0.0,Storage/sandbox/AI,v0 degraded availability
+2025-04,none,0.0,Builds/deploys,v0 Deployment issues with Radix tabs
+2025-04,none,0.0,"Serving (sites, functions, edge)","Intermittent Issues Serving Traffic Out of hnd1 (Tokyo, Japan) Region"
+2025-04,major,12.67,Builds/deploys,Private npm package installs failing with 4xx errors
+2025-04,none,1.75,Dashboard/API/account,Monthly performance emails sent in error
+2025-04,minor,2.05,Dashboard/API/account,Elevated reports of projects being paused
+2025-04,major,0.25,Dashboard/API/account,Vercel Community unavailable
+2025-04,minor,3.45,Observability/logs,Missing OTEL Traces for Datadog Exports
+2025-04,major,1.83,Storage/sandbox/AI,Vercel Integrations Page is Unavailable
+2025-04,minor,2.1,"Serving (sites, functions, edge)",Elevated latency in CPT1
+2025-04,minor,0.52,Builds/deploys,Some Enhanced Build Machines are queued
+2025-04,minor,3.13,"Serving (sites, functions, edge)",Intermittent issues serving traffic out of Washington D.C. iad1 region.
+2025-03,minor,3.75,Observability/logs,Delayed runtime logs on bom1 and pdx1 regions
+2025-03,none,0.0,"Serving (sites, functions, edge)",Increase in INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors
+2025-03,minor,0.5,Builds/deploys,Ignore Build Step triggered erroneously on some builds
+2025-03,critical,0.13,Storage/sandbox/AI,Blob Storage error rates
+2025-03,major,1.45,Storage/sandbox/AI,Vercel Marketplace and Integrations Pages are Unavailable
+2025-03,minor,0.38,"Serving (sites, functions, edge)",Elevated request latency and errors
+2025-03,minor,1.0,Storage/sandbox/AI,Increased latency and connection errors in multiple regions
+2025-03,major,0.92,Domains/DNS/certs,Issue with DNS Record Propagation
+2025-02,critical,3.67,Dashboard/API/account,"Elevated latency in services (Vercel dashboard, API, v0)"
+2025-02,major,0.57,"Serving (sites, functions, edge)",Increased INTERNAL_FUNCTION_SERVICE_UNAVAILABLE Errors
+2025-02,major,0.92,Domains/DNS/certs,SSL certificate issues causing SSL/TLS errors
+2025-02,minor,52.08,Observability/logs,Some Outlook / Microsoft Exchange users are not receiving Vercel login verification emails
+2025-02,minor,6.47,"Serving (sites, functions, edge)",Traffic rerouted from Stockholm (arn1) to Frankfurt (fra1)
+2025-02,minor,4.25,Observability/logs,Vercel Dashboard Observability delayed information
+2025-02,critical,1.22,Observability/logs,Log Drains are delayed
+2025-02,minor,0.0,Observability/logs,Customers are unable to log in or sign up via email
+2025-02,minor,3.85,"Serving (sites, functions, edge)",Vercel Functions and Edge Middleware errors in the sin1 region
+2025-02,minor,0.37,Dashboard/API/account,Errors in the Vercel dashboard
+2025-02,none,0.0,"Serving (sites, functions, edge)",Elevated latencies for VDC and ISR in iad1
+2025-02,major,1.03,Dashboard/API/account,Elevated error rates with Vercel Community authentication
+2025-02,minor,4.55,Dashboard/API/account,Error when updating team roles
+2025-02,minor,3.3,Dashboard/API/account,Error when purchasing domains via dashboard
+2025-02,minor,1.23,Builds/deploys,Delay in Cron Job updates after deploying
+2025-02,minor,9.17,"Serving (sites, functions, edge)",Vercel Data Cache purge issue
+2025-02,none,1.52,Storage/sandbox/AI,Intermittent connectivity issues to Vercel-hosted sites in Spain due to ISP outage
+2025-02,major,2.05,Builds/deploys,Cron jobs not updating for new deployments
+2025-01,minor,0.53,Builds/deploys,Unable to add domain to Preview Environments
+2025-01,minor,4.73,Builds/deploys,GitHub deployment and API errors
+2025-01,major,0.32,Dashboard/API/account,Issues displaying projects on Vercel Dashboard
+2025-01,none,3.03,Dashboard/API/account,"Intermittent error rates with Vercel Community, Learn and AI SDK authentication"
+2025-01,none,0.0,Builds/deploys,Serverless Functions deployed to incorrect region
+2025-01,minor,1.37,Builds/deploys,Delayed Build processing
+2025-01,none,0.0,"Serving (sites, functions, edge)",In-Function Concurrency (Beta) update
+2025-01,minor,1.2,Dashboard/API/account,Issue with purchasing domain from Vercel Dashboard
+2025-01,minor,2.15,Dashboard/API/account,Vercel Dashboard issue
+2025-01,none,0.0,Builds/deploys,GitHub webhook outage resulting in intermittent build failures
+2025-01,none,0.0,Domains/DNS/certs,Elevated errors in domain settings
+2025-01,minor,1.52,Builds/deploys,Elevated error rates for Builds
+2025-01,none,0.0,Builds/deploys,Elevated cancelled deployments
+2024-12,none,0.0,"Serving (sites, functions, edge)",Data Cache Degraded For fra1
+2024-12,minor,6.12,Dashboard/API/account,Vercel Dashboard and API degradation
+2024-12,none,3.28,Domains/DNS/certs,‘No Production Domain’ Message in Project Overview
+2024-12,minor,1.28,Storage/sandbox/AI,Blob deliveries failing in some situations
+2024-12,minor,2.03,Domains/DNS/certs,SSL Certificate Generation Delays
+2024-12,none,0.0,Dashboard/API/account,Elevated error rates on Vercel API
+2024-12,none,0.0,"Serving (sites, functions, edge)","Edge Middleware/Functions Degradation in fra1 (Frankfurt, Germany)"
+2024-12,none,25.87,Dashboard/API/account,Issue with .ai Domain Purchases & Transfer
+2024-11,minor,0.8,Domains/DNS/certs,Delays Issuing New SSL Certificates
+2024-11,minor,1.82,"Serving (sites, functions, edge)",Increased latency and error rate
+2024-11,none,0.0,Observability/logs,"Delayed information in Monitoring, and Firewall observability"
+2024-11,minor,2.83,Observability/logs,Delayed Usage Data
+2024-11,minor,0.28,"Serving (sites, functions, edge)",Performance Degradation in the FRA1 Region
+2024-11,minor,1.25,Observability/logs,Incorrect IP information in request logs
+2024-11,minor,0.88,"Serving (sites, functions, edge)",Performance degradation in the CPT1 region
+2024-11,minor,0.85,Dashboard/API/account,Issue with inviting new team members and deleting accounts
+2024-10,minor,3.9,"Serving (sites, functions, edge)","Increased Request Latency in Frankfurt, Germany (fra1)"
+2024-10,minor,3.23,"Serving (sites, functions, edge)","Increased Request Latency in São Paulo, Brazil (gru1)"
+2024-10,none,2.27,"Serving (sites, functions, edge)",Increased Edge Functions and Middleware error rate
+2024-10,minor,4.83,Observability/logs,Delayed log drains for traffic from all regions
+2024-10,none,0.0,"Serving (sites, functions, edge)",Elevated 5xx errors in cpt1 and fra1 regions
+2024-10,minor,1.12,"Serving (sites, functions, edge)",Increased INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED Errors
+2024-10,minor,0.5,Observability/logs,Email login into Vercel blocked
+2024-10,minor,0.8,"Serving (sites, functions, edge)",Intermittent traffic blocked
+2024-10,minor,2.08,"Serving (sites, functions, edge)","Degradation of requests on Edge Network LHR1 (London, UK) and CDG1 (Paris, France, Europe)"
+2024-10,major,1.72,Builds/deploys,Queued builds issue
+2024-10,major,0.63,Observability/logs,Elevated errors logging in via SAML SSO
+2024-10,minor,1.22,Storage/sandbox/AI,Elevated errors creating new Postgres databases
+2024-09,minor,4.08,"Serving (sites, functions, edge)","Intermittent increased edge function timeouts and failures in iad1 (Washington, D.C.) and cle1 (Cleveland, OH) regions"
+2024-09,minor,0.03,"Serving (sites, functions, edge)",Increased INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors
+2024-09,major,1.78,Builds/deploys,Missing Build Logs
+2024-09,major,0.77,"Serving (sites, functions, edge)","Increased timeouts and 500 errors in the Dublin, Ireland region"
+2024-09,minor,0.23,Builds/deploys,Some Hobby customers are currently experiencing delayed builds
+2024-09,none,0.0,"Serving (sites, functions, edge)",Increased EDGE_FUNCTION_INVOCATION_TIMEOUT errors
+2024-09,none,0.0,"Serving (sites, functions, edge)","Elevated 5xx errors in icn1 (Seoul, South Korea)"
+2024-08,none,0.72,Dashboard/API/account,Duplicate total value on upcoming invoice
+2024-08,minor,7.25,Observability/logs,"Delayed information in Speed Insights, Web Analytics, Runtime Logs, Monitoring, and Firewall observability"
+2024-08,major,0.88,"Serving (sites, functions, edge)","Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors in cle1 (Cleveland, USA)"
+2024-08,minor,2.75,Builds/deploys,Azure DevOps Extension hangs on deployment step
+2024-08,none,0.0,Builds/deploys,Deployment Creation Errors
+2024-08,major,1.82,Builds/deploys,Missing Build Logs
+2024-08,minor,0.0,Builds/deploys,New deployments are in a queued state
+2024-08,none,0.0,Builds/deploys,Projects integrated with Github affected by service disruption
+2024-08,minor,1.77,Storage/sandbox/AI,Postgres Database unavailable for some users
+2024-08,minor,5.55,Storage/sandbox/AI,Blob Storage Creation Errors
+2024-08,minor,1.08,"Serving (sites, functions, edge)",Increased 400s across Middleware and Edge Function invocations
+2024-07,major,2.87,Dashboard/API/account,Environment Variable modification errors
+2024-07,major,0.7,"Serving (sites, functions, edge)",Increased edge middleware and edge functions failures
+2024-07,minor,0.0,"Serving (sites, functions, edge)",Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors
+2024-07,minor,3.95,"Serving (sites, functions, edge)",Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors
+2024-07,major,0.97,Builds/deploys,Builds using pnpm with Node.js 20 intermittently encountering error
+2024-07,major,1.07,Builds/deploys,Elevated error rates for deploying serverless functions
+2024-07,minor,6.72,"Serving (sites, functions, edge)",Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors
+2024-06,major,0.98,Dashboard/API/account,Vercel Dashboard failing to load
+2024-06,minor,6.85,"Serving (sites, functions, edge)",Intermittent empty 200 responses on ISR pages
+2024-06,none,1.73,Storage/sandbox/AI,Edge functions and edge config experiencing degradation
+2024-06,major,3.17,"Serving (sites, functions, edge)",Broken Assets
+2024-06,major,0.9,Storage/sandbox/AI,Vercel Postgres outage in the SIN1 region
+2024-05,critical,2.42,Dashboard/API/account,Environment Variable modification errors
+2024-05,minor,4.73,Observability/logs,Delayed Runtime Logs
+2024-05,minor,15.67,Domains/DNS/certs,Delayed SSL Certificate Issuance/Update by Letsencrypt
+2024-05,minor,4.5,Storage/sandbox/AI,Issues connecting to MongoDB Atlas
+2024-05,minor,3.13,Builds/deploys,New environment variables not appearing in deployments
+2024-05,major,16.6,Observability/logs,Delayed monitoring data
+2024-05,minor,1.43,Builds/deploys,Delayed Build Processing for Pro users
+2024-05,minor,0.68,Storage/sandbox/AI,Issues creating new KV stores
+2024-05,minor,2.0,Domains/DNS/certs,DNS Update Delays
+2024-05,none,0.0,"Serving (sites, functions, edge)",Elevated latency and error rate in iad1 Data Cache
+2024-04,none,0.0,"Serving (sites, functions, edge)","Elevated latency and error rate for Vercel Data Cache in the IAD1 (Washington, D.C., USA) region"
+2024-04,minor,2.22,"Serving (sites, functions, edge)",Elevated Edge Function & Middleware 500 errors in iad
+2024-04,major,2.8,Builds/deploys,Missing Build Logs
+2024-04,none,0.0,Observability/logs,Intermittent Log Drains Outage
+2024-04,minor,2.4,"Serving (sites, functions, edge)","Increased Edge Function & Middleware 5xx errors in sfo1 (San Francisco, USA)"
+2024-04,minor,1.02,Builds/deploys,Some Builds with Edge Functions and Middleware Failing
+2024-04,none,0.0,Builds/deploys,Some Builds with Edge Functions and Middleware Failing
+2024-04,minor,1.9,"Serving (sites, functions, edge)",Elevated latencies when serving static assets
+2024-04,none,0.0,"Serving (sites, functions, edge)",Elevated Edge Function & Middleware Invocation Errors
+2024-04,minor,5.08,"Serving (sites, functions, edge)","Elevated Edge Function Latencies and Failures in arn1 (Stockholm, Sweden - North)"
+2024-03,minor,0.82,Builds/deploys,Delayed Build Processing for Hobby users
+2024-03,none,0.8,Observability/logs,Monitoring dashboard unavailable for some teams
+2024-03,minor,5.15,Observability/logs,Missing Speed Insights and Web Analytics data
+2024-03,none,6.83,Dashboard/API/account,Cron jobs failing with 401 errors due to missing Authorization headers
+2024-03,minor,0.23,Domains/DNS/certs,DNS Record and Wildcard Cert Issue Delays
+2024-03,minor,5.35,Observability/logs,Delayed log drains for traffic from `cpt1` region
+2024-03,none,0.0,Builds/deploys,Vercel Deployment Errors
+2024-03,minor,4.78,Builds/deploys,Delayed Build Processing
+2024-03,minor,0.12,Storage/sandbox/AI,Vercel KV Connectivity Issues - Global eu-central-1
+2024-03,minor,1.05,Storage/sandbox/AI,Vercel KV Connectivity Issues - Global Ap-Southeast-1
+2024-03,minor,1.68,Builds/deploys,GitHub Deployment and API Errors
+2024-02,minor,0.97,Builds/deploys,GitHub webhook intermittent outage
+2024-02,minor,0.92,Builds/deploys,Elevated Build Queue Times
+2024-02,minor,0.27,Builds/deploys,GitHub Webhook intermittent outage
+2024-01,minor,1.67,Builds/deploys,"Delayed Log Drains, Build, and Runtime Logs in cle1"
+2024-01,none,0.0,Observability/logs,Elevated log drain delivery failures
+2024-01,minor,0.93,Builds/deploys,Elevated build queue times for Enterprise customers
+2024-01,minor,1.72,Storage/sandbox/AI,Issues accessing new KV stores
+2024-01,major,2.4,Builds/deploys,Builds with Edge Functions Failing
+2024-01,minor,1.4,"Serving (sites, functions, edge)",Elevated reports of 500 error rates on edge requests
+2024-01,none,0.0,"Serving (sites, functions, edge)",Elevated reports of latency and error rates
+2024-01,minor,0.6,Builds/deploys,Delayed Build Processing
+2024-01,minor,1.25,Builds/deploys,GitHub webhook intermittent outage
+2024-01,minor,1.98,Builds/deploys,Deployment Creation Errors
+2024-01,none,1.38,"Serving (sites, functions, edge)",Elevated Latencies Invoking Cross Region Serverless Functions
+2024-01,minor,0.92,Dashboard/API/account,Elevated error rates when accessing Environment Variables
+2024-01,major,10.6,Observability/logs,Speed Insights data not visible in dashboard
+2023-12,minor,1.73,Dashboard/API/account,Elevated Dashboard Error Rates
+2023-12,minor,1.88,"Serving (sites, functions, edge)",Elevated 405 responses for PATCH requests to Middleware
+2023-12,minor,1.78,"Serving (sites, functions, edge)",Elevated OG Image Generation Error Rates
+2023-12,none,0.0,"Serving (sites, functions, edge)",Elevated reports of INTERNAL_SERVER_ERROR
+2023-12,minor,1.18,"Serving (sites, functions, edge)",Increased Edge Function Invocation Failures in sfo1
+2023-12,none,0.65,Storage/sandbox/AI,Edge Config Stores failing to load in Vercel UI
+2023-12,minor,4.38,Storage/sandbox/AI,Postgres Performance Degraded
+2023-12,major,1.43,"Serving (sites, functions, edge)",Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors
+2023-12,minor,15.8,Storage/sandbox/AI,Issues accessing new KV stores
+2023-12,major,0.52,Domains/DNS/certs,Elevated TLS handshake times
+2023-12,minor,2.68,Observability/logs,"Delayed Monitoring, Runtime, and Usage Logs"
+2023-11,none,0.0,"Serving (sites, functions, edge)",Vercel Data Cache Outage in iad1
+2023-11,minor,1.32,Builds/deploys,Github Webhooks
+2023-11,minor,0.82,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2023-11,minor,1.72,Domains/DNS/certs,Increased TLS handshake latency
+2023-11,none,0.78,Domains/DNS/certs,Increased TLS handshake latency
+2023-11,none,1.65,Builds/deploys,Deployment Creation Errors
+2023-11,minor,1.85,"Serving (sites, functions, edge)",Elevated Image Optimization Error Rates
+2023-11,minor,0.52,Observability/logs,Delayed Runtime Logs
+2023-11,minor,1.57,Builds/deploys,Elevated build queue times for Hobby customers
+2023-11,major,0.1,Dashboard/API/account,Vercel Dashboard errors
+2023-11,minor,4.63,Domains/DNS/certs,DNS Record and Wildcard Cert Issue Delays
+2023-11,minor,4.82,Builds/deploys,Deployment logs not available for some customers
+2023-11,minor,0.93,Builds/deploys,Elevated Build Errors with Edge Functions
+2023-11,minor,13.32,Storage/sandbox/AI,Blob Stores are Experiencing Degradation
+2023-11,minor,0.2,Builds/deploys,Github Deployment and API Errors
+2023-11,minor,11.13,Storage/sandbox/AI,Edge Config Update Propagation Delayed
+2023-11,minor,42.27,"Serving (sites, functions, edge)",Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors
+2023-11,major,16.28,"Serving (sites, functions, edge)",Increased error rate when creating Edge Functions
+2023-10,minor,0.43,Builds/deploys,Degraded Builds
+2023-10,minor,2.65,"Serving (sites, functions, edge)","Degraded performance in SFO1, CLE1 and IAD1 regions"
+2023-10,minor,2.02,Dashboard/API/account,Unable to create support cases via Support Center
+2023-10,minor,1.42,Storage/sandbox/AI,Postgres is Experiencing Degradation
+2023-10,minor,0.77,Storage/sandbox/AI,Postgres is Experiencing Degradation
+2023-10,minor,2.3,"Serving (sites, functions, edge)",Increased error rate for creating Edge Functions
+2023-10,major,1.12,Builds/deploys,Assignment of Domains to Deployments are Experiencing Degradation
+2023-10,minor,2.82,Domains/DNS/certs,Delayed SSL Certificate Issuance/Update
+2023-10,minor,2.97,Storage/sandbox/AI,Postgres is Experiencing Degradation
+2023-10,minor,0.57,"Serving (sites, functions, edge)",Elevated INTERNAL_INVALID_FUNCTION_REGION errors
+2023-10,none,0.32,Builds/deploys,GitHub Deployment and API Errors
+2023-10,minor,0.38,Builds/deploys,Builds Queued
+2023-10,minor,2.22,Builds/deploys,Delayed Build Processing
+2023-10,minor,1.77,"Serving (sites, functions, edge)",Function Execution Issue Causing Infinite Loading
+2023-10,minor,1.32,Builds/deploys,Builds Degraded
+2023-09,none,0.0,Builds/deploys,Builds Queued
+2023-09,critical,4.97,Builds/deploys,Builds Queued
+2023-09,none,0.0,"Serving (sites, functions, edge)","Elevated HTTP 500 Errors: [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './server.edge' is not defined by ""exports"""
+2023-09,minor,4.63,"Serving (sites, functions, edge)",Increased middleware and edge function failures in pdx1
+2023-09,minor,0.63,Builds/deploys,Delayed Build Processing
+2023-09,major,1.78,Storage/sandbox/AI,KV is Experiencing Partial Degradation
+2023-09,major,0.6,Storage/sandbox/AI,Postgres (Beta) is Experiencing Degradation
+2023-09,none,0.4,Builds/deploys,GitHub Webhooks
+2023-09,minor,0.92,"Serving (sites, functions, edge)",Elevated Runtime Errors
+2023-08,minor,6.22,Builds/deploys,Github Webhooks
+2023-08,minor,27.87,Builds/deploys,Incident with Github Webhooks
+2023-08,critical,0.65,"Serving (sites, functions, edge)",Elevated Serverless Function Errors in Fra1
+2023-08,none,3.63,Dashboard/API/account,Elevated Error Rates with SAML Authentication
+2023-08,none,0.0,Builds/deploys,Issue with GitHub Deployment
+2023-08,none,0.0,Observability/logs,Runtime Logs Downtime
+2023-08,major,2.6,Builds/deploys,Build Failure
+2023-08,minor,1.17,"Serving (sites, functions, edge)",Elevated error rate for Streaming Serverless Functions
+2023-08,minor,4.2,Builds/deploys,GitHub Deployment and API Errors
+2023-08,minor,1.08,Dashboard/API/account,Issue with Support Center
+2023-08,minor,28.85,Dashboard/API/account,Image optimization Usage Delayed
+2023-08,minor,1.57,Builds/deploys,Increase in Queued Builds
+2023-07,none,0.75,"Serving (sites, functions, edge)",Elevated timeouts due to incorrect Serverless Function execution limit validation
+2023-07,minor,3.97,Builds/deploys,Elevated build errors due to incorrect Serverless Function execution limit validation
+2023-07,minor,71.38,Builds/deploys,Intermittent GitHub Login Issues Due to Rate Limit Errors
+2023-07,minor,6.85,Builds/deploys,GitHub Login Issues Due to Rate Limit Errors
+2023-07,none,0.0,"Serving (sites, functions, edge)",Server Rendered HTML is Truncated
+2023-07,minor,0.88,Domains/DNS/certs,DNS Update Delays
+2023-07,minor,1.0,Builds/deploys,Elevated Error Rates for Builds
+2023-07,minor,4.4,Domains/DNS/certs,Delayed Certificate Issuance
+2023-07,major,0.68,Observability/logs,Missing Speed Insights and Web Analytics data
+2023-07,minor,1.9,Dashboard/API/account,Degradation in Domain Purchase
+2023-07,minor,1.18,Builds/deploys,Builds Queued
+2023-06,minor,1.08,"Serving (sites, functions, edge)",Elevated Errors for Uncached Images
+2023-06,minor,0.67,Builds/deploys,GitHub Deployment and API Errors
+2023-06,minor,0.28,Domains/DNS/certs,DNS Record and Wildcard Certificate Delays
+2023-06,critical,0.72,Observability/logs,Missing Speed Insights and Web Analytics data
+2023-06,none,0.0,Domains/DNS/certs,SSL Certificate Generation Delays
+2023-06,major,2.95,"Serving (sites, functions, edge)",Elevated Serverless Function Errors
+2023-06,minor,2.45,"Serving (sites, functions, edge)",Edge Network degraded in multiple regions
+2023-06,minor,0.0,Storage/sandbox/AI,Postgres connections failed for some customers in US-West region
+2023-06,minor,1.38,Builds/deploys,Issue with GitHub Deployment
+2023-06,minor,0.0,"Serving (sites, functions, edge)",Increased 500s to Streaming Serverless Functions
+2023-06,minor,1.4,"Serving (sites, functions, edge)",Investigating Elevated 404 Errors
+2023-06,minor,8.52,Builds/deploys,Degraded Build Logs
+2023-05,minor,2.0,Dashboard/API/account,Elevated Dashboard Errors on Usage page
+2023-05,minor,2.13,Builds/deploys,Increased latency and delayed build queues
+2023-05,minor,23.87,Domains/DNS/certs,Investigating DNS timeouts on Google Console
+2023-05,minor,3.0,Builds/deploys,Builds Queued
+2023-05,minor,3.13,"Serving (sites, functions, edge)",Elevated INTERNAL_ROUTER_CANNOT_GET_PATH error rates
+2023-05,minor,2.75,Builds/deploys,Investigating issues deploying Builds
+2023-05,minor,8.92,"Serving (sites, functions, edge)",Elevated Error Rates in ICN1 Region
+2023-05,minor,1.0,Builds/deploys,Builds Queued
+2023-05,minor,2.52,Observability/logs,Degradation in Runtime Logs UI
+2023-05,none,5.17,Builds/deploys,GitHub Deployment and API Errors
+2023-05,minor,0.63,Dashboard/API/account,Vercel Dashboard degraded
+2023-05,major,1.23,Builds/deploys,GitHub Service Outage: Upstream Integrations Failing
+2023-05,minor,1.07,"Serving (sites, functions, edge)",Elevated INTERNAL_FUNCTION_INVOCATION_FAILED error rates
+2023-05,major,0.52,Builds/deploys,GitHub Service Outage: Upstream Integrations Failing
+2023-05,none,0.92,Domains/DNS/certs,Vercel DNS records loading issue for Hobby users
+2023-04,minor,0.55,Builds/deploys,Elevated Queued Build Times
+2023-04,minor,1.27,Builds/deploys,Degradation in Build Logs
+2023-04,none,0.0,"Serving (sites, functions, edge)",Elevated Error Rates in Serverless Functions
+2023-04,minor,3.42,Builds/deploys,Degraded Deployment Status
+2023-04,none,0.0,Observability/logs,Accidental Analytics Events Usage Email Sent
+2023-04,minor,2.05,Domains/DNS/certs,Delayed Certificate Issuance
+2023-04,none,0.0,Builds/deploys,Errors in Build using Turborepo
+2023-04,minor,7.02,Domains/DNS/certs,Delayed Certificate Issuance
+2023-03,minor,0.82,Builds/deploys,GitHub Deployment and API Errors
+2023-03,minor,1.57,Observability/logs,Degraded Analytics Intake
+2023-03,minor,1.17,Observability/logs,Errors with Logging In Region iad1
+2023-03,minor,1.82,"Serving (sites, functions, edge)",Errors In Region FRA1
+2023-03,minor,1.65,Builds/deploys,Vercel Builds and Function Invocations Experiencing Degradation
+2023-03,minor,1.37,Dashboard/API/account,Elevated Team Creation Errors
+2023-03,major,2.83,Builds/deploys,"Vercel Dashboard, Builds, and API are experiencing degradation"
+2023-02,none,0.0,"Serving (sites, functions, edge)",Rate Limited Traffic of Googlebot IP Addresses
+2023-02,minor,0.87,Builds/deploys,Builds And Deployments Degraded
+2023-02,minor,3.33,Domains/DNS/certs,Increased TLS handshake failures in arn1 region
+2023-02,none,0.0,"Serving (sites, functions, edge)",Elevated error rates in Serverless Functions & Static Paths in iad1 region
+2023-02,none,0.0,"Serving (sites, functions, edge)",Elevated Error Rates in Serverless Functions
+2023-02,minor,0.67,Builds/deploys,Delayed Build Logs Delivery
+2023-02,none,1.77,Dashboard/API/account,Email Notifications Degradation
+2023-02,minor,2.2,Builds/deploys,Degraded Build Processing
+2023-02,minor,0.87,Builds/deploys,Builds And Deployments Degraded
+2023-01,minor,2.2,Builds/deploys,"Vercel Dashboard, Builds, and API are experiencing degradation"
+2023-01,major,0.85,Builds/deploys,Delayed Build Processing
+2023-01,major,1.92,Builds/deploys,Elevated Error Rates While Redeploying
+2023-01,none,0.0,Builds/deploys,Elevated Build Error Rates
+2022-12,none,2.77,"Serving (sites, functions, edge)",Elevated Errors in the Edge Network
+2022-12,major,1.25,"Serving (sites, functions, edge)",Elevated error rates in Serverless Function invocations
+2022-12,minor,1.1,Domains/DNS/certs,DNS Record and Wildcard Cert issue Delays
+2022-12,minor,1.55,Builds/deploys,Build Pipeline Degradation
+2022-12,none,4.42,"Serving (sites, functions, edge)",Elevated Errors in Region CLE1
+2022-11,minor,0.85,Builds/deploys,Build Pipeline Degradation
+2022-11,major,1.83,"Serving (sites, functions, edge)",Elevated Traffic Error Rates
+2022-11,none,0.0,Builds/deploys,Increased Rate in Build Errors
+2022-11,minor,0.72,Builds/deploys,Queued Builds
+2022-11,none,0.78,Builds/deploys,Build Pipeline Degradation
+2022-10,minor,0.57,Builds/deploys,Queued Builds
+2022-10,major,1.7,Builds/deploys,Elevated errors on new deployments
+2022-10,minor,2.3,"Serving (sites, functions, edge)",OG Images Incompletely Loading
+2022-10,minor,0.85,"Serving (sites, functions, edge)",Errors In Region ICN1
+2022-10,critical,0.45,Builds/deploys,Delayed Build Processing
+2022-10,major,2.47,Builds/deploys,Builds reported as queued
+2022-10,major,4.07,Builds/deploys,GitHub commits not building
+2022-10,minor,1.17,Dashboard/API/account,Elevated Dashboard Errors
+2022-10,minor,5.93,Domains/DNS/certs,DNS Record Update Delays
+2022-09,major,6.2,Builds/deploys,Bitbucket deployment errors
+2022-09,minor,1.17,Domains/DNS/certs,DNS Record and Wildcard Cert issue Delays
+2022-09,minor,2.37,Domains/DNS/certs,SSL Certificate Generation Delays
+2022-09,none,1.15,Builds/deploys,Deployment Creation Errors
+2022-08,minor,0.62,Builds/deploys,"""Unexpected Token"" Build Failures"
+2022-08,none,0.0,Domains/DNS/certs,DNS Resolution Errors
+2022-08,minor,0.33,Builds/deploys,Queued Builds
+2022-08,major,0.57,Builds/deploys,Builds with edge functions failing to deploy
+2022-08,none,0.48,Dashboard/API/account,Team Invites Not Working
+2022-08,none,9.18,Domains/DNS/certs,Domain Configuration shows incorrect information for some users
+2022-08,minor,1.32,Domains/DNS/certs,Delays in Certificate and DNS Changes
+2022-08,minor,1.32,Builds/deploys,Builds failing in CLE1 region
+2022-08,minor,0.9,Dashboard/API/account,Elevated Dashboard Errors
+2022-07,minor,41.77,Builds/deploys,Preview Screenshots Degraded
+2022-07,minor,1.43,Dashboard/API/account,Domain Purchase Search Degraded
+2022-07,major,9.47,"Serving (sites, functions, edge)",Elevated error rates in CLE1 region
+2022-07,none,0.0,Observability/logs,Elevated Login and Registration Errors
+2022-06,minor,0.0,"Serving (sites, functions, edge)",Edge Middleware Error Rates
+2022-06,minor,1.32,Builds/deploys,Issue with Build Processing and Edge Functions
+2022-06,minor,2.5,Builds/deploys,GitHub Deployment Errors
+2022-06,major,2.27,Builds/deploys,Elevated Dashboard and Build Errors
+2022-06,none,0.0,Observability/logs,Log Drains Data Collection Errors
+2022-06,none,0.0,Builds/deploys,Delayed Build Processing
+2022-06,none,0.0,Builds/deploys,Delayed Build Processing
+2022-06,none,0.0,Builds/deploys,Delayed Build Processing
+2022-05,minor,9.7,Builds/deploys,GitLab Integration Errors
+2022-05,minor,0.6,Dashboard/API/account,Elevated Team Creation Errors
+2022-05,minor,1.02,Builds/deploys,Queued builds
+2022-05,minor,1.15,Builds/deploys,Queued builds for some customers
+2022-04,major,0.48,Builds/deploys,Middleware builds are failing
+2022-04,none,6.38,"Serving (sites, functions, edge)",Degraded Performance
+2022-03,minor,0.17,Builds/deploys,Delayed Builds
+2022-03,minor,2.75,Builds/deploys,Delayed Build Processing
+2022-03,minor,7.57,Builds/deploys,Installed Integrations Unavailable
+2022-03,minor,3.17,Builds/deploys,Missing Build Logs
+2022-01,minor,2.05,Builds/deploys,GitLab Deployment Errors
+2022-01,minor,2.47,Builds/deploys,Delayed Builds and Logs
+2022-01,minor,0.68,Domains/DNS/certs,DNS Record and Wildcard Cert issue Delays
+2022-01,minor,2.08,"Serving (sites, functions, edge)",Errors In Region FRA1
+2022-01,minor,7.75,"Serving (sites, functions, edge)",Errors In Region FRA1
+2022-01,minor,0.1,Builds/deploys,Login and Signup through Github degraded
+2022-01,minor,0.22,Dashboard/API/account,Elevated Dashboard Errors
+2022-01,minor,1.18,Dashboard/API/account,Elevated Dashboard Error Rates
+2022-01,minor,2.62,"Serving (sites, functions, edge)",Elevated Image Optimization Error Rate
+2022-01,minor,19.13,Builds/deploys,Deployment Creation Errors
+2021-12,minor,0.65,Builds/deploys,Delayed Build Processing
+2021-12,minor,0.42,Builds/deploys,"Increased Error Rates within Build Pipeline, Serverless Functions, and Edge middleware"
+2021-12,minor,1.32,Builds/deploys,Increased Error Rates within Build Pipeline and Serverless Functions
+2021-12,minor,2.52,Domains/DNS/certs,SSL Certificate Generation Delays
+2021-11,minor,3.43,"Serving (sites, functions, edge)",Degraded Performance In Region IAD1
+2021-11,minor,0.42,Domains/DNS/certs,DNS Record and Wildcard Cert issue Delays
+2021-11,none,0.0,"Serving (sites, functions, edge)",Degradation of IAD1 Region
+2021-11,minor,0.85,"Serving (sites, functions, edge)",Elevated Serverless Function Errors in CLE1
+2021-11,minor,2.2,Builds/deploys,GitLab Deployment and API Errors
+2021-11,minor,0.52,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-10,minor,0.47,Domains/DNS/certs,DNS Record and Wilcard Cert issue Delays
+2021-10,none,0.0,"Serving (sites, functions, edge)",Elevated Request Timeout Rates
+2021-10,none,0.5,Builds/deploys,Deployment Promotion Errors
+2021-10,minor,0.95,Domains/DNS/certs,DNS Record and Wilcard Cert issue Delays
+2021-10,minor,2.73,Observability/logs,Delayed Analytics Data
+2021-10,major,2.23,Domains/DNS/certs,SSL Certificate Generation Delays
+2021-10,minor,3.17,Builds/deploys,Package Registry Errors - npm
+2021-10,minor,1.58,Builds/deploys,Delayed Build and Realtime Request Logs
+2021-10,minor,1.05,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-09,minor,3.43,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-09,minor,1.92,"Serving (sites, functions, edge)",Elevated Image Optimization Error Rate
+2021-09,none,1.73,"Serving (sites, functions, edge)",Elevated error rates for traffic in multiple regions
+2021-08,minor,4.72,Builds/deploys,Delayed Build Processing
+2021-08,minor,2.72,Builds/deploys,Delayed Build Processing
+2021-08,minor,3.03,"Serving (sites, functions, edge)",Increased GeoIP Error Rates
+2021-08,none,1.1,Builds/deploys,Access to Password Protected Deployments
+2021-08,minor,1.5,Builds/deploys,Delayed Build Processing
+2021-08,minor,1.02,Builds/deploys,Delayed Build Processing
+2021-08,minor,2.6,"Serving (sites, functions, edge)",Elevated Image Optimization Error Rates
+2021-08,minor,1.27,Builds/deploys,GitHub Deployment Delays
+2021-08,minor,9.28,"Serving (sites, functions, edge)",Errors In Region - Germany
+2021-07,minor,0.7,Builds/deploys,Delayed Build Processing
+2021-07,none,1.0,Domains/DNS/certs,SSL Certificate Generation Delays
+2021-07,none,0.28,"Serving (sites, functions, edge)",Errors In Regions
+2021-07,none,2.82,Storage/sandbox/AI,Fauna Integration Errors
+2021-07,minor,2.28,Builds/deploys,Elevated Build Errors
+2021-07,minor,1.75,Builds/deploys,Deployment Creation Errors
+2021-06,major,0.68,Dashboard/API/account,Elevated Dashboard Errors
+2021-06,major,0.9,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-06,minor,7.25,Domains/DNS/certs,SSL Certificate Generation Delays
+2021-06,minor,0.83,Builds/deploys,Delayed Build Processing
+2021-06,minor,1.38,Builds/deploys,GitHub Deployment and API Errors
+2021-05,minor,1.07,Domains/DNS/certs,Delayed Certificate Issuance
+2021-05,minor,1.08,"Serving (sites, functions, edge)",Elevated Traffic Timeout Rates
+2021-04,minor,0.62,"Serving (sites, functions, edge)",Elevated Traffic Error Rates
+2021-04,none,0.85,Builds/deploys,Delayed Build Processing
+2021-04,minor,1.23,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-04,major,1.03,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-04,minor,4.8,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-03,minor,0.78,Domains/DNS/certs,Delayed DNS updates
+2021-03,minor,1.53,"Serving (sites, functions, edge)",Elevated Traffic Error Rates
+2021-03,minor,0.9,Builds/deploys,GitHub Deployment and API Errors
+2021-03,minor,0.57,"Serving (sites, functions, edge)",Elevated Traffic Timeout Rates
+2021-03,minor,3.98,Builds/deploys,GitLab Deployment and API Errors
+2021-03,minor,3.0,Builds/deploys,Delayed updates for Vercel comments & deployment status with the Vercel GitHub integration
+2021-02,major,5.5,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2021-02,minor,1.02,Builds/deploys,GitHub Deployment and API Errors
+2021-02,none,1.05,Builds/deploys,GitHub Deployment and API Errors
+2021-02,minor,0.72,Builds/deploys,Delayed Build Processing
+2021-01,none,1.45,"Serving (sites, functions, edge)",Increased Latency in Traffic
+2021-01,minor,5.95,Builds/deploys,Delayed Build and Realtime Request Logs on IAD1
+2021-01,minor,1.75,Builds/deploys,Delayed Builds and Logs
+2020-12,minor,0.95,"Serving (sites, functions, edge)",Errors In Parts of Europe
+2020-12,minor,1.17,Builds/deploys,Delayed Build Processing
+2020-11,minor,22.92,Builds/deploys,Delayed Builds and Logs Delivery
+2020-11,minor,0.0,"Serving (sites, functions, edge)",Degraded performance on GRU1
+2020-10,minor,2.7,Dashboard/API/account,Integration Configurations Not Visible on Dashboard
+2020-10,minor,2.7,Dashboard/API/account,Elevated Dashboard Error Rates
+2020-10,minor,1.77,Builds/deploys,Delayed Build Processing
+2020-10,minor,1.73,Builds/deploys,Delayed Build Processing
+2020-09,minor,0.62,Builds/deploys,Delayed Build Processing
+2020-09,none,0.7,Dashboard/API/account,Elevated API and Dashboard Error Rates
+2020-09,minor,0.0,"Serving (sites, functions, edge)",Increased Latency in Specific Regions
+2020-09,minor,0.67,"Serving (sites, functions, edge)",Increased Latency for Traffic Ingestion
+2020-09,minor,0.62,Builds/deploys,Delayed Build Processing
+2020-08,minor,2.05,Dashboard/API/account,Elevated Dashboard and API Errors
+2020-08,minor,1.05,Dashboard/API/account,Elevated Dashboard and API Errors
+2020-08,minor,2.92,"Serving (sites, functions, edge)",Degraded performance on GRU1
+2020-08,minor,1.97,Builds/deploys,Elevated errors on builds
+2020-08,major,2.47,Builds/deploys,Package Registry Errors - npm
+2020-08,major,0.62,Builds/deploys,GitHub deployment errors.
+2020-07,minor,0.72,Builds/deploys,Delayed Build Processing
+2020-07,minor,0.27,Domains/DNS/certs,Issues Accessing vercel.app Domains
+2020-07,minor,2.9,Builds/deploys,GitHub Deployment and API Errors
+2020-07,minor,0.43,Builds/deploys,Delayed Build Processing
+2020-06,minor,4.32,Builds/deploys,Delayed Build Processing
+2020-06,minor,0.0,Builds/deploys,Delayed build processing times in the YUL1 region
+2020-05,minor,0.0,"Serving (sites, functions, edge)",Elevated routing error rates
+2020-05,minor,0.0,Dashboard/API/account,API latency spikes
+2020-05,minor,0.0,Builds/deploys,Delayed build processing times
+2020-05,none,0.0,Builds/deploys,Delayed build processing times
+2020-05,none,0.0,Builds/deploys,Delayed build processing times
+2020-05,none,0.0,Domains/DNS/certs,External registrars not recognizing Vercel nameservers
+2020-05,none,0.0,Builds/deploys,Delayed build and realtime request logs
+2020-04,none,0.0,"Serving (sites, functions, edge)",Elevated Error Rates in GRU1
+2020-04,none,0.0,Observability/logs,Login emails delivery failure for iCloud accounts
+2020-04,none,0.0,Builds/deploys,GitHub deployment and login errors
+2020-04,none,0.0,Builds/deploys,GitHub deployment and login errors
+2020-04,none,0.0,Builds/deploys,Elevated deployment error rates
+2020-04,none,0.0,Builds/deploys,Elevated build error rates
+2020-04,none,0.0,Dashboard/API/account,Elevated ZEIT Dashboard error rates
+2020-04,none,0.0,"Serving (sites, functions, edge)",Elevated Error Rates in SFO1
+2020-04,none,0.0,"Serving (sites, functions, edge)",Increased latency in GRU1
+2020-04,none,0.0,Builds/deploys,Build environment variable change
+2020-03,none,0.0,Builds/deploys,Elevated build error rates
+2020-03,none,0.0,"Serving (sites, functions, edge)",Delayed cache revalidation
+2020-03,none,0.0,Builds/deploys,Elevated build queue processing times
+2020-03,none,0.0,Builds/deploys,Elevated build queue processing times
+2020-03,none,0.0,"Serving (sites, functions, edge)",Elevated error rates affecting ZEIT Now 1.0 routing in Europe
+2020-02,none,0.0,Builds/deploys,Elevated 500 errors on new deployments
+2020-01,none,0.0,Builds/deploys,Serverless Function deployment errors for Free plan customers
+2019-11,none,0.0,"Serving (sites, functions, edge)",Elevated error rates affecting CDN ingress traffic
+2019-10,none,0.0,"Serving (sites, functions, edge)",Elevated error rates affecting Now 1.0 on SFO Region
+2019-07,none,0.0,Builds/deploys,Intermittent errors in deployment aliases and certificate generation
+2019-07,none,0.0,Domains/DNS/certs,Slow DNS updates for new records
+2019-07,none,0.0,Builds/deploys,Reduced availability of deployment logs
+2019-07,none,0.0,Domains/DNS/certs,Elevated DNS resolution latencies
+2019-06,none,0.0,Builds/deploys,Elevated error rates on deployment creation.
+2019-06,none,0.0,Builds/deploys,Elevated error rates on deployment creation.
+2019-06,none,0.0,Builds/deploys,Maintenance on the deployment list endpoint.
+2019-06,none,0.0,"Serving (sites, functions, edge)","Upstream issues with our service provider, Google Cloud, in LAX and YUL. Rerouting in effect."
+2019-05,none,0.0,"Serving (sites, functions, edge)",Increased error rates for lambdas in Now 2.0 for all regions
+2019-03,none,0.0,Dashboard/API/account,"Outage of ZEIT API (api.zeit.co) in GRU1, IAD1, and HND1"
+2019-02,none,0.0,Domains/DNS/certs,Sporadic errors in DNS resolution for the SFO1 region.
+2019-02,none,0.0,Builds/deploys,Elevated build times for Now 2.0 deployments in all regions.
+2019-01,none,0.0,"Serving (sites, functions, edge)",Elevated error rates in Now 2.0 for function invocation.
+2019-01,none,0.0,Domains/DNS/certs,Outage affecting customers that use Cloudflare nameservers in the SFO region.
+2019-01,none,0.0,Domains/DNS/certs,Loss of availability for `now.sh` URLs. Does not affect domains.
+2019-01,none,0.0,"Serving (sites, functions, edge)",Elevated routing latency and errors
+2018-12,none,0.0,Builds/deploys,Intermittent logs availability for Now 2.0 deployments
+2018-12,none,0.0,Builds/deploys,Caching issue for Now 1.0 deployment in BRU1
+2018-12,none,0.0,Builds/deploys,Elevated errors for deployment builds access for Now 2.0
+2018-12,none,0.0,Builds/deploys,Elevated errors for deployment access for Now 1.0
+2018-12,none,0.0,Builds/deploys,Elevated errors for deployment creation for Now 2.0
+2018-11,none,0.0,"Serving (sites, functions, edge)",System Capacity Reached in BRU1
+2018-11,none,0.0,Other,Investigating reported instance verification issues
+2018-09,none,0.0,Domains/DNS/certs,Issues with an Upstream Domain Provider
+2018-08,none,0.0,Domains/DNS/certs,Investigating Issues with an Upstream DNS Provider
+2018-08,none,0.0,"Serving (sites, functions, edge)",Investigating Issues with an Upstream Infrastructure Provider
+2018-08,none,0.0,"Serving (sites, functions, edge)",Elevated Routing Times
+2018-08,none,0.0,Builds/deploys,Service degradation for Static Deployments in BRU1
+2018-07,none,0.0,"Serving (sites, functions, edge)",Service degradation in SFO1
+2018-07,none,0.0,Domains/DNS/certs,APIs and abilities for domain registering and adding are degraded due to upstream issues
+2018-04,none,0.0,Domains/DNS/certs,APIs for domain pricing and registering are degraded due to upstream issues
+2018-04,none,0.0,"Serving (sites, functions, edge)",Elevated error rates in SFO1 load balancers
+2018-04,none,0.0,"Serving (sites, functions, edge)",Elevated error rates in SFO1 as a result of a DOS attack
+2018-04,none,0.0,"Serving (sites, functions, edge)",Intermittent Failures on the SFO1 Load Balancers
+2018-04,none,0.0,"Serving (sites, functions, edge)",Intermittent networking issues
+2018-03,none,0.0,Dashboard/API/account,Investigating intermittent API degradation
+2018-03,none,0.0,Dashboard/API/account,Increased error rate on dashboard
+2018-03,none,0.0,Builds/deploys,Increased Error Rate on Deployment Creation
+2018-03,none,0.0,Builds/deploys,We're looking into access issues to deployments logs
+2018-03,none,0.0,Builds/deploys,We are seeing elevated error rates in new Docker deployments.
+2018-03,none,0.0,Builds/deploys,OSS Docker Deployments Are Experiencing Degraded Internet Access
+2018-03,none,0.0,Builds/deploys,Elevated error rates on new deployments
+2018-03,none,0.0,Builds/deploys,Increased error rate new deployments and unfreezes
+2018-02,none,0.0,"Serving (sites, functions, edge)",Load balancers are experiencing a partial outage
+2018-02,none,0.0,"Serving (sites, functions, edge)",Short-term loss of availability in single load balancer
+2018-02,none,0.0,Builds/deploys,Elevated error rate for dependency installation with NPM deployments
+2018-02,none,0.0,Builds/deploys,Elevated error rate for dependency installation resolved
+2018-01,none,0.0,Domains/DNS/certs,Degraded Domain Name Registration
+2018-01,none,0.0,Dashboard/API/account,Degraded service on '/domains/price' API
+2018-01,none,0.0,"Serving (sites, functions, edge)",Partial loss of package availability
+2018-01,none,0.0,"Serving (sites, functions, edge)",Intermittent Node Reboots
+2017-12,none,0.0,"Serving (sites, functions, edge)",Service degradation (SFO1)
+2017-11,none,0.0,Dashboard/API/account,Degraded API / Unfreeze performance
+2017-11,none,0.0,Dashboard/API/account,API service degraded in Europe
+2017-11,none,0.0,Dashboard/API/account,Unfreezing Disabled
+2017-11,none,0.0,Observability/logs,Upstream Logs Degradation
+2017-11,none,0.0,"Serving (sites, functions, edge)",System Capacity Reached
+2017-11,none,0.0,"Serving (sites, functions, edge)",System Capacity Reached
+2017-10,none,0.0,Observability/logs,Degradation of Logs for Teams
+2017-10,none,0.0,"Serving (sites, functions, edge)",OSS Capacity Reached
+2017-10,none,0.0,"Serving (sites, functions, edge)",VPC Instance Unavailability

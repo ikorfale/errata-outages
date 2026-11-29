@@ -1,0 +1,67 @@
+timezones: Counter({'UTC': 701})
+entries without an end time (skipped): 0
+incidents (no maintenance): 701 from 2017-10 to 2026-11 Counter({'minor': 393, 'none': 197, 'major': 97, 'critical': 14})
+
+by year: n, per month, major+critical, median h, share>4h
+  2017: n= 10  /mo  0.8  major+crit   0 (0%)  median 0.00 h  >4h 0%
+  2018: n= 35  /mo  2.9  major+crit   0 (0%)  median 0.00 h  >4h 0%
+  2019: n= 18  /mo  2.2  major+crit   0 (0%)  median 0.00 h  >4h 0%
+  2020: n= 49  /mo  4.1  major+crit   2 (4%)  median 0.00 h  >4h 4%
+  2021: n= 62  /mo  5.2  major+crit   5 (8%)  median 1.25 h  >4h 10%
+  2022: n= 64  /mo  5.3  major+crit  11 (17%)  median 1.22 h  >4h 19%
+  2023: n=131  /mo 10.9  major+crit  18 (14%)  median 1.38 h  >4h 17%
+  2024: n=105  /mo  8.8  major+crit  18 (17%)  median 1.25 h  >4h 17%
+  2025: n=112  /mo  9.3  major+crit  28 (25%)  median 1.13 h  >4h 13%
+  2026: n=115  /mo 10.5  major+crit  29 (25%)  median 0.98 h  >4h 19%
+
+last 12 months 2025-12..2026-11: 122 Counter({'minor': 76, 'major': 30, 'none': 15, 'critical': 1})
+   Builds/deploys                     n= 44 (36%)  major+crit 13  median 1.05 h
+   Observability/logs                 n= 27 (22%)  major+crit  7  median 1.37 h
+   Dashboard/API/account              n= 19 (16%)  major+crit  3  median 0.90 h
+   Storage/sandbox/AI                 n= 15 (12%)  major+crit  5  median 0.80 h
+   Serving (sites, functions, edge)   n= 13 (11%)  major+crit  2  median 1.30 h
+   Domains/DNS/certs                  n=  4 (3%)  major+crit  1  median 1.24 h
+
+by area and period (share of incidents):
+  2017-21 n=174: Builds/deploys 43%, Observability/logs 2%, Dashboard/API/account 13%, Domains/DNS/certs 12%, Storage/sandbox/AI 1%, Serving 28%, Other 1%
+  2022-23 n=195: Builds/deploys 45%, Observability/logs 6%, Dashboard/API/account 10%, Domains/DNS/certs 11%, Storage/sandbox/AI 6%, Serving 23%, Other 0%
+  2024-25 n=217: Builds/deploys 32%, Observability/logs 12%, Dashboard/API/account 17%, Domains/DNS/certs 6%, Storage/sandbox/AI 10%, Serving 24%, Other 0%
+  2026 n=115: Builds/deploys 37%, Observability/logs 21%, Dashboard/API/account 16%, Domains/DNS/certs 3%, Storage/sandbox/AI 13%, Serving 11%, Other 0%
+
+Other names: ['Investigating reported instance verification issues']
+
+critical incidents:
+   2026-07 0.9h Dashboard authentication errors
+   2025-11 0.7h Builds and Deployments are Currently in a Queued State
+   2025-10 4.1h Major outage on API, Dashboard, and Builds
+   2025-09 3.0h Build and Deployment Errors When Creating New Deployments
+   2025-07 0.6h Increased 5xx errors in Vercel API, vercel.com, and v0.dev
+   2025-06 0.6h Vercel Dashboard not accessible
+   2025-03 0.1h Blob Storage error rates
+   2025-02 3.7h Elevated latency in services (Vercel dashboard, API, v0)
+   2025-02 1.2h Log Drains are delayed
+   2024-05 2.4h Environment Variable modification errors
+   2023-09 5.0h Builds Queued
+   2023-08 0.7h Elevated Serverless Function Errors in Fra1
+   2023-06 0.7h Missing Speed Insights and Web Analytics data
+   2022-10 0.5h Delayed Build Processing
+
+longest serving incidents (major/critical):
+   2025-10 major 24.0h Elevated errors across multiple services
+   2023-11 major 16.3h Increased error rate when creating Edge Functions
+   2022-07 major 9.5h Elevated error rates in CLE1 region
+   2026-06 major 4.3h Elevated latency and errors in FRA1 Vercel Region (Frankfurt, Germany)
+   2024-06 major 3.2h Broken Assets
+   2023-06 major 3.0h Elevated Serverless Function Errors
+   2022-11 major 1.8h Elevated Traffic Error Rates
+   2023-12 major 1.4h Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors
+
+region codes in names: [('dxb1', 3), ('fra1', 2), ('iad1', 1), ('cdg1', 1), ('ARN1', 1), ('arn1', 1), ('gru1', 1), ('SFO1', 1)]
+serving major+crit per year: {2022: 3, 2023: 4, 2024: 4, 2025: 2, 2026: 2}
+2026 per month: 01:5 02:9 03:14 04:18 05:19 06:9 07:14 08:8 09:10 10:5 11:4
+>24h: [('2026-03', 339, 'Dubai region (dxb1) is unavailable and traffic is '), ('2025-10', 52, 'On-Demand Usage Invoices Delayed'), ('2025-10', 24, 'Elevated errors across multiple services'), ('2025-02', 52, 'Some Outlook / Microsoft Exchange users are not re'), ('2024-12', 26, 'Issue with .ai Domain Purchases & Transfer'), ('2023-11', 42, 'Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors'), ('2023-08', 28, 'Incident with Github Webhooks'), ('2023-08', 29, 'Image optimization Usage Delayed'), ('2023-07', 71, 'Intermittent GitHub Login Issues Due to Rate Limit'), ('2022-07', 42, 'Preview Screenshots Degraded')]
+
+zero-duration entries (posted after the fact) by year: {2017: '10/10', 2018: '35/35', 2019: '18/18', 2020: '27/49', 2021: '2/62', 2022: '8/64', 2023: '17/131', 2024: '19/105', 2025: '18/112', 2026: '20/115'}
+serving incidents naming one region code, by period: {'2017-21': '14/49', '2022-23': '13/45', '2024-25': '23/51', '2026': '10/13'}
+serving incidents per month by year: {2020: 0.92, 2021: 1.25, 2022: 1.0, 2023: 2.75, 2024: 2.92, 2025: 1.33, 2026: 1.18}
+serving share by year: {2020: '22%', 2021: '24%', 2022: '19%', 2023: '25%', 2024: '33%', 2025: '14%', 2026: '11%'}

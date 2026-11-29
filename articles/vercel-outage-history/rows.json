@@ -1,0 +1,6311 @@
+[
+{
+"ym": "2026-11",
+"y": 2026,
+"name": "Errors when starting Sandboxes from private Container Registry images",
+"imp": "major",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-11",
+"y": 2026,
+"name": "Delays in observability data",
+"imp": "major",
+"h": 3.15,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-11",
+"y": 2026,
+"name": "Elevated Sandbox and Blob request latency and errors",
+"imp": "minor",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-11",
+"y": 2026,
+"name": "Build delays and degraded Vercel Dashboard performance",
+"imp": "minor",
+"h": 0.4166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-10",
+"y": 2026,
+"name": "Delays in Logs and Observability data",
+"imp": "minor",
+"h": 1.0166666666666666,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-10",
+"y": 2026,
+"name": "Increased build and deployment failures",
+"imp": "major",
+"h": 6.6,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-10",
+"y": 2026,
+"name": "Delays in Drains, Observability, and Workflow in Washington (iad1)",
+"imp": "major",
+"h": 1.3666666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-10",
+"y": 2026,
+"name": "Vercel Auth login failures for pages with Deployment Protection enabled",
+"imp": "major",
+"h": 0.26666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-10",
+"y": 2026,
+"name": "Elevated Sandbox error rates in Paris (cdg1)",
+"imp": "minor",
+"h": 0.4,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Build failures and 500 errors for functions using Edge runtime",
+"imp": "minor",
+"h": 0.45,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Deployment stuck in initializing state",
+"imp": "minor",
+"h": 0.9166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Elevated Errors Triggering Deployments",
+"imp": "major",
+"h": 0.8333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Elevated Vercel KMS and Connect Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Failures delivering Logs to Drains",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Missing Web Analytics and Speed Insights data",
+"imp": "minor",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Invoice Generation Paused",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Elevated error rate on Connect and Passport",
+"imp": "major",
+"h": 1.5666666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Elevated latency in VCR, Blob, and Sandbox API",
+"imp": "minor",
+"h": 1.2666666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-09",
+"y": 2026,
+"name": "Increased deployment failures",
+"imp": "major",
+"h": 0.9833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Failures logging in with Vercel CLI",
+"imp": "major",
+"h": 1.3666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Elevated build initialization times",
+"imp": "minor",
+"h": 0.6333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "New container functions are failing",
+"imp": "major",
+"h": 0.8,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Logs unavailable to query in Dashboard",
+"imp": "major",
+"h": 0.18333333333333332,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Elevated errors for Workflow streams",
+"imp": "none",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Partial disruption of Observability, Analytics, Firewall, Usage, and Login in Dashboard",
+"imp": "minor",
+"h": 6.916666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Dynamic API routes returned 404 errors for some deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-08",
+"y": 2026,
+"name": "Delays delivering log drains",
+"imp": "minor",
+"h": 1.8666666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Telemetry data loss for Drains",
+"imp": "major",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Timeouts loading charts and observability data in Dashboard",
+"imp": "major",
+"h": 0.75,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Dashboard authentication errors",
+"imp": "critical",
+"h": 0.9,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Increased invocation failures for Hobby Team functions",
+"imp": "minor",
+"h": 1.1166666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "GitHub-linked deployments and authentication affected",
+"imp": "minor",
+"h": 1.55,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "SAML Single Sign-On (SSO) errors",
+"imp": "major",
+"h": 2.1,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Missing Build CPU Minutes Usage Data",
+"imp": "minor",
+"h": 3.3333333333333335,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Errors accessing teams that require 2FA",
+"imp": "minor",
+"h": 0.5,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Increased Build failure rates",
+"imp": "minor",
+"h": 2.1,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Erroneous budget notifications",
+"imp": "minor",
+"h": 3.35,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Delays loading Build Logs",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Delays Processing Builds",
+"imp": "minor",
+"h": 1.1333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Degraded performance on CDN, Dashboard, Functions in Washington, Cleveland (iad1, cle1)",
+"imp": "minor",
+"h": 0.25,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-07",
+"y": 2026,
+"name": "Increase in Workflow runs stuck in pending, failed",
+"imp": "minor",
+"h": 1.55,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Intermittent Login Failures on Vercel Dashboard",
+"imp": "major",
+"h": 2.1,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Increase in Workflow runs stuck as pending",
+"imp": "major",
+"h": 5.966666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Degraded Domain Search in Vercel Dashboard",
+"imp": "minor",
+"h": 0.16666666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Resolved: Elevated ERR_STREAM_PREMATURE_CLOSE errors in Vercel Functions",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Partial disruption of Observability, Analytics, Firewall, and Usage in dashboard",
+"imp": "minor",
+"h": 2.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Elevated latency and errors in FRA1 Vercel Region (Frankfurt, Germany)",
+"imp": "major",
+"h": 4.35,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Elevated Build Errors for Secure Compute/Static IPs Projects",
+"imp": "major",
+"h": 0.6166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Elevated Functions Invocation Errors in DUB1 (Dublin, Ireland) Region",
+"imp": "minor",
+"h": 1.05,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-06",
+"y": 2026,
+"name": "Elevated Errors Creating New Deployments",
+"imp": "minor",
+"h": 0.6833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated Function Invocation Errors in Stockholm region (ARN1)",
+"imp": "minor",
+"h": 0.9833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated Errors on Vercel Dashboard (Project Overview Page)",
+"imp": "minor",
+"h": 0.2,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Delays Loading Runtime Logs",
+"imp": "minor",
+"h": 1.4,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated Build Failures (GitHub connected projects)",
+"imp": "minor",
+"h": 8.016666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Build Failures for Some Next.js Deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated Build Errors",
+"imp": "minor",
+"h": 6.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Missing Build CPU Minutes Usage Data",
+"imp": "minor",
+"h": 10.016666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Increased Function Invocation Errors - ERR_MODULE_NOT_FOUND",
+"imp": "minor",
+"h": 2.1666666666666665,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Support cases cannot be submitted",
+"imp": "minor",
+"h": 0.6833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Workflow usage amounts are incorrectly calculated",
+"imp": "minor",
+"h": 5.733333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Vercel Queues, and Vercel Workflow runs were delayed",
+"imp": "minor",
+"h": 0.9166666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "SSL Certificate Generation Delays",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Delays Processing Builds",
+"imp": "minor",
+"h": 0.18333333333333332,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated errors across multiple services in IAD1 (Washington, D.C., USA)",
+"imp": "minor",
+"h": 5.35,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated Errors Creating New Deployments",
+"imp": "minor",
+"h": 0.5666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Failures to load data across multiple services on the Vercel dashboard, API, and CLI",
+"imp": "minor",
+"h": 9.383333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Increased error rate in Workflows",
+"imp": "major",
+"h": 0.8166666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Request Failures in ICN1 (Seoul, South Korea)",
+"imp": "major",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-05",
+"y": 2026,
+"name": "Elevated Functions Invocation Errors in ICN1 (Seoul, South Korea) Region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated Build Errors",
+"imp": "minor",
+"h": 0.8,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated Build Errors for Secure Compute/Static IPs Projects",
+"imp": "minor",
+"h": 0.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated Domains Errors",
+"imp": "minor",
+"h": 1.2333333333333334,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Errors Deploying Templates",
+"imp": "minor",
+"h": 1.1166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Delayed Usage Data for Observability Events",
+"imp": "minor",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Errors Purchasing Domains, AI Gateway Credits",
+"imp": "minor",
+"h": 3.6666666666666665,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Delays Loading Logs",
+"imp": "minor",
+"h": 6.783333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Partial Observability Outage Affecting Compute Telemetry",
+"imp": "minor",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated errors on Vercel Dashboard",
+"imp": "minor",
+"h": 0.8333333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Observability Alerts degraded",
+"imp": "minor",
+"h": 12.666666666666666,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated errors on Vercel Dashboard and API endpoints",
+"imp": "minor",
+"h": 1.2666666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Unaccessible runtime logs in the dashboard",
+"imp": "major",
+"h": 0.43333333333333335,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Delays Loading Observability, Analytics and Speed Insights",
+"imp": "minor",
+"h": 0.9333333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated queue times for deployments on the Hobby plan",
+"imp": "minor",
+"h": 0.8333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Builds logs stuck in loading state in iad1",
+"imp": "minor",
+"h": 1.3,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated INTERNAL_UNEXPECTED_ERROR error rates for some deployments",
+"imp": "minor",
+"h": 4.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated errors (SIGSEGV) for Vercel Functions running Node.js 20 in cle1 and dub1 regions",
+"imp": "minor",
+"h": 4.716666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-04",
+"y": 2026,
+"name": "Elevated errors creating deployments with integrations and increased delays in delivering webhooks",
+"imp": "minor",
+"h": 1.4833333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated Errors Creating Deployments",
+"imp": "major",
+"h": 0.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Degraded Support Case Submission",
+"imp": "major",
+"h": 0.31666666666666665,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated Dashboard Errors",
+"imp": "minor",
+"h": 0.9833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated Errors Loading Deployments on Dashboard",
+"imp": "minor",
+"h": 1.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated errors creating Vercel Functions in sin1 (Singapore)",
+"imp": "minor",
+"h": 1.3,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Dubai region (dxb1) is unavailable and traffic is being re-routed",
+"imp": "minor",
+"h": 339.25,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated Build Errors",
+"imp": "major",
+"h": 0.7166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated GitHub Deployment Failures",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated Errors on Middleware Invocations",
+"imp": "minor",
+"h": 6.216666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated Latency on Queue Messages, Increased Message Retry Latency in iad1",
+"imp": "minor",
+"h": 0.48333333333333334,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Delays Loading Observability, Usage, Analytics, and Speed Insights Data",
+"imp": "minor",
+"h": 4.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Elevated deployment and function invocations failures",
+"imp": "minor",
+"h": 9.233333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Degraded Logs and Traces in Dubai region (dxb1)",
+"imp": "minor",
+"h": 5.233333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-03",
+"y": 2026,
+"name": "Deployments are failing for customers using Static IPs in Dubai region (dxb1)",
+"imp": "major",
+"h": 3.0833333333333335,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Delays Loading Observability, Analytics and Speed Insights Data",
+"imp": "none",
+"h": 0.7,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Delayed Firewall Observability Data",
+"imp": "minor",
+"h": 4.25,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Elevated Error Rate on AI Gateway in cle1 and fra1",
+"imp": "none",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Problems Loading Dashboard & Elevated Builds Error Rate",
+"imp": "major",
+"h": 2.6666666666666665,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Delays Loading Firewall, Billing, and Observability Data",
+"imp": "minor",
+"h": 4.666666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Elevated Error Rates on Sandboxes",
+"imp": "minor",
+"h": 3.2666666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Elevated latency creating new deployments",
+"imp": "minor",
+"h": 0.8,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Elevated Errors on API & Dashboard, Delayed Builds",
+"imp": "major",
+"h": 2.1333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-02",
+"y": 2026,
+"name": "Elevated error rates in sin1 (Singapore) Edge Region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2026-01",
+"y": 2026,
+"name": "Elevated git clone duration at build time",
+"imp": "minor",
+"h": 19.133333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2026-01",
+"y": 2026,
+"name": "Elevated Connection Latency in dub1 (Dublin, Ireland) Edge Region",
+"imp": "minor",
+"h": 3.033333333333333,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2026-01",
+"y": 2026,
+"name": "Delayed Dashboard Data Across Multiple Services",
+"imp": "minor",
+"h": 3.1166666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-01",
+"y": 2026,
+"name": "Some domain purchases are failing",
+"imp": "minor",
+"h": 0.8833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2026-01",
+"y": 2026,
+"name": "Elevated build failure rates",
+"imp": "major",
+"h": 12.083333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Errors creating Support Center cases",
+"imp": "minor",
+"h": 2.3666666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Web Analytics and Speed insights data not recorded on some projects",
+"imp": "minor",
+"h": 1.5,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Elevated error rates across new deployments and Vercel API",
+"imp": "major",
+"h": 0.1,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Elevated errors creating deployments with Neon and Supabase integrations",
+"imp": "minor",
+"h": 5.333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Elevated errors loading Vercel Logs and Speed Insights",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Speed Insights elevated errors",
+"imp": "minor",
+"h": 0.25,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-12",
+"y": 2025,
+"name": "Elevated Error Rates for Domain Registrations",
+"imp": "major",
+"h": 1.25,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Elevated errors creating deployments",
+"imp": "minor",
+"h": 0.5166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Elevated error rate for domain search and registration",
+"imp": "minor",
+"h": 2.3833333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Builds and Deployments were Temporarily in a Queued State",
+"imp": "minor",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Builds and Deployments are Currently in a Queued State",
+"imp": "minor",
+"h": 0.5833333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Elevated errors serving traffic in dub1 Edge Region",
+"imp": "minor",
+"h": 0.21666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Runtime logs not showing in Dashboard",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Builds and Deployments are Currently in a Queued State",
+"imp": "critical",
+"h": 0.7,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "AI Gateway is unavailable",
+"imp": "major",
+"h": 0.7833333333333333,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-11",
+"y": 2025,
+"name": "Elevated errors for Edge Config",
+"imp": "none",
+"h": 0.38333333333333336,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Intermittent errors affecting APIs and new builds",
+"imp": "minor",
+"h": 0.75,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Intermittent failures for builds using Secure Compute or Static IPs",
+"imp": "none",
+"h": 1.6,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "On-Demand Usage Invoices Delayed",
+"imp": "none",
+"h": 51.53333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Issues upgrading v0 plans and adding v0 credits",
+"imp": "major",
+"h": 0.11666666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Drains delayed in iad1",
+"imp": "none",
+"h": 8.316666666666666,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Elevated errors across multiple services",
+"imp": "major",
+"h": 24.033333333333335,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Major outage on API, Dashboard, and Builds",
+"imp": "critical",
+"h": 4.066666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Domain details for domains owned by account scopes can't be accessed",
+"imp": "minor",
+"h": 3.9166666666666665,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "AI SDK and Next.js Learn are unable to sign in to Vercel",
+"imp": "minor",
+"h": 0.55,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-10",
+"y": 2025,
+"name": "Delay in builds for deployments",
+"imp": "minor",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-09",
+"y": 2025,
+"name": "Build and Deployment Errors When Creating New Deployments",
+"imp": "critical",
+"h": 3.0166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-09",
+"y": 2025,
+"name": "Elevated Dashboard and API Errors",
+"imp": "major",
+"h": 2.9833333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-09",
+"y": 2025,
+"name": "DNS record updates are delayed for domains using Vercel Nameservers",
+"imp": "minor",
+"h": 19.466666666666665,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-09",
+"y": 2025,
+"name": "Elevated 5xx errors and latency in gru1 (S\u00e3o Paulo, Brazil)",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-09",
+"y": 2025,
+"name": "Edge Config Service Degradation",
+"imp": "minor",
+"h": 0.5833333333333334,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-09",
+"y": 2025,
+"name": "User Registration Service Degradation",
+"imp": "minor",
+"h": 2.8,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "Secure Compute builds failing to start",
+"imp": "major",
+"h": 1.3833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "npm package installs failing",
+"imp": "minor",
+"h": 0.9,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "Deployment Creation Errors from GitLab commits",
+"imp": "minor",
+"h": 3.683333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "Intermittent deployment failures and elevated dashboard latency",
+"imp": "minor",
+"h": 0.31666666666666665,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "Elevated error rate for builds",
+"imp": "major",
+"h": 1.0166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "Issues accessing Documentation, Guides, and Support Forms",
+"imp": "minor",
+"h": 0.65,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-08",
+"y": 2025,
+"name": "GitLab integration authentication and deployment issues",
+"imp": "minor",
+"h": 3.3666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-07",
+"y": 2025,
+"name": "Elevated MODULE_NOT_FOUND Errors While Deploying",
+"imp": "minor",
+"h": 0.9,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-07",
+"y": 2025,
+"name": "Delay in issuing SSL certificates for new deployments.",
+"imp": "minor",
+"h": 7.05,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-07",
+"y": 2025,
+"name": "Increased 5xx errors in Vercel API, vercel.com, and v0.dev",
+"imp": "critical",
+"h": 0.55,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-07",
+"y": 2025,
+"name": "Reports of queued builds",
+"imp": "minor",
+"h": 0.6833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-07",
+"y": 2025,
+"name": "Degraded External API Calls and Edge Config usage",
+"imp": "minor",
+"h": 1.1666666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-07",
+"y": 2025,
+"name": "Pro usage within allocation is incorrectly being reported as an on-demand charge",
+"imp": "none",
+"h": 4.2,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "Intermittent Issues Affecting Team Creation and Billing Details Access",
+"imp": "major",
+"h": 0.35,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "GitHub deployments degraded",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "Increased 5xx errors in multiple regions",
+"imp": "minor",
+"h": 1.2666666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "Service Disruption: Billing, Team Management, and Plan Upgrades",
+"imp": "major",
+"h": 1.0166666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "npm package installs failing with 5xx errors",
+"imp": "minor",
+"h": 2.8333333333333335,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "Vercel Dashboard not accessible",
+"imp": "critical",
+"h": 0.5833333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "Incorrect Edge Functions data shown in Observability",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-06",
+"y": 2025,
+"name": "Vercel Dashboard Errors",
+"imp": "minor",
+"h": 3.6166666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 1.9166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "Errors loading dashboard",
+"imp": "minor",
+"h": 1.1,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "DNS Verification Issue",
+"imp": "minor",
+"h": 2.066666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "Elevated errors while deploying",
+"imp": "minor",
+"h": 0.8666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "Builds degraded",
+"imp": "minor",
+"h": 1.2333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "Builds degraded",
+"imp": "minor",
+"h": 1.3,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-05",
+"y": 2025,
+"name": "Elevated errors while deploying",
+"imp": "minor",
+"h": 0.5666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Builds with functions in iad1 are failing",
+"imp": "minor",
+"h": 1.45,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "v0 degraded availability",
+"imp": "none",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "v0 Deployment issues with Radix tabs",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Intermittent Issues Serving Traffic Out of hnd1 (Tokyo, Japan) Region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Private npm package installs failing with 4xx errors",
+"imp": "major",
+"h": 12.666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Monthly performance emails sent in error",
+"imp": "none",
+"h": 1.75,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Elevated reports of projects being paused",
+"imp": "minor",
+"h": 2.05,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Vercel Community unavailable",
+"imp": "major",
+"h": 0.25,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Missing OTEL Traces for Datadog Exports",
+"imp": "minor",
+"h": 3.45,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Vercel Integrations Page is Unavailable",
+"imp": "major",
+"h": 1.8333333333333333,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Elevated latency in CPT1",
+"imp": "minor",
+"h": 2.1,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Some Enhanced Build Machines are queued",
+"imp": "minor",
+"h": 0.5166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-04",
+"y": 2025,
+"name": "Intermittent issues serving traffic out of Washington D.C. iad1 region.",
+"imp": "minor",
+"h": 3.1333333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Delayed runtime logs on bom1 and pdx1 regions",
+"imp": "minor",
+"h": 3.75,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Increase in INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Ignore Build Step triggered erroneously on some builds",
+"imp": "minor",
+"h": 0.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Blob Storage error rates",
+"imp": "critical",
+"h": 0.13333333333333333,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Vercel Marketplace and Integrations Pages are Unavailable",
+"imp": "major",
+"h": 1.45,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Elevated request latency and errors",
+"imp": "minor",
+"h": 0.38333333333333336,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Increased latency and connection errors in multiple regions",
+"imp": "minor",
+"h": 1.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-03",
+"y": 2025,
+"name": "Issue with DNS Record Propagation",
+"imp": "major",
+"h": 0.9166666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Elevated latency in services (Vercel dashboard, API, v0)",
+"imp": "critical",
+"h": 3.6666666666666665,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Increased INTERNAL_FUNCTION_SERVICE_UNAVAILABLE Errors",
+"imp": "major",
+"h": 0.5666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "SSL certificate issues causing SSL/TLS errors",
+"imp": "major",
+"h": 0.9166666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Some Outlook / Microsoft Exchange users are not receiving Vercel login verification emails",
+"imp": "minor",
+"h": 52.083333333333336,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Traffic rerouted from Stockholm (arn1) to Frankfurt (fra1)",
+"imp": "minor",
+"h": 6.466666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Vercel Dashboard Observability delayed information",
+"imp": "minor",
+"h": 4.25,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Log Drains are delayed",
+"imp": "critical",
+"h": 1.2166666666666666,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Customers are unable to log in or sign up via email",
+"imp": "minor",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Vercel Functions and Edge Middleware errors in the sin1 region",
+"imp": "minor",
+"h": 3.85,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Errors in the Vercel dashboard",
+"imp": "minor",
+"h": 0.36666666666666664,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Elevated latencies for VDC and ISR in iad1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Elevated error rates with Vercel Community authentication",
+"imp": "major",
+"h": 1.0333333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Error when updating team roles",
+"imp": "minor",
+"h": 4.55,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Error when purchasing domains via dashboard",
+"imp": "minor",
+"h": 3.3,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Delay in Cron Job updates after deploying",
+"imp": "minor",
+"h": 1.2333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Vercel Data Cache purge issue",
+"imp": "minor",
+"h": 9.166666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Intermittent connectivity issues to Vercel-hosted sites in Spain due to ISP outage",
+"imp": "none",
+"h": 1.5166666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2025-02",
+"y": 2025,
+"name": "Cron jobs not updating for new deployments",
+"imp": "major",
+"h": 2.05,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Unable to add domain to Preview Environments",
+"imp": "minor",
+"h": 0.5333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "GitHub deployment and API errors",
+"imp": "minor",
+"h": 4.733333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Issues displaying projects on Vercel Dashboard",
+"imp": "major",
+"h": 0.31666666666666665,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Intermittent error rates with Vercel Community, Learn and AI SDK authentication",
+"imp": "none",
+"h": 3.033333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Serverless Functions deployed to incorrect region",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Delayed Build processing",
+"imp": "minor",
+"h": 1.3666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "In-Function Concurrency (Beta) update",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Issue with purchasing domain from Vercel Dashboard",
+"imp": "minor",
+"h": 1.2,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Vercel Dashboard issue",
+"imp": "minor",
+"h": 2.15,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "GitHub webhook outage resulting in intermittent build failures",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Elevated errors in domain settings",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Elevated error rates for Builds",
+"imp": "minor",
+"h": 1.5166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2025-01",
+"y": 2025,
+"name": "Elevated cancelled deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "Data Cache Degraded For fra1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "Vercel Dashboard and API degradation",
+"imp": "minor",
+"h": 6.116666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "\u2018No Production Domain\u2019 Message in Project Overview",
+"imp": "none",
+"h": 3.283333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "Blob deliveries failing in some situations",
+"imp": "minor",
+"h": 1.2833333333333334,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "SSL Certificate Generation Delays",
+"imp": "minor",
+"h": 2.033333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "Elevated error rates on Vercel API",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "Edge Middleware/Functions Degradation in fra1 (Frankfurt, Germany)",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-12",
+"y": 2024,
+"name": "Issue with .ai Domain Purchases & Transfer",
+"imp": "none",
+"h": 25.866666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Delays Issuing New SSL Certificates",
+"imp": "minor",
+"h": 0.8,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Increased latency and error rate",
+"imp": "minor",
+"h": 1.8166666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Delayed information in Monitoring, and Firewall observability",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Delayed Usage Data",
+"imp": "minor",
+"h": 2.8333333333333335,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Performance Degradation in the FRA1 Region",
+"imp": "minor",
+"h": 0.2833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Incorrect IP information in request logs",
+"imp": "minor",
+"h": 1.25,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Performance degradation in the CPT1 region",
+"imp": "minor",
+"h": 0.8833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-11",
+"y": 2024,
+"name": "Issue with inviting new team members and deleting accounts",
+"imp": "minor",
+"h": 0.85,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Increased Request Latency in Frankfurt, Germany (fra1)",
+"imp": "minor",
+"h": 3.9,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Increased Request Latency in S\u00e3o Paulo, Brazil (gru1)",
+"imp": "minor",
+"h": 3.2333333333333334,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Increased Edge Functions and Middleware error rate",
+"imp": "none",
+"h": 2.2666666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Delayed log drains for traffic from all regions",
+"imp": "minor",
+"h": 4.833333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Elevated 5xx errors in cpt1 and fra1 regions",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Increased INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED Errors",
+"imp": "minor",
+"h": 1.1166666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Email login into Vercel blocked",
+"imp": "minor",
+"h": 0.5,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Intermittent traffic blocked",
+"imp": "minor",
+"h": 0.8,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Degradation of requests on Edge Network LHR1 (London, UK) and CDG1 (Paris, France, Europe)",
+"imp": "minor",
+"h": 2.0833333333333335,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Queued builds issue",
+"imp": "major",
+"h": 1.7166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Elevated errors logging in via SAML SSO",
+"imp": "major",
+"h": 0.6333333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-10",
+"y": 2024,
+"name": "Elevated errors creating new Postgres databases",
+"imp": "minor",
+"h": 1.2166666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Intermittent increased edge function timeouts and failures in iad1 (Washington, D.C.) and cle1 (Cleveland, OH) regions",
+"imp": "minor",
+"h": 4.083333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Increased INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+"imp": "minor",
+"h": 0.03333333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Missing Build Logs",
+"imp": "major",
+"h": 1.7833333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Increased timeouts and 500 errors in the Dublin, Ireland region",
+"imp": "major",
+"h": 0.7666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Some Hobby customers are currently experiencing delayed builds",
+"imp": "minor",
+"h": 0.23333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Increased EDGE_FUNCTION_INVOCATION_TIMEOUT errors",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-09",
+"y": 2024,
+"name": "Elevated 5xx errors in icn1 (Seoul, South Korea)",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Duplicate total value on upcoming invoice",
+"imp": "none",
+"h": 0.7166666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Delayed information in Speed Insights, Web Analytics, Runtime Logs, Monitoring, and Firewall observability",
+"imp": "minor",
+"h": 7.25,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors in cle1 (Cleveland, USA)",
+"imp": "major",
+"h": 0.8833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Azure DevOps Extension hangs on deployment step",
+"imp": "minor",
+"h": 2.75,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Deployment Creation Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Missing Build Logs",
+"imp": "major",
+"h": 1.8166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "New deployments are in a queued state",
+"imp": "minor",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Projects integrated with Github affected by service disruption",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Postgres Database unavailable for some users",
+"imp": "minor",
+"h": 1.7666666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Blob Storage Creation Errors",
+"imp": "minor",
+"h": 5.55,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-08",
+"y": 2024,
+"name": "Increased 400s across Middleware and Edge Function invocations",
+"imp": "minor",
+"h": 1.0833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Environment Variable modification errors",
+"imp": "major",
+"h": 2.8666666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Increased edge middleware and edge functions failures",
+"imp": "major",
+"h": 0.7,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+"imp": "minor",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+"imp": "minor",
+"h": 3.95,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Builds using pnpm with Node.js 20 intermittently encountering error",
+"imp": "major",
+"h": 0.9666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Elevated error rates for deploying serverless functions",
+"imp": "major",
+"h": 1.0666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-07",
+"y": 2024,
+"name": "Elevated INTERNAL_EDGE_FUNCTION_INVOCATION_FAILED errors",
+"imp": "minor",
+"h": 6.716666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-06",
+"y": 2024,
+"name": "Vercel Dashboard failing to load",
+"imp": "major",
+"h": 0.9833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-06",
+"y": 2024,
+"name": "Intermittent empty 200 responses on ISR pages",
+"imp": "minor",
+"h": 6.85,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-06",
+"y": 2024,
+"name": "Edge functions and edge config experiencing degradation",
+"imp": "none",
+"h": 1.7333333333333334,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-06",
+"y": 2024,
+"name": "Broken Assets",
+"imp": "major",
+"h": 3.1666666666666665,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-06",
+"y": 2024,
+"name": "Vercel Postgres outage in the SIN1 region",
+"imp": "major",
+"h": 0.9,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Environment Variable modification errors",
+"imp": "critical",
+"h": 2.4166666666666665,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Delayed Runtime Logs",
+"imp": "minor",
+"h": 4.733333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Delayed SSL Certificate Issuance/Update by Letsencrypt",
+"imp": "minor",
+"h": 15.666666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Issues connecting to MongoDB Atlas",
+"imp": "minor",
+"h": 4.5,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "New environment variables not appearing in deployments",
+"imp": "minor",
+"h": 3.1333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Delayed monitoring data",
+"imp": "major",
+"h": 16.6,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Delayed Build Processing for Pro users",
+"imp": "minor",
+"h": 1.4333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Issues creating new KV stores",
+"imp": "minor",
+"h": 0.6833333333333333,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "DNS Update Delays",
+"imp": "minor",
+"h": 2.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2024-05",
+"y": 2024,
+"name": "Elevated latency and error rate in iad1 Data Cache",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Elevated latency and error rate for Vercel Data Cache in the IAD1 (Washington, D.C., USA) region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Elevated Edge Function & Middleware 500 errors in iad",
+"imp": "minor",
+"h": 2.216666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Missing Build Logs",
+"imp": "major",
+"h": 2.8,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Intermittent Log Drains Outage",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Increased Edge Function & Middleware 5xx errors in sfo1 (San Francisco, USA)",
+"imp": "minor",
+"h": 2.4,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Some Builds with Edge Functions and Middleware Failing",
+"imp": "minor",
+"h": 1.0166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Some Builds with Edge Functions and Middleware Failing",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Elevated latencies when serving static assets",
+"imp": "minor",
+"h": 1.9,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Elevated Edge Function & Middleware Invocation Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-04",
+"y": 2024,
+"name": "Elevated Edge Function Latencies and Failures in arn1 (Stockholm, Sweden - North)",
+"imp": "minor",
+"h": 5.083333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Delayed Build Processing for Hobby users",
+"imp": "minor",
+"h": 0.8166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Monitoring dashboard unavailable for some teams",
+"imp": "none",
+"h": 0.8,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Missing Speed Insights and Web Analytics data",
+"imp": "minor",
+"h": 5.15,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Cron jobs failing with 401 errors due to missing Authorization headers",
+"imp": "none",
+"h": 6.833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "DNS Record and Wildcard Cert Issue Delays",
+"imp": "minor",
+"h": 0.23333333333333334,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Delayed log drains for traffic from `cpt1` region",
+"imp": "minor",
+"h": 5.35,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Vercel Deployment Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 4.783333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Vercel KV Connectivity Issues - Global eu-central-1",
+"imp": "minor",
+"h": 0.11666666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "Vercel KV Connectivity Issues - Global Ap-Southeast-1",
+"imp": "minor",
+"h": 1.05,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-03",
+"y": 2024,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 1.6833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-02",
+"y": 2024,
+"name": "GitHub webhook intermittent outage",
+"imp": "minor",
+"h": 0.9666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-02",
+"y": 2024,
+"name": "Elevated Build Queue Times",
+"imp": "minor",
+"h": 0.9166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-02",
+"y": 2024,
+"name": "GitHub Webhook intermittent outage",
+"imp": "minor",
+"h": 0.26666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Delayed Log Drains, Build, and Runtime Logs in cle1",
+"imp": "minor",
+"h": 1.6666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Elevated log drain delivery failures",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Elevated build queue times for Enterprise customers",
+"imp": "minor",
+"h": 0.9333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Issues accessing new KV stores",
+"imp": "minor",
+"h": 1.7166666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Builds with Edge Functions Failing",
+"imp": "major",
+"h": 2.4,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Elevated reports of 500 error rates on edge requests",
+"imp": "minor",
+"h": 1.4,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Elevated reports of latency and error rates",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.6,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "GitHub webhook intermittent outage",
+"imp": "minor",
+"h": 1.25,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Deployment Creation Errors",
+"imp": "minor",
+"h": 1.9833333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Elevated Latencies Invoking Cross Region Serverless Functions",
+"imp": "none",
+"h": 1.3833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Elevated error rates when accessing Environment Variables",
+"imp": "minor",
+"h": 0.9166666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2024-01",
+"y": 2024,
+"name": "Speed Insights data not visible in dashboard",
+"imp": "major",
+"h": 10.6,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Elevated Dashboard Error Rates",
+"imp": "minor",
+"h": 1.7333333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Elevated 405 responses for PATCH requests to Middleware",
+"imp": "minor",
+"h": 1.8833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Elevated OG Image Generation Error Rates",
+"imp": "minor",
+"h": 1.7833333333333334,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Elevated reports of INTERNAL_SERVER_ERROR",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Increased Edge Function Invocation Failures in sfo1",
+"imp": "minor",
+"h": 1.1833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Edge Config Stores failing to load in Vercel UI",
+"imp": "none",
+"h": 0.65,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Postgres Performance Degraded",
+"imp": "minor",
+"h": 4.383333333333334,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors",
+"imp": "major",
+"h": 1.4333333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Issues accessing new KV stores",
+"imp": "minor",
+"h": 15.8,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Elevated TLS handshake times",
+"imp": "major",
+"h": 0.5166666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-12",
+"y": 2023,
+"name": "Delayed Monitoring, Runtime, and Usage Logs",
+"imp": "minor",
+"h": 2.683333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Vercel Data Cache Outage in iad1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Github Webhooks",
+"imp": "minor",
+"h": 1.3166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "minor",
+"h": 0.8166666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Increased TLS handshake latency",
+"imp": "minor",
+"h": 1.7166666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Increased TLS handshake latency",
+"imp": "none",
+"h": 0.7833333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Deployment Creation Errors",
+"imp": "none",
+"h": 1.65,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Elevated Image Optimization Error Rates",
+"imp": "minor",
+"h": 1.85,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Delayed Runtime Logs",
+"imp": "minor",
+"h": 0.5166666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Elevated build queue times for Hobby customers",
+"imp": "minor",
+"h": 1.5666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Vercel Dashboard errors",
+"imp": "major",
+"h": 0.1,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "DNS Record and Wildcard Cert Issue Delays",
+"imp": "minor",
+"h": 4.633333333333334,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Deployment logs not available for some customers",
+"imp": "minor",
+"h": 4.816666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Elevated Build Errors with Edge Functions",
+"imp": "minor",
+"h": 0.9333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Blob Stores are Experiencing Degradation",
+"imp": "minor",
+"h": 13.316666666666666,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Github Deployment and API Errors",
+"imp": "minor",
+"h": 0.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Edge Config Update Propagation Delayed",
+"imp": "minor",
+"h": 11.133333333333333,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Elevated EDGE_FUNCTION_INVOCATION_TIMEOUT Errors",
+"imp": "minor",
+"h": 42.266666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-11",
+"y": 2023,
+"name": "Increased error rate when creating Edge Functions",
+"imp": "major",
+"h": 16.283333333333335,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Degraded Builds",
+"imp": "minor",
+"h": 0.43333333333333335,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Degraded performance in SFO1, CLE1 and IAD1 regions",
+"imp": "minor",
+"h": 2.65,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Unable to create support cases via Support Center",
+"imp": "minor",
+"h": 2.0166666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Postgres is Experiencing Degradation",
+"imp": "minor",
+"h": 1.4166666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Postgres is Experiencing Degradation",
+"imp": "minor",
+"h": 0.7666666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Increased error rate for creating Edge Functions",
+"imp": "minor",
+"h": 2.3,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Assignment of Domains to Deployments are Experiencing Degradation",
+"imp": "major",
+"h": 1.1166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Delayed SSL Certificate Issuance/Update",
+"imp": "minor",
+"h": 2.816666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Postgres is Experiencing Degradation",
+"imp": "minor",
+"h": 2.966666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Elevated INTERNAL_INVALID_FUNCTION_REGION errors",
+"imp": "minor",
+"h": 0.5666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "GitHub Deployment and API Errors",
+"imp": "none",
+"h": 0.31666666666666665,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Builds Queued",
+"imp": "minor",
+"h": 0.38333333333333336,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 2.216666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Function Execution Issue Causing Infinite Loading",
+"imp": "minor",
+"h": 1.7666666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-10",
+"y": 2023,
+"name": "Builds Degraded",
+"imp": "minor",
+"h": 1.3166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Builds Queued",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Builds Queued",
+"imp": "critical",
+"h": 4.966666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Elevated HTTP 500 Errors: [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './server.edge' is not defined by \"exports\"",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Increased middleware and edge function failures in pdx1",
+"imp": "minor",
+"h": 4.633333333333334,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.6333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "KV is Experiencing Partial Degradation",
+"imp": "major",
+"h": 1.7833333333333334,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Postgres (Beta) is Experiencing Degradation",
+"imp": "major",
+"h": 0.6,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "GitHub Webhooks",
+"imp": "none",
+"h": 0.4,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-09",
+"y": 2023,
+"name": "Elevated Runtime Errors",
+"imp": "minor",
+"h": 0.9166666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Github Webhooks",
+"imp": "minor",
+"h": 6.216666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Incident with Github Webhooks",
+"imp": "minor",
+"h": 27.866666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Elevated Serverless Function Errors in Fra1",
+"imp": "critical",
+"h": 0.65,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Elevated Error Rates with SAML Authentication",
+"imp": "none",
+"h": 3.6333333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Issue with GitHub Deployment",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Runtime Logs Downtime",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Build Failure",
+"imp": "major",
+"h": 2.6,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Elevated error rate for Streaming Serverless Functions",
+"imp": "minor",
+"h": 1.1666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 4.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Issue with Support Center",
+"imp": "minor",
+"h": 1.0833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Image optimization Usage Delayed",
+"imp": "minor",
+"h": 28.85,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-08",
+"y": 2023,
+"name": "Increase in Queued Builds",
+"imp": "minor",
+"h": 1.5666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Elevated timeouts due to incorrect Serverless Function execution limit validation",
+"imp": "none",
+"h": 0.75,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Elevated build errors due to incorrect Serverless Function execution limit validation",
+"imp": "minor",
+"h": 3.966666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Intermittent GitHub Login Issues Due to Rate Limit Errors",
+"imp": "minor",
+"h": 71.38333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "GitHub Login Issues Due to Rate Limit Errors",
+"imp": "minor",
+"h": 6.85,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Server Rendered HTML is Truncated",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "DNS Update Delays",
+"imp": "minor",
+"h": 0.8833333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Elevated Error Rates for Builds",
+"imp": "minor",
+"h": 1.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Delayed Certificate Issuance",
+"imp": "minor",
+"h": 4.4,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Missing Speed Insights and Web Analytics data",
+"imp": "major",
+"h": 0.6833333333333333,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Degradation in Domain Purchase",
+"imp": "minor",
+"h": 1.9,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-07",
+"y": 2023,
+"name": "Builds Queued",
+"imp": "minor",
+"h": 1.1833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Elevated Errors for Uncached Images",
+"imp": "minor",
+"h": 1.0833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 0.6666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "DNS Record and Wildcard Certificate Delays",
+"imp": "minor",
+"h": 0.2833333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Missing Speed Insights and Web Analytics data",
+"imp": "critical",
+"h": 0.7166666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "SSL Certificate Generation Delays",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Elevated Serverless Function Errors",
+"imp": "major",
+"h": 2.95,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Edge Network degraded in multiple regions",
+"imp": "minor",
+"h": 2.45,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Postgres connections failed for some customers in US-West region",
+"imp": "minor",
+"h": 0.0,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Issue with GitHub Deployment",
+"imp": "minor",
+"h": 1.3833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Increased 500s to Streaming Serverless Functions",
+"imp": "minor",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Investigating Elevated 404 Errors",
+"imp": "minor",
+"h": 1.4,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-06",
+"y": 2023,
+"name": "Degraded Build Logs",
+"imp": "minor",
+"h": 8.516666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Elevated Dashboard Errors on Usage page",
+"imp": "minor",
+"h": 2.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Increased latency and delayed build queues",
+"imp": "minor",
+"h": 2.1333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Investigating DNS timeouts on Google Console",
+"imp": "minor",
+"h": 23.866666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Builds Queued",
+"imp": "minor",
+"h": 3.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Elevated INTERNAL_ROUTER_CANNOT_GET_PATH error rates",
+"imp": "minor",
+"h": 3.1333333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Investigating issues deploying Builds",
+"imp": "minor",
+"h": 2.75,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Elevated Error Rates in ICN1 Region",
+"imp": "minor",
+"h": 8.916666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Builds Queued",
+"imp": "minor",
+"h": 1.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Degradation in Runtime Logs UI",
+"imp": "minor",
+"h": 2.5166666666666666,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "GitHub Deployment and API Errors",
+"imp": "none",
+"h": 5.166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Vercel Dashboard degraded",
+"imp": "minor",
+"h": 0.6333333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "GitHub Service Outage: Upstream Integrations Failing",
+"imp": "major",
+"h": 1.2333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Elevated INTERNAL_FUNCTION_INVOCATION_FAILED error rates",
+"imp": "minor",
+"h": 1.0666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "GitHub Service Outage: Upstream Integrations Failing",
+"imp": "major",
+"h": 0.5166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-05",
+"y": 2023,
+"name": "Vercel DNS records loading issue for Hobby users",
+"imp": "none",
+"h": 0.9166666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Elevated Queued Build Times",
+"imp": "minor",
+"h": 0.55,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Degradation in Build Logs",
+"imp": "minor",
+"h": 1.2666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Elevated Error Rates in Serverless Functions",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Degraded Deployment Status",
+"imp": "minor",
+"h": 3.4166666666666665,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Accidental Analytics Events Usage Email Sent",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Delayed Certificate Issuance",
+"imp": "minor",
+"h": 2.05,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Errors in Build using Turborepo",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-04",
+"y": 2023,
+"name": "Delayed Certificate Issuance",
+"imp": "minor",
+"h": 7.016666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 0.8166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "Degraded Analytics Intake",
+"imp": "minor",
+"h": 1.5666666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "Errors with Logging In Region iad1",
+"imp": "minor",
+"h": 1.1666666666666667,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "Errors In Region FRA1",
+"imp": "minor",
+"h": 1.8166666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "Vercel Builds and Function Invocations Experiencing Degradation",
+"imp": "minor",
+"h": 1.65,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "Elevated Team Creation Errors",
+"imp": "minor",
+"h": 1.3666666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-03",
+"y": 2023,
+"name": "Vercel Dashboard, Builds, and API are experiencing degradation",
+"imp": "major",
+"h": 2.8333333333333335,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Rate Limited Traffic of Googlebot IP Addresses",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Builds And Deployments Degraded",
+"imp": "minor",
+"h": 0.8666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Increased TLS handshake failures in arn1 region",
+"imp": "minor",
+"h": 3.3333333333333335,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Elevated error rates in Serverless Functions & Static Paths in iad1 region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Elevated Error Rates in Serverless Functions",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Delayed Build Logs Delivery",
+"imp": "minor",
+"h": 0.6666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Email Notifications Degradation",
+"imp": "none",
+"h": 1.7666666666666666,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Degraded Build Processing",
+"imp": "minor",
+"h": 2.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-02",
+"y": 2023,
+"name": "Builds And Deployments Degraded",
+"imp": "minor",
+"h": 0.8666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-01",
+"y": 2023,
+"name": "Vercel Dashboard, Builds, and API are experiencing degradation",
+"imp": "minor",
+"h": 2.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-01",
+"y": 2023,
+"name": "Delayed Build Processing",
+"imp": "major",
+"h": 0.85,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-01",
+"y": 2023,
+"name": "Elevated Error Rates While Redeploying",
+"imp": "major",
+"h": 1.9166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2023-01",
+"y": 2023,
+"name": "Elevated Build Error Rates",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-12",
+"y": 2022,
+"name": "Elevated Errors in the Edge Network",
+"imp": "none",
+"h": 2.7666666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-12",
+"y": 2022,
+"name": "Elevated error rates in Serverless Function invocations",
+"imp": "major",
+"h": 1.25,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-12",
+"y": 2022,
+"name": "DNS Record and Wildcard Cert issue Delays",
+"imp": "minor",
+"h": 1.1,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-12",
+"y": 2022,
+"name": "Build Pipeline Degradation",
+"imp": "minor",
+"h": 1.55,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-12",
+"y": 2022,
+"name": "Elevated Errors in Region CLE1",
+"imp": "none",
+"h": 4.416666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-11",
+"y": 2022,
+"name": "Build Pipeline Degradation",
+"imp": "minor",
+"h": 0.85,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-11",
+"y": 2022,
+"name": "Elevated Traffic Error Rates",
+"imp": "major",
+"h": 1.8333333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-11",
+"y": 2022,
+"name": "Increased Rate in Build Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-11",
+"y": 2022,
+"name": "Queued Builds",
+"imp": "minor",
+"h": 0.7166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-11",
+"y": 2022,
+"name": "Build Pipeline Degradation",
+"imp": "none",
+"h": 0.7833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "Queued Builds",
+"imp": "minor",
+"h": 0.5666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "Elevated errors on new deployments",
+"imp": "major",
+"h": 1.7,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "OG Images Incompletely Loading",
+"imp": "minor",
+"h": 2.3,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "Errors In Region ICN1",
+"imp": "minor",
+"h": 0.85,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "Delayed Build Processing",
+"imp": "critical",
+"h": 0.45,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "Builds reported as queued",
+"imp": "major",
+"h": 2.466666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "GitHub commits not building",
+"imp": "major",
+"h": 4.066666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "Elevated Dashboard Errors",
+"imp": "minor",
+"h": 1.1666666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-10",
+"y": 2022,
+"name": "DNS Record Update Delays",
+"imp": "minor",
+"h": 5.933333333333334,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-09",
+"y": 2022,
+"name": "Bitbucket deployment errors",
+"imp": "major",
+"h": 6.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-09",
+"y": 2022,
+"name": "DNS Record and Wildcard Cert issue Delays",
+"imp": "minor",
+"h": 1.1666666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-09",
+"y": 2022,
+"name": "SSL Certificate Generation Delays",
+"imp": "minor",
+"h": 2.3666666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-09",
+"y": 2022,
+"name": "Deployment Creation Errors",
+"imp": "none",
+"h": 1.15,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "\"Unexpected Token\" Build Failures",
+"imp": "minor",
+"h": 0.6166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "DNS Resolution Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Queued Builds",
+"imp": "minor",
+"h": 0.3333333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Builds with edge functions failing to deploy",
+"imp": "major",
+"h": 0.5666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Team Invites Not Working",
+"imp": "none",
+"h": 0.48333333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Domain Configuration shows incorrect information for some users",
+"imp": "none",
+"h": 9.183333333333334,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Delays in Certificate and DNS Changes",
+"imp": "minor",
+"h": 1.3166666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Builds failing in CLE1 region",
+"imp": "minor",
+"h": 1.3166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-08",
+"y": 2022,
+"name": "Elevated Dashboard Errors",
+"imp": "minor",
+"h": 0.9,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-07",
+"y": 2022,
+"name": "Preview Screenshots Degraded",
+"imp": "minor",
+"h": 41.766666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-07",
+"y": 2022,
+"name": "Domain Purchase Search Degraded",
+"imp": "minor",
+"h": 1.4333333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-07",
+"y": 2022,
+"name": "Elevated error rates in CLE1 region",
+"imp": "major",
+"h": 9.466666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-07",
+"y": 2022,
+"name": "Elevated Login and Registration Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Edge Middleware Error Rates",
+"imp": "minor",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Issue with Build Processing and Edge Functions",
+"imp": "minor",
+"h": 1.3166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "GitHub Deployment Errors",
+"imp": "minor",
+"h": 2.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Elevated Dashboard and Build Errors",
+"imp": "major",
+"h": 2.2666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Log Drains Data Collection Errors",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Delayed Build Processing",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Delayed Build Processing",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-06",
+"y": 2022,
+"name": "Delayed Build Processing",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-05",
+"y": 2022,
+"name": "GitLab Integration Errors",
+"imp": "minor",
+"h": 9.7,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-05",
+"y": 2022,
+"name": "Elevated Team Creation Errors",
+"imp": "minor",
+"h": 0.6,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-05",
+"y": 2022,
+"name": "Queued builds",
+"imp": "minor",
+"h": 1.0166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-05",
+"y": 2022,
+"name": "Queued builds for some customers",
+"imp": "minor",
+"h": 1.15,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-04",
+"y": 2022,
+"name": "Middleware builds are failing",
+"imp": "major",
+"h": 0.48333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-04",
+"y": 2022,
+"name": "Degraded Performance",
+"imp": "none",
+"h": 6.383333333333334,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-03",
+"y": 2022,
+"name": "Delayed Builds",
+"imp": "minor",
+"h": 0.16666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-03",
+"y": 2022,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 2.75,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-03",
+"y": 2022,
+"name": "Installed Integrations Unavailable",
+"imp": "minor",
+"h": 7.566666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-03",
+"y": 2022,
+"name": "Missing Build Logs",
+"imp": "minor",
+"h": 3.1666666666666665,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "GitLab Deployment Errors",
+"imp": "minor",
+"h": 2.05,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Delayed Builds and Logs",
+"imp": "minor",
+"h": 2.466666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "DNS Record and Wildcard Cert issue Delays",
+"imp": "minor",
+"h": 0.6833333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Errors In Region FRA1",
+"imp": "minor",
+"h": 2.0833333333333335,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Errors In Region FRA1",
+"imp": "minor",
+"h": 7.75,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Login and Signup through Github degraded",
+"imp": "minor",
+"h": 0.1,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Elevated Dashboard Errors",
+"imp": "minor",
+"h": 0.21666666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Elevated Dashboard Error Rates",
+"imp": "minor",
+"h": 1.1833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Elevated Image Optimization Error Rate",
+"imp": "minor",
+"h": 2.6166666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2022-01",
+"y": 2022,
+"name": "Deployment Creation Errors",
+"imp": "minor",
+"h": 19.133333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-12",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.65,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-12",
+"y": 2021,
+"name": "Increased Error Rates within Build Pipeline, Serverless Functions, and Edge middleware",
+"imp": "minor",
+"h": 0.4166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-12",
+"y": 2021,
+"name": "Increased Error Rates within Build Pipeline and Serverless Functions",
+"imp": "minor",
+"h": 1.3166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-12",
+"y": 2021,
+"name": "SSL Certificate Generation Delays",
+"imp": "minor",
+"h": 2.5166666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-11",
+"y": 2021,
+"name": "Degraded Performance In Region IAD1",
+"imp": "minor",
+"h": 3.433333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-11",
+"y": 2021,
+"name": "DNS Record and Wildcard Cert issue Delays",
+"imp": "minor",
+"h": 0.4166666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-11",
+"y": 2021,
+"name": "Degradation of IAD1 Region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-11",
+"y": 2021,
+"name": "Elevated Serverless Function Errors in CLE1",
+"imp": "minor",
+"h": 0.85,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-11",
+"y": 2021,
+"name": "GitLab Deployment and API Errors",
+"imp": "minor",
+"h": 2.2,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-11",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "minor",
+"h": 0.5166666666666667,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "DNS Record and Wilcard Cert issue Delays",
+"imp": "minor",
+"h": 0.4666666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "Elevated Request Timeout Rates",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "Deployment Promotion Errors",
+"imp": "none",
+"h": 0.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "DNS Record and Wilcard Cert issue Delays",
+"imp": "minor",
+"h": 0.95,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "Delayed Analytics Data",
+"imp": "minor",
+"h": 2.7333333333333334,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "SSL Certificate Generation Delays",
+"imp": "major",
+"h": 2.2333333333333334,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "Package Registry Errors - npm",
+"imp": "minor",
+"h": 3.1666666666666665,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "Delayed Build and Realtime Request Logs",
+"imp": "minor",
+"h": 1.5833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-10",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "minor",
+"h": 1.05,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-09",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "minor",
+"h": 3.433333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-09",
+"y": 2021,
+"name": "Elevated Image Optimization Error Rate",
+"imp": "minor",
+"h": 1.9166666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-09",
+"y": 2021,
+"name": "Elevated error rates for traffic in multiple regions",
+"imp": "none",
+"h": 1.7333333333333334,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 4.716666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 2.716666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Increased GeoIP Error Rates",
+"imp": "minor",
+"h": 3.033333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Access to Password Protected Deployments",
+"imp": "none",
+"h": 1.1,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 1.5,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 1.0166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Elevated Image Optimization Error Rates",
+"imp": "minor",
+"h": 2.6,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "GitHub Deployment Delays",
+"imp": "minor",
+"h": 1.2666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-08",
+"y": 2021,
+"name": "Errors In Region - Germany",
+"imp": "minor",
+"h": 9.283333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-07",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.7,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-07",
+"y": 2021,
+"name": "SSL Certificate Generation Delays",
+"imp": "none",
+"h": 1.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-07",
+"y": 2021,
+"name": "Errors In Regions",
+"imp": "none",
+"h": 0.2833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-07",
+"y": 2021,
+"name": "Fauna Integration Errors",
+"imp": "none",
+"h": 2.816666666666667,
+"a": "Storage/sandbox/AI",
+"tz": "UTC"
+},
+{
+"ym": "2021-07",
+"y": 2021,
+"name": "Elevated Build Errors",
+"imp": "minor",
+"h": 2.283333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-07",
+"y": 2021,
+"name": "Deployment Creation Errors",
+"imp": "minor",
+"h": 1.75,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-06",
+"y": 2021,
+"name": "Elevated Dashboard Errors",
+"imp": "major",
+"h": 0.6833333333333333,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-06",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "major",
+"h": 0.9,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-06",
+"y": 2021,
+"name": "SSL Certificate Generation Delays",
+"imp": "minor",
+"h": 7.25,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-06",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.8333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-06",
+"y": 2021,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 1.3833333333333333,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-05",
+"y": 2021,
+"name": "Delayed Certificate Issuance",
+"imp": "minor",
+"h": 1.0666666666666667,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-05",
+"y": 2021,
+"name": "Elevated Traffic Timeout Rates",
+"imp": "minor",
+"h": 1.0833333333333333,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-04",
+"y": 2021,
+"name": "Elevated Traffic Error Rates",
+"imp": "minor",
+"h": 0.6166666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-04",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "none",
+"h": 0.85,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-04",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "minor",
+"h": 1.2333333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-04",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "major",
+"h": 1.0333333333333334,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-04",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "minor",
+"h": 4.8,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-03",
+"y": 2021,
+"name": "Delayed DNS updates",
+"imp": "minor",
+"h": 0.7833333333333333,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2021-03",
+"y": 2021,
+"name": "Elevated Traffic Error Rates",
+"imp": "minor",
+"h": 1.5333333333333334,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-03",
+"y": 2021,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 0.9,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-03",
+"y": 2021,
+"name": "Elevated Traffic Timeout Rates",
+"imp": "minor",
+"h": 0.5666666666666667,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-03",
+"y": 2021,
+"name": "GitLab Deployment and API Errors",
+"imp": "minor",
+"h": 3.9833333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-03",
+"y": 2021,
+"name": "Delayed updates for Vercel comments & deployment status with the Vercel GitHub integration",
+"imp": "minor",
+"h": 3.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-02",
+"y": 2021,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "major",
+"h": 5.5,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2021-02",
+"y": 2021,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 1.0166666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-02",
+"y": 2021,
+"name": "GitHub Deployment and API Errors",
+"imp": "none",
+"h": 1.05,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-02",
+"y": 2021,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.7166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-01",
+"y": 2021,
+"name": "Increased Latency in Traffic",
+"imp": "none",
+"h": 1.45,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2021-01",
+"y": 2021,
+"name": "Delayed Build and Realtime Request Logs on IAD1",
+"imp": "minor",
+"h": 5.95,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2021-01",
+"y": 2021,
+"name": "Delayed Builds and Logs",
+"imp": "minor",
+"h": 1.75,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-12",
+"y": 2020,
+"name": "Errors In Parts of Europe",
+"imp": "minor",
+"h": 0.95,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-12",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 1.1666666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-11",
+"y": 2020,
+"name": "Delayed Builds and Logs Delivery",
+"imp": "minor",
+"h": 22.916666666666668,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-11",
+"y": 2020,
+"name": "Degraded performance on GRU1",
+"imp": "minor",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-10",
+"y": 2020,
+"name": "Integration Configurations Not Visible on Dashboard",
+"imp": "minor",
+"h": 2.7,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-10",
+"y": 2020,
+"name": "Elevated Dashboard Error Rates",
+"imp": "minor",
+"h": 2.7,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-10",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 1.7666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-10",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 1.7333333333333334,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-09",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.6166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-09",
+"y": 2020,
+"name": "Elevated API and Dashboard Error Rates",
+"imp": "none",
+"h": 0.7,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-09",
+"y": 2020,
+"name": "Increased Latency in Specific Regions",
+"imp": "minor",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-09",
+"y": 2020,
+"name": "Increased Latency for Traffic Ingestion",
+"imp": "minor",
+"h": 0.6666666666666666,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-09",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.6166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-08",
+"y": 2020,
+"name": "Elevated Dashboard and API Errors",
+"imp": "minor",
+"h": 2.05,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-08",
+"y": 2020,
+"name": "Elevated Dashboard and API Errors",
+"imp": "minor",
+"h": 1.05,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-08",
+"y": 2020,
+"name": "Degraded performance on GRU1",
+"imp": "minor",
+"h": 2.9166666666666665,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-08",
+"y": 2020,
+"name": "Elevated errors on builds",
+"imp": "minor",
+"h": 1.9666666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-08",
+"y": 2020,
+"name": "Package Registry Errors - npm",
+"imp": "major",
+"h": 2.466666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-08",
+"y": 2020,
+"name": "GitHub deployment errors.",
+"imp": "major",
+"h": 0.6166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-07",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.7166666666666667,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-07",
+"y": 2020,
+"name": "Issues Accessing vercel.app Domains",
+"imp": "minor",
+"h": 0.26666666666666666,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2020-07",
+"y": 2020,
+"name": "GitHub Deployment and API Errors",
+"imp": "minor",
+"h": 2.9,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-07",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 0.43333333333333335,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-06",
+"y": 2020,
+"name": "Delayed Build Processing",
+"imp": "minor",
+"h": 4.316666666666666,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-06",
+"y": 2020,
+"name": "Delayed build processing times in the YUL1 region",
+"imp": "minor",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "Elevated routing error rates",
+"imp": "minor",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "API latency spikes",
+"imp": "minor",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "Delayed build processing times",
+"imp": "minor",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "Delayed build processing times",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "Delayed build processing times",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "External registrars not recognizing Vercel nameservers",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2020-05",
+"y": 2020,
+"name": "Delayed build and realtime request logs",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Elevated Error Rates in GRU1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Login emails delivery failure for iCloud accounts",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "GitHub deployment and login errors",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "GitHub deployment and login errors",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Elevated deployment error rates",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Elevated build error rates",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Elevated ZEIT Dashboard error rates",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Elevated Error Rates in SFO1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Increased latency in GRU1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-04",
+"y": 2020,
+"name": "Build environment variable change",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-03",
+"y": 2020,
+"name": "Elevated build error rates",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-03",
+"y": 2020,
+"name": "Delayed cache revalidation",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-03",
+"y": 2020,
+"name": "Elevated build queue processing times",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-03",
+"y": 2020,
+"name": "Elevated build queue processing times",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-03",
+"y": 2020,
+"name": "Elevated error rates affecting ZEIT Now 1.0 routing in Europe",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2020-02",
+"y": 2020,
+"name": "Elevated 500 errors on new deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2020-01",
+"y": 2020,
+"name": "Serverless Function deployment errors for Free plan customers",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-11",
+"y": 2019,
+"name": "Elevated error rates affecting CDN ingress traffic",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2019-10",
+"y": 2019,
+"name": "Elevated error rates affecting Now 1.0 on SFO Region",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2019-07",
+"y": 2019,
+"name": "Intermittent errors in deployment aliases and certificate generation",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-07",
+"y": 2019,
+"name": "Slow DNS updates for new records",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2019-07",
+"y": 2019,
+"name": "Reduced availability of deployment logs",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-07",
+"y": 2019,
+"name": "Elevated DNS resolution latencies",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2019-06",
+"y": 2019,
+"name": "Elevated error rates on deployment creation.",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-06",
+"y": 2019,
+"name": "Elevated error rates on deployment creation.",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-06",
+"y": 2019,
+"name": "Maintenance on the deployment list endpoint.",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-06",
+"y": 2019,
+"name": "Upstream issues with our service provider, Google Cloud, in LAX and YUL. Rerouting in effect.",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2019-05",
+"y": 2019,
+"name": "Increased error rates for lambdas in Now 2.0 for all regions",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2019-03",
+"y": 2019,
+"name": "Outage of ZEIT API (api.zeit.co) in GRU1, IAD1, and HND1",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2019-02",
+"y": 2019,
+"name": "Sporadic errors in DNS resolution for the SFO1 region.",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2019-02",
+"y": 2019,
+"name": "Elevated build times for Now 2.0 deployments in all regions.",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2019-01",
+"y": 2019,
+"name": "Elevated error rates in Now 2.0 for function invocation.",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2019-01",
+"y": 2019,
+"name": "Outage affecting customers that use Cloudflare nameservers in the SFO region.",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2019-01",
+"y": 2019,
+"name": "Loss of availability for `now.sh` URLs. Does not affect domains.",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2019-01",
+"y": 2019,
+"name": "Elevated routing latency and errors",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-12",
+"y": 2018,
+"name": "Intermittent logs availability for Now 2.0 deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-12",
+"y": 2018,
+"name": "Caching issue for Now 1.0 deployment in BRU1",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-12",
+"y": 2018,
+"name": "Elevated errors for deployment builds access for Now 2.0",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-12",
+"y": 2018,
+"name": "Elevated errors for deployment access for Now 1.0",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-12",
+"y": 2018,
+"name": "Elevated errors for deployment creation for Now 2.0",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-11",
+"y": 2018,
+"name": "System Capacity Reached in BRU1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-11",
+"y": 2018,
+"name": "Investigating reported instance verification issues",
+"imp": "none",
+"h": 0.0,
+"a": "Other",
+"tz": "UTC"
+},
+{
+"ym": "2018-09",
+"y": 2018,
+"name": "Issues with an Upstream Domain Provider",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2018-08",
+"y": 2018,
+"name": "Investigating Issues with an Upstream DNS Provider",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2018-08",
+"y": 2018,
+"name": "Investigating Issues with an Upstream Infrastructure Provider",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-08",
+"y": 2018,
+"name": "Elevated Routing Times",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-08",
+"y": 2018,
+"name": "Service degradation for Static Deployments in BRU1",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-07",
+"y": 2018,
+"name": "Service degradation in SFO1",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-07",
+"y": 2018,
+"name": "APIs and abilities for domain registering and adding are degraded due to upstream issues",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2018-04",
+"y": 2018,
+"name": "APIs for domain pricing and registering are degraded due to upstream issues",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2018-04",
+"y": 2018,
+"name": "Elevated error rates in SFO1 load balancers",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-04",
+"y": 2018,
+"name": "Elevated error rates in SFO1 as a result of a DOS attack",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-04",
+"y": 2018,
+"name": "Intermittent Failures on the SFO1 Load Balancers",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-04",
+"y": 2018,
+"name": "Intermittent networking issues",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "Investigating intermittent API degradation",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "Increased error rate on dashboard",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "Increased Error Rate on Deployment Creation",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "We're looking into access issues to deployments logs",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "We are seeing elevated error rates in new Docker deployments.",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "OSS Docker Deployments Are Experiencing Degraded Internet Access",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "Elevated error rates on new deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-03",
+"y": 2018,
+"name": "Increased error rate new deployments and unfreezes",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-02",
+"y": 2018,
+"name": "Load balancers are experiencing a partial outage",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-02",
+"y": 2018,
+"name": "Short-term loss of availability in single load balancer",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-02",
+"y": 2018,
+"name": "Elevated error rate for dependency installation with NPM deployments",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-02",
+"y": 2018,
+"name": "Elevated error rate for dependency installation resolved",
+"imp": "none",
+"h": 0.0,
+"a": "Builds/deploys",
+"tz": "UTC"
+},
+{
+"ym": "2018-01",
+"y": 2018,
+"name": "Degraded Domain Name Registration",
+"imp": "none",
+"h": 0.0,
+"a": "Domains/DNS/certs",
+"tz": "UTC"
+},
+{
+"ym": "2018-01",
+"y": 2018,
+"name": "Degraded service on '/domains/price' API",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2018-01",
+"y": 2018,
+"name": "Partial loss of package availability",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2018-01",
+"y": 2018,
+"name": "Intermittent Node Reboots",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2017-12",
+"y": 2017,
+"name": "Service degradation (SFO1)",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2017-11",
+"y": 2017,
+"name": "Degraded API / Unfreeze performance",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2017-11",
+"y": 2017,
+"name": "API service degraded in Europe",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2017-11",
+"y": 2017,
+"name": "Unfreezing Disabled",
+"imp": "none",
+"h": 0.0,
+"a": "Dashboard/API/account",
+"tz": "UTC"
+},
+{
+"ym": "2017-11",
+"y": 2017,
+"name": "Upstream Logs Degradation",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2017-11",
+"y": 2017,
+"name": "System Capacity Reached",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2017-11",
+"y": 2017,
+"name": "System Capacity Reached",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2017-10",
+"y": 2017,
+"name": "Degradation of Logs for Teams",
+"imp": "none",
+"h": 0.0,
+"a": "Observability/logs",
+"tz": "UTC"
+},
+{
+"ym": "2017-10",
+"y": 2017,
+"name": "OSS Capacity Reached",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+},
+{
+"ym": "2017-10",
+"y": 2017,
+"name": "VPC Instance Unavailability",
+"imp": "none",
+"h": 0.0,
+"a": "Serving (sites, functions, edge)",
+"tz": "UTC"
+}
+]
