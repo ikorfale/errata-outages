@@ -1,0 +1,548 @@
+id,source,kind,start_utc,end_utc,minutes,resolved,title
+00g9fh2pmybk,statuspage,incident,2021-08-17T10:28:00+00:00,2021-08-17T13:13:00+00:00,165,True,Stale DNS entries for a small number of projects.
+pqpmf0y9qt9l,statuspage,incident,2021-08-29T03:34:00+00:00,2021-08-29T05:36:00+00:00,122,True,Outgoing emails are being rejected
+6l42237s7qs2,statuspage,incident,2021-09-04T23:35:00+00:00,2021-09-05T00:17:00+00:00,42,True,New project creation is impaired
+t9kk9n1t46tl,statuspage,incident,2021-09-13T09:32:00+00:00,2021-09-13T10:23:00+00:00,51,True,New project creation in us-east-1 temporarily disabled
+q7kv4czqpbj1,statuspage,incident,2021-09-19T06:31:00+00:00,2021-09-20T04:44:00+00:00,1333,True,Issue sending Authentication emails
+21zn8nhxtt2y,statuspage,incident,2021-10-15T19:30:00+00:00,2021-10-15T19:58:00+00:00,28,True,Issue launching new projects
+bjp6brsb2gts,statuspage,incident,2021-11-02T11:14:00+00:00,2021-11-02T12:32:00+00:00,78,True,Realtime affected for certain Supabase projects
+lqr0skzn17bd,statuspage,incident,2021-11-19T00:58:00+00:00,2021-11-19T05:40:00+00:00,282,True,Issue sending Authentication emails
+cf12y1twzmmx,statuspage,incident,2021-11-26T10:37:00+00:00,2021-11-26T11:42:00+00:00,65,True,Issue launching new and unpaused projects
+htms8fvfhwms,statuspage,incident,2021-12-07T16:18:00+00:00,2021-12-08T04:21:00+00:00,723,True,Unable to launch new projects in us-east-1
+ldfnbvd6zhv3,statuspage,incident,2021-12-17T09:15:00+00:00,2021-12-17T09:48:00+00:00,33,True,Dashboard errors
+szfcjkyblgjn,statuspage,incident,2021-12-17T09:42:00+00:00,2021-12-17T09:49:00+00:00,7,True,Issue with Supabase Dashboard
+wfw0dqkpfxjg,statuspage,incident,2022-01-12T16:22:00+00:00,2022-01-12T21:39:00+00:00,317,True,Dashboard outage
+y7v9jwmq8wxl,statuspage,incident,2022-01-27T01:52:00+00:00,2022-01-27T02:06:00+00:00,14,True,Issues with creating new projects and resuming paused projects
+9dfw8kgyxl57,statuspage,incident,2022-01-27T02:33:00+00:00,2022-01-27T03:51:00+00:00,78,True,"New project creation and project resumption affected in apse1, usw1, euw1"
+p3fcllf30z8v,statuspage,incident,2022-02-03T21:36:00+00:00,2022-02-03T22:30:00+00:00,54,True,Storage service unavailable across several regions
+1sg6wf1dts0w,statuspage,incident,2022-04-12T14:56:00+00:00,2022-04-12T15:41:00+00:00,45,True,Scheduled maintenance for Supabase Logs
+dxh462p2mzzc,statuspage,incident,2022-04-22T12:21:00+00:00,2022-04-22T13:05:00+00:00,44,True,New Project creation impacted
+w9s1dgbwgvfk,statuspage,incident,2022-05-17T02:12:00+00:00,2022-05-17T02:18:00+00:00,6,True,Dashboard inaccessible
+hvbzj3d449qx,statuspage,incident,2022-05-24T02:22:00+00:00,2022-05-24T02:37:00+00:00,15,True,Dashboard outage
+v53914mpxh96,statuspage,incident,2022-05-26T04:05:00+00:00,2022-05-26T04:19:00+00:00,14,True,Issue launching new projects
+dnsqnhbv1nzq,statuspage,incident,2022-05-27T01:45:00+00:00,2022-05-27T05:38:00+00:00,233,True,Partial dashboard outage
+t2z24wn0p394,statuspage,incident,2022-06-14T09:27:00+00:00,2022-06-14T10:35:00+00:00,68,True,Storage service initialization issues for new projects
+mfz0jh87pd7z,statuspage,incident,2022-06-17T15:57:00+00:00,2022-06-17T21:23:00+00:00,326,True,Postgrest and Storage Outage
+wmk0950kh5sc,statuspage,incident,2022-06-21T06:37:00+00:00,2022-06-21T08:13:00+00:00,96,True,Major outage on our API and dashboard
+659l3z0rb50y,statuspage,incident,2022-07-18T08:19:00+00:00,2022-07-18T09:18:00+00:00,59,True,Storage inaccessible via the Supabase Dashboard
+qww1w3krsg9v,statuspage,incident,2022-08-03T08:23:00+00:00,2022-08-03T12:11:00+00:00,228,True,Dashboard unavailable
+9tz1z0707f0r,statuspage,incident,2022-08-10T18:00:00+00:00,2022-08-11T02:08:00+00:00,488,True,Edge Functions outage
+m1l52tz6y928,statuspage,incident,2022-08-16T17:55:00+00:00,2022-08-17T01:11:00+00:00,436,True,Supabase File Storage - outage for new projects
+ndc8s55q84jw,statuspage,incident,2022-08-17T10:37:00+00:00,2022-08-18T18:00:00+00:00,1883,True,Some users are unable to login to the dashboard
+8wlft7tt2f12,statuspage,incident,2022-08-24T08:01:00+00:00,2022-08-24T08:25:00+00:00,24,True,Permission issue on dashboard
+3lpctf77kxxr,statuspage,incident,2022-08-30T00:27:00+00:00,2022-08-30T00:49:00+00:00,22,True,Dashboard and API outage
+jbzw1sxvpw2q,statuspage,incident,2022-09-05T19:31:00+00:00,2022-09-05T23:21:00+00:00,230,True,Auth endpoints not working for existing user sessions
+r72lxndk5dvj,statuspage,incident,2022-09-06T22:22:00+00:00,2022-09-07T07:20:00+00:00,538,True,Dashboard Errors
+7rh81cgh83n2,statuspage,incident,2022-09-12T03:01:00+00:00,2022-09-12T15:12:00+00:00,731,True,Increased Storage service errors
+7j8hptc8r0sh,statuspage,incident,2022-09-15T11:11:00+00:00,2022-09-16T01:32:00+00:00,861,True,Increased API errors
+snv02y60gg4m,statuspage,incident,2022-09-20T04:49:00+00:00,2022-09-20T05:33:00+00:00,44,True,Creating new Organizations is disrupted
+80xn7t168tgg,statuspage,incident,2022-10-02T08:24:00+00:00,2022-10-02T08:36:00+00:00,12,True,Support Tickets cannot be created through the dashboard
+0jzckjz0jy9m,statuspage,incident,2022-10-12T23:14:00+00:00,2022-10-14T02:56:00+00:00,1662,True,Increased error rates for traffic from several regions
+2gs89w4rwpym,statuspage,incident,2022-10-19T11:18:00+00:00,2022-10-19T12:26:00+00:00,68,True,Realtime and Storage error for new projects
+lxf7qj130dx4,statuspage,incident,2022-10-20T17:36:00+00:00,2022-10-21T04:00:00+00:00,624,True,Degraded Dashboard and Dashboard API performance
+02qwvbjbqs5k,statuspage,incident,2022-10-23T09:35:00+00:00,2022-10-23T12:51:00+00:00,196,True,Error launching new projects
+t9npg6yhv0gn,statuspage,incident,2022-11-01T12:38:00+00:00,2022-11-01T14:05:00+00:00,87,True,Error retrieving saved SQL queries in the Dashboard SQL Editor page
+6mztfd4b1x9b,statuspage,incident,2022-11-08T07:39:00+00:00,2022-11-08T13:14:00+00:00,335,True,Dashboard under maintenance
+j5wqnhwxqcjg,statuspage,incident,2022-11-11T07:14:00+00:00,2022-11-11T08:33:00+00:00,79,True,Increased error rates in using the Supabase dashboard
+hv9xrwbj8fzp,statuspage,incident,2022-11-15T04:47:00+00:00,2022-11-15T05:45:00+00:00,58,True,Maintenance upgrades to monitoring infrastructure
+x6sqw54dc63k,statuspage,incident,2022-11-17T05:47:00+00:00,2022-11-17T09:11:00+00:00,204,True,Metrics infrastructure impaired in several regions
+tydgj3lbldpd,statuspage,incident,2022-11-24T19:20:00+00:00,2022-11-24T19:52:00+00:00,32,True,Storage service degradation in us-east-1 region
+xn3x6kd22hqm,statuspage,incident,2022-11-29T11:28:00+00:00,2022-11-29T12:27:00+00:00,59,True,Investigating failures with project restores
+l9dt0n32xssn,statuspage,maintenance,2022-12-05T10:09:00+00:00,2022-12-06T11:30:00+00:00,1521,True,Storage Scheduled Maintenance
+6fb6f57l81rh,statuspage,incident,2022-12-06T09:47:00+00:00,2022-12-07T04:12:00+00:00,1105,True,Reports of increased error rates for Realtime
+zmw9wwlwnj8g,statuspage,incident,2022-12-08T13:34:00+00:00,2022-12-08T20:48:00+00:00,434,True,GoTrue Email Identities
+7w51p9w5ms2n,statuspage,incident,2022-12-14T10:17:00+00:00,2022-12-14T14:46:00+00:00,269,True,Project restores failing if pgsodium was in use
+q9q15n0hwlg8,statuspage,incident,2022-12-19T05:42:00+00:00,2022-12-20T03:52:00+00:00,1330,True,Dashboard: Missing Metrics data
+b2zjs4bxmqk8,statuspage,incident,2023-01-18T00:58:00+00:00,2023-01-18T09:53:00+00:00,535,True,Sporadic project launch failures in the us-west-1 region
+5rk8c81g7kq6,statuspage,incident,2023-01-19T23:59:00+00:00,2023-01-31T00:41:00+00:00,15882,True,Sporadic project launch issues in us-west-1 region
+7ktl5rft9lvx,statuspage,maintenance,2023-01-27T03:44:00+00:00,2023-02-14T16:00:00+00:00,26656,True,Custom Domains Scheduled Maintenance
+7z4ts96d01kd,statuspage,incident,2023-02-01T03:17:00+00:00,2023-02-01T04:10:00+00:00,53,True,Supabase Dashboard inaccessible
+gplqgs29781g,statuspage,incident,2023-02-01T13:22:00+00:00,2023-02-01T21:24:00+00:00,482,True,Sporadic project launch issues in us-east-1
+23b1vq53tzjs,statuspage,incident,2023-02-02T07:00:00+00:00,2023-02-02T19:12:00+00:00,732,True,Error in launching new projects
+gqrfz3ndv7c4,statuspage,incident,2023-02-09T18:57:00+00:00,2023-02-09T19:26:00+00:00,29,True,Users unable to log into dashboard
+9gtstgqdrj26,statuspage,incident,2023-02-13T10:22:00+00:00,2023-02-13T11:51:00+00:00,89,True,Image resizing service outage in us-east-1
+gh4rjlpbjpr0,statuspage,incident,2023-02-15T16:30:00+00:00,2023-02-15T19:11:00+00:00,161,True,Logflare is experiencing increased response times and error rates
+wr3xk13k0t4p,statuspage,incident,2023-02-21T13:28:00+00:00,2023-02-21T15:02:00+00:00,94,True,Project restore failures
+h21zbs1l1p9w,statuspage,maintenance,2023-02-28T10:47:00+00:00,2023-03-01T03:02:00+00:00,975,True,Dashboard Reports maintenance
+xppl9zv11w59,statuspage,incident,2023-02-28T13:26:00+00:00,2023-03-02T10:47:00+00:00,2721,True,Sporadic failures in launching projects
+zmp5l16thyn2,statuspage,incident,2023-02-28T17:47:00+00:00,2023-03-01T20:12:00+00:00,1585,True,Auth service impacted for some projects in eu-central-1 (Frankfurt)
+r7s9ckqwb5lk,statuspage,incident,2023-03-11T14:30:00+00:00,2023-03-16T00:12:00+00:00,6342,True,Project launch failures in us-east-1 region
+q43fdtx4rwv1,statuspage,incident,2023-03-29T21:20:00+00:00,2023-03-30T12:23:00+00:00,903,True,Degraded dashboard API performance
+d3qxndh1xfst,statuspage,incident,2023-03-30T15:22:00+00:00,2023-03-30T17:45:00+00:00,143,True,Sporadic failures when launching new projects
+sgfbgcms37w9,statuspage,incident,2023-04-05T01:33:00+00:00,2023-04-05T03:44:00+00:00,131,True,Restores failing for recent backups and paused projects
+lc9b7cmb28kq,statuspage,incident,2023-04-13T21:54:00+00:00,2023-04-14T03:53:00+00:00,359,True,edge functions outage
+hx3zl9b7vyp2,statuspage,incident,2023-04-14T03:49:00+00:00,2023-04-14T05:17:00+00:00,88,True,Dashboard table column creation issues
+7gzwd8hz76b7,statuspage,incident,2023-04-16T08:29:00+00:00,2023-04-16T15:26:00+00:00,417,True,SQL editor running incorrect query
+q894c6y91ysf,statuspage,incident,2023-04-26T07:27:00+00:00,2023-04-26T09:56:00+00:00,149,True,Increased latencies of Edge functions in Paris
+tf6mv85pvks8,statuspage,incident,2023-05-11T05:47:00+00:00,2023-05-11T12:54:00+00:00,427,True,storage configuration error for new projects
+5dw9plrgq78n,statuspage,maintenance,2023-05-17T07:57:00+00:00,2023-05-18T04:00:00+00:00,1203,True,Supabase Platform upgrades
+ytjtk4ck7jhl,statuspage,incident,2023-05-18T18:47:00+00:00,2023-05-18T20:11:00+00:00,84,True,Supabase Dashboard logs getting error on load
+qwwr2ftwsy03,statuspage,incident,2023-05-23T14:00:00+00:00,2023-05-23T18:38:00+00:00,278,True,Dashboard when querying logs through Log Explorer
+16jzdn2bvx0t,statuspage,incident,2023-05-23T20:58:00+00:00,2023-05-24T05:30:00+00:00,512,True,Deno Outage - Edge Function Outage
+tyqd7qvxtzjn,statuspage,incident,2023-06-13T14:08:00+00:00,2023-06-13T18:11:00+00:00,243,True,Supabase Logs suffering degraded performance
+4qsjjm8hmqgn,statuspage,incident,2023-06-13T19:38:00+00:00,2023-06-13T21:30:00+00:00,112,True,Sporadic failures within services hosted in us-east-1
+47jl9hyvfltk,statuspage,incident,2023-06-19T14:41:00+00:00,2023-06-19T20:51:00+00:00,370,True,Supabase Logs suffering degraded performance
+jlwm9sgch5t0,statuspage,incident,2023-06-21T09:16:00+00:00,2023-06-21T18:57:00+00:00,581,True,Broken Auth email links due to encoding issue
+v7wvbkpd0jt6,statuspage,incident,2023-06-28T00:16:00+00:00,2023-06-28T06:50:00+00:00,394,True,Failures in new project creation in East US region
+jb5pzhjhbk0r,statuspage,incident,2023-07-05T06:40:00+00:00,2023-07-07T10:06:00+00:00,3086,True,Inadvertent Postgrest upgrade to v10
+dwycc1x0wdxp,statuspage,incident,2023-07-12T02:24:00+00:00,2023-07-12T03:00:00+00:00,36,True,Auth config pages not opening in Supabase Dashboard
+jk2rh9yrl39g,statuspage,incident,2023-07-14T23:11:00+00:00,2023-09-27T07:11:00+00:00,107040,True,Lowered SMTP rate limits for our default email service
+z9j7wyp98tlj,statuspage,incident,2023-07-15T15:55:00+00:00,2023-07-15T18:13:00+00:00,138,True,Supabase Logs suffering degraded log ingestion
+2yl2pmyyfyd7,statuspage,incident,2023-07-17T13:53:00+00:00,2023-07-17T17:03:00+00:00,190,True,Supabase Logs suffering degraded performance
+lwpcjzg1n8ds,statuspage,incident,2023-07-18T07:23:00+00:00,2023-07-18T07:37:00+00:00,14,True,Dashboard having issues with retrieving projects
+5phh95q2ym25,statuspage,incident,2023-07-20T13:10:00+00:00,2023-07-20T16:13:00+00:00,183,True,Error loading logs in the dashboard
+sz3vml5gdqsl,statuspage,incident,2023-07-20T22:26:00+00:00,2023-07-21T01:40:00+00:00,194,True,Unable to see projects in Dashboard in Safari
+mjhk518z30mp,statuspage,incident,2023-07-25T12:12:00+00:00,2023-07-25T23:52:00+00:00,700,True,Performance issues with user snippets and logs in the dashboard
+6dhtxtjdflm3,statuspage,incident,2023-07-28T00:59:00+00:00,2023-07-28T07:14:00+00:00,375,True,Reports of dashboard outage
+092rjsxbfyc2,statuspage,incident,2023-08-08T15:58:00+00:00,2023-08-08T20:45:00+00:00,287,True,Issues connecting to Realtime
+1s11qpkv8jtf,statuspage,incident,2023-08-15T07:34:00+00:00,2023-08-15T15:45:00+00:00,491,True,Dashboard outage
+5ywknkrsgf97,statuspage,incident,2023-08-15T12:34:00+00:00,2023-08-15T15:45:00+00:00,191,True,Incomplete provisioning of new projects
+xg35f8x755jc,statuspage,incident,2023-08-17T11:38:00+00:00,2023-08-17T15:56:00+00:00,258,True,Phone OTP verifications failing for projects located in certain regions
+xc98jr1rsrrg,statuspage,incident,2023-08-17T11:39:00+00:00,2023-08-17T11:52:00+00:00,13,True,low  OTP Verification using incorrect code
+gw7t64rfl5sg,statuspage,incident,2023-08-22T07:31:00+00:00,2023-08-22T09:51:00+00:00,140,True,Projects cannot be accessed on dashboard
+8y0r5cxtnb9l,statuspage,incident,2023-08-22T07:32:00+00:00,2023-08-22T07:42:00+00:00,10,True,Dashboard fails to retrieve organizations
+5bskqcwpq152,statuspage,incident,2023-08-23T09:17:00+00:00,2023-08-23T17:51:00+00:00,514,True,Degraded performance for Supabase Logs
+h9gn1j5pq4pf,statuspage,maintenance,2023-08-23T12:14:00+00:00,2023-08-23T17:00:00+00:00,286,True,Storage Maintenance
+7py9ztklg7d1,statuspage,incident,2023-09-06T01:17:00+00:00,2023-09-07T02:09:00+00:00,1492,True,Projects failing to launch in us-west-1
+brwph6yshhrk,statuspage,incident,2023-09-07T14:12:00+00:00,2023-09-07T17:39:00+00:00,207,True,Edge Functions are not working in some regions
+gp1d84fxrckf,statuspage,incident,2023-09-12T14:55:00+00:00,2023-09-12T18:24:00+00:00,209,True,Partial Edge functions outage
+h1nwx0k6g5s2,statuspage,incident,2023-09-13T15:57:00+00:00,2023-09-13T16:52:00+00:00,55,True,Scheduled Realtime Maintenance
+h5wng8spcbqr,statuspage,incident,2023-09-14T15:04:00+00:00,2023-09-14T17:00:00+00:00,116,True,Error fetching Supabase logs
+g2yhrc87dw2k,statuspage,maintenance,2023-09-19T04:19:00+00:00,2023-09-21T07:15:00+00:00,3056,True,Support system maintenance
+mgdpnqgwf1lg,statuspage,incident,2023-09-23T20:37:00+00:00,2023-09-24T14:07:00+00:00,1050,True,Issues connecting to Logflare. Some stats and logs may be unavailable.
+jpmj43jq5cw3,statuspage,incident,2023-09-25T02:34:00+00:00,2023-09-25T06:04:00+00:00,210,True,elevated edge function errors
+rfjp26wcz600,statuspage,incident,2023-09-29T14:07:00+00:00,2023-09-29T15:13:00+00:00,66,True,Degraded performance in emails for organization invites and Supabase email account confirmations
+xrqtmqfqr3p4,statuspage,incident,2023-10-05T07:36:00+00:00,2023-10-05T16:10:00+00:00,514,True,"Logflare experienced short unexpected downtime, logs and reporting may be affected"
+t7qxhr7110zt,statuspage,incident,2023-10-07T03:53:00+00:00,2023-10-09T06:32:00+00:00,3039,True,Project creation unavailable across multiple regions
+m8wrmtcxc2w7,statuspage,incident,2023-10-18T17:13:00+00:00,2023-10-18T20:09:00+00:00,176,True,"Logflare is experiencing unexpected ingestion disruption, Supabase Logs may be affected"
+27sh5fzs7ml8,statuspage,incident,2023-10-19T08:53:00+00:00,2023-10-19T12:37:00+00:00,224,True,Management API and Dashboard outage in Asia and nearby regions
+1z5xl43w6lfl,statuspage,incident,2023-10-20T07:28:00+00:00,2023-10-20T13:47:00+00:00,379,True,Errors in sending Auth Emails using default SMTP provider
+1y1y0mmlc9y7,statuspage,incident,2023-10-22T11:24:00+00:00,2023-10-22T20:47:00+00:00,563,True,Intermittent login issues due to errors from GitHub
+wwnr4t1sc3fc,statuspage,incident,2023-10-23T08:03:00+00:00,2023-10-23T15:00:00+00:00,417,True,Resend SMTP certificate expired
+229l2n678xzh,statuspage,incident,2023-10-24T20:46:00+00:00,2023-10-25T02:55:00+00:00,369,True,Issue querying logs and some metrics
+n1ygkdlgj95l,statuspage,incident,2023-10-25T10:43:00+00:00,2023-10-25T17:45:00+00:00,422,True,Project creation impacted in the ap-southeast-1 (Singapore) region
+l0mp8tdn94nv,statuspage,incident,2023-10-26T14:41:00+00:00,2023-10-27T03:57:00+00:00,796,True,Issues connecting to Logflare - Dashboard logs impacted
+1rcsdcwsfp8m,statuspage,incident,2023-10-30T20:15:00+00:00,2023-10-30T23:48:00+00:00,213,True,Cloudflare outage: Supabase data API services impacted
+03g6k0ftyg57,statuspage,incident,2023-10-30T20:16:00+00:00,2023-10-30T20:22:00+00:00,6,True,Cloudflare outage: Supabase data API services impacted
+f3dd9pjtdbgn,statuspage,incident,2023-11-01T17:23:00+00:00,2023-11-01T20:14:00+00:00,171,True,Dashboard query service is unavailable
+qm2zp5l61l4m,statuspage,incident,2023-11-02T12:34:00+00:00,2023-11-03T09:00:00+00:00,1226,True,DNS setup issues for new projects
+c3z01xmt48qh,statuspage,incident,2023-11-03T18:35:00+00:00,2023-11-07T13:36:00+00:00,5461,True,Delayed DNS Propagation on New Projects due to Ongoing Cloudflare Issues
+nmqr8jrh55rx,statuspage,incident,2023-11-22T02:07:00+00:00,2023-11-22T08:51:00+00:00,404,True,Issues creating new projects/restoring paused projects
+9ym5sbcld7r0,statuspage,incident,2023-11-23T08:43:00+00:00,2023-11-23T13:03:00+00:00,260,True,Control Plane outage
+d1f36yk8zptm,statuspage,incident,2023-11-24T05:10:00+00:00,2023-11-24T08:01:00+00:00,171,True,Newly created users are unable to access the Supabase Dashboard
+8wrmtjzk2xvt,statuspage,incident,2023-11-30T18:13:00+00:00,2023-11-30T19:19:00+00:00,66,True,Cloudflare API / DNS Propagation Delays
+6cm8v3m59jts,statuspage,incident,2023-12-06T16:44:00+00:00,2023-12-06T18:54:00+00:00,130,True,Increased Logging Infrastructure Error Rates
+xtd7x8g20v6h,statuspage,incident,2023-12-08T06:50:00+00:00,2023-12-08T12:47:00+00:00,357,True,Unable to run queries in the Dashboard SQL Editor
+rh0t45b55pgl,statuspage,incident,2023-12-08T10:16:00+00:00,2023-12-09T11:56:00+00:00,1540,True,Sporadic errors in starting up Postgres
+55t7540p1n7w,statuspage,incident,2023-12-10T12:40:00+00:00,2023-12-10T19:56:00+00:00,436,True,Some Edge Functions Disrupted with Error Code 1101
+2rl4r8tk2pnc,statuspage,incident,2023-12-13T09:47:00+00:00,2023-12-13T15:02:00+00:00,315,True,Supabase Logs is experiencing degraded performance
+7gqzmns1ty56,statuspage,incident,2023-12-19T22:47:00+00:00,2023-12-20T02:41:00+00:00,234,True,Intermittent Issues with Realtime Connectivity
+yggdl7x6lv2w,statuspage,incident,2023-12-28T20:15:00+00:00,2023-12-28T21:31:00+00:00,76,True,"Issues launching new projects in eu-west-1, eu-west-2, eu-central-1"
+m38nbyx7vtd8,statuspage,incident,2023-12-30T13:57:00+00:00,2023-12-30T14:36:00+00:00,39,True,elevated edge functions errors in us-east-1 region
+yvz2n3nvbg6k,statuspage,incident,2024-01-22T14:56:00+00:00,2024-01-22T18:05:00+00:00,189,True,Logs Currently Unavailable in the Dashboard
+4flcdqs4tpcx,statuspage,incident,2024-01-25T09:05:00+00:00,2024-01-25T13:12:00+00:00,247,True,Supabase Logs is experiencing unexpected downtime
+028k8dn32s66,statuspage,incident,2024-01-29T08:17:00+00:00,2024-01-29T14:35:00+00:00,378,True,Sending emails is not working for newly created projects that are using the build-in SMTP provider.
+vcm0bkm9xxvm,statuspage,incident,2024-01-29T13:33:00+00:00,2024-01-29T18:28:00+00:00,295,True,Storage service unavailable in multiple regions / New Projects Unable to Connect to Supavisor
+dbxcz0767drr,statuspage,incident,2024-01-30T13:53:00+00:00,2024-01-31T04:45:00+00:00,892,True,Management API Outage - All Dashboard functions affected
+pzvc00z8sys9,statuspage,incident,2024-01-30T17:54:00+00:00,2024-01-31T01:20:00+00:00,446,True,Error connecting directly to some Postgres v13 and v14 projects
+vx0sd2vxbffj,statuspage,incident,2024-01-31T04:44:00+00:00,2024-01-31T23:50:00+00:00,1146,True,Issues creating new project and restoring projects in ap-southeast-1
+sgv32x4cpgd8,statuspage,incident,2024-02-02T04:09:00+00:00,2024-02-04T00:00:00+00:00,2631,True,"New project creation, project unpause, and upgrades are disabled in us-east-1 and eu-central-1"
+1bl9pwv07k6g,statuspage,incident,2024-02-05T07:29:00+00:00,2024-02-05T10:22:00+00:00,173,True,Small number of projects failing to serve traffic with HTTP 522 error
+106wp8rt0sgl,statuspage,incident,2024-02-13T20:49:00+00:00,2024-02-13T23:14:00+00:00,145,True,Delayed DNS Propagation due to Cloudflare Incident
+440kv442r5xk,statuspage,incident,2024-02-27T06:07:00+00:00,2024-02-27T09:21:00+00:00,194,True,Project creation and addon updates temporarily disabled
+wf915y6gdpcs,statuspage,incident,2024-03-26T02:38:00+00:00,2024-03-26T11:29:00+00:00,531,True,Fly Postgres project creation temporarily disabled
+0n51k81kjqqr,statuspage,incident,2024-03-29T00:50:00+00:00,2024-03-29T03:14:00+00:00,144,True,Project Restores running into failures
+msy0rm1zf3s2,statuspage,incident,2024-04-01T13:58:00+00:00,2024-04-01T16:36:00+00:00,158,True,Project creation and updates temporarily disabled
+qp03ryzqq1q2,statuspage,incident,2024-04-02T07:16:00+00:00,2024-04-02T10:06:00+00:00,170,True,new-us-west-1 projects fail to come up
+fyzywd5llfrd,statuspage,incident,2024-04-03T08:59:00+00:00,2024-04-04T09:49:00+00:00,1490,True,generate link returns error with signup type
+fw8njrdwpr68,statuspage,incident,2024-04-03T22:47:00+00:00,2024-04-04T00:47:00+00:00,120,True,Issue querying logs and views materialized from logs
+m7jdc5l5vp2k,statuspage,maintenance,2024-04-05T10:12:00+00:00,2024-04-06T11:15:00+00:00,1503,True,Maintenance required on Supavisor in eu-central-1 region
+p7925c8gbzvp,statuspage,maintenance,2024-04-10T10:51:00+00:00,2024-04-11T11:15:00+00:00,1464,True,"Maintenance required on Supavisor in ap-southeast-1, us-east-1, and us-west-1 regions."
+f3ztxmhc6fdg,statuspage,incident,2024-04-11T15:29:00+00:00,2024-04-11T17:32:00+00:00,123,True,Supavisor Metrics missing in us-west-1 projects
+6kv2h73zj0gf,statuspage,incident,2024-04-13T11:03:00+00:00,2024-04-13T17:14:00+00:00,371,True,Degraded service with Realtime Broadcast Data APIs
+qkm5x2hdv4jj,statuspage,incident,2024-04-20T08:14:00+00:00,2024-04-20T10:10:00+00:00,116,True,Realtime API Broadcast Endpoint degraded service
+k5g20mlgcp9r,statuspage,incident,2024-04-22T14:20:00+00:00,2024-04-22T23:19:00+00:00,539,True,Increased Edge Function Errors across multiple regions
+wl2ms237k13p,statuspage,incident,2024-04-23T14:32:00+00:00,2024-04-23T17:29:00+00:00,177,True,Increased Edge Function Errors across multiple regions
+h5t5p6y0jxvc,statuspage,incident,2024-04-25T16:59:00+00:00,2024-04-25T20:08:00+00:00,189,True,Investigating Supavisor Connection Errors in US-West-1
+pg493m8qvwbs,statuspage,incident,2024-05-01T17:39:00+00:00,2024-05-01T19:17:00+00:00,98,True,Reports and Logs is experiencing degraded performance
+rkblvl3p0gb0,statuspage,incident,2024-05-01T21:27:00+00:00,2024-05-02T04:43:00+00:00,436,True,Supavisor Connection Errors in AP-South-1
+91rkq9fgybv2,statuspage,incident,2024-05-06T11:02:00+00:00,2024-05-06T11:49:00+00:00,47,True,Issue with project creation and restoration
+mfz4dxj4rl68,statuspage,incident,2024-05-07T10:05:00+00:00,2024-05-07T12:38:00+00:00,153,True,Elevated error rates with platform
+0c0vgzyc30qz,statuspage,incident,2024-05-08T13:10:00+00:00,2024-05-08T17:33:00+00:00,263,True,Issues with provisioning projects using Fly.io as a cloud provider
+f515ryfj32cg,statuspage,maintenance,2024-05-09T10:07:00+00:00,2024-05-10T10:00:00+00:00,1433,True,Dashboard reports and metrics will be undergoing maintenance.
+bjxhgg66clyd,statuspage,incident,2024-05-13T01:25:00+00:00,2024-05-13T10:16:00+00:00,531,True,Logs collection disrupted for a small number of projects
+9khh26sttjcm,statuspage,incident,2024-05-16T09:55:00+00:00,2024-05-16T11:34:00+00:00,99,True,Increased Platform API error rates
+vxhsgfqztrvr,statuspage,incident,2024-05-19T08:41:00+00:00,2024-05-20T21:18:00+00:00,2197,True,Edge Functions: Increased latency in multiple regions
+px2jjg23h6tl,statuspage,incident,2024-05-21T12:30:00+00:00,2024-05-21T15:58:00+00:00,208,True,Edge Functions: elevated edge function error rates in ap-southeast-2
+076p445pv111,statuspage,incident,2024-05-22T10:35:00+00:00,2024-05-22T11:14:00+00:00,39,True,Routing for HTTP APIs affected for some projects with Read Replicas
+g7ck86w00g06,statuspage,maintenance,2024-05-28T11:42:00+00:00,2024-05-29T10:15:00+00:00,1353,True,Maintenance required on Supavisor in ap-south-1 region
+jmhk0dhy2q39,statuspage,incident,2024-05-31T07:45:00+00:00,2024-05-31T19:05:00+00:00,680,True,Sporadic errors in starting up project Postgres service
+7fpmnfhngnwz,statuspage,incident,2024-06-03T14:02:00+00:00,2024-06-03T16:52:00+00:00,170,True,Issues with realtime connectivity
+8cfl6mpm89d2,statuspage,incident,2024-06-04T09:17:00+00:00,2024-06-04T11:06:00+00:00,109,True,Elevated Management API Error Rate
+n57w4bq4v0kd,statuspage,incident,2024-06-07T17:17:00+00:00,2024-06-07T18:42:00+00:00,85,True,Supavisor partial outage in us-west-1
+g0lqchzzgrlv,statuspage,incident,2024-06-11T09:21:00+00:00,2024-06-11T12:24:00+00:00,183,True,Supabase Dashboard unavailable
+rk9bbj6m6181,statuspage,incident,2024-06-13T09:03:00+00:00,2024-06-13T10:41:00+00:00,98,True,Duplicate auto-response emails being sent for old Support tickets
+867sbk19tv85,statuspage,incident,2024-06-18T11:09:00+00:00,2024-06-18T12:35:00+00:00,86,True,Project JWT rolls can result in failure
+lhdf2zbm06pk,statuspage,incident,2024-06-25T12:14:00+00:00,2024-06-25T13:33:00+00:00,79,True,Connection Errors in ap-southeast-1
+4wxgbh1crkbh,statuspage,incident,2024-06-26T09:40:00+00:00,2024-06-26T12:55:00+00:00,195,True,Users reporting errors due to failure to retrieve auth configuration in projects
+c6dtkjhxw1v7,statuspage,incident,2024-06-29T22:39:00+00:00,2024-06-30T01:13:00+00:00,154,True,Storage outage in us-west-1
+8jzxshdwlnj7,statuspage,incident,2024-07-04T13:40:00+00:00,2024-07-04T18:51:00+00:00,311,True,Some New User Signups are not allowing new users to sign in
+fcjgr0d6cpkx,statuspage,incident,2024-07-12T10:58:00+00:00,2024-07-12T20:43:00+00:00,585,True,Errors in JWT structure on Supabase auth
+xlnfykn7vm8y,statuspage,incident,2024-07-15T22:32:00+00:00,2024-07-16T10:52:00+00:00,740,True,Data and Auth API Connectivity issues in SA-East-1
+ybb5g56277dj,statuspage,incident,2024-07-17T14:15:00+00:00,2024-07-17T16:44:00+00:00,149,True,Some users are experiencing issues with email + password logins to the Supabase Dashboard
+6yx8d1pmg2sm,statuspage,maintenance,2024-07-26T08:19:00+00:00,2024-07-30T02:45:00+00:00,5426,True,Dashboard and Management API maintenance
+w0k23j8k7mts,statuspage,maintenance,2024-08-01T06:55:00+00:00,2024-08-02T01:20:00+00:00,1105,True,Database Health Report in the Supabase Dashboard will be briefly unavailable due to upgrades
+c0s0c4mb7d4j,statuspage,incident,2024-08-08T05:00:00+00:00,2024-08-08T06:08:00+00:00,68,True,"elevated edge functions error rates in us-west-2, eu-central-1 and ap-northeast-2"
+b2tf4wtzzyp5,statuspage,incident,2024-08-12T13:00:00+00:00,2024-08-13T02:23:00+00:00,803,True,Postgres Version Upgrades are temporarily disabled for Projects using Wrappers
+n093jfsg85s5,statuspage,incident,2024-08-14T10:15:00+00:00,2024-08-14T13:38:00+00:00,203,True,Postgres Version Upgrades are temporarily disabled
+jt0171yszhfd,statuspage,incident,2024-08-15T05:32:00+00:00,2024-08-15T12:57:00+00:00,445,True,Read Replica creation is temporarily disabled
+flrj120lx124,statuspage,incident,2024-08-21T15:55:00+00:00,2024-08-22T04:03:00+00:00,728,True,Hardware failures in eu-central-1 and sa-east-1 impacting a subset of projects
+qtbgm8t9brm7,statuspage,maintenance,2024-08-25T23:55:00+00:00,2024-08-28T04:00:00+00:00,3125,True,Database Health Report in the Supabase Dashboard will be briefly unavailable due to upgrades
+3tfkggb4pxd0,statuspage,incident,2024-08-26T17:19:00+00:00,2024-08-26T18:38:00+00:00,79,True,Intermittent Realtime connectivity issues in us-east-1
+gsyzwsw184cx,statuspage,incident,2024-08-27T15:12:00+00:00,2024-08-27T16:04:00+00:00,52,True,Supabase Support Backend Outage - Delayed Support Response
+g9jbcwt3lybx,statuspage,incident,2024-08-29T09:26:00+00:00,2024-08-29T12:42:00+00:00,196,True,Project provisioning and infrastructure operations impacted in us-east-1
+kx7ld090zj8c,statuspage,incident,2024-08-31T07:48:00+00:00,2024-08-31T12:25:00+00:00,277,True,Project creation in West EU (Paris) and East US (Ohio) is temporarily disabled
+zfm5fwqvpymc,statuspage,maintenance,2024-09-02T10:03:00+00:00,2024-09-02T10:35:00+00:00,32,True,Maintenance required on Supavisor in eu-west-3 (Paris) region.
+tltx505v3x4h,statuspage,incident,2024-09-12T04:08:00+00:00,2024-09-12T08:49:00+00:00,281,True,Some newly created or unpaused projects are seeing DNS propagation failures
+5b1z81cjm3lt,statuspage,incident,2024-09-12T22:46:00+00:00,2024-09-13T01:30:00+00:00,164,True,Project Upgrades are temporarily disabled
+jj5199nkl489,statuspage,maintenance,2024-09-13T12:42:00+00:00,2024-09-16T13:00:00+00:00,4338,True,Maintenance required on Supavisor in ap-southeast-2 (Sydney) region.
+ysfv9mxwsc17,statuspage,incident,2024-09-13T16:54:00+00:00,2024-09-13T21:06:00+00:00,252,True,Intermittent errors connecting to some Fly regions from eu-central-1 region
+v0wglhpnkcjj,statuspage,incident,2024-09-13T20:51:00+00:00,2024-09-14T00:08:00+00:00,197,True,Increased Edge Function error rate in us-east-1
+hwkfkszlqjv9,statuspage,incident,2024-09-23T14:44:00+00:00,2024-09-23T21:09:00+00:00,385,True,Projects using the default email provider experiencing errors sending emails
+kbn4txr6rx9v,statuspage,incident,2024-09-25T02:15:00+00:00,2024-09-25T03:17:00+00:00,62,True,Read Replica Load Balancers incorrectly attempting to route to deleted replicas
+d7x15k0f3bn7,statuspage,maintenance,2024-09-25T10:45:00+00:00,2024-09-26T09:00:00+00:00,1335,True,Project lifecycle operations upgrades
+gr4gd2cr1hrl,statuspage,incident,2024-09-26T15:33:00+00:00,2024-09-26T18:16:00+00:00,163,True,Edge functions currently disabled for us-east-1 region
+tnd1y39mjc3l,statuspage,incident,2024-10-03T08:40:00+00:00,2024-10-03T15:45:00+00:00,425,True,"Auth limits due to default SMTP server usage unintentionally enforced on Token, Verify, and Admin endpoints"
+f6rzxqqvxcpk,statuspage,incident,2024-10-09T12:45:00+00:00,2024-10-09T14:28:00+00:00,103,True,New Users unable to create organizations preventing sign up
+tmrdnkhmmbks,statuspage,incident,2024-10-17T14:29:00+00:00,2024-10-17T16:59:00+00:00,150,True,Connectivity with both Realtime and Supavisor
+l470x22bcvj4,statuspage,incident,2024-10-22T18:16:00+00:00,2024-10-22T22:40:00+00:00,264,True,Increase in users hitting Auth Rate Limits
+gvg3n6cf5m65,statuspage,incident,2024-11-04T06:55:00+00:00,2024-11-04T12:49:00+00:00,354,True,Intermittent issues with Realtime
+kfly0yvscgsg,statuspage,incident,2024-11-11T09:09:00+00:00,2024-11-11T17:57:00+00:00,528,True,Increased instability on Realtime connection start
+412rbn9067gq,statuspage,incident,2024-11-12T13:28:00+00:00,2024-11-12T21:15:00+00:00,467,True,Realtime Connectivity Issues
+dpf7cxbq0knx,statuspage,incident,2024-11-18T10:28:00+00:00,2024-11-18T22:33:00+00:00,725,True,Compute capacity issues observed in eu-west-3
+t6r4zbm4k08b,statuspage,incident,2024-11-19T11:37:00+00:00,2024-11-20T11:55:00+00:00,1458,True,Compute capacity issues encountered in eu-west-3
+ch9y0y77j311,statuspage,maintenance,2024-11-20T10:21:00+00:00,2024-11-21T12:00:00+00:00,1539,True,Maintenance required on Supavisor in eu-central-2 (Zurich) region.
+ncy0l5tg9j5y,statuspage,incident,2024-11-21T12:43:00+00:00,2024-11-22T09:27:00+00:00,1244,True,Compute capacity issues observed in the eu-west-3b availability zone
+sy3zqnbbwk65,statuspage,incident,2024-11-23T22:10:00+00:00,2024-11-26T18:06:00+00:00,4076,True,Compute capacity issues observed in the eu-west-3b availability zone
+crk9619mn1bf,statuspage,incident,2024-11-26T05:04:00+00:00,2024-11-27T11:41:00+00:00,1837,True,Branching unavailable
+6t9v6dtqlfpt,statuspage,incident,2024-11-27T09:57:00+00:00,2025-01-10T17:09:00+00:00,63792,True,Compute capacity issues observed in the eu-west-3b availability zone
+zgnr305k7k9l,statuspage,incident,2024-12-03T14:03:00+00:00,2024-12-03T17:04:00+00:00,181,True,Realtime Postgres Changes degraded
+y09q8tvm9bxb,statuspage,incident,2024-12-04T16:50:00+00:00,2024-12-04T18:33:00+00:00,103,True,Degraded Storage logs ingestion in us-east-1
+sv60ftt2w09h,statuspage,incident,2024-12-06T04:52:00+00:00,2024-12-06T07:06:00+00:00,134,True,Increased Management API Errors in US West
+qh3tt2f4nqy3,statuspage,incident,2024-12-09T16:28:00+00:00,2024-12-09T20:48:00+00:00,260,True,storage logs ingestion degraded in us-east-1
+qz1d1v9gcv2l,statuspage,maintenance,2024-12-10T10:24:00+00:00,2024-12-11T12:00:00+00:00,1536,True,Maintenance required on Supavisor in eu-central-2 (Zurich) region.
+6vnmdbpdymw4,statuspage,incident,2024-12-10T12:52:00+00:00,2024-12-10T19:40:00+00:00,408,True,storage and pooler connection issues for some projects in ap-northeast-2
+3zttsygl70rj,statuspage,maintenance,2024-12-12T09:42:00+00:00,2024-12-13T11:00:00+00:00,1518,True,Maintenance required on Supavisor in ap-northeast-2 (Seoul) region.
+604rjpq93zzg,statuspage,incident,2024-12-16T11:09:00+00:00,2024-12-16T17:23:00+00:00,374,True,Supavisor and Storage connectivity issues in ap-southeast-1 (Singapore)
+19h1tbzs51xl,statuspage,maintenance,2024-12-17T11:46:00+00:00,2024-12-18T14:00:00+00:00,1574,True,Maintenance required on Supavisor in multiple regions.
+6m3lsjmv24kz,statuspage,maintenance,2024-12-18T13:44:00+00:00,2024-12-19T15:00:00+00:00,1516,True,Maintenance required on Supavisor in multiple regions.
+jglr9vc7x665,statuspage,maintenance,2024-12-20T09:04:00+00:00,2024-12-23T13:00:00+00:00,4556,True,Maintenance required on Supavisor in multiple regions.
+4g2y1q3gb7y5,statuspage,incident,2025-01-08T13:38:00+00:00,2025-01-08T22:00:00+00:00,502,True,Sporadic issues logging into the Supabase Dashboard
+h5dxkcg9kdd0,statuspage,incident,2025-01-08T18:54:00+00:00,2025-01-10T17:09:00+00:00,2775,True,Compute capacity issues observed in the eu-central-1a availability zone
+dpx7cs14hbrw,statuspage,incident,2025-01-09T02:29:00+00:00,2025-01-09T02:29:00+00:00,0,True,Logs and Reports unavailable in the Supabase Dashboard
+50j5nh1310y5,statuspage,incident,2025-01-10T08:17:00+00:00,2025-01-10T17:09:00+00:00,532,True,Compute capacity issues observed in the ap-south-1b availability zone
+t7mw7xkypm42,statuspage,maintenance,2025-01-10T16:16:00+00:00,2025-01-13T14:00:00+00:00,4184,True,Maintenance required on Supavisor in multiple regions
+17mwxkdj7gpw,statuspage,incident,2025-01-10T17:00:00+00:00,2025-04-09T10:01:00+00:00,127741,True,Compute capacity issues observed in multiple availability zones
+fm3vk1c3q7yt,statuspage,maintenance,2025-01-17T14:28:00+00:00,2025-01-20T14:00:00+00:00,4292,True,Maintenance required on Supavisor in multiple regions
+h5jvn55bqsp1,statuspage,incident,2025-01-21T16:30:00+00:00,2025-01-21T16:30:00+00:00,0,True,Realtime causing high number of connections on some projects
+2z6s236p8q5s,statuspage,incident,2025-01-23T18:33:00+00:00,2025-01-24T03:08:00+00:00,515,True,Signup and Login Errors for some users on the Supabase Dashboard
+cbzhwr1wjr5b,statuspage,maintenance,2025-01-24T18:24:00+00:00,2025-01-27T14:00:00+00:00,4056,True,Maintenance required on Supavisor in multiple regions
+kc1rvbgj6p7h,statuspage,maintenance,2025-01-27T22:17:00+00:00,2025-01-29T17:00:00+00:00,2563,True,Maintenance required on Supavisor in multiple regions
+zk493yyz17hy,statuspage,incident,2025-01-29T16:13:00+00:00,2025-01-29T17:55:00+00:00,102,True,Supavisor pooler and Storage connectivity issues in US-East-1
+g4c59m369rct,statuspage,incident,2025-02-06T09:16:00+00:00,2025-02-06T13:14:00+00:00,238,True,Assets not loading on supabase.com
+vm4lyj8j0jdb,statuspage,incident,2025-02-11T10:02:00+00:00,2025-02-11T16:46:00+00:00,404,True,Issues with Supavisor in us-east-1
+1p40v8201gk0,statuspage,incident,2025-02-11T14:00:00+00:00,2025-02-11T16:45:00+00:00,165,True,Auth service down for some free plan projects
+s8xm3b3z3lc2,statuspage,incident,2025-02-12T13:28:00+00:00,2025-02-12T14:53:00+00:00,85,True,Small segment of users seeing failed restores or project unpauses
+skt0899fps9c,statuspage,maintenance,2025-02-19T18:22:00+00:00,2025-02-20T17:13:00+00:00,1371,True,Maintenance required on Supavisor in multiple regions
+yg64p2zfd3dg,statuspage,incident,2025-02-24T20:30:00+00:00,2025-02-24T20:30:00+00:00,0,True,Connectivity Issues to Pooler in US-East-1
+skb7jbxwfm47,statuspage,incident,2025-02-26T12:40:00+00:00,2025-02-26T18:32:00+00:00,352,True,pg_net disruption on some projects using version 0.8.0 of the extension
+5vtrttt16y9d,statuspage,maintenance,2025-02-28T21:19:00+00:00,2025-03-03T17:00:00+00:00,4061,True,Adding capacity to Supavisor regions
+p1w0h9g4llzb,statuspage,incident,2025-03-04T23:30:00+00:00,2025-03-04T23:30:00+00:00,0,True,"""Failed to Retrieve Tables"" in the dashboard in US-West-1"
+v9h8r1hy8qw5,statuspage,incident,2025-03-06T16:13:00+00:00,2025-03-06T18:02:00+00:00,109,True,New projects and existing projects seeing auth failures after configuration changes
+8v0kx923yzv0,statuspage,incident,2025-03-06T17:23:00+00:00,2025-03-06T17:23:00+00:00,0,True,Intermittent Pooler Connectivity issues in US-East-1
+6ndq3cr0kt5q,statuspage,incident,2025-03-07T21:40:00+00:00,2025-03-08T01:20:00+00:00,220,True,Unhealthy Host in Connection Pooler Load Balancer Affecting Projects in us-east-1
+dqgmfqbjfd4x,statuspage,maintenance,2025-03-08T11:08:00+00:00,2025-03-09T13:00:00+00:00,1552,True,Adding capacity to Supavisor regions
+h1jgj33bdctd,statuspage,incident,2025-03-10T16:14:00+00:00,2025-03-10T17:13:00+00:00,59,True,Intermittent Connectivity issues with Supavisor and Storage timeouts in us-west-1
+prc2nss1shsy,statuspage,incident,2025-03-12T17:30:00+00:00,2025-03-12T18:54:00+00:00,84,True,Supavisor connection issues in eu-central-1
+1lrv6tqgxcw1,statuspage,incident,2025-03-14T16:50:00+00:00,2025-03-14T19:37:00+00:00,167,True,"Some users across all regions are seeing projects in a ""Restore"" state for longer than usual"
+3h1gjkvf7dmd,statuspage,incident,2025-03-18T14:51:00+00:00,2025-03-18T18:44:00+00:00,233,True,Increased error rates with the Management API
+nyv01zmx5yxr,statuspage,incident,2025-03-22T16:21:00+00:00,2025-03-22T17:54:00+00:00,93,True,API Requests to projects being blocked at the API Gateway layer
+r86zklcpzx4c,statuspage,incident,2025-03-24T19:34:00+00:00,2025-03-24T23:50:00+00:00,256,True,Elevated Error rates for Edge Functions globally in all regions.
+5vpcx7dvrpkb,statuspage,incident,2025-03-27T12:13:00+00:00,2025-03-27T14:28:00+00:00,135,True,Elevated Realtime error rates for the Europe region.
+wy125hv9cnk3,statuspage,incident,2025-04-01T16:58:00+00:00,2025-04-01T21:28:00+00:00,270,True,Logging Infrastructure Degraded Performance
+94kylpv5g3nn,statuspage,maintenance,2025-04-07T06:41:00+00:00,2025-04-08T09:00:00+00:00,1579,True,Database Health Report in the Supabase Dashboard will be briefly unavailable due to upgrades
+h6qpk962vtq6,statuspage,incident,2025-04-08T14:08:00+00:00,2025-04-09T01:34:00+00:00,686,True,Some users experiencing issue restoring backups
+98c41745c964,statuspage,incident,2025-04-12T17:15:00+00:00,2025-04-12T21:22:00+00:00,247,True,Storage not accepting third-party signed JWTs
+z4rcgnvg7rgl,statuspage,incident,2025-04-21T16:30:00+00:00,2025-04-21T16:30:00+00:00,0,True,Supavisor connectivity issues in ap-northeast-1
+2n3q3k41pfcd,statuspage,incident,2025-04-22T14:47:00+00:00,2025-04-22T17:52:00+00:00,185,True,Project Creation taking longer than normal
+sjktm52wkv7b,statuspage,incident,2025-04-24T09:47:00+00:00,2025-04-24T12:01:00+00:00,134,True,Elevated error rates for Supabase Management API
+r0jv9gqs695y,statuspage,incident,2025-04-26T07:00:00+00:00,2025-04-29T04:11:00+00:00,4151,True,Project creation disabled in East US (North Virginia)
+261xp4yq77c0,statuspage,incident,2025-04-30T23:09:00+00:00,2025-04-30T23:38:00+00:00,29,True,High rate of 500 errors for Storage requests in us-east-1
+gvwq7yjpnb67,statuspage,incident,2025-05-12T14:38:00+00:00,2025-05-12T15:10:00+00:00,32,True,High rate of 500 errors for Storage requests in eu-central-1
+xm3gp95b9xdj,statuspage,incident,2025-05-12T16:20:00+00:00,2025-05-12T18:45:00+00:00,145,True,Intermittent Pooler Connectivity Issues in US-West-1
+kvypj3swdgsd,statuspage,incident,2025-05-13T15:51:00+00:00,2025-05-13T17:26:00+00:00,95,True,Degradation of Logs Service
+8k0ysqkhscfj,statuspage,maintenance,2025-05-15T10:36:00+00:00,2025-05-16T23:00:00+00:00,2184,True,Dashboard and Management API maintenance
+5fc9jgpzt6d6,statuspage,incident,2025-05-18T19:00:00+00:00,2025-05-18T19:00:00+00:00,0,True,Edge Function Increased Error rate in US-East-1
+25cw8crd7nbq,statuspage,incident,2025-05-28T09:02:00+00:00,2025-05-28T10:49:00+00:00,107,True,Management API – Increased Error Rates and Response Times
+1v26qpnczmrg,statuspage,incident,2025-06-04T09:41:00+00:00,2025-06-04T20:19:00+00:00,638,True,supabase-js client lib JSR issue in Edge Functions
+fckhq4q4ss07,statuspage,incident,2025-06-04T16:30:00+00:00,2025-06-04T16:30:00+00:00,0,True,Increased Realtime Latency
+cwkvxn5h6gmy,statuspage,incident,2025-06-05T08:38:00+00:00,2025-06-05T11:54:00+00:00,196,True,Logs and Reports unavailable in the Supabase Dashboard
+9wykdcqmy2xp,statuspage,incident,2025-06-05T19:48:00+00:00,2025-06-06T16:11:00+00:00,1223,True,Regression prevents ALTER ROLE usage in projects running PostgreSQL 17
+z98l4sbs0zbx,statuspage,incident,2025-06-10T20:24:00+00:00,2025-06-10T22:45:00+00:00,141,True,Dashboard Support Form Erroring on ticket submission
+771wbdj5f5h9,statuspage,incident,2025-06-11T02:39:00+00:00,2025-06-12T06:53:00+00:00,1694,True,Signin with Apple issues due to JWT issuer change
+bzrg2nmfmnkq,statuspage,incident,2025-06-12T18:31:00+00:00,2025-06-12T22:05:00+00:00,214,True,Investigating issues with connectivity via all API endpoints
+sd281w8kcg5t,statuspage,incident,2025-06-15T15:31:00+00:00,2025-06-15T17:00:00+00:00,89,True,Degraded API performance in eu-west-1
+fn5f0dhkjn0r,statuspage,incident,2025-06-15T19:16:00+00:00,2025-06-15T19:44:00+00:00,28,True,Degraded API and Dashboard performance in eu-west-1
+6mrj9yfwqthn,statuspage,incident,2025-06-18T22:21:00+00:00,2025-06-18T22:38:00+00:00,17,True,Rolling JWTs has been temporary disabled
+phpl37k7q4ng,statuspage,incident,2025-06-23T16:16:00+00:00,2025-06-23T18:18:00+00:00,122,True,Intermittent Connection Pooler instability in us-west-1
+2q3yk6thzkbx,statuspage,incident,2025-06-25T21:32:00+00:00,2025-06-26T02:46:00+00:00,314,True,Elevated Error rates in Edge functions in all regions
+tnhx524tbrk1,statuspage,incident,2025-07-03T15:15:00+00:00,2025-07-03T19:39:00+00:00,264,True,Storage instability in US-East-1
+b8sqhh2mrsx4,statuspage,incident,2025-07-08T10:37:00+00:00,2025-07-08T13:04:00+00:00,147,True,Elevated error rate in Storage usage from Supabase Dashboard
+dv1j4k5pdnvt,statuspage,incident,2025-07-16T14:05:00+00:00,2025-07-16T17:14:00+00:00,189,True,Intermittent Supavisor connectivity issues for some users.
+zn0nprwj7l5s,statuspage,incident,2025-07-16T19:46:00+00:00,2025-07-17T06:21:00+00:00,635,True,Increase in error rates for Edge Functions in us-east-1
+zc8mzn6l7lkt,statuspage,incident,2025-07-17T16:22:00+00:00,2025-07-17T22:42:00+00:00,380,True,Degraded logs querying performance
+cgdspbqxmvnc,statuspage,incident,2025-07-21T11:59:00+00:00,2025-07-21T15:24:00+00:00,205,True,Project operations take longer than usual
+hrgt68sjfg12,statuspage,incident,2025-08-01T01:11:00+00:00,2025-08-01T02:43:00+00:00,92,True,Problem with connection pools in ap-southeast-2
+n0t3nwrzgxt4,statuspage,incident,2025-08-05T09:12:00+00:00,2025-08-05T10:27:00+00:00,75,True,High error rates for Management API
+25tqrn6dsv0p,statuspage,incident,2025-08-06T13:43:00+00:00,2025-08-06T14:18:00+00:00,35,True,Supavisor issues in sa-east-1
+5bd8ky4gbk5w,statuspage,incident,2025-08-18T20:27:00+00:00,2025-08-18T21:27:00+00:00,60,True,High error rates for API requests related to user_content in the dashboard
+y0whlkdtm193,statuspage,incident,2025-08-21T18:35:00+00:00,2025-08-21T20:37:00+00:00,122,True,Reports of increased latency on Supabase APIs
+z7jrr0ngpnzb,statuspage,incident,2025-08-26T12:42:00+00:00,2025-08-26T14:02:00+00:00,80,True,Supabase Dashboard and management API connectivity issues
+gvp38qdj3bm6,statuspage,incident,2025-08-28T10:36:00+00:00,2025-08-28T13:14:00+00:00,158,True,Elevated 525 error rates in the US region
+spyxwjqn7d2f,statuspage,incident,2025-09-02T15:57:00+00:00,2025-09-26T15:11:00+00:00,34514,True,Supabase Connectivity from the Etisalat and Du network in the UAE
+x1kbbth6m9st,statuspage,incident,2025-09-03T10:43:00+00:00,2025-09-03T14:50:00+00:00,247,True,Issues with new organisation creation and plan changes
+kfrmjq5z9n8x,statuspage,incident,2025-09-08T14:57:00+00:00,2025-09-08T15:57:00+00:00,60,True,Supavisor Connectivity Issues in eu-central-1
+styfm4xc8mdp,statuspage,incident,2025-09-15T13:47:00+00:00,2025-09-15T16:03:00+00:00,136,True,"Supabase Dashboard currently returning ""An Unexpected Error Occurred"""
+lr0h9p8phntd,statuspage,incident,2025-09-23T14:19:00+00:00,2025-10-03T08:48:00+00:00,14069,True,Project and branch lifecycle workflows affected in ap-south-1
+s1yy84zm5q0c,statuspage,incident,2025-09-23T15:01:00+00:00,2025-09-23T23:52:00+00:00,531,True,Realtime cluster instability
+kkx6fyh7tkw0,statuspage,incident,2025-09-29T09:26:00+00:00,2025-10-03T08:47:00+00:00,5721,True,Project and branch lifecycle workflows affected in eu-central-1 (Frankfurt)
+76fdtmxrvhh5,statuspage,incident,2025-10-02T03:44:00+00:00,2025-10-02T06:23:00+00:00,159,True,Realtime global cluster instability
+5hq69pvqdzmm,statuspage,incident,2025-10-05T19:31:00+00:00,2025-10-17T15:17:00+00:00,17026,True,Project and branch lifecycle workflows affected in EU and APAC regions
+hczdty1k3lpd,statuspage,incident,2025-10-20T08:43:00+00:00,2025-10-20T12:21:00+00:00,218,True,Upstream provider issue affecting repo sync in US-EAST-1 (N. Virginia)
+595nsxm9hj59,statuspage,incident,2025-10-20T11:24:00+00:00,2025-10-21T02:54:00+00:00,930,True,Regional outage: Service disruption in us-east-1 (N. Virginia)
+zpxst8rtrtnt,statuspage,incident,2025-10-22T13:18:00+00:00,2025-10-22T14:12:00+00:00,54,True,Elevated query latency and connection times for Shared Pooler in us-west-1
+0sktzhm7b3xf,statuspage,incident,2025-10-23T13:02:00+00:00,2025-10-23T16:36:00+00:00,214,True,Degraded Management API performance in EU and US regions.
+y7dzss81cnyj,statuspage,incident,2025-10-26T18:51:00+00:00,2025-10-26T20:02:00+00:00,71,True,Degraded Supavisor performance in sa-east-1 region.
+ql310khxf2bp,statuspage,incident,2025-10-27T16:46:00+00:00,2025-10-27T20:15:00+00:00,209,True,Platform Service Degradation - Increased Latency and High Error Rates
+q1wzsbgyptjw,statuspage,incident,2025-10-28T14:03:00+00:00,2025-10-28T17:16:00+00:00,193,True,"""Too Many Requests"" errors in the Supabase Dashboard for Some Users"
+59m3fk5v4dq8,statuspage,incident,2025-10-29T21:09:00+00:00,2025-10-29T21:21:00+00:00,12,True,Some Users Unable to see Project Metrics in the Dashboard
+1hf115kd2qkt,statuspage,incident,2025-11-05T16:20:00+00:00,2025-11-05T22:50:00+00:00,390,True,Some Users seeing Auth failures with deep-linked redirect URLs after sign-in
+r2jb8d02rmdt,statuspage,incident,2025-11-06T11:59:00+00:00,2025-11-06T15:43:00+00:00,224,True,Delays and intermittent drops in log ingestion across multiple projects
+mbglwzy364m6,statuspage,incident,2025-11-12T05:21:00+00:00,2025-11-12T06:40:00+00:00,79,True,Increased error rates for Edge functions
+sw9w6srty6z2,statuspage,incident,2025-11-18T01:37:00+00:00,2025-11-18T02:39:00+00:00,62,True,Some users seeing storage request failures in us-east-2
+k229n8qw2dcc,statuspage,incident,2025-11-18T12:06:00+00:00,2025-11-18T18:15:00+00:00,369,True,"Global upstream provider outage, platform-level and project-level services impacted"
+7gpz66w7785x,statuspage,incident,2025-11-19T19:37:00+00:00,2025-11-20T01:18:00+00:00,341,True,Disruption in new project creation and project configuration updates
+z0l2157y33xk,statuspage,maintenance,2025-11-20T21:45:00+00:00,2025-11-23T12:58:00+00:00,3793,True,Urgent Dashboard and Management API maintenance
+sh7gmmyktjzw,statuspage,incident,2025-11-24T09:40:00+00:00,2025-11-24T10:43:00+00:00,63,True,We are investigating reports of issues with requests failing across the platform
+h0d0cp971rpy,statuspage,incident,2025-11-24T12:37:00+00:00,2025-11-24T13:44:00+00:00,67,True,We are currently investigating an issue where users are unable to view the Auth config in the dashboard
+ps7nzfhbzch1,statuspage,incident,2025-12-01T15:50:00+00:00,2025-12-01T17:33:00+00:00,103,True,Degraded Supavisor performance in US-West-1 (Northern California)
+ypvftx25msdy,statuspage,incident,2025-12-02T06:56:00+00:00,2025-12-02T07:58:00+00:00,62,True,Edge Function invocations are experiencing high error rates in ap-northeast-2 (Seoul) region
+brnc12433q2g,statuspage,incident,2025-12-02T11:49:00+00:00,2025-12-02T13:01:00+00:00,72,True,Edge Function invocations are experiencing high error rates in ap-northeast-2 (Seoul) region
+psm166trj0sz,statuspage,maintenance,2025-12-02T16:32:00+00:00,2025-12-03T08:04:00+00:00,932,True,Preventative Dashboard and Management API maintenance
+rgz3dl2rcmq8,statuspage,incident,2025-12-05T09:01:00+00:00,2025-12-05T10:23:00+00:00,82,True,Connectivity issues with projects
+j3z8chw6p4mg,statuspage,incident,2025-12-09T12:47:00+00:00,2025-12-09T12:47:00+00:00,0,True,Project creation failing due to AMI permissions issues in ap-northeast-1 (Tokyo)
+0pfjfn3d7q9x,statuspage,incident,2025-12-12T15:38:00+00:00,2025-12-12T21:42:00+00:00,364,True,Project creation and restoration intermittent issues
+k00xq1fzt9ff,statuspage,incident,2025-12-17T22:03:00+00:00,2025-12-17T22:54:00+00:00,51,True,Increased latency and occasional timeouts on requests to Data APIs for projects in US-East-1
+s16frfcbnjy0,statuspage,incident,2025-12-19T11:30:00+00:00,2025-12-19T11:30:00+00:00,0,True,Elevated 5xx error rates
+1gpcfnjwl0yn,statuspage,incident,2025-12-21T17:07:00+00:00,2025-12-22T07:57:00+00:00,890,True,Shared SMTP service has low deliverability
+dvs7zbz7byhf,statuspage,incident,2025-12-24T15:33:00+00:00,2025-12-24T23:55:00+00:00,502,True,Shared SMTP service has low deliverability for some users
+vzzz0y0lw5k1,statuspage,incident,2026-01-06T15:31:00+00:00,2026-01-06T18:50:00+00:00,199,True,Degraded log ingestion
+01jmzh4593f5,statuspage,incident,2026-01-07T18:14:00+00:00,2026-01-07T19:23:00+00:00,69,True,Some edge function deployment operations are timing out
+lg4j8mcn50zb,statuspage,maintenance,2026-01-14T04:24:00+00:00,2026-01-16T03:00:00+00:00,2796,True,Preventative Dashboard and Management API maintenance
+pw2t09xcpngt,statuspage,incident,2026-01-14T09:01:00+00:00,2026-01-14T10:07:00+00:00,66,True,Elevated real-time error rates in ap-se-1
+cp0bpqzcjfsy,statuspage,incident,2026-01-14T12:57:00+00:00,2026-01-14T14:44:00+00:00,107,True,Edge Function increased error rate in EU-West-1
+z3qp8rln72pl,statuspage,maintenance,2026-01-24T02:16:00+00:00,2026-02-02T10:30:00+00:00,13454,True,Upgrading Project Backup Methods
+cbg5878qnhnb,statuspage,incident,2026-01-28T06:00:00+00:00,2026-01-28T06:00:00+00:00,0,True,Degraded Performance for Supavisor
+4ydyhb0wrtkc,statuspage,incident,2026-01-28T17:02:00+00:00,2026-01-28T21:32:00+00:00,270,True,Project Creation Issues - eu-west-1
+15ysqlp43w75,statuspage,incident,2026-01-28T19:45:00+00:00,2026-01-28T21:45:00+00:00,120,True,Errors when Updating auth configs with github branching
+08456xsl324d,statuspage,incident,2026-02-03T11:21:00+00:00,2026-02-03T13:46:00+00:00,145,True,Degraded performance for Supavisor (multi-tenant connection pooler) in us-east-1
+th5s7n60lt8s,statuspage,incident,2026-02-03T18:42:00+00:00,2026-02-03T21:54:00+00:00,192,True,Project Clone Failures (Beta Feature)
+79kw380212jb,statuspage,incident,2026-02-03T21:38:00+00:00,2026-02-10T21:28:00+00:00,10070,True,Regional network issues in Yemen
+7pq6klfzhd52,statuspage,incident,2026-02-04T17:55:00+00:00,2026-02-04T19:17:00+00:00,82,True,Issues with setting DNS for newly created and unpaused projects
+9t3fvctpj1hq,statuspage,incident,2026-02-05T01:52:00+00:00,2026-02-05T06:49:00+00:00,297,True,Reports of DNS lookup errors for some customers in the United States
+spr2q5wwdpmk,statuspage,incident,2026-02-05T14:13:00+00:00,2026-02-05T15:49:00+00:00,96,True,Realtime cluster instabilty
+v35nwyvkg84l,statuspage,incident,2026-02-05T18:09:00+00:00,2026-02-06T01:00:00+00:00,411,True,Edge Function issues when using supabase-js@2.95.0
+1f0j1nty9gkz,statuspage,incident,2026-02-05T20:21:00+00:00,2026-02-05T21:04:00+00:00,43,True,Storage upload via S3 Protocol is degraded
+swcrn6y5rlmg,statuspage,incident,2026-02-09T17:39:00+00:00,2026-02-09T19:34:00+00:00,115,True,High connection latency via shared Pooler in us-west-1
+pqrf96m6fzxk,statuspage,incident,2026-02-12T21:32:00+00:00,2026-02-13T01:53:00+00:00,261,True,Outage in US-East-2 (Ohio)
+97xzqkzt2614,statuspage,incident,2026-02-16T01:00:00+00:00,2026-02-16T01:00:00+00:00,0,True,Elevated Supavisor query response times in us-east-1
+pvxzggnw71qd,statuspage,incident,2026-02-16T23:48:00+00:00,2026-02-17T00:29:00+00:00,41,True,Degraded Supavisor performance in us-east-1
+sv401k9xry16,statuspage,incident,2026-02-20T20:37:00+00:00,2026-02-20T23:56:00+00:00,199,True,Errors across logs and observability services
+c7svgmllh6qy,statuspage,incident,2026-02-23T01:36:00+00:00,2026-02-23T08:11:00+00:00,395,True,Resource Metrics Collection Delays in US-West-2
+xmgq69x4brfk,statuspage,incident,2026-02-24T14:46:00+00:00,2026-03-04T21:02:00+00:00,11896,True,Users Experiencing Network Connectivity Problems (India Region)
+w1gz5ql9lrtb,statuspage,maintenance,2026-02-25T18:07:00+00:00,2026-02-26T02:00:00+00:00,473,True,"Billing Function Maintenance - February 26, 2026"
+2h7g2kys6f7r,statuspage,incident,2026-02-25T23:58:00+00:00,2026-02-26T02:23:00+00:00,145,True,Delays in pausing projects and making read replica configuration changes in EU-West-1
+gtzhczq16bg0,statuspage,incident,2026-02-26T00:12:00+00:00,2026-02-26T01:14:00+00:00,62,True,Some Users Experiencing Connectivity issues via Supavisor in EU-Central-1
+fk3nr6tg8cft,statuspage,incident,2026-02-28T13:03:00+00:00,2026-02-28T14:29:00+00:00,86,True,Increased Edge Function Errors across multiple regions
+ktlmc2pqh6k7,statuspage,incident,2026-03-03T02:10:00+00:00,2026-03-03T06:31:00+00:00,261,True,Database issues in us-east-2
+m52hrr7th0mj,statuspage,incident,2026-03-04T10:16:00+00:00,2026-03-04T13:00:00+00:00,164,True,Supabase Dashboard and Management API inaccessible
+0k2w9ddj3j4n,statuspage,incident,2026-03-06T14:26:00+00:00,2026-03-06T19:36:00+00:00,310,True,Edge Functions experiencing high response times in ap-northeast-1 and ap-northeast-2
+j9r1w0qyhmlt,statuspage,incident,2026-03-07T12:10:00+00:00,2026-03-07T13:58:00+00:00,108,True,Subscription Plan changes currently unavailable
+p78yv2qzjm7d,statuspage,incident,2026-03-07T14:48:00+00:00,2026-03-07T16:46:00+00:00,118,True,Elevated Management API error rates across all regions
+8k5x70bfw6rx,statuspage,incident,2026-03-07T20:12:00+00:00,2026-03-07T21:56:00+00:00,104,True,Storage errors in EU-Central-2
+8r07t7p5g7kq,statuspage,incident,2026-03-11T18:08:00+00:00,2026-03-11T19:09:00+00:00,61,True,Projects failing to be created
+z2dqmqg9pz60,statuspage,incident,2026-03-12T12:51:00+00:00,2026-03-12T13:53:00+00:00,62,True,Degraded Logging Ingestion impacting all regions
+z7bz60xx4lvb,statuspage,incident,2026-03-13T08:54:00+00:00,2026-03-13T10:19:00+00:00,85,True,Increased error rate related to Connection Pooler in ap-northeast-2 (South Korea)
+gg1sbqs5pr5l,statuspage,incident,2026-03-17T04:50:00+00:00,2026-03-17T07:41:00+00:00,171,True,Issues propagating Postgres configuration updates
+381gt8qcssmd,statuspage,incident,2026-03-18T16:27:00+00:00,2026-03-18T18:21:00+00:00,114,True,Elevated error rates affecting storage services in the ap-northeast-1 (Tokyo) region
+p80x8hp55366,statuspage,incident,2026-03-19T20:55:00+00:00,2026-03-19T22:00:00+00:00,65,True,Project creation failures across multiple regions
+0dxpk3gb86ql,statuspage,incident,2026-03-23T14:16:00+00:00,2026-03-23T15:42:00+00:00,86,True,Elevated error rates affecting Edge Functions in the eu-central-1 (Frankfurt) region
+yd9665bmp63c,statuspage,incident,2026-03-23T16:28:00+00:00,2026-03-23T18:56:00+00:00,148,True,Degraded Logging Ingestion impacting all regions
+85xlg5k7yqvd,statuspage,incident,2026-03-24T15:13:00+00:00,2026-03-24T15:56:00+00:00,43,True,Branching access issues
+mztf78w6tdlt,statuspage,incident,2026-03-26T23:41:00+00:00,2026-03-27T02:58:00+00:00,197,True,Realtime services unavailable
+xg8gq2b45wk1,statuspage,incident,2026-03-27T15:13:00+00:00,2026-03-27T17:03:00+00:00,110,True,Degraded Log Ingestion
+4k3fs6hr1mtn,statuspage,incident,2026-03-27T17:58:00+00:00,2026-03-27T18:43:00+00:00,45,True,Supabase dashboard experiencing intermittent errors in Europe region
+x62jgpkdqdtt,statuspage,incident,2026-04-01T00:13:00+00:00,2026-04-01T01:11:00+00:00,58,True,Degraded logs ingestion
+bcljwj8rwxks,statuspage,incident,2026-04-02T08:28:00+00:00,2026-04-02T09:24:00+00:00,56,True,Increased error rates for plan upgrades
+xt9yl88y2wkk,statuspage,incident,2026-04-08T19:11:00+00:00,2026-04-08T20:05:00+00:00,54,True,Logs currently inaccessible via the Dashboard and Log Drains
+mq5wbksl70j7,statuspage,incident,2026-04-12T15:51:00+00:00,2026-04-12T17:03:00+00:00,72,True,Project creation failures in some APAC regions
+vgs22b2h1xr6,statuspage,incident,2026-04-16T19:05:00+00:00,2026-04-17T17:00:00+00:00,1315,True,Transactional Email Delivery Delays
+kj2hm399j9cw,statuspage,incident,2026-04-17T13:02:00+00:00,2026-04-18T02:01:00+00:00,779,True,Increased Errors on HTTP Endpoints
+f258dnpx3ss2,statuspage,incident,2026-04-24T10:00:00+00:00,2026-04-24T10:00:00+00:00,0,True,Edge Functions: Several users reported 503 errors with SUPABASE_EDGE_RUNTIME_ERROR error code
+1nzvd1b85lzn,statuspage,incident,2026-04-24T11:21:00+00:00,2026-04-24T14:36:00+00:00,195,True,Newly created projects may be unreachable
+btgcd54tyh7k,statuspage,incident,2026-04-25T04:16:00+00:00,2026-04-25T05:47:00+00:00,91,True,Increased errors in project creation and configuration changes in US-East-2 and AP-Northeast-1
+2t3nn82wxj97,statuspage,incident,2026-04-26T17:52:00+00:00,2026-04-26T17:52:00+00:00,0,True,Inadvertently disabled pg_graphql for some projects
+m9lv5ttn4bny,statuspage,incident,2026-04-27T10:54:00+00:00,2026-04-27T20:05:00+00:00,551,True,Some Projects Unreachable following Project Restart
+m8fzj42277s1,statuspage,incident,2026-04-27T12:39:00+00:00,2026-04-27T19:04:00+00:00,385,True,Some projects unavailable across multiple regions
+0qsz5vxxvlpn,statuspage,maintenance,2026-04-28T09:27:00+00:00,2026-05-05T14:56:00+00:00,10409,True,Dashboard and Management API maintenance
+rzwtq93tzd4f,statuspage,incident,2026-04-28T21:26:00+00:00,2026-04-28T23:31:00+00:00,125,True,403 errors for PostgREST requests
+1hpzpzqd0bb5,statuspage,maintenance,2026-05-01T17:18:00+00:00,2026-05-04T05:00:00+00:00,3582,True,Edge Functions scheduled maintenance in eu-central-1 and us-east-1
+zwd4hspc98cs,statuspage,incident,2026-05-03T22:30:00+00:00,2026-05-03T22:30:00+00:00,0,True,Supavisor connectivity in eu-central-1
+hxf8876zl69x,statuspage,maintenance,2026-05-07T22:13:00+00:00,2026-05-13T09:00:00+00:00,7847,True,Shared Pooler scheduled maintenance in ap-southeast-1
+jqsj3pb3mnx7,statuspage,maintenance,2026-05-07T22:16:00+00:00,2026-05-14T20:00:00+00:00,9944,True,Shared Pooler scheduled maintenance in sa-east-1
+x85ytwpgktjh,statuspage,incident,2026-05-08T00:50:00+00:00,2026-05-09T04:49:00+00:00,1679,True,Network connectivity in us-east-1-az4
+9nnnmxkfql8k,statuspage,incident,2026-05-08T13:25:00+00:00,2026-05-08T16:13:00+00:00,168,True,Customer Projects Experiencing Upgrade Issues
+m2yrbv9nhmfm,statuspage,incident,2026-05-09T15:00:00+00:00,2026-05-09T15:00:00+00:00,0,True,Error spikes in one of the eu-central-1 Supavisor clusters
+ybxpvtjys08w,statuspage,incident,2026-05-13T16:15:00+00:00,2026-05-13T20:35:00+00:00,260,True,Edge Traffic Issues
+byfbl0lj2cc3,statuspage,incident,2026-05-14T15:34:00+00:00,2026-06-16T08:15:00+00:00,47081,True,Access Issues From Some Providers in Brazil
+gn3hypz38flc,statuspage,incident,2026-05-15T18:11:00+00:00,2026-05-15T19:18:00+00:00,67,True,Auth Service Update
+jy1tm4wfs68t,statuspage,maintenance,2026-05-18T02:49:00+00:00,2026-05-26T15:00:00+00:00,12251,True,Upgrade Shared Pooler V1 to V2 for eu-central-1 region
+3t293hpd545z,statuspage,maintenance,2026-05-18T02:52:00+00:00,2026-06-01T15:00:00+00:00,20888,True,Upgrade Shared Pooler V1 to V2 for eu-west-1 region
+8f72bnv3xs8r,statuspage,maintenance,2026-05-18T02:55:00+00:00,2026-06-02T18:00:00+00:00,22505,True,Upgrade Shared Pooler V1 to V2 for us-west-1 region
+7zgmgh2p343n,statuspage,maintenance,2026-05-18T02:57:00+00:00,2026-06-03T15:00:00+00:00,23763,True,Upgrade Shared Pooler V1 to V2 for us-east-1 region
+bp6pxwhh543g,statuspage,incident,2026-05-18T23:26:00+00:00,2026-05-19T00:10:00+00:00,44,True,Log ingestion issues
+v0qk7t3y3c5j,statuspage,incident,2026-05-20T15:40:00+00:00,2026-05-20T19:41:00+00:00,241,True,Paused Projects Showing Incorrect Resume Deadline
+rzr7td9hsr5h,statuspage,incident,2026-05-20T21:04:00+00:00,2026-05-21T04:44:00+00:00,460,True,Network restrictions preventing read replica communication
+vd5bmmcdt5bf,statuspage,incident,2026-05-21T08:30:00+00:00,2026-05-21T10:51:00+00:00,141,True,Login issues for SSO and Email accounts on Supabase Dashboard
+sn2r4v7l1hmy,statuspage,incident,2026-05-21T16:46:00+00:00,2026-05-21T19:26:00+00:00,160,True,Branch creation degradation
+y8rp6dwjyplw,statuspage,maintenance,2026-06-02T00:56:00+00:00,2026-06-09T15:00:00+00:00,10924,True,Upgrade Shared Pooler V1 to V2 for eu-west-2 region
+2psbh8l0sw0x,statuspage,incident,2026-06-02T13:36:00+00:00,2026-06-02T14:41:00+00:00,65,True,"Errors impacting pause, restore, and backup operations in us-east-2 (Ohio)"
+308hm84ntd47,statuspage,incident,2026-06-08T03:39:00+00:00,2026-06-16T08:16:00+00:00,11797,True,DNS Resolution Failures for TLD .co users
+gv4jxbc1500p,statuspage,incident,2026-06-10T00:00:00+00:00,2026-06-10T00:00:00+00:00,0,True,Higher connection failure rate for ap-northeast-1 and ap-northeast-2
+zwmwcs0r4hll,statuspage,incident,2026-06-12T16:00:00+00:00,2026-06-13T00:40:00+00:00,520,True,Storage users in US-West-2 experiencing increased latency on storage requests
+h509nsxf0h1k,statuspage,incident,2026-06-16T11:26:00+00:00,2026-06-16T15:08:00+00:00,222,True,Degraded Log Explorer in the dashboard
+wm1zthgkxcmv,statuspage,incident,2026-06-16T15:47:00+00:00,2026-06-16T17:01:00+00:00,74,True,Project usage analytics API endpoints breakage
+dj3n11rv8q6h,statuspage,incident,2026-06-17T15:12:00+00:00,2026-06-17T17:02:00+00:00,110,True,Hardware failure in us-east
+72nly8q8062v,statuspage,incident,2026-06-18T06:39:00+00:00,2026-06-18T10:17:00+00:00,218,True,"DNS record creation failures impacting project creation, restore, pause"
+y5w8rjk2cms6,statuspage,incident,2026-06-19T21:55:00+00:00,2026-06-20T00:58:00+00:00,183,True,Failed to apply network restrictions
+vw3gz955kxb5,statuspage,maintenance,2026-06-22T14:12:00+00:00,2026-06-26T04:00:00+00:00,5148,True,Scheduled Platform Maintenance 06/26
+9p4j7rw8rcdb,statuspage,incident,2026-06-23T13:21:00+00:00,2026-06-23T14:19:00+00:00,58,True,Increased latency for Management API requests
+qmnmx4p35576,statuspage,incident,2026-06-23T15:16:00+00:00,2026-06-23T16:32:00+00:00,76,True,Project create and unpause errors in eu-west-1
+6tvmh4rnqwvc,statuspage,incident,2026-06-24T15:59:00+00:00,2026-06-24T16:14:00+00:00,15,True,Degraded performance of the Shared Pooler cluster in ap-southeast-1
+cwbxr7b3lz7y,statuspage,incident,2026-06-24T23:52:00+00:00,2026-06-25T02:16:00+00:00,144,True,Elevated errors on Postgres change subscriptions
+cz704f1bq0k4,statuspage,incident,2026-06-25T14:20:00+00:00,2026-06-25T18:51:00+00:00,271,True,Upgrade Failures
+3tx3nnmbwyh9,statuspage,incident,2026-06-30T02:38:00+00:00,2026-07-13T16:00:00+00:00,19522,True,Project status change failures in multiple regions
+0v7p22lgzz88,statuspage,incident,2026-06-30T16:56:00+00:00,2026-06-30T18:01:00+00:00,65,True,Connection issues in Supavisor us-east-1 cluster
+273vdjyjmz0w,statuspage,incident,2026-07-01T14:40:00+00:00,2026-07-01T16:12:00+00:00,92,True,Functions management API is returning 500s for multiple function operations
+0fmgxxth7wd2,statuspage,incident,2026-07-01T15:16:00+00:00,2026-07-01T19:04:00+00:00,228,True,Issues with Restore to New Project
+kn5zz1dlll5r,statuspage,maintenance,2026-07-01T17:06:00+00:00,2026-07-14T05:14:00+00:00,18008,True,"Scheduled Platform Maintenance July 14th, 2026"
+x10pq927xlb9,statuspage,incident,2026-07-01T17:39:00+00:00,2026-07-01T18:56:00+00:00,77,True,Delays in newly created project setup
+zt0mbb0g398w,statuspage,incident,2026-07-02T14:26:00+00:00,2026-07-02T17:14:00+00:00,168,True,Errors when attempting to view advisor results in the Supabase dashboard
+xlf9g62wsgnw,statuspage,incident,2026-07-02T22:59:00+00:00,2026-07-03T04:51:00+00:00,352,True,Degraded project creation success rates in the ca-central-1 region
+mkt5vw3qxh08,statuspage,incident,2026-07-06T14:45:00+00:00,2026-07-06T16:10:00+00:00,85,True,Endpoints in Americas regions returning 500 Internal server error
+cy1dylnjwn0l,statuspage,incident,2026-07-08T16:52:00+00:00,2026-07-08T19:30:00+00:00,158,True,Project creation delays in AP regions
+myjtdgy9fjqs,statuspage,incident,2026-07-08T18:37:00+00:00,2026-07-08T19:57:00+00:00,80,True,Elevated JWT authorization errors
+4c35n31q7qhs,statuspage,incident,2026-07-09T23:34:00+00:00,2026-07-10T03:48:00+00:00,254,True,Degraded log ingestion
+052r8klt6799,statuspage,incident,2026-07-15T00:04:00+00:00,2026-07-15T00:50:00+00:00,46,True,Errors configuring authentication providers
+xmg8tmj6lsk4,statuspage,incident,2026-07-16T07:00:00+00:00,2026-07-16T11:35:00+00:00,275,True,Projects in stuck state in EU-CENTRAL-1 (Frankfurt)
+5cbt09m9y46n,statuspage,incident,2026-07-16T17:55:00+00:00,2026-07-16T18:49:00+00:00,54,True,S3 endpoints for keys with special characters broken
+xhs8d4l3wtsc,statuspage,incident,2026-07-17T17:49:00+00:00,2026-07-18T01:41:00+00:00,472,True,Project Actions Failing Across Multiple Regions
+g0b5xz7b6xfv,statuspage,incident,2026-07-22T16:29:00+00:00,2026-07-22T20:10:00+00:00,221,True,Log Ingestion Problems
+5xrf04q42rh7,statuspage,incident,2026-07-23T11:30:00+00:00,2026-07-23T11:30:00+00:00,0,True,"Between 11:34 and 11:43 UTC, some projects in the us-east-2 (Ohio) region experienced degraded connectivity during a connection pooler maintenance upgrade"
+cqjl192cn8sz,statuspage,incident,2026-07-25T14:11:00+00:00,2026-07-25T14:45:00+00:00,34,True,Authentication issues for some projects
+79r5t79bj15y,statuspage,incident,2026-07-27T17:42:00+00:00,2026-07-27T20:47:00+00:00,185,True,Project Resize Problems in US-West-2
+ms53dzxm1gtl,statuspage,incident,2026-07-27T20:34:00+00:00,2026-07-27T22:36:00+00:00,122,True,Delays in creation of DNS records
+pg5mnvsyxl31,statuspage,incident,2026-07-28T14:06:00+00:00,2026-07-28T14:13:00+00:00,7,True,Documents Search Unavailable
+964tqxf5jb2t,statuspage,incident,2026-07-28T21:24:00+00:00,2026-07-28T22:07:00+00:00,43,True,SSO login failures in us-east-1
+y0tjlh6hhxlv,statuspage,incident,2026-07-30T17:37:00+00:00,2026-07-31T13:20:00+00:00,1183,True,Issues with Edge Function Deployment
+w5pc099bpkdc,statuspage,incident,2026-07-30T20:51:00+00:00,2026-07-31T02:42:00+00:00,351,True,Management API Performance Degradation
+mbb6cqhv790h,statuspage,incident,2026-07-30T20:57:00+00:00,2026-07-30T21:50:00+00:00,53,True,Log Ingestion Issues
+h69vvktls1pz,statuspage,incident,2026-07-31T12:27:00+00:00,2026-07-31T13:26:00+00:00,59,True,DNS creation delays
+4ymz5r933c1c,statuspage,incident,2026-07-31T18:36:00+00:00,2026-08-04T20:00:00+00:00,5844,True,Management API Performance Degradation
+2vt3m1qjsf29,statuspage,incident,2026-08-03T15:28:00+00:00,2026-08-05T17:33:00+00:00,3005,True,Project Upgrade Delays
+srkdws515yyf,statuspage,incident,2026-08-11T14:37:00+00:00,2026-08-11T18:30:00+00:00,233,True,MCP connection error to branch environments
+6q5902p2xd9f,statuspage,incident,2026-08-14T02:23:00+00:00,2026-09-29T18:46:00+00:00,67223,True,401 errors due to JWT rejections
+ctvf19frbkw4,statuspage,incident,2026-08-14T09:31:00+00:00,2026-08-14T10:44:00+00:00,73,True,"Project access, updating and creation impacted in us-east-2"
+rd2q17kjw5p2,statuspage,incident,2026-08-17T01:47:00+00:00,2026-08-17T01:56:00+00:00,9,True,Project creation failing in selected regions
+1kzddpb0fhwr,statuspage,incident,2026-08-19T12:47:00+00:00,2026-08-19T15:56:00+00:00,189,True,Sign-in failures for `signInWithIdToken` (OIDC) logins on free-tier projects
+swgfk4tv1rvs,statuspage,incident,2026-08-19T15:52:00+00:00,2026-09-15T12:48:00+00:00,38696,True,Network access issues affecting a limited number of users in Myanmar
+01M0DBV4DJ7GM89MCJAJCGDHWC,incident.io,incident,2026-08-19T15:57:05.756000+00:00,2026-09-17T01:27:22.689000+00:00,40890,True,Myanmar Network Connectivity
+lpyc4sbm44cz,statuspage,incident,2026-08-21T10:26:00+00:00,2026-08-21T12:15:00+00:00,109,True,Delays in project provisioning
+4t0rlr9x4ksr,statuspage,incident,2026-08-24T05:39:00+00:00,2026-08-24T05:39:00+00:00,0,True,Error spikes in one of the eu-east-1 Supavisor clusters
+2g6ttgsm5q9q,statuspage,incident,2026-08-24T06:02:00+00:00,2026-08-24T09:51:00+00:00,229,True,Error spikes in one of the ap-northeast-2 Supavisor clusters
+j9sl6g1wyng3,statuspage,incident,2026-08-24T13:52:00+00:00,2026-08-24T15:53:00+00:00,121,True,Issues affecting automatic disk resizing
+yx5g3m1wb58q,statuspage,incident,2026-08-24T15:26:00+00:00,2026-08-24T16:38:00+00:00,72,True,Increased rates of Pooler connection timeouts in us-east-1
+6ky4qpn3srzg,statuspage,incident,2026-08-26T19:49:00+00:00,2026-08-27T18:24:00+00:00,1355,True,pgBouncer issues on some older projects
+bv4ntm4x0btf,statuspage,incident,2026-08-27T17:20:00+00:00,2026-08-31T15:57:00+00:00,5677,True,Increased response times for requests
+m3rr3q187n3b,statuspage,incident,2026-08-28T16:18:00+00:00,2026-08-28T16:18:00+00:00,0,True,Projects failing to load Supautils in multiple regions
+wj0jmv0qcmw7,statuspage,incident,2026-08-31T16:28:00+00:00,2026-08-31T19:06:00+00:00,158,True,Project Creation Failures
+vfb32z24wt64,statuspage,incident,2026-09-01T08:45:00+00:00,2026-09-01T10:34:00+00:00,109,True,User unable to log in to Supabase Dashboard
+m2r2sgmsnw2g,statuspage,incident,2026-09-04T00:15:00+00:00,2026-09-04T08:18:00+00:00,483,True,Project Lifecycle Actions Showing increased error rates across all regions
+79k7dh48kvh7,statuspage,maintenance,2026-09-07T15:18:00+00:00,2026-09-15T21:45:00+00:00,11907,True,"Scheduled Platform Maintenance - 15th September, 2026"
+q69r9vqtxxgk,statuspage,incident,2026-09-09T08:47:00+00:00,2026-09-09T08:47:00+00:00,0,True,Brief connection disruptions in us-east-1 (N. Virginia)
+4mkcsnlf6p5x,statuspage,incident,2026-09-10T15:26:00+00:00,2026-09-11T19:06:00+00:00,1660,True,Unresponsive Projects
+5bfyvbj5l6rl,statuspage,incident,2026-09-11T17:00:00+00:00,2026-09-11T17:00:00+00:00,0,True,Latency issues resulting in 504 errors
+frmk3zk2cwql,statuspage,incident,2026-09-16T07:17:00+00:00,2026-09-16T09:33:00+00:00,136,True,Auth Service Outage
+fp29jh55kf58,statuspage,incident,2026-09-16T09:24:00+00:00,2026-09-16T12:27:00+00:00,183,True,Edge Function Latency
+zkmggc01sdvj,statuspage,incident,2026-09-16T17:53:00+00:00,2026-09-16T20:36:00+00:00,163,True,Query slowness for projects running Postgres version 14 in us-east-1 and ap-northeast-2
+ms1mxwhtp30y,statuspage,incident,2026-09-19T20:12:00+00:00,2026-09-19T22:12:00+00:00,120,True,Project Lifecycle Activity Degradation
+5b8plszn1ndp,statuspage,incident,2026-09-22T08:33:00+00:00,2026-09-22T09:05:00+00:00,32,True,Project creations are degraded in multiple regions
+4y2r6jwycqk5,statuspage,incident,2026-09-22T10:49:00+00:00,2026-09-22T12:20:00+00:00,91,True,Supavisor connection disruptions in EU West 1 (Ireland)
+v53hyqsty0b8,statuspage,incident,2026-09-23T09:21:00+00:00,2026-09-23T10:49:00+00:00,88,True,Increased error rate in project creation and project restore
+4rbrdl79zz9p,statuspage,incident,2026-09-23T09:31:00+00:00,2026-09-24T10:01:00+00:00,1470,True,Storage search failing for restored projects
+z02rx5zhtwlv,statuspage,incident,2026-09-23T21:58:00+00:00,2026-09-23T23:41:00+00:00,103,True,Supabase CLI CI workflow failures
+ftwdxhst1yns,statuspage,incident,2026-09-24T10:37:00+00:00,2026-09-24T11:49:00+00:00,72,True,Permission errors in the Supabase Dashboard
+czcxy9zjx7kt,statuspage,incident,2026-09-24T15:36:00+00:00,2026-09-24T17:38:00+00:00,122,True,Project Lifecycle Issues in eu-west-1
+13dtvnsjxbgl,statuspage,incident,2026-09-28T13:47:00+00:00,2026-09-28T14:36:00+00:00,49,True,Log Ingestion Degradation
+w91bvbjhqf0f,statuspage,incident,2026-09-29T16:26:00+00:00,2026-10-06T12:15:00+00:00,9829,True,Intermittent latency in Eastern US
+q1zbxjzqgtjg,statuspage,maintenance,2026-09-30T22:08:00+00:00,2026-09-30T22:08:00+00:00,0,False,Statuspage Migration
+s5142djv5f53,statuspage,incident,2026-10-06T07:53:00+00:00,2026-10-06T09:03:00+00:00,70,True,Increased errors on management api leading to project operation failures
+qhlpy9xwgt9w,statuspage,incident,2026-10-06T15:23:00+00:00,2026-10-06T18:18:00+00:00,175,True,Upgrade Issues
+01M5FMMYVR79JACNFDTVJK7C1K,incident.io,incident,2026-10-10T02:10:00+00:00,2026-10-10T02:10:00+00:00,0,True,Intermittent connection errors via the connection pooler in us-east-1
+01M4RT1HA64EWGKK2NJJ00Z7M5,incident.io,incident,2026-10-12T19:39:42.277000+00:00,2026-10-13T00:35:26.599000+00:00,296,True,Log ingestion impaired
+01M4RTJRV55MN1WZDT7KTSAKK5,incident.io,incident,2026-10-12T19:49:07.044000+00:00,2026-10-13T02:24:51.408000+00:00,396,True,Edge Function Degradation
+01M4S5FT4GCZ8BWV2W1RB5WXNE,incident.io,incident,2026-10-12T22:59:44.400000+00:00,2026-10-14T03:00:21.430000+00:00,1681,True,Realtime latency
+01M548Q6TQZCWECMHJH7PZ9EMS,incident.io,incident,2026-10-17T06:27:51.255000+00:00,2026-10-17T07:16:24.571000+00:00,49,True,Project creation errors ap-ne1
+01M5AJFRAM620A395B243YX1K6,incident.io,incident,2026-10-19T17:13:59.379000+00:00,2026-10-19T17:36:53.958000+00:00,23,True,Support Form Errors
+01M5DN6V02FJHZTE9390XJM9YY,incident.io,incident,2026-10-20T21:59:16.225000+00:00,2026-10-21T05:39:55.141000+00:00,461,True,Projects stuck in restarting state
+01M5FHP5PVQBY4NVTBBH9XG0CH,incident.io,incident,2026-10-21T15:36:13.274000+00:00,2026-10-21T16:51:51.520000+00:00,76,True,"Project lifecycle operations such as project creation, pausing, and restoration, in all regions"
+01M5GVWF6HPD9H7PPKXA0JCBWN,incident.io,incident,2026-10-22T03:53:39.792000+00:00,2026-10-22T15:56:53.780000+00:00,723,True,Project lifecycle operation errors in the EU region
+01M5HNZ0A0GPJTF0WFWA5JF9E9,incident.io,incident,2026-10-22T11:29:25.824000+00:00,2026-10-22T12:07:03.089000+00:00,38,True,Elevated Mgmt API Error Rates in Multiple Regions
+01M5J8ZQ04EZXAYF10Q75MGC1T,incident.io,incident,2026-10-22T17:01:52.003000+00:00,2026-10-22T17:57:57.485000+00:00,56,True,Elevated Mgmt API Error Rates in Multiple Regions
+01M5JCGSKAHFMP1Y4YK2QJMGHH,incident.io,incident,2026-10-22T18:03:37.449000+00:00,2026-10-22T18:22:41.863000+00:00,19,True,Log Drain Issues
+01M61N1EA48SQQYHEJ5H8XQA2W,incident.io,incident,2026-10-28T16:21:08.035000+00:00,2026-10-28T17:13:56.514000+00:00,53,True,Delayed Log Delivery from 14:10 - 15:30 UTC
+01M669N9MKSJ7T7A8ZEFX8XDTT,incident.io,incident,2026-10-30T11:38:27.858000+00:00,2026-10-30T12:29:43.445000+00:00,51,True,Logs degraded in multiple regions
+01M69S3BGQFBQGFEB6HP2FXEJA,incident.io,incident,2026-10-31T20:06:00.470000+00:00,2026-10-31T21:14:16.421000+00:00,68,True,PG15 -> PG17 Upgrade Failures
+01M6F2ZNF7YMPS3V144BFQ72BD,incident.io,incident,2026-11-02T21:34:57.511000+00:00,2026-11-02T22:23:51.057000+00:00,49,True,Storage uploads failing in us-east-1
+01M6FW7DHCPTKZK7J5MDGGDHGR,incident.io,incident,2026-11-03T04:56:05.932000+00:00,2026-11-03T07:04:25.158000+00:00,128,True,Management API Postgres config updates overwriting previous updates
+01M6JARR0HG39EDQ8VZEKV69M4,incident.io,incident,2026-11-04T03:48:42.640000+00:00,2026-11-04T04:17:32.714000+00:00,29,True,Intermittent errors on Supavisor Shared Pooler in us-east-2
+01M6KY01FH05AQXRJS94ZNCBWP,incident.io,incident,2026-11-04T18:43:59.089000+00:00,2026-11-04T20:05:34.794000+00:00,82,True,Storage issues in us-east-1 and eu-central-1
+01M6PZSAS3Q36YESDRFF8QF8JS,incident.io,incident,2026-11-05T23:12:59.682000+00:00,2026-11-05T23:55:13.522000+00:00,42,True,Intermittent 502/503 errors for pg_net calls to Edge Functions
+01M6SM91Q83VAJW12ZRRFC6JBH,incident.io,incident,2026-11-06T23:49:35.079000+00:00,2026-11-07T01:34:34.052000+00:00,105,True,Increased Errors with Project Lifecycle Operations in US-West-2
+01M6XCPARB0V5QQ23RKW273S1F,incident.io,incident,2026-11-08T10:53:59.434000+00:00,2026-11-08T12:35:48.103000+00:00,102,True,Interruption in connections to Supavisor in eu-west-2
+01M75QY01FTMG52WQ9WPN3EYYV,incident.io,incident,2026-11-11T16:44:20.398000+00:00,2026-11-11T18:39:30.860000+00:00,115,True,Project Lifecycle Issues in ap-northeast-1
+01M783P2MAAXZ8TR7ZRJSTNJEZ,incident.io,incident,2026-11-12T14:48:12.681000+00:00,2026-11-12T14:56:11.588000+00:00,8,True,Storage request degradation in eu-west-1
+01M78QJT3GQX4V7VV88MBTQ5X3,incident.io,incident,2026-11-12T20:35:57.167000+00:00,2026-11-12T23:03:26.423000+00:00,147,True,Database Connection Errors
+01M78X5M8A8EY7FHDQC0EMKR59,incident.io,incident,2026-11-12T22:13:36+00:00,2026-11-12T22:52:33.047000+00:00,39,True,Elevated Error rates for All Supabase project APIs
+01M85A4AS1YN8A7ZZEFED974TR,incident.io,incident,2026-11-13T23:43:00+00:00,2026-11-16T17:37:00+00:00,3954,True,API endpoint degradation observed Nov 13-16
+01M7KTJ9JF2ZX7934BENS430HX,incident.io,incident,2026-11-17T03:59:44.718000+00:00,2026-11-17T12:43:31.275000+00:00,524,True,Projects in sa-east-1 experiencing delayed event ingestion
+01M7M28VB7RPQ89T93T9T1SBZ2,incident.io,incident,2026-11-17T06:14:23.846000+00:00,2026-11-17T06:33:11.722000+00:00,19,True,‘Project not specified’ errors reported for users in ap-northeast-2
+01M7NKK4DEZ9Q8WBV1XBGD92NN,incident.io,incident,2026-11-17T20:36:21.037000+00:00,2026-11-17T22:12:36.508000+00:00,96,True,Edge Function Issues in ap-northeast-1
+01M7XA6SG5X8V4AH2PW2SKZ9VB,incident.io,incident,2026-11-20T18:00:00+00:00,2026-11-20T18:00:00+00:00,0,True,Gateway availability disruption 
+01M843CVR1J1RD508Y1PTFYFSJ,incident.io,incident,2026-11-23T11:41:54.816000+00:00,2026-11-23T13:55:36.693000+00:00,134,True,Some invoices are not marked as paid after successful payment
+01M8CAPAKR35CS7HFN1FZH01AY,incident.io,incident,2026-11-26T16:23:20.440000+00:00,2026-11-26T18:49:08.670000+00:00,146,True,"Delays and Errors in Project Creation, Upgrades and Management API"
+01M7AHYK73ZAAYG8CSRJBMDTWH,incident.io,maintenance,2026-11-30T13:00:00+00:00,2026-11-30T15:00:00+00:00,120,False,"Scheduled maintenance: Shared Pooler (Supavisor), eu-central-2"
+01M85Y2NGV5PRYDSGPV90QJ3BM,incident.io,maintenance,2026-12-08T13:00:00+00:00,2026-12-08T15:00:00+00:00,120,False,"Scheduled maintenance: Shared Pooler (Supavisor), eu-north-1"
+01M85M9GFT3B2EQXS8XZK8229E,incident.io,maintenance,2026-12-09T13:00:00+00:00,2026-12-09T15:00:00+00:00,120,False,"Scheduled maintenance: Shared Pooler (Supavisor), eu-west-2"
+01M85MEFQYHD9K46JB4P6V64Q9,incident.io,maintenance,2026-12-09T15:00:00+00:00,2026-12-09T17:00:00+00:00,120,False,"Scheduled maintenance: Shared Pooler (Supavisor), eu-west-3"
+01M8AXJNMXQMPJYXTS8TQRTSKN,incident.io,maintenance,2026-12-10T11:00:00+00:00,2026-12-10T13:00:00+00:00,120,False,"Scheduled maintenance: Shared Pooler (Supavisor), ap-south-1"

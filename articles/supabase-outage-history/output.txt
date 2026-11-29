@@ -1,0 +1,34 @@
+snapshots parsed 132 first 20220628113356 last 20261006201917
+coverage starts 2021-08-17 gaps (no snapshot saw this span):
+incidents in both sources (same title, start within 12h): 24 start offset min (io - statuspage) median 1.0
+incident.io-only items 39 earliest 2026-08-19
+last statuspage-only item 2026-10-06 15:23:00+00:00
+total items 547 incidents 493 maintenance 54
+incidents by source {'statuspage': 459, 'incident.io': 34}
+statuspage era first 2021-08-17 last 2026-10-06
+incident.io era first 2026-08-19 last 2026-11-26
+statuspage resolved 459 median min 171 p75 394 p90 1244 share>24h 8.9
+incident.io resolved 34 median min 79 p75 147 p90 723 share>24h 8.8
+incident.io worst status {'partial_outage': 6, 'operational': 21, 'degraded_performance': 28, 'full_outage': 3}
+statuspage coverage 2021-08-17 -> 2026-10-06 ; incident.io coverage 2026-08-19 -> 2026-11-29
+months fully covered 62 of 64
+year 2021 covered months 4 incidents 10 per month 2.5
+year 2022 covered months 12 incidents 41 per month 3.4
+year 2023 covered months 12 incidents 81 per month 6.8
+year 2024 covered months 12 incidents 82 per month 6.8
+year 2025 covered months 12 incidents 98 per month 8.2
+year 2026 covered months 10 incidents 161 per month 16.1
+top months [('2026-07', 25, True), ('2026-02', 18, True), ('2026-03', 18, True), ('2026-09', 18, True), ('2026-08', 17, True)]
+title words [('dashboard', 65), ('region', 58), ('api', 44), ('edge function', 36), ('project creation', 32), ('logs', 32), ('storage', 31), ('supavisor', 30), ('connectivity', 25), ('realtime', 23), ('auth', 22), ('management api', 19)]
+year 2022 n 41 region-scoped 4 (10%) statuspage median min 96 n_dur 41
+year 2023 n 81 region-scoped 17 (21%) statuspage median min 260 n_dur 81
+year 2024 n 82 region-scoped 29 (35%) statuspage median min 206 n_dur 82
+year 2025 n 98 region-scoped 41 (42%) statuspage median min 152 n_dur 98
+year 2026 n 161 region-scoped 65 (40%) statuspage median min 120 n_dur 145
+monthly [('2025-01', 8), ('2025-02', 6), ('2025-03', 11), ('2025-04', 8), ('2025-05', 5), ('2025-06', 12), ('2025-07', 6), ('2025-08', 7), ('2025-09', 7), ('2025-10', 10), ('2025-11', 8), ('2025-12', 10), ('2026-01', 7), ('2026-02', 18), ('2026-03', 18), ('2026-04', 13), ('2026-05', 12), ('2026-06', 16), ('2026-07', 25), ('2026-08', 17), ('2026-09', 18), ('2026-10', 17), ('2026-11', 18)]
+year 2022 resolved 41 >=4h 15 >=24h 2 <1h 15
+year 2023 resolved 81 >=4h 43 >=24h 10 <1h 9
+year 2024 resolved 82 >=4h 40 >=24h 7 <1h 3
+year 2025 resolved 98 >=4h 32 >=24h 8 <1h 19
+year 2026 resolved 161 >=4h 44 >=24h 16 <1h 40
+bad snapshots (unreadable compression, skipped) 8
