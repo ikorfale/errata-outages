@@ -1,0 +1,48 @@
+year  total(no maint)  critical major minor none | maintenance
+2013    18     1     4     9     4 | 0
+2014    95    10     7    28    50 | 0
+2015    95     1     8    47    39 | 0
+2016   135     0     2    72    61 | 1
+2017   220     0     3   127    90 | 1
+2018   202     3    53    99    47 | 3
+2019   193     5    93    76    19 | 1
+2020    10     1     2     5     2 | 0
+2021     1     1     0     0     0 | 0
+2022     2     0     2     0     0 | 1
+2023     1     1     0     0     0 | 0
+2025     2     0     1     1     0 | 0
+2026     1     0     1     0     0 | 0
+
+Black Friday-Cyber Monday incidents (maintenance excluded):
+2013 2013-11-29 .. 2013-12-02 0 []
+2014 2014-11-28 .. 2014-12-01 1 [('2014-12-01', 'minor', 'Fedex Shipping Issue')]
+2015 2015-11-27 .. 2015-11-30 1 [('2015-11-29', 'minor', 'PayPal intermittently unable to process credit card transact')]
+2016 2016-11-25 .. 2016-11-28 0 []
+2017 2017-11-24 .. 2017-11-27 3 [('2017-11-27', 'none', 'Unexpected problem with Avalara tax app for some shops'), ('2017-11-27', 'minor', 'Problem buying shipping labels from DHL Express.'), ('2017-11-24', 'none', '[Resolved] Problem with delayed checkout payment processing')]
+2018 2018-11-23 .. 2018-11-26 2 [('2018-11-26', 'major', 'Fedex shipping rates not available at checkout'), ('2018-11-26', 'major', 'Fedex shipping rates not available at checkout')]
+2019 2019-11-29 .. 2019-12-02 1 [('2019-12-02', 'minor', 'FedEx shipping rates not available at checkout')]
+2020 2020-11-27 .. 2020-11-30 0 []
+2021 2021-11-26 .. 2021-11-29 0 []
+2022 2022-11-25 .. 2022-11-28 0 []
+2023 2023-11-24 .. 2023-11-27 0 []
+2025 2025-11-28 .. 2025-12-01 0 []
+2026 2026-11-27 .. 2026-11-30 0 []
+
+all non-maintenance since 2020: 17
+  2020-01-17 none Checkout completion delayed for some stores
+  2020-01-20 critical Failures with Shopify Shipping, Shopify Pay and Admin access
+  2020-01-23 none Shopify storefronts not loading correctly for some stores
+  2020-01-25 major Checkout completion delayed for some stores
+  2020-01-25 major PayPal not processing payments
+  2020-02-10 minor Some discount codes might be improperly applied at checkout
+  2020-02-27 minor Theme Editor degraded
+  2020-03-18 minor Login issues affecting some merchants
+  2020-03-19 minor Admin left nav is missing elements
+  2020-03-22 minor Interruption in service  on some stores
+  2021-06-08 critical Assets not loading for some Shopify services
+  2022-06-21 major We are investigating an issue preventing web traffic to our servers
+  2022-10-25 major Some merchants are encountering errors within their admin
+  2023-03-13 critical Some Merchants are experiencing issues accessing Storefronts and Shopify Admins
+  2025-06-24 minor Shop Pay unavailable
+  2025-06-24 major Some POS transactions are not completing on iOS devices Actions
+  2026-11-23 major Errors at Online Store Checkout and Point Of Sale Checkout

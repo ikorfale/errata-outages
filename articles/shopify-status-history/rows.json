@@ -1,0 +1,5894 @@
+[
+{
+"y": 2026,
+"date": "2026-11-23",
+"imp": "major",
+"name": "Errors at Online Store Checkout and Point Of Sale Checkout"
+},
+{
+"y": 2025,
+"date": "2025-06-24",
+"imp": "minor",
+"name": "Shop Pay unavailable"
+},
+{
+"y": 2025,
+"date": "2025-06-24",
+"imp": "major",
+"name": "Some POS transactions are not completing on iOS devices Actions"
+},
+{
+"y": 2023,
+"date": "2023-03-13",
+"imp": "critical",
+"name": "Some Merchants are experiencing issues accessing Storefronts and Shopify Admins"
+},
+{
+"y": 2022,
+"date": "2022-12-09",
+"imp": "maintenance",
+"name": "[Scheduled] Apps Redis Maintenance"
+},
+{
+"y": 2022,
+"date": "2022-10-25",
+"imp": "major",
+"name": "Some merchants are encountering errors within their admin"
+},
+{
+"y": 2022,
+"date": "2022-06-21",
+"imp": "major",
+"name": "We are investigating an issue preventing web traffic to our servers"
+},
+{
+"y": 2021,
+"date": "2021-06-08",
+"imp": "critical",
+"name": "Assets not loading for some Shopify services"
+},
+{
+"y": 2020,
+"date": "2020-03-22",
+"imp": "minor",
+"name": "Interruption in service  on some stores"
+},
+{
+"y": 2020,
+"date": "2020-03-19",
+"imp": "minor",
+"name": "Admin left nav is missing elements"
+},
+{
+"y": 2020,
+"date": "2020-03-18",
+"imp": "minor",
+"name": "Login issues affecting some merchants"
+},
+{
+"y": 2020,
+"date": "2020-02-27",
+"imp": "minor",
+"name": "Theme Editor degraded"
+},
+{
+"y": 2020,
+"date": "2020-02-10",
+"imp": "minor",
+"name": "Some discount codes might be improperly applied at checkout"
+},
+{
+"y": 2020,
+"date": "2020-01-25",
+"imp": "major",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2020,
+"date": "2020-01-25",
+"imp": "major",
+"name": "PayPal not processing payments"
+},
+{
+"y": 2020,
+"date": "2020-01-23",
+"imp": "none",
+"name": "Shopify storefronts not loading correctly for some stores"
+},
+{
+"y": 2020,
+"date": "2020-01-20",
+"imp": "critical",
+"name": "Failures with Shopify Shipping, Shopify Pay and Admin access"
+},
+{
+"y": 2020,
+"date": "2020-01-17",
+"imp": "none",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-12-19",
+"imp": "minor",
+"name": "Customer notification emails not being sent for some stores"
+},
+{
+"y": 2019,
+"date": "2019-12-07",
+"imp": "minor",
+"name": "Some Shopify apps and services are experiencing difficulties"
+},
+{
+"y": 2019,
+"date": "2019-12-04",
+"imp": "minor",
+"name": "Checkouts on some stores are unavailable"
+},
+{
+"y": 2019,
+"date": "2019-12-04",
+"imp": "major",
+"name": "Avalara service degradation causing some checkouts for merchants using Avalara to fall back to Shopify tax engine"
+},
+{
+"y": 2019,
+"date": "2019-12-03",
+"imp": "critical",
+"name": "Shopify admin is currently unreachable"
+},
+{
+"y": 2019,
+"date": "2019-12-02",
+"imp": "minor",
+"name": "FedEx shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-11-28",
+"imp": "minor",
+"name": "Facebook sales channel not syncing"
+},
+{
+"y": 2019,
+"date": "2019-11-26",
+"imp": "none",
+"name": "Items missing from search results in Admin"
+},
+{
+"y": 2019,
+"date": "2019-11-25",
+"imp": "major",
+"name": "Admin and Storefronts experiencing intermittent downtime"
+},
+{
+"y": 2019,
+"date": "2019-11-20",
+"imp": "major",
+"name": "Buy button malfunctioning in the admin"
+},
+{
+"y": 2019,
+"date": "2019-11-20",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-11-15",
+"imp": "major",
+"name": "No packing slips are being served"
+},
+{
+"y": 2019,
+"date": "2019-11-14",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-11-14",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-11-12",
+"imp": "minor",
+"name": "Analytics, metrics, reports and Flow delayed"
+},
+{
+"y": 2019,
+"date": "2019-11-11",
+"imp": "minor",
+"name": "Order Printer, as well as Amazon and Google Shopping sales channels experiencing issues"
+},
+{
+"y": 2019,
+"date": "2019-11-08",
+"imp": "minor",
+"name": "Shopify storefronts/admins not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-11-07",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-11-05",
+"imp": "major",
+"name": "Some stores unable to purchase DHL Express shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-10-25",
+"imp": "minor",
+"name": "Network connectivity issues with some customers from Italy"
+},
+{
+"y": 2019,
+"date": "2019-11-05",
+"imp": "major",
+"name": "Storefront and checkout down for some shops"
+},
+{
+"y": 2019,
+"date": "2019-11-01",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-11-01",
+"imp": "major",
+"name": "Storefront and checkouts down for some storefronts"
+},
+{
+"y": 2019,
+"date": "2019-10-29",
+"imp": "minor",
+"name": "Customers page not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-10-29",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-10-25",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-10-21",
+"imp": "minor",
+"name": "Network connectivity issues with some Wind 3, Fastweb and TIM customers from Italy"
+},
+{
+"y": 2019,
+"date": "2019-10-23",
+"imp": "major",
+"name": "Payment processing failures for merchants using PayPal Express"
+},
+{
+"y": 2019,
+"date": "2019-10-22",
+"imp": "minor",
+"name": "Themes not installing to some shops, problems with downloading shipping labels"
+},
+{
+"y": 2019,
+"date": "2019-10-22",
+"imp": "minor",
+"name": "Problems logging into Shopify accounts"
+},
+{
+"y": 2019,
+"date": "2019-10-22",
+"imp": "major",
+"name": "The Admin is not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-10-21",
+"imp": "major",
+"name": "Storefront, Admin and Checkout down for some stores"
+},
+{
+"y": 2019,
+"date": "2019-10-21",
+"imp": "minor",
+"name": "SMS messages for order confirmations not received or delayed"
+},
+{
+"y": 2019,
+"date": "2019-10-17",
+"imp": "major",
+"name": "Google Shopping app not syncing"
+},
+{
+"y": 2019,
+"date": "2019-10-16",
+"imp": "critical",
+"name": "Checkout completion delayed for some stores, Storefront and Admin inaccessible"
+},
+{
+"y": 2019,
+"date": "2019-10-15",
+"imp": "minor",
+"name": "Live View data in admin delayed"
+},
+{
+"y": 2019,
+"date": "2019-10-15",
+"imp": "minor",
+"name": "Live View data in admin delayed"
+},
+{
+"y": 2019,
+"date": "2019-10-09",
+"imp": "major",
+"name": "Taxes not being applied"
+},
+{
+"y": 2019,
+"date": "2019-10-09",
+"imp": "minor",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-10-08",
+"imp": "minor",
+"name": "Support phone number is down"
+},
+{
+"y": 2019,
+"date": "2019-10-05",
+"imp": "minor",
+"name": "Partial outage is preventing purchasing new custom domains or changing registrar info"
+},
+{
+"y": 2019,
+"date": "2019-10-04",
+"imp": "minor",
+"name": "Interruption in service / Slow page loading on some stores"
+},
+{
+"y": 2019,
+"date": "2019-10-01",
+"imp": "major",
+"name": "Zip code not kept during checkout for some stores"
+},
+{
+"y": 2019,
+"date": "2019-09-29",
+"imp": "major",
+"name": "Admin area slow/not loading for many stores"
+},
+{
+"y": 2019,
+"date": "2019-09-28",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-09-23",
+"imp": "major",
+"name": "Custom USPS accounts not showing international shipping rates at checkout"
+},
+{
+"y": 2019,
+"date": "2019-09-23",
+"imp": "major",
+"name": "Some stores unable to purchase DHL Express shipping labels"
+},
+{
+"y": 2019,
+"date": "2019-09-17",
+"imp": "minor",
+"name": "New stores in Japan unable to set up Shopify Payments"
+},
+{
+"y": 2019,
+"date": "2019-09-16",
+"imp": "minor",
+"name": "Wholesale channel not loading"
+},
+{
+"y": 2019,
+"date": "2019-09-12",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-09-11",
+"imp": "minor",
+"name": "Search not working on Shopify admin and Shopify web pages"
+},
+{
+"y": 2019,
+"date": "2019-09-11",
+"imp": "minor",
+"name": "Draft orders payment not processing on the Worldpay gateway"
+},
+{
+"y": 2019,
+"date": "2019-09-10",
+"imp": "minor",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-09-09",
+"imp": "none",
+"name": "Shopify Flow workflows"
+},
+{
+"y": 2019,
+"date": "2019-09-09",
+"imp": "major",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-09-06",
+"imp": "major",
+"name": "Interruption in service  on some stores"
+},
+{
+"y": 2019,
+"date": "2019-09-05",
+"imp": "major",
+"name": "Shopify Payments not capturing payments"
+},
+{
+"y": 2019,
+"date": "2019-09-05",
+"imp": "minor",
+"name": "Web admin degraded performance"
+},
+{
+"y": 2019,
+"date": "2019-09-05",
+"imp": "minor",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-09-04",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-08-29",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-08-28",
+"imp": "none",
+"name": "Customer notification emails not being sent for some stores"
+},
+{
+"y": 2019,
+"date": "2019-08-28",
+"imp": "minor",
+"name": "Shopify Flow unavailable"
+},
+{
+"y": 2019,
+"date": "2019-08-27",
+"imp": "minor",
+"name": "Shopify Flow and Webhooks are experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-08-27",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-08-27",
+"imp": "minor",
+"name": "Shopify Flow, Shopify Pay and Webhooks experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-08-26",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-08-22",
+"imp": "minor",
+"name": "Amazon Pay not working for some stores"
+},
+{
+"y": 2019,
+"date": "2019-08-22",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-08-19",
+"imp": "minor",
+"name": "Web/admin very slow"
+},
+{
+"y": 2019,
+"date": "2019-08-06",
+"imp": "none",
+"name": "Checkout confirmation SMS not sent for some stores"
+},
+{
+"y": 2019,
+"date": "2019-08-01",
+"imp": "none",
+"name": "Checkout providing error messages when processing payments"
+},
+{
+"y": 2019,
+"date": "2019-07-31",
+"imp": "none",
+"name": "Canada Region Outage"
+},
+{
+"y": 2019,
+"date": "2019-07-19",
+"imp": "major",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-07-18",
+"imp": "minor",
+"name": "Orders page not loading on Shopify Android."
+},
+{
+"y": 2019,
+"date": "2019-07-16",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-07-10",
+"imp": "major",
+"name": "Shopify Payments not processing payments and/or providing error messages when processing payments"
+},
+{
+"y": 2019,
+"date": "2019-07-10",
+"imp": "major",
+"name": "Some dropdown menu items not responding"
+},
+{
+"y": 2019,
+"date": "2019-07-10",
+"imp": "major",
+"name": "Shopify Payments not processing payments and/or providing error messages when processing payments"
+},
+{
+"y": 2019,
+"date": "2019-07-05",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-07-02",
+"imp": "minor",
+"name": "All Shopify Flows are currently delayed"
+},
+{
+"y": 2019,
+"date": "2019-07-02",
+"imp": "critical",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-06-27",
+"imp": "none",
+"name": "Partners Dashboard and Experts Marketplace experiencing issues with form submission"
+},
+{
+"y": 2019,
+"date": "2019-06-25",
+"imp": "major",
+"name": "App crashes on startup for iOS POS 5.29 for some stores."
+},
+{
+"y": 2019,
+"date": "2019-06-25",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-06-25",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-06-24",
+"imp": "major",
+"name": "COD gateway is not processing payments in India"
+},
+{
+"y": 2019,
+"date": "2019-06-20",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-06-16",
+"imp": "minor",
+"name": "Partner dashboard not loading correctly for some partners"
+},
+{
+"y": 2019,
+"date": "2019-06-14",
+"imp": "major",
+"name": "Admin not loading correctly for some stores. Some storefronts down."
+},
+{
+"y": 2019,
+"date": "2019-06-14",
+"imp": "minor",
+"name": "Some pages from the admin and in the checkout path are not loading"
+},
+{
+"y": 2019,
+"date": "2019-06-12",
+"imp": "major",
+"name": "Problems logging into Shopify accounts"
+},
+{
+"y": 2019,
+"date": "2019-06-07",
+"imp": "none",
+"name": "Shopify Flow is experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-06-07",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-06-06",
+"imp": "major",
+"name": "Shopify Flow is experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-06-06",
+"imp": "major",
+"name": "Carrier Calculated Shipping rates are unavailable in the Canada Region"
+},
+{
+"y": 2019,
+"date": "2019-06-06",
+"imp": "minor",
+"name": "Admin order details inaccessible for some stores in Shopify mobile app"
+},
+{
+"y": 2019,
+"date": "2019-06-05",
+"imp": "major",
+"name": "Checkouts not being processed for some stores in Canada region"
+},
+{
+"y": 2019,
+"date": "2019-06-04",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-06-04",
+"imp": "minor",
+"name": "Admin not loading correctly for recently created stores"
+},
+{
+"y": 2019,
+"date": "2019-06-02",
+"imp": "major",
+"name": "Interruption in service on all stores"
+},
+{
+"y": 2019,
+"date": "2019-06-02",
+"imp": "major",
+"name": "Amazon Pay blocking checkout page for shops that have this gateway enabled"
+},
+{
+"y": 2019,
+"date": "2019-06-01",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-31",
+"imp": "major",
+"name": "Search not working on Shopify admin and Shopify web pages"
+},
+{
+"y": 2019,
+"date": "2019-05-30",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-29",
+"imp": "minor",
+"name": "Some export operations are not working correctly for some stores."
+},
+{
+"y": 2019,
+"date": "2019-05-28",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-28",
+"imp": "minor",
+"name": "Slow admin page loading on some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-23",
+"imp": "minor",
+"name": "Shopify Flow, Webhooks are delayed"
+},
+{
+"y": 2019,
+"date": "2019-05-23",
+"imp": "minor",
+"name": "Checkout and admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-23",
+"imp": "minor",
+"name": "PayPal third-party payment processor not processing payments"
+},
+{
+"y": 2019,
+"date": "2019-05-22",
+"imp": "minor",
+"name": "[ Admin / Apps ] not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-21",
+"imp": "major",
+"name": "Merchants may see inconsistencies in the admin and storefront"
+},
+{
+"y": 2019,
+"date": "2019-05-16",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-05-16",
+"imp": "minor",
+"name": "Shopify Flow experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-05-15",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-15",
+"imp": "none",
+"name": "Admin apps page is not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-13",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-05-11",
+"imp": "minor",
+"name": "Intermittent admin login errors for some merchants"
+},
+{
+"y": 2019,
+"date": "2019-05-10",
+"imp": "none",
+"name": "Problems logging into Shopify accounts"
+},
+{
+"y": 2019,
+"date": "2019-05-09",
+"imp": "minor",
+"name": "Shopify Scripts app isn\u2019t loading properly on some stores."
+},
+{
+"y": 2019,
+"date": "2019-05-06",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-05-06",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-05-06",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-05-06",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2019,
+"date": "2019-05-03",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-05-03",
+"imp": "major",
+"name": "Shopify Flow Errors"
+},
+{
+"y": 2019,
+"date": "2019-05-03",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-04-30",
+"imp": "major",
+"name": "Checkout experience are degraded for some shops."
+},
+{
+"y": 2019,
+"date": "2019-04-30",
+"imp": "major",
+"name": "Checkout and Admin experience are degraded for some shops."
+},
+{
+"y": 2019,
+"date": "2019-04-26",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-24",
+"imp": "major",
+"name": "Analytics and reports not loading correctly"
+},
+{
+"y": 2019,
+"date": "2019-04-24",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-22",
+"imp": "major",
+"name": "Admin, Storefront and Checkouts not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-21",
+"imp": "minor",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-19",
+"imp": "none",
+"name": "Shopify Flow experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-04-19",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-04-16",
+"imp": "minor",
+"name": "ThemeKit and Theme Editor not loading for some merchants"
+},
+{
+"y": 2019,
+"date": "2019-04-10",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-10",
+"imp": "minor",
+"name": "Paypal Express is intermittently unable to process payments at this time"
+},
+{
+"y": 2019,
+"date": "2019-04-04",
+"imp": "minor",
+"name": "Some shops are not able to edit images"
+},
+{
+"y": 2019,
+"date": "2019-04-04",
+"imp": "major",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-03",
+"imp": "minor",
+"name": "Some stores unable to purchase USPS shipping labels"
+},
+{
+"y": 2019,
+"date": "2019-04-03",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-02",
+"imp": "minor",
+"name": "The Google Shopping App is currently unavailable"
+},
+{
+"y": 2019,
+"date": "2019-04-02",
+"imp": "minor",
+"name": "Admin orders page not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-04-01",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-29",
+"imp": "minor",
+"name": "Slow page loading and errors on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-28",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-28",
+"imp": "major",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-25",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-22",
+"imp": "major",
+"name": "Problems processing payments from admin for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-22",
+"imp": "minor",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-21",
+"imp": "none",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-20",
+"imp": "major",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-19",
+"imp": "minor",
+"name": "Interruption in service on some stores."
+},
+{
+"y": 2019,
+"date": "2019-03-17",
+"imp": "minor",
+"name": "Payflow payments are slower than usual and some are failing."
+},
+{
+"y": 2019,
+"date": "2019-03-16",
+"imp": "critical",
+"name": "Checkout completion issues on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-15",
+"imp": "critical",
+"name": "Checkout completion issues on some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-13",
+"imp": "major",
+"name": "Unable to sync with sales channels"
+},
+{
+"y": 2019,
+"date": "2019-03-15",
+"imp": "major",
+"name": "Shopify Flow is delayed"
+},
+{
+"y": 2019,
+"date": "2019-03-13",
+"imp": "major",
+"name": "Shopify Payments  is failing to  process payments"
+},
+{
+"y": 2019,
+"date": "2019-03-12",
+"imp": "none",
+"name": "Admin channel links not loading for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-11",
+"imp": "maintenance",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-11",
+"imp": "none",
+"name": "Some stores are unable to access and install some apps or themes"
+},
+{
+"y": 2019,
+"date": "2019-03-08",
+"imp": "none",
+"name": "Subset of Shopify Flow flows delayed"
+},
+{
+"y": 2019,
+"date": "2019-03-06",
+"imp": "minor",
+"name": "Some stores using the Shopify POS app are experiencing an issue finding available inventory at certain locations."
+},
+{
+"y": 2019,
+"date": "2019-03-05",
+"imp": "minor",
+"name": "Analytics and reports not loading correctly"
+},
+{
+"y": 2019,
+"date": "2019-03-04",
+"imp": "major",
+"name": "Admin & Storefront not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-03-04",
+"imp": "minor",
+"name": "Some merchants not able to login to their stores"
+},
+{
+"y": 2019,
+"date": "2019-02-28",
+"imp": "none",
+"name": "Links within some sales channels, including Facebook, are temporarily unable to be opened."
+},
+{
+"y": 2019,
+"date": "2019-02-28",
+"imp": "none",
+"name": "Links within the Order Printer and Return Magic apps are temporarily unable to be opened."
+},
+{
+"y": 2019,
+"date": "2019-02-27",
+"imp": "major",
+"name": "USPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-02-26",
+"imp": "major",
+"name": "Admin login not working correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-02-23",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2019,
+"date": "2019-02-19",
+"imp": "none",
+"name": "Errors processing transactions in Shopify Pay and Shopify POS"
+},
+{
+"y": 2019,
+"date": "2019-02-17",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-02-14",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-02-13",
+"imp": "minor",
+"name": "Analytics and reports not loading correctly"
+},
+{
+"y": 2019,
+"date": "2019-02-10",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-02-07",
+"imp": "major",
+"name": "USPS shipping rates not available at checkout"
+},
+{
+"y": 2019,
+"date": "2019-02-05",
+"imp": "minor",
+"name": "PayPal is experiencing an interruption in service"
+},
+{
+"y": 2019,
+"date": "2019-02-05",
+"imp": "minor",
+"name": "Admin not accessible"
+},
+{
+"y": 2019,
+"date": "2019-01-30",
+"imp": "minor",
+"name": "Shopify Flow experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-01-30",
+"imp": "minor",
+"name": "Admin, API, and Storefront experiencing degraded performance for some stores"
+},
+{
+"y": 2019,
+"date": "2019-01-29",
+"imp": "major",
+"name": "Orders page not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-01-29",
+"imp": "major",
+"name": "Paypal Payments Pro US not appearing at checkout"
+},
+{
+"y": 2019,
+"date": "2019-01-28",
+"imp": "none",
+"name": "New store signups not completing"
+},
+{
+"y": 2019,
+"date": "2019-01-18",
+"imp": "minor",
+"name": "Search and Analytics delays on Shopify admin and Shopify web pages"
+},
+{
+"y": 2019,
+"date": "2019-01-16",
+"imp": "minor",
+"name": "Shopify Flow experiencing delays"
+},
+{
+"y": 2019,
+"date": "2019-01-14",
+"imp": "major",
+"name": "Search not working on Shopify admin and Shopify web pages"
+},
+{
+"y": 2019,
+"date": "2019-01-11",
+"imp": "minor",
+"name": "Degraded performance for some Shopify apps"
+},
+{
+"y": 2019,
+"date": "2019-01-10",
+"imp": "major",
+"name": "Admin is not loading correctly for some stores"
+},
+{
+"y": 2019,
+"date": "2019-01-07",
+"imp": "major",
+"name": "Analytics and reports not loading correctly"
+},
+{
+"y": 2018,
+"date": "2018-12-30",
+"imp": "minor",
+"name": "eBay sales channel not syncing for some shops"
+},
+{
+"y": 2018,
+"date": "2018-12-28",
+"imp": "minor",
+"name": "Shopify checkout and admin not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-21",
+"imp": "major",
+"name": "Some stores unable to create packing slips"
+},
+{
+"y": 2018,
+"date": "2018-12-18",
+"imp": "major",
+"name": "Tap, Chip & Swipe Readers are providing error messages when processing payments in UK and Ireland"
+},
+{
+"y": 2018,
+"date": "2018-12-17",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-12-17",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-14",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-12-13",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-12",
+"imp": "maintenance",
+"name": "[Scheduled] [Scheduled] Scheduled maintenance to some shipping services"
+},
+{
+"y": 2018,
+"date": "2018-12-12",
+"imp": "minor",
+"name": "Shopify Flow is unavailable"
+},
+{
+"y": 2018,
+"date": "2018-12-12",
+"imp": "minor",
+"name": "Apps not installing to some shops."
+},
+{
+"y": 2018,
+"date": "2018-12-10",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores, checkout may also be delayed."
+},
+{
+"y": 2018,
+"date": "2018-12-10",
+"imp": "none",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-04",
+"imp": "major",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-03",
+"imp": "major",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-03",
+"imp": "major",
+"name": "Shopify checkout and admin not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-12-03",
+"imp": "critical",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-30",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-28",
+"imp": "major",
+"name": "Shipping settings and label purchases not loading correctly for all stores"
+},
+{
+"y": 2018,
+"date": "2018-11-28",
+"imp": "none",
+"name": "Unable to create new stores on Shopify.com, access Payments section of Shopify admin and purchase shipping labels"
+},
+{
+"y": 2018,
+"date": "2018-11-28",
+"imp": "none",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-27",
+"imp": "major",
+"name": "Canada Post shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-11-26",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-11-26",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-11-20",
+"imp": "major",
+"name": "Stores unable to purchase shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-11-19",
+"imp": "minor",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-17",
+"imp": "none",
+"name": "Paypal Payflow intermittent connectivity errors when processing payments"
+},
+{
+"y": 2018,
+"date": "2018-11-14",
+"imp": "major",
+"name": "Third party applications not loading correctly in the admin for some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-14",
+"imp": "minor",
+"name": "Admin errors and lower Checkouts for some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-13",
+"imp": "none",
+"name": "Shopify Payments providing error messages for some requests"
+},
+{
+"y": 2018,
+"date": "2018-11-12",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-11-09",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-11-09",
+"imp": "minor",
+"name": "The search function is currently not loading for a small number of users. We're investigating and will keep you updated."
+},
+{
+"y": 2018,
+"date": "2018-11-08",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-11-06",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-11-06",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-11-05",
+"imp": "major",
+"name": "Admin and storefront not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-04",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-11-01",
+"imp": "minor",
+"name": "Shopify Pay not loading customer information at checkout"
+},
+{
+"y": 2018,
+"date": "2018-10-25",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-10-23",
+"imp": "major",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-10-18",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-10-18",
+"imp": "minor",
+"name": "Search delayed on Shopify admin and Shopify web pages"
+},
+{
+"y": 2018,
+"date": "2018-10-13",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-10-12",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-10-11",
+"imp": "none",
+"name": "Draft orders not applying discounts for some stores"
+},
+{
+"y": 2018,
+"date": "2018-10-09",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-10-08",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-10-08",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-10-08",
+"imp": "minor",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-10-04",
+"imp": "minor",
+"name": "Shopify Flow delayed execution"
+},
+{
+"y": 2018,
+"date": "2018-10-03",
+"imp": "none",
+"name": "Shopify account sign up and Shopify Payments account setup experiencing errors"
+},
+{
+"y": 2018,
+"date": "2018-10-02",
+"imp": "major",
+"name": "Interruption of services on some stores"
+},
+{
+"y": 2018,
+"date": "2018-10-01",
+"imp": "major",
+"name": "Shopify Payments and Stripe are experiencing elevated decline rates when processing payments"
+},
+{
+"y": 2018,
+"date": "2018-09-27",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-09-27",
+"imp": "minor",
+"name": "Checkout completion issues for Hong Kong based merchants"
+},
+{
+"y": 2018,
+"date": "2018-09-26",
+"imp": "minor",
+"name": "Paypal activation in Shopify Admin not possible for some shops"
+},
+{
+"y": 2018,
+"date": "2018-09-25",
+"imp": "major",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-09-21",
+"imp": "none",
+"name": "Problems accessing admin"
+},
+{
+"y": 2018,
+"date": "2018-09-19",
+"imp": "minor",
+"name": "Search delayed on some stores"
+},
+{
+"y": 2018,
+"date": "2018-09-19",
+"imp": "minor",
+"name": "Partner dashboard not loading correctly for some partners"
+},
+{
+"y": 2018,
+"date": "2018-09-14",
+"imp": "maintenance",
+"name": "[Scheduled] Scheduled maintenance to some shipping services"
+},
+{
+"y": 2018,
+"date": "2018-09-14",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-09-14",
+"imp": "major",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-09-13",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-09-12",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-09-11",
+"imp": "minor",
+"name": "Shopify Payments/Stripe are experiencing an interruption in service"
+},
+{
+"y": 2018,
+"date": "2018-09-11",
+"imp": "minor",
+"name": "Admin and checkouts are not working properly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-09-06",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-09-06",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-09-06",
+"imp": "none",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-09-04",
+"imp": "major",
+"name": "Some stores unable to purchase DHL Express shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-08-31",
+"imp": "minor",
+"name": "Search not working on Shopify admin, Flow and some API endpoints affected too"
+},
+{
+"y": 2018,
+"date": "2018-08-28",
+"imp": "minor",
+"name": "Increased rate of Google Pay checkout errors"
+},
+{
+"y": 2018,
+"date": "2018-08-27",
+"imp": "minor",
+"name": "Slow search results on Shopify admin for some shops"
+},
+{
+"y": 2018,
+"date": "2018-08-26",
+"imp": "minor",
+"name": "Carts are being emptied inadvertently on some stores"
+},
+{
+"y": 2018,
+"date": "2018-08-26",
+"imp": "minor",
+"name": "USPS shipping rates not displaying correctly at checkout"
+},
+{
+"y": 2018,
+"date": "2018-08-26",
+"imp": "major",
+"name": "Some stores unable to purchase Canada Post shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-08-24",
+"imp": "minor",
+"name": "Search updates returning inaccurate results on Shopify admin and Shopify storefront"
+},
+{
+"y": 2018,
+"date": "2018-08-23",
+"imp": "major",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-08-23",
+"imp": "minor",
+"name": "Live View map data temporary delayed"
+},
+{
+"y": 2018,
+"date": "2018-08-22",
+"imp": "minor",
+"name": "Search not working in Shopify admin and on Shopify web pages"
+},
+{
+"y": 2018,
+"date": "2018-08-21",
+"imp": "minor",
+"name": "Analytics, reports, search results and partner admin changes are delayed"
+},
+{
+"y": 2018,
+"date": "2018-08-21",
+"imp": "none",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2018,
+"date": "2018-08-19",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-08-17",
+"imp": "minor",
+"name": "Shopify storefronts and admin slow on some stores"
+},
+{
+"y": 2018,
+"date": "2018-08-15",
+"imp": "major",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-08-09",
+"imp": "critical",
+"name": "Some storefronts, admins, and checkouts (including POS) are inaccessible. We are investigating and will provide updates."
+},
+{
+"y": 2018,
+"date": "2018-08-09",
+"imp": "minor",
+"name": "Search is not working on Shopify admin and storefront"
+},
+{
+"y": 2018,
+"date": "2018-08-09",
+"imp": "major",
+"name": "Search is not working on Shopify admin and storefront"
+},
+{
+"y": 2018,
+"date": "2018-08-06",
+"imp": "major",
+"name": "Chat support unavailable"
+},
+{
+"y": 2018,
+"date": "2018-08-06",
+"imp": "major",
+"name": "Admin / Storefronts not loading"
+},
+{
+"y": 2018,
+"date": "2018-08-04",
+"imp": "major",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-07-31",
+"imp": "major",
+"name": "Web admin may not load"
+},
+{
+"y": 2018,
+"date": "2018-07-21",
+"imp": "major",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-07-20",
+"imp": "major",
+"name": "[Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-07-20",
+"imp": "minor",
+"name": "Some Apps are not loading in some Admin areas"
+},
+{
+"y": 2018,
+"date": "2018-07-18",
+"imp": "major",
+"name": "Comcast Internet subscribers/T-Mobile customers may have problems accessing their stores"
+},
+{
+"y": 2018,
+"date": "2018-07-19",
+"imp": "minor",
+"name": "Analytics and reporting data delay for some stores"
+},
+{
+"y": 2018,
+"date": "2018-07-19",
+"imp": "major",
+"name": "Shopify storefronts, admin and checkouts are not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-07-17",
+"imp": "critical",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-30",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-28",
+"imp": "none",
+"name": "Slow page loading on some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-27",
+"imp": "none",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-26",
+"imp": "minor",
+"name": "Analytics not loading correctly"
+},
+{
+"y": 2018,
+"date": "2018-06-25",
+"imp": "minor",
+"name": "Search is not fully working on Shopify admin and Shopify web pages"
+},
+{
+"y": 2018,
+"date": "2018-06-22",
+"imp": "minor",
+"name": "Search returning outdated results on Shopify admin and Shopify web pages"
+},
+{
+"y": 2018,
+"date": "2018-06-21",
+"imp": "minor",
+"name": "Some customers may be unable to login to the Admin"
+},
+{
+"y": 2018,
+"date": "2018-06-20",
+"imp": "minor",
+"name": "Checkout completion blocked for stores using some currencies"
+},
+{
+"y": 2018,
+"date": "2018-06-20",
+"imp": "minor",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-20",
+"imp": "minor",
+"name": "Slow page loading on some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-18",
+"imp": "none",
+"name": "Apps not loading in some shops' Admin section"
+},
+{
+"y": 2018,
+"date": "2018-06-17",
+"imp": "minor",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-06-16",
+"imp": "minor",
+"name": "Interruption in service for a small subset of stores"
+},
+{
+"y": 2018,
+"date": "2018-06-08",
+"imp": "none",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-08",
+"imp": "maintenance",
+"name": "[Scheduled] Scheduled Maintenance on Core Components"
+},
+{
+"y": 2018,
+"date": "2018-06-07",
+"imp": "minor",
+"name": "Shopify payments experiencing intermittent problems"
+},
+{
+"y": 2018,
+"date": "2018-06-01",
+"imp": "minor",
+"name": "Shopify Payments not processing payments / providing error messages when processing payments in the UK"
+},
+{
+"y": 2018,
+"date": "2018-06-01",
+"imp": "minor",
+"name": "Webhook delays on some stores"
+},
+{
+"y": 2018,
+"date": "2018-06-01",
+"imp": "minor",
+"name": "Files not uploading correctly to Shopify admin for some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-30",
+"imp": "minor",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-05-30",
+"imp": "minor",
+"name": "3rd party shipping rates not displaying correctly at checkout"
+},
+{
+"y": 2018,
+"date": "2018-05-30",
+"imp": "minor",
+"name": "Partner partner login and signup is not loading correctly. Merchants are unaffected"
+},
+{
+"y": 2018,
+"date": "2018-05-29",
+"imp": "minor",
+"name": "USPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-05-29",
+"imp": "minor",
+"name": "USPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-05-29",
+"imp": "minor",
+"name": "SSL certificate not showing on some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-25",
+"imp": "minor",
+"name": "Draft orders not allowing payment"
+},
+{
+"y": 2018,
+"date": "2018-05-24",
+"imp": "minor",
+"name": "USPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-05-23",
+"imp": "minor",
+"name": "Shopify storefronts and admin not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-23",
+"imp": "minor",
+"name": "Checkout completion delayed for some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-18",
+"imp": "minor",
+"name": "Analytics and reports not loading correctly"
+},
+{
+"y": 2018,
+"date": "2018-05-10",
+"imp": "minor",
+"name": "Admin Homepage not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-10",
+"imp": "major",
+"name": "Checkouts processing delayed, and admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-09",
+"imp": "minor",
+"name": "Some stores unable to purchase Shopify shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-05-07",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-06",
+"imp": "minor",
+"name": "Search results are stale on Shopify admin and Shopify web pages"
+},
+{
+"y": 2018,
+"date": "2018-05-02",
+"imp": "minor",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-02",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-02",
+"imp": "minor",
+"name": "Some stores unable to purchase UPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-05-02",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-01",
+"imp": "minor",
+"name": "Search not working on Shopify admin and Shopify web pages"
+},
+{
+"y": 2018,
+"date": "2018-05-01",
+"imp": "minor",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-05-01",
+"imp": "minor",
+"name": "Merchants are unable to view fulfilled items on the order show page."
+},
+{
+"y": 2018,
+"date": "2018-04-30",
+"imp": "minor",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-04-30",
+"imp": "minor",
+"name": "Some stores unable to purchase DHL Express shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-04-30",
+"imp": "minor",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-04-27",
+"imp": "minor",
+"name": "Checkout service disruption"
+},
+{
+"y": 2018,
+"date": "2018-04-18",
+"imp": "none",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-04-18",
+"imp": "none",
+"name": "Buy Now button is not working properly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-04-16",
+"imp": "minor",
+"name": "Some stores unable to purchase Canada Post shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-04-16",
+"imp": "minor",
+"name": "Canada Post shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-04-16",
+"imp": "minor",
+"name": "Some stores unable to purchase Canada Post shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-04-16",
+"imp": "minor",
+"name": "Amazon sales channel unavailable"
+},
+{
+"y": 2018,
+"date": "2018-04-13",
+"imp": "none",
+"name": "Search not working on Shopify admin and storefronts"
+},
+{
+"y": 2018,
+"date": "2018-04-13",
+"imp": "none",
+"name": "Customer and merchant notification emails are delayed"
+},
+{
+"y": 2018,
+"date": "2018-04-11",
+"imp": "minor",
+"name": "Webhook delays on some stores"
+},
+{
+"y": 2018,
+"date": "2018-04-11",
+"imp": "none",
+"name": "Slow page loading on some stores"
+},
+{
+"y": 2018,
+"date": "2018-04-09",
+"imp": "minor",
+"name": "Some stores unable to purchase USPS shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-04-09",
+"imp": "none",
+"name": "Issues signing up new stores"
+},
+{
+"y": 2018,
+"date": "2018-04-07",
+"imp": "none",
+"name": "Delayed search results and flow"
+},
+{
+"y": 2018,
+"date": "2018-04-05",
+"imp": "none",
+"name": "Problems with search on Shopify storefronts"
+},
+{
+"y": 2018,
+"date": "2018-04-03",
+"imp": "none",
+"name": "Partner dashboard not loading for some partners"
+},
+{
+"y": 2018,
+"date": "2018-04-02",
+"imp": "none",
+"name": "Shopify storefronts loading slowly on some stores"
+},
+{
+"y": 2018,
+"date": "2018-04-02",
+"imp": "none",
+"name": "Order Printer is slow or not functional on some shops."
+},
+{
+"y": 2018,
+"date": "2018-03-30",
+"imp": "minor",
+"name": "Shopify storefronts not accessible on some stores"
+},
+{
+"y": 2018,
+"date": "2018-03-30",
+"imp": "minor",
+"name": "Analytics and reports  not loading correctly"
+},
+{
+"y": 2018,
+"date": "2018-03-28",
+"imp": "none",
+"name": "We're investigating delays impacting some services on Shopify. Users of Flow will notice disruptions currently."
+},
+{
+"y": 2018,
+"date": "2018-03-27",
+"imp": "none",
+"name": "Custom domains unavailable for some stores using Shopify Domains"
+},
+{
+"y": 2018,
+"date": "2018-03-26",
+"imp": "none",
+"name": "Some merchants are experiencing issues logging into the Theme Store"
+},
+{
+"y": 2018,
+"date": "2018-03-26",
+"imp": "none",
+"name": "Some merchants are experiencing issues with our Order Printer app"
+},
+{
+"y": 2018,
+"date": "2018-03-24",
+"imp": "minor",
+"name": "Canada Post shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-03-24",
+"imp": "minor",
+"name": "Fedex shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-03-10",
+"imp": "minor",
+"name": "Credit card validations is failing for some merchants"
+},
+{
+"y": 2018,
+"date": "2018-03-09",
+"imp": "none",
+"name": "Analytics and reports not loading"
+},
+{
+"y": 2018,
+"date": "2018-03-09",
+"imp": "none",
+"name": "Sales channels and embedded apps not loading"
+},
+{
+"y": 2018,
+"date": "2018-03-08",
+"imp": "minor",
+"name": "Some stores unable to purchase Shopify shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-03-07",
+"imp": "none",
+"name": "Buy button not adding product to cart for some stores"
+},
+{
+"y": 2018,
+"date": "2018-03-06",
+"imp": "minor",
+"name": "Interruption in checkout on some stores"
+},
+{
+"y": 2018,
+"date": "2018-03-04",
+"imp": "none",
+"name": "Push Notifications in Shopify mobile app"
+},
+{
+"y": 2018,
+"date": "2018-03-03",
+"imp": "minor",
+"name": "Some stores unable to purchase DHL Express shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-03-03",
+"imp": "minor",
+"name": "Live view reports in Shopify Admin and search may be delayed"
+},
+{
+"y": 2018,
+"date": "2018-03-02",
+"imp": "none",
+"name": "Temporary delays in sending emails for some stores"
+},
+{
+"y": 2018,
+"date": "2018-03-01",
+"imp": "minor",
+"name": "UPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-02-26",
+"imp": "none",
+"name": "Partner dashboard not loading correctly"
+},
+{
+"y": 2018,
+"date": "2018-02-24",
+"imp": "minor",
+"name": "Delays in reports and dashboard data for some stores"
+},
+{
+"y": 2018,
+"date": "2018-02-24",
+"imp": "none",
+"name": "Shopify storefronts not accessible on a small percentage of stores"
+},
+{
+"y": 2018,
+"date": "2018-02-21",
+"imp": "minor",
+"name": "USPS shipping rates not available at checkout"
+},
+{
+"y": 2018,
+"date": "2018-02-21",
+"imp": "minor",
+"name": "Some stores unable to purchase DHL Express shipping labels."
+},
+{
+"y": 2018,
+"date": "2018-02-20",
+"imp": "none",
+"name": "App store page not loading"
+},
+{
+"y": 2018,
+"date": "2018-02-20",
+"imp": "none",
+"name": "Partner dashboard not loading correctly for all partners"
+},
+{
+"y": 2018,
+"date": "2018-02-16",
+"imp": "none",
+"name": "Shopify storefronts not accessible on a small percentage of stores"
+},
+{
+"y": 2018,
+"date": "2018-02-15",
+"imp": "none",
+"name": "order confirmation emails will be delayed as well as fraud analysis"
+},
+{
+"y": 2018,
+"date": "2018-02-15",
+"imp": "none",
+"name": "Interruption in service on some stores"
+},
+{
+"y": 2018,
+"date": "2018-02-13",
+"imp": "none",
+"name": "Slow order and webhook processing on some stores"
+},
+{
+"y": 2018,
+"date": "2018-02-12",
+"imp": "none",
+"name": "Admin not loading correctly for some stores"
+},
+{
+"y": 2018,
+"date": "2018-02-06",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2018,
+"date": "2018-02-05",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2018,
+"date": "2018-02-05",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2018,
+"date": "2018-01-25",
+"imp": "none",
+"name": "Unexpected problem with Google Shopping Channel"
+},
+{
+"y": 2018,
+"date": "2018-01-23",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2018,
+"date": "2018-01-23",
+"imp": "minor",
+"name": "Unexpected problem with Wholesale Channel customer tagging"
+},
+{
+"y": 2018,
+"date": "2018-01-17",
+"imp": "none",
+"name": "Unexpected problem with some Shopify storefronts"
+},
+{
+"y": 2018,
+"date": "2018-01-16",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2018,
+"date": "2018-01-10",
+"imp": "none",
+"name": "Delayed search results"
+},
+{
+"y": 2018,
+"date": "2018-01-08",
+"imp": "none",
+"name": "Unexpected problem with Shopify Help Center"
+},
+{
+"y": 2017,
+"date": "2017-12-19",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-12-16",
+"imp": "minor",
+"name": "Problem buying shipping labels from DHL Express."
+},
+{
+"y": 2017,
+"date": "2017-12-15",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-12-15",
+"imp": "minor",
+"name": "Unexpected problem with checkout response time"
+},
+{
+"y": 2017,
+"date": "2017-12-15",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-12-13",
+"imp": "none",
+"name": "Unexpected problem with some Shopify stores"
+},
+{
+"y": 2017,
+"date": "2017-12-13",
+"imp": "minor",
+"name": "Problem with the Google Shopping channel"
+},
+{
+"y": 2017,
+"date": "2017-12-12",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-12-08",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-12-06",
+"imp": "none",
+"name": "Unexpected problem with partner dashboard"
+},
+{
+"y": 2017,
+"date": "2017-12-05",
+"imp": "none",
+"name": "Unexpected problem with Shopify admin"
+},
+{
+"y": 2017,
+"date": "2017-12-04",
+"imp": "minor",
+"name": "Problem buying shipping labels from DHL Express."
+},
+{
+"y": 2017,
+"date": "2017-11-27",
+"imp": "none",
+"name": "Unexpected problem with Avalara tax app for some shops"
+},
+{
+"y": 2017,
+"date": "2017-11-27",
+"imp": "minor",
+"name": "Problem buying shipping labels from DHL Express."
+},
+{
+"y": 2017,
+"date": "2017-11-24",
+"imp": "none",
+"name": "[Resolved] Problem with delayed checkout payment processing"
+},
+{
+"y": 2017,
+"date": "2017-11-21",
+"imp": "none",
+"name": "Unexpected problem for some shops"
+},
+{
+"y": 2017,
+"date": "2017-11-15",
+"imp": "none",
+"name": "Unexpected problem with some Shopify stores"
+},
+{
+"y": 2017,
+"date": "2017-11-14",
+"imp": "none",
+"name": "Unexpected problem with storefront themes"
+},
+{
+"y": 2017,
+"date": "2017-11-13",
+"imp": "minor",
+"name": "Unexpected problem with parts of Shopify admin"
+},
+{
+"y": 2017,
+"date": "2017-11-13",
+"imp": "minor",
+"name": "Unexpected problem with storefronts"
+},
+{
+"y": 2017,
+"date": "2017-11-11",
+"imp": "none",
+"name": "Unexpected problem accessing shopify.com"
+},
+{
+"y": 2017,
+"date": "2017-11-09",
+"imp": "minor",
+"name": "Unexpected problem with updating products"
+},
+{
+"y": 2017,
+"date": "2017-11-06",
+"imp": "minor",
+"name": "Unexpected Shopify Problem"
+},
+{
+"y": 2017,
+"date": "2017-11-01",
+"imp": "minor",
+"name": "Unexpected problem with Admin Search"
+},
+{
+"y": 2017,
+"date": "2017-10-30",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-10-25",
+"imp": "minor",
+"name": "Unexpected problem with Admin dashboards and reports"
+},
+{
+"y": 2017,
+"date": "2017-10-23",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-10-19",
+"imp": "minor",
+"name": "Problem buying shipping labels from DHL Express."
+},
+{
+"y": 2017,
+"date": "2017-10-19",
+"imp": "none",
+"name": "Degraded Shopify Admin search performance"
+},
+{
+"y": 2017,
+"date": "2017-10-19",
+"imp": "maintenance",
+"name": "[Scheduled] Scheduled Maintenance on Core Components"
+},
+{
+"y": 2017,
+"date": "2017-10-18",
+"imp": "none",
+"name": "Shopify Payments failing for some users"
+},
+{
+"y": 2017,
+"date": "2017-10-18",
+"imp": "minor",
+"name": "Problem buying shipping labels from DHL Express."
+},
+{
+"y": 2017,
+"date": "2017-10-18",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-10-17",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-10-16",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-10-16",
+"imp": "minor",
+"name": "Technical trouble with our phone system"
+},
+{
+"y": 2017,
+"date": "2017-10-13",
+"imp": "none",
+"name": "Unexpected problem with SMS notifications"
+},
+{
+"y": 2017,
+"date": "2017-10-13",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-10-13",
+"imp": "none",
+"name": "Unexpected problem with third party tax calculations"
+},
+{
+"y": 2017,
+"date": "2017-10-13",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-10-12",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-10-06",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-10-05",
+"imp": "none",
+"name": "Unexpected problem with checkouts"
+},
+{
+"y": 2017,
+"date": "2017-10-04",
+"imp": "none",
+"name": "Plus Shops using Avalara taxes had incorrect calculations"
+},
+{
+"y": 2017,
+"date": "2017-10-04",
+"imp": "none",
+"name": "Unexpected problem with signup"
+},
+{
+"y": 2017,
+"date": "2017-10-02",
+"imp": "none",
+"name": "Stripe and Shopify Payments were unable to process credit card transactions in Canada, US, Australia and New Zealand"
+},
+{
+"y": 2017,
+"date": "2017-10-02",
+"imp": "none",
+"name": "Plus Shops using Avalara taxes had incorrect calculations"
+},
+{
+"y": 2017,
+"date": "2017-10-02",
+"imp": "none",
+"name": "Unexpected problem with managing domains"
+},
+{
+"y": 2017,
+"date": "2017-09-29",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-09-29",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-09-28",
+"imp": "none",
+"name": "Unexpected problem with search results"
+},
+{
+"y": 2017,
+"date": "2017-09-28",
+"imp": "none",
+"name": "Unexpected problem with search results"
+},
+{
+"y": 2017,
+"date": "2017-09-28",
+"imp": "none",
+"name": "Problem updating purchased domain names"
+},
+{
+"y": 2017,
+"date": "2017-09-28",
+"imp": "none",
+"name": "Order confirmation e-mail delays"
+},
+{
+"y": 2017,
+"date": "2017-09-25",
+"imp": "none",
+"name": "Unexpected Problem"
+},
+{
+"y": 2017,
+"date": "2017-09-20",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-09-20",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-09-20",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-09-19",
+"imp": "none",
+"name": "Admin & Checkout experiencing problems for some shops"
+},
+{
+"y": 2017,
+"date": "2017-09-18",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-09-15",
+"imp": "none",
+"name": "Payflow is unable to process transactions"
+},
+{
+"y": 2017,
+"date": "2017-09-15",
+"imp": "minor",
+"name": "Unexpected problem with Shopify Pay opt in"
+},
+{
+"y": 2017,
+"date": "2017-09-14",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-09-14",
+"imp": "none",
+"name": "Unexpected problem with some shops"
+},
+{
+"y": 2017,
+"date": "2017-09-13",
+"imp": "none",
+"name": "Unexpected problem with shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-09-12",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-09-09",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-09-07",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-09-06",
+"imp": "minor",
+"name": "UPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-09-06",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-08-31",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-08-28",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-08-25",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-08-23",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-08-23",
+"imp": "none",
+"name": "Unexpected outage of the Wholesale app"
+},
+{
+"y": 2017,
+"date": "2017-08-22",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-08-21",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-08-21",
+"imp": "minor",
+"name": "Unexpected problems with the App Store"
+},
+{
+"y": 2017,
+"date": "2017-08-18",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-08-17",
+"imp": "major",
+"name": "Degraded checkout performance"
+},
+{
+"y": 2017,
+"date": "2017-08-16",
+"imp": "none",
+"name": "2Checkout is failing to complete a small number of transactions"
+},
+{
+"y": 2017,
+"date": "2017-08-10",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-08-09",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-08-07",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-08-07",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-08-02",
+"imp": "none",
+"name": "Unexpected outage with the app store"
+},
+{
+"y": 2017,
+"date": "2017-08-02",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-08-01",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-07-31",
+"imp": "minor",
+"name": "Unexpected problem with Gift Cards"
+},
+{
+"y": 2017,
+"date": "2017-07-27",
+"imp": "none",
+"name": "Unexpected problem with CSV uploads"
+},
+{
+"y": 2017,
+"date": "2017-07-26",
+"imp": "none",
+"name": "Delays reported exporting orders to Printful"
+},
+{
+"y": 2017,
+"date": "2017-07-24",
+"imp": "none",
+"name": "Apple Pay issue with some shops"
+},
+{
+"y": 2017,
+"date": "2017-07-25",
+"imp": "none",
+"name": "Planned Maintenance"
+},
+{
+"y": 2017,
+"date": "2017-07-24",
+"imp": "minor",
+"name": "Some services are unreachable"
+},
+{
+"y": 2017,
+"date": "2017-07-21",
+"imp": "minor",
+"name": "Delayed search results"
+},
+{
+"y": 2017,
+"date": "2017-07-20",
+"imp": "none",
+"name": "Unexpected problem publishing products"
+},
+{
+"y": 2017,
+"date": "2017-07-20",
+"imp": "minor",
+"name": "Unexpected problem - Shopify Pay"
+},
+{
+"y": 2017,
+"date": "2017-07-18",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-07-18",
+"imp": "none",
+"name": "Unexpected problem with partner dashboard"
+},
+{
+"y": 2017,
+"date": "2017-07-18",
+"imp": "minor",
+"name": "Home screen on mobile unable to be displayed"
+},
+{
+"y": 2017,
+"date": "2017-07-18",
+"imp": "minor",
+"name": "Unexpected problem with asset updates"
+},
+{
+"y": 2017,
+"date": "2017-07-17",
+"imp": "none",
+"name": "Unexpected problem with App Store and Theme Store"
+},
+{
+"y": 2017,
+"date": "2017-07-13",
+"imp": "none",
+"name": "Unexpected problem with Apple Pay"
+},
+{
+"y": 2017,
+"date": "2017-07-12",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-07-12",
+"imp": "minor",
+"name": "Unexpected problem with partner dashboard"
+},
+{
+"y": 2017,
+"date": "2017-07-12",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-07-11",
+"imp": "none",
+"name": "Unexpected problem with docs.shopify.com"
+},
+{
+"y": 2017,
+"date": "2017-07-11",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-07-11",
+"imp": "minor",
+"name": "10% of EMV transactions on Shopify Point of Sale are failing (United Kingdom only)"
+},
+{
+"y": 2017,
+"date": "2017-07-07",
+"imp": "minor",
+"name": "Unexpected problem with search"
+},
+{
+"y": 2017,
+"date": "2017-07-06",
+"imp": "minor",
+"name": "Unexpected problem with viewing some orders"
+},
+{
+"y": 2017,
+"date": "2017-07-04",
+"imp": "none",
+"name": "Unexpected problem with partner dashboard"
+},
+{
+"y": 2017,
+"date": "2017-07-02",
+"imp": "none",
+"name": "Unexpected problem with the Facebook channel"
+},
+{
+"y": 2017,
+"date": "2017-07-02",
+"imp": "none",
+"name": "Unexpected problem with partner dashboard"
+},
+{
+"y": 2017,
+"date": "2017-06-30",
+"imp": "none",
+"name": "Some products may be missing images on Storefronts"
+},
+{
+"y": 2017,
+"date": "2017-06-29",
+"imp": "none",
+"name": "Unexpected problem displaying Shopify Storefronts"
+},
+{
+"y": 2017,
+"date": "2017-06-29",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-29",
+"imp": "minor",
+"name": "Amazon Pay is unable to process some transactions"
+},
+{
+"y": 2017,
+"date": "2017-06-28",
+"imp": "minor",
+"name": "Unexpected problem assigning barcodes to products"
+},
+{
+"y": 2017,
+"date": "2017-06-28",
+"imp": "minor",
+"name": "Unexpected problem with page loading"
+},
+{
+"y": 2017,
+"date": "2017-06-26",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-06-25",
+"imp": "none",
+"name": "Unexpected problem: order confirmation emails are delayed for some orders"
+},
+{
+"y": 2017,
+"date": "2017-06-23",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-21",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-06-21",
+"imp": "none",
+"name": "Unexpected problem with Product Reviews"
+},
+{
+"y": 2017,
+"date": "2017-06-21",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-20",
+"imp": "none",
+"name": "Unexpected problem -  Avalara is experiencing issues"
+},
+{
+"y": 2017,
+"date": "2017-06-20",
+"imp": "minor",
+"name": "Unexpected problem - Admins Home Page"
+},
+{
+"y": 2017,
+"date": "2017-06-19",
+"imp": "minor",
+"name": "UPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-06-19",
+"imp": "none",
+"name": "Partner Dashboard is Experiencing Issues"
+},
+{
+"y": 2017,
+"date": "2017-06-15",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-06-15",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-06-15",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-14",
+"imp": "none",
+"name": "Issue when adding a package to settings/shipping"
+},
+{
+"y": 2017,
+"date": "2017-06-13",
+"imp": "none",
+"name": "Unexpected 2-Factor-Authentication issues"
+},
+{
+"y": 2017,
+"date": "2017-06-13",
+"imp": "none",
+"name": "Unexpected problem with Shopify partner dashboard"
+},
+{
+"y": 2017,
+"date": "2017-06-13",
+"imp": "none",
+"name": "Unexpected problem with editing menus in Shopify admin"
+},
+{
+"y": 2017,
+"date": "2017-06-12",
+"imp": "none",
+"name": "Unexpected problem refunding Paypal payments"
+},
+{
+"y": 2017,
+"date": "2017-06-12",
+"imp": "none",
+"name": "Unexpected problem with editing shipping addresses"
+},
+{
+"y": 2017,
+"date": "2017-06-11",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-06-11",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-06-08",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-08",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-07",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-06-02",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-25",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-05-25",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-24",
+"imp": "minor",
+"name": "Unexpected error buying labels"
+},
+{
+"y": 2017,
+"date": "2017-05-23",
+"imp": "minor",
+"name": "Slow response time on core components"
+},
+{
+"y": 2017,
+"date": "2017-05-19",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-19",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-18",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-18",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-17",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-17",
+"imp": "none",
+"name": "Unexpected problem while adding the Pinterest channel to shops"
+},
+{
+"y": 2017,
+"date": "2017-05-17",
+"imp": "minor",
+"name": "Incident with Shopify Admin and Checkout"
+},
+{
+"y": 2017,
+"date": "2017-05-16",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-16",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-05-13",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-05-03",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-04-25",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-04-22",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-04-20",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2017,
+"date": "2017-04-18",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-04-17",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-04-17",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-04-17",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-04-10",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-04-10",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-04-09",
+"imp": "minor",
+"name": "Authorize.net is unable to process some transactions"
+},
+{
+"y": 2017,
+"date": "2017-04-09",
+"imp": "minor",
+"name": "Paypal is unable to process some transactions"
+},
+{
+"y": 2017,
+"date": "2017-04-09",
+"imp": "minor",
+"name": "Shopify Payments and Stripe are unable to process some transactions"
+},
+{
+"y": 2017,
+"date": "2017-04-08",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-04-07",
+"imp": "minor",
+"name": "Canada Post can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-04-05",
+"imp": "none",
+"name": "Unexpected problem - 3rd party payment providers"
+},
+{
+"y": 2017,
+"date": "2017-04-05",
+"imp": "none",
+"name": "Unexpected problem - Digital Downloads Application"
+},
+{
+"y": 2017,
+"date": "2017-04-04",
+"imp": "none",
+"name": "Unexpected problem - Paypal Gateway Activation"
+},
+{
+"y": 2017,
+"date": "2017-03-31",
+"imp": "none",
+"name": "Shopify Hosted Payments SDK Outage"
+},
+{
+"y": 2017,
+"date": "2017-03-28",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-03-27",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-03-27",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-03-23",
+"imp": "minor",
+"name": "USPS intermittently unable to retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-03-21",
+"imp": "minor",
+"name": "Unexpected problem -  US Visa card payment issues"
+},
+{
+"y": 2017,
+"date": "2017-03-21",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2017,
+"date": "2017-03-15",
+"imp": "none",
+"name": "Unexpected problem -  OpenSRS domains"
+},
+{
+"y": 2017,
+"date": "2017-03-13",
+"imp": "minor",
+"name": "Unexpected problem - Checkout Unavailable"
+},
+{
+"y": 2017,
+"date": "2017-03-12",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-03-10",
+"imp": "none",
+"name": "Pinterest channel unavailable on some shops"
+},
+{
+"y": 2017,
+"date": "2017-03-09",
+"imp": "minor",
+"name": "Some checkouts unable to accept Apple Pay payments"
+},
+{
+"y": 2017,
+"date": "2017-03-09",
+"imp": "none",
+"name": "Some shops may be experiencing issues."
+},
+{
+"y": 2017,
+"date": "2017-03-09",
+"imp": "none",
+"name": "Planned Maintenance"
+},
+{
+"y": 2017,
+"date": "2017-03-09",
+"imp": "none",
+"name": "Planned Maintenance"
+},
+{
+"y": 2017,
+"date": "2017-03-06",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-03-02",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-02-28",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-28",
+"imp": "major",
+"name": "Problem buying shipping labels"
+},
+{
+"y": 2017,
+"date": "2017-02-25",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-25",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-23",
+"imp": "minor",
+"name": "Some shops may be experiencing issues."
+},
+{
+"y": 2017,
+"date": "2017-02-21",
+"imp": "none",
+"name": "Unexpected problem with portions of Admin"
+},
+{
+"y": 2017,
+"date": "2017-02-19",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-02-18",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-15",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-14",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-14",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-14",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-10",
+"imp": "none",
+"name": "Unexpected website problem"
+},
+{
+"y": 2017,
+"date": "2017-02-10",
+"imp": "none",
+"name": "Unexpected problem with Shopify POS login"
+},
+{
+"y": 2017,
+"date": "2017-02-09",
+"imp": "none",
+"name": "UberRUSH shipping rates unavailable at checkout"
+},
+{
+"y": 2017,
+"date": "2017-02-08",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-08",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-07",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-02-01",
+"imp": "minor",
+"name": "Problem buying shipping labels from Canada Post."
+},
+{
+"y": 2017,
+"date": "2017-01-30",
+"imp": "minor",
+"name": "Fedex can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-01-25",
+"imp": "minor",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2017,
+"date": "2017-01-22",
+"imp": "minor",
+"name": "Problem buying shipping labels from USPS."
+},
+{
+"y": 2017,
+"date": "2017-01-13",
+"imp": "minor",
+"name": "Issues with PayPal and Payflow"
+},
+{
+"y": 2017,
+"date": "2017-01-11",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-01-11",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2017,
+"date": "2017-01-09",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-12-30",
+"imp": "minor",
+"name": "Failures when taking additional Moneris payments on POS order details screen"
+},
+{
+"y": 2017,
+"date": "2017-01-01",
+"imp": "none",
+"name": "Authorize.net is unable to process credit card transactions"
+},
+{
+"y": 2016,
+"date": "2016-12-22",
+"imp": "minor",
+"name": "Issues with the Store Pickup and Delivery application for some checkouts"
+},
+{
+"y": 2016,
+"date": "2016-12-21",
+"imp": "none",
+"name": "Unexpected problem completing draft orders with credit cards"
+},
+{
+"y": 2016,
+"date": "2016-12-20",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-12-14",
+"imp": "none",
+"name": "Unexpected problem with sign up"
+},
+{
+"y": 2016,
+"date": "2016-12-12",
+"imp": "minor",
+"name": "Problem purchasing shipping labels from Canada Post"
+},
+{
+"y": 2016,
+"date": "2016-12-09",
+"imp": "none",
+"name": "Problem purchasing shipping labels from Canada Post"
+},
+{
+"y": 2016,
+"date": "2016-12-07",
+"imp": "none",
+"name": "USPS can't retrieve shipping rates"
+},
+{
+"y": 2016,
+"date": "2016-12-06",
+"imp": "minor",
+"name": "Unexpected problem -  Payment gateway issues"
+},
+{
+"y": 2016,
+"date": "2016-12-01",
+"imp": "none",
+"name": "Unexpected Problem adding to cart"
+},
+{
+"y": 2016,
+"date": "2016-11-30",
+"imp": "none",
+"name": "Payflow is intermittently unable to process payments"
+},
+{
+"y": 2016,
+"date": "2016-11-30",
+"imp": "none",
+"name": "Authorize.net is intermittently unable to process payments"
+},
+{
+"y": 2016,
+"date": "2016-11-29",
+"imp": "none",
+"name": "Unexpected problem - Canada Post"
+},
+{
+"y": 2016,
+"date": "2016-11-29",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-11-29",
+"imp": "none",
+"name": "Email delays for some shops"
+},
+{
+"y": 2016,
+"date": "2016-11-21",
+"imp": "none",
+"name": "Fedex cannot retrieve shipping rates"
+},
+{
+"y": 2016,
+"date": "2016-11-21",
+"imp": "minor",
+"name": "Authorize.net is unable to process some transactions"
+},
+{
+"y": 2016,
+"date": "2016-11-17",
+"imp": "minor",
+"name": "Unexpected problem -  Payment gateway issues"
+},
+{
+"y": 2016,
+"date": "2016-11-17",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2016,
+"date": "2016-11-15",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2016,
+"date": "2016-11-10",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-11-09",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2016,
+"date": "2016-11-03",
+"imp": "minor",
+"name": "Unexpected problem with analytics and admin"
+},
+{
+"y": 2016,
+"date": "2016-11-01",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-11-01",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-11-01",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-11-01",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-31",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-28",
+"imp": "none",
+"name": "Fedex cannot retrieve shipping rates"
+},
+{
+"y": 2016,
+"date": "2016-10-28",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-28",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-27",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-25",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-22",
+"imp": "none",
+"name": "Unexpected problem - DNS provider issues"
+},
+{
+"y": 2016,
+"date": "2016-10-21",
+"imp": "minor",
+"name": "Unexpected problem -  DNS provider issues"
+},
+{
+"y": 2016,
+"date": "2016-10-21",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-17",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-13",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-10-12",
+"imp": "minor",
+"name": "Intermittent Home Feed Problems in Admin"
+},
+{
+"y": 2016,
+"date": "2016-10-09",
+"imp": "none",
+"name": "Intermittent problem with payment processing"
+},
+{
+"y": 2016,
+"date": "2016-10-06",
+"imp": "minor",
+"name": "Unexpected problem with admin and storefront"
+},
+{
+"y": 2016,
+"date": "2016-10-06",
+"imp": "none",
+"name": "Admin area disruption"
+},
+{
+"y": 2016,
+"date": "2016-10-04",
+"imp": "maintenance",
+"name": "[Scheduled] Scheduled maintenance on core components"
+},
+{
+"y": 2016,
+"date": "2016-09-30",
+"imp": "minor",
+"name": "Unexpected problem - Checkout/Admin"
+},
+{
+"y": 2016,
+"date": "2016-09-28",
+"imp": "none",
+"name": "Unexpected problem -  FedEx issues"
+},
+{
+"y": 2016,
+"date": "2016-09-28",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-09-20",
+"imp": "none",
+"name": "Unexpected problem with payment processing"
+},
+{
+"y": 2016,
+"date": "2016-09-17",
+"imp": "none",
+"name": "Unexpected problem with bulk discounts application"
+},
+{
+"y": 2016,
+"date": "2016-09-15",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2016,
+"date": "2016-09-14",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2016,
+"date": "2016-08-25",
+"imp": "none",
+"name": "Unexpected Problem - traffic and campaign Attribution data for some orders"
+},
+{
+"y": 2016,
+"date": "2016-09-03",
+"imp": "none",
+"name": "Unexpected problem, Errors returned when attempting to checkout"
+},
+{
+"y": 2016,
+"date": "2016-08-30",
+"imp": "minor",
+"name": "Unexpected problem, some of the admin screens (shipping and taxes) might not load."
+},
+{
+"y": 2016,
+"date": "2016-08-26",
+"imp": "none",
+"name": "Unexpected website problem"
+},
+{
+"y": 2016,
+"date": "2016-08-26",
+"imp": "none",
+"name": "Unexpected problem - Search"
+},
+{
+"y": 2016,
+"date": "2016-08-25",
+"imp": "minor",
+"name": "Securepay AUS unable to process credit card transactions"
+},
+{
+"y": 2016,
+"date": "2016-08-25",
+"imp": "minor",
+"name": "Unexpected problem with Admin"
+},
+{
+"y": 2016,
+"date": "2016-08-24",
+"imp": "none",
+"name": "Paypal  Express unable to process credit card transactions"
+},
+{
+"y": 2016,
+"date": "2016-08-23",
+"imp": "none",
+"name": "App Store"
+},
+{
+"y": 2016,
+"date": "2016-08-23",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-08-23",
+"imp": "minor",
+"name": "Planned Maintenance"
+},
+{
+"y": 2016,
+"date": "2016-08-19",
+"imp": "none",
+"name": "Unexpected problem with Buy Buttons"
+},
+{
+"y": 2016,
+"date": "2016-08-18",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-08-17",
+"imp": "minor",
+"name": "POS clients unable to create orders"
+},
+{
+"y": 2016,
+"date": "2016-08-17",
+"imp": "minor",
+"name": "Checkout errors"
+},
+{
+"y": 2016,
+"date": "2016-08-16",
+"imp": "minor",
+"name": "Search in admin and storefront degraded"
+},
+{
+"y": 2016,
+"date": "2016-08-15",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-08-09",
+"imp": "minor",
+"name": "Checkout is having issues retrieving shipping rates"
+},
+{
+"y": 2016,
+"date": "2016-08-02",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-08-01",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-07-29",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-07-27",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-07-26",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance on core components"
+},
+{
+"y": 2016,
+"date": "2016-07-15",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-07-14",
+"imp": "minor",
+"name": "Reports of inability to purchase USPS international labels"
+},
+{
+"y": 2016,
+"date": "2016-07-12",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-07-06",
+"imp": "minor",
+"name": "Unexpected checkout problem"
+},
+{
+"y": 2016,
+"date": "2016-07-04",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-06-30",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-06-29",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-06-29",
+"imp": "none",
+"name": "Merchants are presently unable to purchase USPS shipping labels."
+},
+{
+"y": 2016,
+"date": "2016-06-27",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-06-22",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-06-15",
+"imp": "minor",
+"name": "Canada Post cannot retrieve shipping rates"
+},
+{
+"y": 2016,
+"date": "2016-06-08",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-06-03",
+"imp": "none",
+"name": "Shopify Apps Problems"
+},
+{
+"y": 2016,
+"date": "2016-06-01",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-05-30",
+"imp": "none",
+"name": "Unexpected problem: Customers"
+},
+{
+"y": 2016,
+"date": "2016-05-26",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-05-26",
+"imp": "minor",
+"name": "Some storefronts unavailable"
+},
+{
+"y": 2016,
+"date": "2016-05-25",
+"imp": "none",
+"name": "Analytics and dashboard data delayed"
+},
+{
+"y": 2016,
+"date": "2016-05-25",
+"imp": "minor",
+"name": "Issues with customer email templates"
+},
+{
+"y": 2016,
+"date": "2016-05-21",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-05-18",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-05-17",
+"imp": "minor",
+"name": "Phone and chat support issues"
+},
+{
+"y": 2016,
+"date": "2016-05-16",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-05-06",
+"imp": "minor",
+"name": "Elevated response times"
+},
+{
+"y": 2016,
+"date": "2016-05-05",
+"imp": "major",
+"name": "Phone and chat support issues"
+},
+{
+"y": 2016,
+"date": "2016-05-02",
+"imp": "minor",
+"name": "Unexpected problem: Webhook delays"
+},
+{
+"y": 2016,
+"date": "2016-04-27",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-04-26",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-04-13",
+"imp": "none",
+"name": "Unexpected problem -  Payment gateway issues"
+},
+{
+"y": 2016,
+"date": "2016-04-11",
+"imp": "minor",
+"name": "Search in admin and storefront degraded"
+},
+{
+"y": 2016,
+"date": "2016-04-11",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance on core components"
+},
+{
+"y": 2016,
+"date": "2016-04-10",
+"imp": "none",
+"name": "Unexpected problem - Payflow Payment gateway issues"
+},
+{
+"y": 2016,
+"date": "2016-04-07",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-03-28",
+"imp": "none",
+"name": "Unexpected problem: Elevated Exceptions"
+},
+{
+"y": 2016,
+"date": "2016-03-28",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-03-22",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-03-19",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-03-19",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-03-02",
+"imp": "minor",
+"name": "Cannot purchase USPS shipping labels"
+},
+{
+"y": 2016,
+"date": "2016-03-01",
+"imp": "none",
+"name": "The purchase of shipping labels from Shopify Shipping is currently unavailable"
+},
+{
+"y": 2016,
+"date": "2016-02-21",
+"imp": "minor",
+"name": "Merchants are unable to activate the Stripe payment gateway"
+},
+{
+"y": 2016,
+"date": "2016-02-20",
+"imp": "minor",
+"name": "Some merchants unable to update Shopify Payments settings in the admin"
+},
+{
+"y": 2016,
+"date": "2016-02-17",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-02-11",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-02-11",
+"imp": "none",
+"name": "Purchase of shipping labels through USPS is degraded"
+},
+{
+"y": 2016,
+"date": "2016-02-08",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-02-08",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-02-08",
+"imp": "none",
+"name": "Purchase of shipping labels through USPS is degraded"
+},
+{
+"y": 2016,
+"date": "2016-02-04",
+"imp": "minor",
+"name": "Stripe unable to  process transactions"
+},
+{
+"y": 2016,
+"date": "2016-01-29",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-01-26",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-01-26",
+"imp": "none",
+"name": "Purchase of shipping labels through USPS is degraded"
+},
+{
+"y": 2016,
+"date": "2016-01-21",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-01-21",
+"imp": "minor",
+"name": "Unexpected problem -  Authorize.Net Payment gateway issues"
+},
+{
+"y": 2016,
+"date": "2016-01-21",
+"imp": "minor",
+"name": "Unexpected problem - degraded performance for a subset of customers"
+},
+{
+"y": 2016,
+"date": "2016-01-20",
+"imp": "none",
+"name": "Unable to purchase/add subdomains"
+},
+{
+"y": 2016,
+"date": "2016-01-19",
+"imp": "none",
+"name": "Unexpected problem - network issues"
+},
+{
+"y": 2016,
+"date": "2016-01-18",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2016,
+"date": "2016-01-15",
+"imp": "minor",
+"name": "Unexpected problem - degraded performance for some shops"
+},
+{
+"y": 2016,
+"date": "2016-01-14",
+"imp": "minor",
+"name": "Unexpected problem - Some stores/admin are unavailable"
+},
+{
+"y": 2016,
+"date": "2016-01-13",
+"imp": "none",
+"name": "Unable to purchase/cancel USPS shipping label"
+},
+{
+"y": 2016,
+"date": "2016-01-06",
+"imp": "none",
+"name": "USPS cannot purchase shipping labels"
+},
+{
+"y": 2016,
+"date": "2016-01-06",
+"imp": "none",
+"name": "Authorize.Net unable to process transactions"
+},
+{
+"y": 2015,
+"date": "2015-12-31",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-12-30",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-12-26",
+"imp": "minor",
+"name": "Unexpected problem - Theme store issues"
+},
+{
+"y": 2015,
+"date": "2015-12-16",
+"imp": "minor",
+"name": "Intermittent issues with Shopify Payments"
+},
+{
+"y": 2015,
+"date": "2015-12-16",
+"imp": "none",
+"name": "Intermittent issues with Sagepay payments"
+},
+{
+"y": 2015,
+"date": "2015-12-14",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-12-14",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-12-07",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-12-01",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-11-29",
+"imp": "minor",
+"name": "PayPal intermittently unable to process credit card transactions"
+},
+{
+"y": 2015,
+"date": "2015-11-25",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-11-24",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-11-20",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-11-15",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-10-29",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-10-25",
+"imp": "none",
+"name": "Unexpected problem with Canada Post shipping rates"
+},
+{
+"y": 2015,
+"date": "2015-10-25",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenance"
+},
+{
+"y": 2015,
+"date": "2015-10-16",
+"imp": "none",
+"name": "Connectivity issues from Europe to Shopify platform"
+},
+{
+"y": 2015,
+"date": "2015-10-16",
+"imp": "minor",
+"name": "Connectivity issues from Europe to Shopify platform"
+},
+{
+"y": 2015,
+"date": "2015-10-13",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-10-07",
+"imp": "none",
+"name": "Unexpected problem -  Payment gateway issues"
+},
+{
+"y": 2015,
+"date": "2015-10-04",
+"imp": "minor",
+"name": "Unexpected problem: Shopify SSL"
+},
+{
+"y": 2015,
+"date": "2015-10-04",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance"
+},
+{
+"y": 2015,
+"date": "2015-10-02",
+"imp": "minor",
+"name": "Elevated error rate"
+},
+{
+"y": 2015,
+"date": "2015-09-30",
+"imp": "minor",
+"name": "Unexpected problem -  Phone support issues"
+},
+{
+"y": 2015,
+"date": "2015-09-20",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-09-18",
+"imp": "major",
+"name": "Shopify Reports and Dashboards is down"
+},
+{
+"y": 2015,
+"date": "2015-09-17",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-09-04",
+"imp": "none",
+"name": "Unexpected problem - app store, theme store, experts store"
+},
+{
+"y": 2015,
+"date": "2015-09-02",
+"imp": "none",
+"name": "Requests from some ISPs are not able to reach Shopify"
+},
+{
+"y": 2015,
+"date": "2015-09-02",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-09-02",
+"imp": "none",
+"name": "Some checkouts are failing"
+},
+{
+"y": 2015,
+"date": "2015-08-25",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-08-23",
+"imp": "none",
+"name": "Degraded performance on some shops."
+},
+{
+"y": 2015,
+"date": "2015-08-21",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-08-20",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-08-18",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-08-10",
+"imp": "minor",
+"name": "Email Deliverability"
+},
+{
+"y": 2015,
+"date": "2015-08-10",
+"imp": "minor",
+"name": "Unexpected problem: Image uploads"
+},
+{
+"y": 2015,
+"date": "2015-08-10",
+"imp": "minor",
+"name": "Some images/resources fail to load"
+},
+{
+"y": 2015,
+"date": "2015-08-09",
+"imp": "minor",
+"name": "Gift card creation is failing for some customers"
+},
+{
+"y": 2015,
+"date": "2015-08-06",
+"imp": "minor",
+"name": "Elevated checkout error rate"
+},
+{
+"y": 2015,
+"date": "2015-08-05",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-31",
+"imp": "minor",
+"name": "Purchase notifications to Facebook customers are delayed or fail to be delivered"
+},
+{
+"y": 2015,
+"date": "2015-07-31",
+"imp": "minor",
+"name": "Mobile push notifications delayed or failing"
+},
+{
+"y": 2015,
+"date": "2015-07-28",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-26",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-26",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-25",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-25",
+"imp": "none",
+"name": "Ongoing technical issues"
+},
+{
+"y": 2015,
+"date": "2015-07-22",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-13",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-07-12",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-06-22",
+"imp": "none",
+"name": "Unexpected problem connectivity Europe"
+},
+{
+"y": 2015,
+"date": "2015-06-18",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-06-04",
+"imp": "minor",
+"name": "Unexpected delay in sales data"
+},
+{
+"y": 2015,
+"date": "2015-06-04",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-06-03",
+"imp": "minor",
+"name": "Unexpected problem with mobile reports"
+},
+{
+"y": 2015,
+"date": "2015-06-03",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-06-02",
+"imp": "critical",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-06-01",
+"imp": "none",
+"name": "Unexpected problem - Email delivery"
+},
+{
+"y": 2015,
+"date": "2015-05-31",
+"imp": "none",
+"name": "Unexpected problem - USPS integration issues"
+},
+{
+"y": 2015,
+"date": "2015-05-28",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-05-27",
+"imp": "none",
+"name": "Unexpected problem -  Payment gateway issues with authorize.net"
+},
+{
+"y": 2015,
+"date": "2015-05-26",
+"imp": "none",
+"name": "Unexpected problem with Shopify Application Proxies"
+},
+{
+"y": 2015,
+"date": "2015-05-13",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-05-07",
+"imp": "minor",
+"name": "Unexpected problem uploading files"
+},
+{
+"y": 2015,
+"date": "2015-05-06",
+"imp": "none",
+"name": "Reports and Dashboards Delay"
+},
+{
+"y": 2015,
+"date": "2015-05-06",
+"imp": "minor",
+"name": "Emergency maintenance on core components"
+},
+{
+"y": 2015,
+"date": "2015-05-05",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-05-01",
+"imp": "none",
+"name": "Degraded performance"
+},
+{
+"y": 2015,
+"date": "2015-04-26",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance"
+},
+{
+"y": 2015,
+"date": "2015-04-23",
+"imp": "minor",
+"name": "Unexpected problem -  PayPal Express gateway issues"
+},
+{
+"y": 2015,
+"date": "2015-04-23",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-04-23",
+"imp": "none",
+"name": "Degraded reachability"
+},
+{
+"y": 2015,
+"date": "2015-04-15",
+"imp": "minor",
+"name": "USPS Carrier calculated shipping rates intermittently failing"
+},
+{
+"y": 2015,
+"date": "2015-04-13",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-03-25",
+"imp": "major",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-03-14",
+"imp": "none",
+"name": "Unexpected problem with App Store, Theme Store, Shopify Experts"
+},
+{
+"y": 2015,
+"date": "2015-03-14",
+"imp": "none",
+"name": "Unexpected problem with App Store"
+},
+{
+"y": 2015,
+"date": "2015-03-11",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-03-06",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-03-05",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance"
+},
+{
+"y": 2015,
+"date": "2015-02-25",
+"imp": "minor",
+"name": "Unexpected problem with Shopify checkout"
+},
+{
+"y": 2015,
+"date": "2015-02-20",
+"imp": "major",
+"name": "Unexpected problem with some shops"
+},
+{
+"y": 2015,
+"date": "2015-02-13",
+"imp": "minor",
+"name": "Unexpected problem with Checkouts"
+},
+{
+"y": 2015,
+"date": "2015-02-06",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-02-02",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-01-30",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-01-17",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-01-17",
+"imp": "none",
+"name": "Scheduled Network Maintenance"
+},
+{
+"y": 2015,
+"date": "2015-01-17",
+"imp": "none",
+"name": "Scheduled Network Maintenance"
+},
+{
+"y": 2015,
+"date": "2015-01-16",
+"imp": "none",
+"name": "Network Maintenance"
+},
+{
+"y": 2015,
+"date": "2015-01-09",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2015,
+"date": "2015-01-02",
+"imp": "minor",
+"name": "Authorize.net payment processing failures"
+},
+{
+"y": 2014,
+"date": "2014-12-09",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-12-05",
+"imp": "none",
+"name": "Connectivity issue with SingTel/Optus"
+},
+{
+"y": 2014,
+"date": "2014-12-04",
+"imp": "none",
+"name": "Unexpected problem with Checkouts"
+},
+{
+"y": 2014,
+"date": "2014-12-03",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-12-01",
+"imp": "minor",
+"name": "Fedex Shipping Issue"
+},
+{
+"y": 2014,
+"date": "2014-11-20",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-11-20",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-11-19",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-11-13",
+"imp": "minor",
+"name": "Unexpected problem with storefront application proxy"
+},
+{
+"y": 2014,
+"date": "2014-11-12",
+"imp": "minor",
+"name": "Checkout Payments Delayed"
+},
+{
+"y": 2014,
+"date": "2014-11-11",
+"imp": "major",
+"name": "Unexpected problem with Shopify admin and storefronts"
+},
+{
+"y": 2014,
+"date": "2014-11-10",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance"
+},
+{
+"y": 2014,
+"date": "2014-11-09",
+"imp": "minor",
+"name": "Unexpected problem with Search"
+},
+{
+"y": 2014,
+"date": "2014-11-05",
+"imp": "minor",
+"name": "Unexpected problem with images in Shopify checkout"
+},
+{
+"y": 2014,
+"date": "2014-11-05",
+"imp": "none",
+"name": "Unexpected problem with search functionality"
+},
+{
+"y": 2014,
+"date": "2014-11-04",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance on core components"
+},
+{
+"y": 2014,
+"date": "2014-10-30",
+"imp": "critical",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-10-30",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-10-29",
+"imp": "none",
+"name": "Authorize.net Transaction Errors"
+},
+{
+"y": 2014,
+"date": "2014-10-27",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-10-18",
+"imp": "none",
+"name": "Intermittent processing errors"
+},
+{
+"y": 2014,
+"date": "2014-10-16",
+"imp": "none",
+"name": "Minor Connectivity Issues"
+},
+{
+"y": 2014,
+"date": "2014-10-13",
+"imp": "none",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-10-10",
+"imp": "minor",
+"name": "Unexpected problem"
+},
+{
+"y": 2014,
+"date": "2014-10-10",
+"imp": "minor",
+"name": "Checkouts failing for the Mollie iDEAL gateway."
+},
+{
+"y": 2014,
+"date": "2014-10-08",
+"imp": "none",
+"name": "Paypal Checkout Errors"
+},
+{
+"y": 2014,
+"date": "2014-10-08",
+"imp": "none",
+"name": "Authorize.net Checkout Errors"
+},
+{
+"y": 2014,
+"date": "2014-10-05",
+"imp": "minor",
+"name": "Issues with Static Assets with Storefront and Admin"
+},
+{
+"y": 2014,
+"date": "2014-10-03",
+"imp": "none",
+"name": "Checkout outage 21:25 UTC to 21:29 UTC"
+},
+{
+"y": 2014,
+"date": "2014-10-02",
+"imp": "minor",
+"name": "POS checkout functionality is degraded"
+},
+{
+"y": 2014,
+"date": "2014-10-01",
+"imp": "none",
+"name": "Issue with Static Assets in Storefront"
+},
+{
+"y": 2014,
+"date": "2014-09-30",
+"imp": "none",
+"name": "Shopify outage"
+},
+{
+"y": 2014,
+"date": "2014-09-25",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-09-18",
+"imp": "minor",
+"name": "Issue with static assets in admin-sections"
+},
+{
+"y": 2014,
+"date": "2014-09-04",
+"imp": "none",
+"name": "Degraded performance on Storefront, Admin, and Checkouts"
+},
+{
+"y": 2014,
+"date": "2014-08-29",
+"imp": "none",
+"name": "CDN Issues"
+},
+{
+"y": 2014,
+"date": "2014-08-28",
+"imp": "critical",
+"name": "Database outage"
+},
+{
+"y": 2014,
+"date": "2014-08-27",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-08-26",
+"imp": "critical",
+"name": "Network issues"
+},
+{
+"y": 2014,
+"date": "2014-08-23",
+"imp": "minor",
+"name": "Degraded Performance in Sydney, AU"
+},
+{
+"y": 2014,
+"date": "2014-08-16",
+"imp": "critical",
+"name": "Major service outage"
+},
+{
+"y": 2014,
+"date": "2014-08-12",
+"imp": "critical",
+"name": "Site outage."
+},
+{
+"y": 2014,
+"date": "2014-08-11",
+"imp": "none",
+"name": "Point of sale login issues"
+},
+{
+"y": 2014,
+"date": "2014-08-05",
+"imp": "minor",
+"name": "Paypal Checkout Errors"
+},
+{
+"y": 2014,
+"date": "2014-08-04",
+"imp": "critical",
+"name": "We are experiencing an issue with one of our database servers"
+},
+{
+"y": 2014,
+"date": "2014-08-02",
+"imp": "none",
+"name": "[Scheduled] Shopify core database maintenance"
+},
+{
+"y": 2014,
+"date": "2014-08-01",
+"imp": "minor",
+"name": "PayPal checkout errors"
+},
+{
+"y": 2014,
+"date": "2014-07-31",
+"imp": "none",
+"name": "An issue in one of our database servers rendered our core applications out of service for 11 minutes"
+},
+{
+"y": 2014,
+"date": "2014-07-31",
+"imp": "none",
+"name": "Degraded Performance"
+},
+{
+"y": 2014,
+"date": "2014-07-30",
+"imp": "none",
+"name": "DNS Failures on shopify.com"
+},
+{
+"y": 2014,
+"date": "2014-07-29",
+"imp": "minor",
+"name": "Partial Outage on orders status page in Admin"
+},
+{
+"y": 2014,
+"date": "2014-07-29",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-07-28",
+"imp": "minor",
+"name": "Checkout Outage"
+},
+{
+"y": 2014,
+"date": "2014-07-28",
+"imp": "none",
+"name": "Partial Outage"
+},
+{
+"y": 2014,
+"date": "2014-07-27",
+"imp": "none",
+"name": "An issue in one of our database servers rendered our core applications out of service for eleven minutes"
+},
+{
+"y": 2014,
+"date": "2014-07-24",
+"imp": "none",
+"name": "Response-time increase"
+},
+{
+"y": 2014,
+"date": "2014-07-22",
+"imp": "critical",
+"name": "Site Outage"
+},
+{
+"y": 2014,
+"date": "2014-07-20",
+"imp": "none",
+"name": "Partial Site Outage"
+},
+{
+"y": 2014,
+"date": "2014-07-20",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenace"
+},
+{
+"y": 2014,
+"date": "2014-07-16",
+"imp": "minor",
+"name": "Issues when uploading or handling products"
+},
+{
+"y": 2014,
+"date": "2014-07-14",
+"imp": "none",
+"name": "Partial outage"
+},
+{
+"y": 2014,
+"date": "2014-07-08",
+"imp": "none",
+"name": "[Scheduled] Scheduled Maintenace"
+},
+{
+"y": 2014,
+"date": "2014-07-07",
+"imp": "none",
+"name": "[Scheduled] Emergency maintenance"
+},
+{
+"y": 2014,
+"date": "2014-07-07",
+"imp": "none",
+"name": "Partial Outage"
+},
+{
+"y": 2014,
+"date": "2014-06-30",
+"imp": "none",
+"name": "Partial Outage"
+},
+{
+"y": 2014,
+"date": "2014-06-23",
+"imp": "minor",
+"name": "Successful checkouts incorrectly redirecting to pay screen"
+},
+{
+"y": 2014,
+"date": "2014-06-18",
+"imp": "minor",
+"name": "Delayed search indexing"
+},
+{
+"y": 2014,
+"date": "2014-06-12",
+"imp": "minor",
+"name": "Checkout Failures"
+},
+{
+"y": 2014,
+"date": "2014-06-12",
+"imp": "major",
+"name": "Checkout outage"
+},
+{
+"y": 2014,
+"date": "2014-06-03",
+"imp": "major",
+"name": "Checkout Disruption"
+},
+{
+"y": 2014,
+"date": "2014-06-01",
+"imp": "minor",
+"name": "Delayed search indexing"
+},
+{
+"y": 2014,
+"date": "2014-05-28",
+"imp": "none",
+"name": "Checkout Outage"
+},
+{
+"y": 2014,
+"date": "2014-05-26",
+"imp": "none",
+"name": "Shopify Payments Disruption"
+},
+{
+"y": 2014,
+"date": "2014-05-22",
+"imp": "none",
+"name": "Checkouts Outage"
+},
+{
+"y": 2014,
+"date": "2014-05-08",
+"imp": "none",
+"name": "[Scheduled] Scheduled Network Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-05-05",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance on core components"
+},
+{
+"y": 2014,
+"date": "2014-05-01",
+"imp": "none",
+"name": "General slowdown"
+},
+{
+"y": 2014,
+"date": "2014-04-25",
+"imp": "minor",
+"name": "Delayed Webhooks"
+},
+{
+"y": 2014,
+"date": "2014-04-17",
+"imp": "major",
+"name": "Generalized Shopify Disruption"
+},
+{
+"y": 2014,
+"date": "2014-04-11",
+"imp": "critical",
+"name": "Service Outage"
+},
+{
+"y": 2014,
+"date": "2014-04-06",
+"imp": "none",
+"name": "[Scheduled] Scheduled Network Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-04-05",
+"imp": "major",
+"name": "[Scheduled] Scheduled Network Maintenance"
+},
+{
+"y": 2014,
+"date": "2014-03-31",
+"imp": "minor",
+"name": "Service Disruption"
+},
+{
+"y": 2014,
+"date": "2014-03-21",
+"imp": "none",
+"name": "[Scheduled] Scheduled maintenance"
+},
+{
+"y": 2014,
+"date": "2014-03-12",
+"imp": "none",
+"name": "Scheduled Database Upgrade"
+},
+{
+"y": 2014,
+"date": "2014-02-26",
+"imp": "critical",
+"name": "Database issues"
+},
+{
+"y": 2014,
+"date": "2014-02-18",
+"imp": "none",
+"name": "Generalized Shopify outage"
+},
+{
+"y": 2014,
+"date": "2014-01-30",
+"imp": "minor",
+"name": "Partial Storefront, Admin and Major Checkout outage"
+},
+{
+"y": 2014,
+"date": "2014-01-29",
+"imp": "none",
+"name": "Partial Store Front Outage"
+},
+{
+"y": 2014,
+"date": "2014-01-27",
+"imp": "critical",
+"name": "Decreased availability"
+},
+{
+"y": 2014,
+"date": "2014-01-24",
+"imp": "major",
+"name": "Admin outage"
+},
+{
+"y": 2014,
+"date": "2014-01-17",
+"imp": "major",
+"name": "Brief network glitch"
+},
+{
+"y": 2014,
+"date": "2014-01-18",
+"imp": "minor",
+"name": "Dashboard sales data lag"
+},
+{
+"y": 2014,
+"date": "2014-01-16",
+"imp": "minor",
+"name": "Reports temporarily out of sync"
+},
+{
+"y": 2014,
+"date": "2014-01-08",
+"imp": "none",
+"name": "Report discrepancies"
+},
+{
+"y": 2013,
+"date": "2013-11-25",
+"imp": "none",
+"name": "Store Front Outage"
+},
+{
+"y": 2013,
+"date": "2013-11-25",
+"imp": "minor",
+"name": "Elevated Network Traffic"
+},
+{
+"y": 2013,
+"date": "2013-11-14",
+"imp": "minor",
+"name": "CDN Issues"
+},
+{
+"y": 2013,
+"date": "2013-10-24",
+"imp": "minor",
+"name": "Dashboard delay"
+},
+{
+"y": 2013,
+"date": "2013-10-23",
+"imp": "major",
+"name": "Reports are currently unavailable"
+},
+{
+"y": 2013,
+"date": "2013-10-20",
+"imp": "minor",
+"name": "Assets issues"
+},
+{
+"y": 2013,
+"date": "2013-10-17",
+"imp": "critical",
+"name": "Scheduled database maintenance"
+},
+{
+"y": 2013,
+"date": "2013-10-15",
+"imp": "minor",
+"name": "Dashboard Delays"
+},
+{
+"y": 2013,
+"date": "2013-10-15",
+"imp": "none",
+"name": "Performance Degradation"
+},
+{
+"y": 2013,
+"date": "2013-10-10",
+"imp": "minor",
+"name": "Dashboard database maintenance"
+},
+{
+"y": 2013,
+"date": "2013-10-09",
+"imp": "major",
+"name": "Admin outage"
+},
+{
+"y": 2013,
+"date": "2013-10-07",
+"imp": "major",
+"name": "Admin Outage"
+},
+{
+"y": 2013,
+"date": "2013-10-07",
+"imp": "minor",
+"name": "Performance Degradation"
+},
+{
+"y": 2013,
+"date": "2013-09-20",
+"imp": "major",
+"name": "Network Connectivity Issues"
+},
+{
+"y": 2013,
+"date": "2013-08-08",
+"imp": "none",
+"name": "Checkout errors"
+},
+{
+"y": 2013,
+"date": "2013-07-31",
+"imp": "minor",
+"name": "Issues with global CDN"
+},
+{
+"y": 2013,
+"date": "2013-07-23",
+"imp": "minor",
+"name": "Theme and CSV Imports"
+},
+{
+"y": 2013,
+"date": "2013-07-17",
+"imp": "none",
+"name": "Checkout Disruption"
+}
+]
