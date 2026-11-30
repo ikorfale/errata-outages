@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T12:13Z",
+ "checked": "2026-11-30T15:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -71,6 +71,46 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01M8PEZ6ST0071XMVZ4067FTR0",
+   "first_seen": "2026-11-30T15:00:19Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-30T14:50Z",
+   "url": "https://status.openai.com",
+   "text": "We are investigating the issue for the listed services.",
+   "ended": "2026-11-30T14:07Z",
+   "hours": -0.7
+  },
+  {
+   "key": "sp:twilio:kr49sgynyhk2",
+   "first_seen": "2026-11-30T14:00:18Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-11-30T13:45Z",
+   "url": "https://stspg.io/mk7xr8wvfwgz",
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:cloudflare:41yg9vcjbt2a",
+   "first_seen": "2026-11-30T12:43:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "R2 elevated 500 errors",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-11-30T12:30Z",
+   "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-11-30T13:30Z",
+   "hours": 1.0
+  },
+  {
    "key": "sp:twilio:hpft508gmmq7",
    "first_seen": "2026-11-30T08:25:17Z",
    "source": "Twilio",
@@ -80,7 +120,9 @@
    "status": "monitoring",
    "started": "2026-11-30T08:24Z",
    "url": "https://stspg.io/9cjn5s26dn78",
-   "text": "We are seeing recovery across Messaging Insights in US1 and are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as more information becomes available."
+   "text": "We are seeing recovery across Messaging Insights in US1 and are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as more information becomes available.",
+   "ended": "2026-11-30T12:59Z",
+   "hours": 4.6
   },
   {
    "key": "sp:coinbase:q7sjgtdt3b0t",
@@ -92,7 +134,23 @@
    "status": "monitoring",
    "started": "2026-11-30T08:09Z",
    "url": "https://stspg.io/69m9jvf76ztm",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-11-30T13:30Z",
+   "hours": 5.3
+  },
+  {
+   "key": "sp:cloudflare:w4ln07q2sqx0",
+   "first_seen": "2026-11-30T15:00:19Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "R2 elevated 500 errors",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-30T06:00Z",
+   "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
+   "text": "Cloudflare has resolved an issue that caused elevated rates of 500 errors in South Asia on 30 November from 06:00 to 12:41 UTC. Services have returned to normal operation during this time.",
+   "ended": "2026-11-30T12:41Z",
+   "hours": 6.7
   },
   {
    "key": "sp:scaleway:nc8jdlpl8br6",
@@ -223,10 +281,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to MTN Yemen",
    "impact": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Yemen and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
