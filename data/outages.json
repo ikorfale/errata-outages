@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T18:17Z",
+ "checked": "2026-11-30T21:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -71,16 +71,52 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:9t2168jn6ndf",
+   "first_seen": "2026-11-30T21:21:18Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Verification Inquiry Creation Failures",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-11-30T21:08Z",
+   "url": "https://stspg.io/t4nrfy1m64ht",
+   "text": "We have identified the issue causing errors and delays affecting identity and business verification steps, including Toll-Free Verification and A2P 10DLC campaign registrations. Customers may be unable to create and complete verification inquiries, and presubmission registrations may fail. Additionally, at this time some customers may be unable to upgrade their account. Our team is actively invest"
+  },
+  {
+   "key": "sp:openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+   "first_seen": "2026-11-30T20:51:17Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors in ChatGPT",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-11-30T20:45Z",
+   "url": "https://status.openai.com",
+   "text": "We’ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We’re monitoring the affected services to confirm recovery."
+  },
+  {
+   "key": "sp:twilio:q1wq74knn6h9",
+   "first_seen": "2026-11-30T18:47:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-30T18:35Z",
+   "url": "https://stspg.io/9nd2fns7kj1h",
+   "text": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)   \nAltice (status - Monitoring)    \nAppalachian Wireless (status - Delays)    \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have an"
+  },
+  {
    "key": "sp:twilio:q0nqk53hcvtt",
    "first_seen": "2026-11-30T18:17:20Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-30T18:12Z",
    "url": "https://stspg.io/v0xpv34hk838",
-   "text": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Toll-Free.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -  Operational)\nVeriz"
+   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:fwr5h92x09qt",
@@ -92,7 +128,7 @@
    "status": "investigating",
    "started": "2026-11-30T17:59Z",
    "url": "https://stspg.io/vdwr1j4yrd4n",
-   "text": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Short-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVeri"
+   "text": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Monitoring)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Monitoring) \n\nPuerto Rico:\nLiberty (status - Monitoring)           \n\nWe are actively working with our carrier partners to resolve the"
   },
   {
    "key": "sp:twilio:hzqht4l00lvs",
@@ -101,10 +137,10 @@
    "sector": "comms",
    "title": "Unable to Add Funds via Console",
    "impact": "minor",
-   "status": "identified",
+   "status": "investigating",
    "started": "2026-11-30T16:38Z",
    "url": "https://stspg.io/ts4hlyv4yxbl",
-   "text": "Our engineers are continuing to investigate the issue. We will provide another update in an hour or sooner."
+   "text": "We are investigating an issue where some users are unable to add funds through the Twilio Console, and currently the cause of the issue has not been identified. At this time, some customers are not able to see their credit cards list in the 'Add Funds' dropdown menu. We expect to provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:wlkw4zs7yfwy",
@@ -113,10 +149,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to 1&1 Germany",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-30T16:10Z",
    "url": "https://stspg.io/kylzykk72g95",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to 1&1 network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to 1&1 network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01M8PEZ6ST0071XMVZ4067FTR0",
@@ -157,6 +193,20 @@
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-11-30T13:30Z",
    "hours": 1.0
+  },
+  {
+   "key": "sp:cloudflare:sq6rtkl7zldz",
+   "first_seen": "2026-11-30T19:03:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Paris, France",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-30T10:16Z",
+   "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
+   "text": "Cloudflare investigated issues with network performance in Paris, France. \nWe worked to analyse and mitigate this problem.",
+   "ended": "2026-11-30T10:21Z",
+   "hours": 0.1
   },
   {
    "key": "sp:twilio:hpft508gmmq7",
@@ -332,7 +382,7 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
@@ -1348,7 +1398,9 @@
    "status": "monitoring",
    "started": "2026-11-24T00:10Z",
    "url": "https://stspg.io/ffdq2qfv8frk",
-   "text": "Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com,"
+   "text": "Our upstream provider has applied a mitigation for the issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account, and we are monitoring for recovery. If Claude is still missing, try adding it again from Microsoft Marketplace, or use the web versions of Excel, Word, and PowerPoint at office.com,",
+   "ended": "2026-11-30T20:51Z",
+   "hours": 164.7
   },
   {
    "key": "sp:twilio:zv1172k6tkkq",
