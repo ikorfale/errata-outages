@@ -1,0 +1,106 @@
+timezones: Counter({'PDT': 454, 'PST': 247})
+entries without an end time (skipped): 0 []
+incidents (no maintenance): 701 from 2015-09 to 2026-11 Counter({'none': 286, 'minor': 228, 'major': 159, 'critical': 28})
+
+by year: n, per month, major+critical, impact none, median h, share>4h
+  2015: n= 21  /mo  5.2  major+crit   3 (14%)  none 10%  median 1.17 h  >4h 0%
+  2016: n= 68  /mo  5.7  major+crit   8 (12%)  none 31%  median 1.41 h  >4h 9%
+  2017: n= 38  /mo  3.2  major+crit   7 (18%)  none 61%  median 1.03 h  >4h 21%
+  2018: n= 61  /mo  5.1  major+crit   9 (15%)  none 79%  median 0.82 h  >4h 2%
+  2019: n= 36  /mo  3.0  major+crit  10 (28%)  none 42%  median 1.07 h  >4h 17%
+  2020: n= 82  /mo  6.8  major+crit  31 (38%)  none 29%  median 0.76 h  >4h 9%
+  2021: n= 68  /mo  5.7  major+crit  20 (29%)  none 25%  median 0.70 h  >4h 3%
+  2022: n= 72  /mo  6.0  major+crit  14 (19%)  none 36%  median 1.06 h  >4h 12%
+  2023: n= 74  /mo  6.2  major+crit  15 (20%)  none 53%  median 0.61 h  >4h 16%
+  2024: n= 70  /mo  5.8  major+crit  17 (24%)  none 49%  median 1.06 h  >4h 11%
+  2025: n= 57  /mo  4.8  major+crit  17 (30%)  none 49%  median 0.82 h  >4h 16%
+  2026: n= 54  /mo  4.9  major+crit  36 (67%)  none 17%  median 0.97 h  >4h 6%
+
+last 12 months 2025-12..2026-11: 58 Counter({'major': 35, 'minor': 11, 'none': 9, 'critical': 3})
+  2016-2020 n=285: Voice/video 5%, Payments/Nitro 1%, Login/accounts 0%, Messages/media 31%, API latency/errors 18%, Servers/connectivity 37%, Other 9%
+  2021-2026 n=395: Voice/video 12%, Payments/Nitro 6%, Login/accounts 3%, Messages/media 24%, API latency/errors 26%, Servers/connectivity 22%, Other 8%
+  last 12 mo n=58: Voice/video 26%, Payments/Nitro 5%, Login/accounts 3%, Messages/media 21%, API latency/errors 16%, Servers/connectivity 22%, Other 7%
+
+median hours by area (2021-2026):
+   Voice/video            n= 49 median 1.05 h  major+crit 21
+   Payments/Nitro         n= 25 median 0.80 h  major+crit 12
+   Login/accounts         n= 10 median 2.25 h  major+crit 1
+   Messages/media         n= 94 median 0.92 h  major+crit 30
+   API latency/errors     n=102 median 0.58 h  major+crit 25
+   Servers/connectivity   n= 85 median 0.85 h  major+crit 25
+   Other                  n= 30 median 0.93 h  major+crit 5
+
+Other names: ['Issues detected', 'Messaging failures', 'Intermittent chat functionality issues', 'Activities cannot be launched', 'This is a test', 'User DMs erroneously marked as disabled', 'infrastructure issues', 'Issues with our playstation integration', 'Issue preventing some bot interactions', 'Issue with Polls Ending Properly', 'Issues with Spotify integration', 'Partially dropping Xbox statuses', 'Color issues while screensharing on Windows with N', 'Windows Overlay not working for some users', 'Discord Availability Implemented', 'Elevated p95 on certain endpoints', 'Issue joining threads', 'Users Falsely Marked for Spam', 'Some user requests failing', 'Change in channel field causing bots to crash', 'Messaging issues', 'Awaiting Endpoint Issues', 'Awaiting Endpoints Issues', 'Bot Rate Limiting Issue', 'Elevated usage', 'Marketing Site Availability Issues', 'Slash Commands Failures', 'Problems logging in to Discord', 'Problems logging in to Discord', 'Investigating reports of issues logging in']
+
+critical incidents since 2021:
+   2026-08 0.7h Issues sending messages for bots and users
+   2026-08 1.5h Messaging failures
+   2026-03 3.3h Issues connecting to Discord
+   2025-09 2.5h Guilds Unavailability
+   2025-08 3.0h Elevated payment and subscription processing errors
+   2025-02 0.3h API Errors involving Messaging
+   2024-06 0.4h errors starting sessions, sending messages, and other api endpoints
+   2024-01 1.9h Media unable to load
+   2023-12 2.9h Voice issues in Europe
+   2023-10 1.5h Discord MacOS Desktop Client Crashing
+   2022-06 1.8h Rotterdam voice region offline
+   2022-03 3.8h Increase API Error Rate and Push Error Rate
+   2022-01 3.8h API Outage
+   2021-09 1.4h Ongoing intermittent issues with message sends
+   2021-05 0.3h Issues connecting to Discord
+   2021-05 0.2h Issues connecting to Discord
+   2021-03 1.0h Voice Server Outage in us-east
+
+2026 per month: 01:2 02:4 03:12 04:4 05:4 06:3 07:4 08:4 09:12 10:3 11:2
+2026 incidents major/critical:
+   2026-11 major 0.0h Connectivity Issue w/ Discord's Homepage and Marketing Sites
+   2026-10 major 6.3h Issues establishing voice call
+   2026-10 major 0.9h Issues establishing voice calls
+   2026-09 major 1.4h Age group status mismatch across devices
+   2026-09 major 2.4h Issue / Delay in establishing call connection
+   2026-09 major 1.1h Issue establishing voice call
+   2026-09 major 0.5h Google Pay Outage
+   2026-09 major 2.4h Issue with establishing voice calls
+   2026-09 major 1.0h Some servers unavailable
+   2026-09 major 0.3h Voice endpoint selection issues
+   2026-09 major 2.2h Server Unavailability
+   2026-08 major 1.9h Some servers and other services (voice calls, activities) not available for some
+   2026-08 major 0.2h Issue with establishing a call
+   2026-08 critical 0.7h Issues sending messages for bots and users
+   2026-08 critical 1.5h Messaging failures
+   2026-07 major 0.3h session starts, DM message delivery down
+   2026-07 major 0.4h unable to establish voice connection
+   2026-07 major 3.0h API Errors
+   2026-07 major 2.7h Issues with billing operations
+   2026-06 major 1.3h Activities cannot be launched
+   2026-06 major 0.3h All clients may see issues connecting to Discord
+   2026-05 major 1.7h API errors affecting message sends, session starts, and billing operations
+   2026-05 major 3.5h Increased API Errors
+   2026-05 major 0.4h Message Sends affected on certain channels
+   2026-04 major 1.2h User Profile Errors
+   2026-03 major 0.3h General API errors
+   2026-03 critical 3.3h Issues connecting to Discord
+   2026-03 major 3.1h Failure to start new voice calls
+   2026-03 major 0.3h Applications experiencing 503 errors
+   2026-03 major 0.0h Applications experiencing 503 errors
+   2026-03 major 0.4h Some servers unavailable
+   2026-03 major 0.8h Issues sending and loading messages
+   2026-03 major 0.3h Guild Unavailability
+   2026-02 major 1.0h Continued issues with presence and DM delivery
+   2026-01 major 1.7h Voice and video errors
+   2026-01 major 5.5h Failing message sends on some channels
+>24h: [('2026-03', 214, 'A/V E2EE Enforcement for Non-stage Voice Calls'), ('2025-08', 30, 'Android Captcha errors'), ('2025-08', 116, "We're investigating an issue where threads in a sm"), ('2025-05', 43, 'Push notifications for muted conversations'), ('2024-11', 665, 'Russia/Turkey Connectivity'), ('2023-10', 340, 'Twitter links not embedding'), ('2023-10', 168, 'Color issues while screensharing on Windows with N'), ('2023-10', 27, 'Windows Overlay not working for some users'), ('2017-11', 25, 'Major Outage'), ('2017-01', 119, 'Intermittently high API latency')]
+
+start hour UTC 2021-2026 (n=395): 0:24 1:23 2:15 3:7 4:6 5:9 6:9 7:2 8:3 9:3 10:4 11:4 12:7 13:4 14:17 15:20 16:21 17:35 18:30 19:31 20:23 21:42 22:30 23:26
+  share starting 14-22 UTC (8 of 24 h): 55%
+weekday UTC (Mon=0): 0:41 1:69 2:90 3:71 4:72 5:31 6:21
+
+--- numbers used in the article text ---
+2025 impact {'major': 14, 'minor': 12, 'none': 28, 'critical': 3}
+2026 impact {'none': 9, 'major': 33, 'minor': 9, 'critical': 3}
+2026 major+crit by area: {'Servers/connectivity': 8, 'Voice/video': 11, 'Payments/Nitro': 3, 'Messages/media': 7, 'Other': 2, 'API latency/errors': 5}
+14-22 UTC since 2021: 219 of 395
+Tue-Fri: 302 Sat+Sun: 52
+critical since 2021: 17
+voice last 12 mo: 15 of 58
+raw entries 715 excluded as maintenance 14
