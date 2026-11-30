@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T09:10Z",
+ "checked": "2026-11-30T12:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,10 +77,10 @@
    "sector": "comms",
    "title": "Intermittent Delays Loading Messaging Insights in US1",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-30T08:24Z",
    "url": "https://stspg.io/9cjn5s26dn78",
-   "text": "Customers may experience intermittent delays when loading Messaging Insights in US1, beginning around 06:00 UTC. Our team is actively investigating the cause of this disruption. We expect to provide another update in 60 minutes or as soon as more information becomes available."
+   "text": "We are seeing recovery across Messaging Insights in US1 and are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as more information becomes available."
   },
   {
    "key": "sp:coinbase:q7sjgtdt3b0t",
@@ -223,10 +223,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to MTN Yemen",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Yemen and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
