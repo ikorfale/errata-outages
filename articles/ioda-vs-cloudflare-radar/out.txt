@@ -1,0 +1,25 @@
+window 2026-08-31 08:00Z -> 2026-11-29 08:00Z
+ioda events deduped 2759 raw 2883
+by type: n caught>=1000 caught_any
+  REGIONAL 25 17 17
+  NETWORK 22 10 11
+  NATIONWIDE 11 6 7
+  PLATFORM 3 0 0
+all 61 33 35
+by cause: n caught>=1000
+  GOVERNMENT_DIRECTED 15 15
+  POWER_OUTAGE 14 7
+  MILITARY_ACTION 8 1
+  CABLE_CUT 6 3
+  TECHNICAL_PROBLEM 6 2
+  UNKNOWN 5 1
+  NATURAL_DISASTER 2 1
+  NETWORK_PROBLEM 2 0
+  CYBERATTACK 2 2
+  MAINTENANCE 1 1
+countries by cause (+ caught) {'CABLE_CUT': ['HT-', 'HT+', 'UY-', 'HT+', 'GY+', 'RU,RU-'], 'TECHNICAL_PROBLEM': ['HT+', '-', 'DO+', 'FR-', '-', 'CZ-'], 'POWER_OUTAGE': ['CI+', 'GF+', 'UA-', 'AW+', '-', 'PE-', 'GY+', 'BD-', 'LK-', 'VI+', 'NA-', 'SZ+', 'CU+', 'HN-'], 'UNKNOWN': ['CH-', 'PK-', 'US-', 'IR-', 'HT+'], 'MILITARY_ACTION': ['-', '-', 'RU-', 'RU-', 'RU-', 'RU-', 'RU+', 'RU-'], 'MAINTENANCE': ['SY+'], 'NATURAL_DISASTER': ['GU+', 'PA-'], 'GOVERNMENT_DIRECTED': ['IQ+', 'IQ+', 'IQ+', 'IQ+', 'IQ+', 'IQ+', 'ET+', 'IQ+', 'IQ+', 'IQ+', 'IQ+', 'IQ+', 'IQ+', 'IQ+', 'IQ+'], 'NETWORK_PROBLEM': ['JP-', '-'], 'CYBERATTACK': ['PT+', 'PT+']}
+nationwide misses [('2026-11-18', 'PK', 'UNKNOWN', 0), ('2026-10-17', 'LK', 'POWER_OUTAGE', 0), ('2026-10-14', 'NA', 'POWER_OUTAGE', 800), ('2026-10-09', 'PA', 'NATURAL_DISASTER', 0), ('2026-09-10', 'HN', 'POWER_OUTAGE', 0)]
+ioda>=1000 1251 countries 229 unannotated 1201 ratio to annotations 20.5
+top countries [('Cape Verde', 118), ('Iraq', 43), ('Norfolk Island', 42), ('United Arab Emirates', 37), ('Northern Mariana Islands', 36), ('Congo', 36), ('Belarus', 32), ('Cote D Ivoire', 31), ('Haiti', 29), ('Georgia', 21)]
+unannotated by datasource [('ping-slash24', 471), ('gtr', 366), ('merit-nt', 219), ('bgp', 145)]
+>=20 signals: 13 countries 485 events 39% of them Radar-annotated: ['Cote D Ivoire', 'Haiti', 'Iraq']
