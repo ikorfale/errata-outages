@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T15:15Z",
+ "checked": "2026-11-30T18:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -71,6 +71,54 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:q0nqk53hcvtt",
+   "first_seen": "2026-11-30T18:17:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-30T18:12Z",
+   "url": "https://stspg.io/v0xpv34hk838",
+   "text": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Toll-Free.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -  Operational)\nVeriz"
+  },
+  {
+   "key": "sp:twilio:fwr5h92x09qt",
+   "first_seen": "2026-11-30T18:02:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-30T17:59Z",
+   "url": "https://stspg.io/vdwr1j4yrd4n",
+   "text": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Short-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVeri"
+  },
+  {
+   "key": "sp:twilio:hzqht4l00lvs",
+   "first_seen": "2026-11-30T16:46:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Unable to Add Funds via Console",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-11-30T16:38Z",
+   "url": "https://stspg.io/ts4hlyv4yxbl",
+   "text": "Our engineers are continuing to investigate the issue. We will provide another update in an hour or sooner."
+  },
+  {
+   "key": "sp:twilio:wlkw4zs7yfwy",
+   "first_seen": "2026-11-30T16:15:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to 1&1 Germany",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-11-30T16:10Z",
+   "url": "https://stspg.io/kylzykk72g95",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to 1&1 network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
    "key": "sp:openai:01M8PEZ6ST0071XMVZ4067FTR0",
    "first_seen": "2026-11-30T15:00:19Z",
    "source": "OpenAI",
@@ -94,7 +142,7 @@
    "status": "identified",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
@@ -284,7 +332,7 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
