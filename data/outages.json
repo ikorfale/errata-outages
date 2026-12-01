@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T03:13Z",
+ "checked": "2026-12-01T06:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -70,6 +70,32 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:vkgw4hm3gsvl",
+   "first_seen": "2026-12-01T06:00:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Claro Chile",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-01T05:55Z",
+   "url": "https://stspg.io/q8hqxwbv81fk",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:zoom:c8fj5n3flk5j",
+   "first_seen": "2026-12-01T03:43:21Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting Zoom Marketplace App",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-01T03:37Z",
+   "url": "https://stspg.io/zy0rvr9y53bw",
+   "text": "The issue preventing users from accessing the Marketplace through the Zoom app has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-01T04:30Z",
+   "hours": 0.9
+  },
   {
    "key": "sp:coinbase:jmq31z9j8tnq",
    "first_seen": "2026-12-01T00:40:20Z",
@@ -169,10 +195,10 @@
    "sector": "comms",
    "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-30T18:35Z",
    "url": "https://stspg.io/9nd2fns7kj1h",
-   "text": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\nAltice (status - Operational)\nAppalachian Wireless (status - Delays)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new info"
+   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Long-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:q0nqk53hcvtt",
@@ -184,7 +210,9 @@
    "status": "monitoring",
    "started": "2026-11-30T18:12Z",
    "url": "https://stspg.io/v0xpv34hk838",
-   "text": "Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-01T04:30Z",
+   "hours": 10.3
   },
   {
    "key": "sp:twilio:fwr5h92x09qt",
@@ -193,10 +221,10 @@
    "sector": "comms",
    "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-30T17:59Z",
    "url": "https://stspg.io/vdwr1j4yrd4n",
-   "text": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Operational)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Operational) \n\nPuerto Rico:\nLiberty (status -  Operational)\n\nWe are actively working with our carrier partners to resolve the issue,"
+   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:hzqht4l00lvs",
@@ -452,7 +480,7 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",

@@ -1,4 +1,8 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-01T05:55Z,,,Twilio,comms,minor,investigating,SMS Delivery Delays from Twilio to Claro Chile,https://stspg.io/q8hqxwbv81fk,Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.,sp:twilio:vkgw4hm3gsvl,2026-12-01T06:00:20Z
+2026-12-01T03:37Z,2026-12-01T04:30Z,0.9,Zoom,comms,minor,monitoring,Service Degradation Affecting Zoom Marketplace App,https://stspg.io/zy0rvr9y53bw,"The issue preventing users from accessing the Marketplace through the Zoom app has been successfully resolved. 
+
+Our team will continue to monitor the situation closely and keep you informed of any further developments.",sp:zoom:c8fj5n3flk5j,2026-12-01T03:43:21Z
 2026-12-01T00:39Z,,,Coinbase,crypto,major,investigating,Paused Sends/Receives - Cosmos (ATOM),https://stspg.io/r8txyjzhp5cf,"The Cosmos team has paused transactions on the Cosmos blockchain. 
 
 As a result, we have paused sends and receives of ATOM and have moved our ATOM trading pairs to limit-only mode on Coinbase Exchange, Coinbase Advanced and Coinbase Prime. Limit orders can be placed and canceled, and matches may occur. Market orders cannot be submitted. Fiat deposits and withdrawals are not affected. 
@@ -10,33 +14,9 @@ We will pro",sp:coinbase:jmq31z9j8tnq,2026-12-01T00:40:20Z
 2026-11-30T23:23Z,,,Gemini (exchange),crypto,minor,investigating,Cosmos Hub has halted upstream.,https://stspg.io/18zktdl2d36m,Cosmos deposits and withdraws are down until patched upstream. All customer accounts and funds remain completely secure. Updates will be provided once they are available.,sp:gemini:v5ttl683wgnw,2026-11-30T23:25:17Z
 2026-11-30T21:08Z,2026-11-30T22:06Z,1.0,Twilio,comms,minor,monitoring,Verification Inquiry Creation Failures,https://stspg.io/t4nrfy1m64ht,Identity and business verification steps are now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.,sp:twilio:9t2168jn6ndf,2026-11-30T21:21:18Z
 2026-11-30T20:45Z,2026-11-30T21:51Z,1.1,OpenAI,ai,major,monitoring,Elevated errors in ChatGPT,https://status.openai.com,"We’ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We’re monitoring the affected services to confirm recovery.",sp:openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ,2026-11-30T20:51:17Z
-2026-11-30T18:35Z,,,Twilio,comms,minor,investigating,SMS Delivery Status From Twilio Long-Codes to US/CA Carriers,https://stspg.io/9nd2fns7kj1h,"Please find the current delivery status for the major carriers below:
-
-United States:
-
-AT&T (status - Operational)
-T-Mobile (status - Operational)
-Verizon (status - Operational)
-Altice (status - Operational)
-Appalachian Wireless (status - Delays)
-
-We are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new info",sp:twilio:q1wq74knn6h9,2026-11-30T18:47:21Z
-2026-11-30T18:12Z,,,Twilio,comms,minor,monitoring,SMS Delivery Status From Twilio Toll-Free to US/CA Carriers,https://stspg.io/v0xpv34hk838,"Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",sp:twilio:q0nqk53hcvtt,2026-11-30T18:17:20Z
-2026-11-30T17:59Z,,,Twilio,comms,minor,investigating,SMS Delivery Status From Twilio Short-Codes to US/CA Carriers,https://stspg.io/vdwr1j4yrd4n,"Please find the current delivery status for the major carriers below:
-
-United States:
-
-AT&T (status - Operational)
-T-Mobile (status - Operational)
-Verizon (status -  Operational) 
-Altice (status -  Operational)
-Appalachian Wireless (status - Delays) 
-Telnyx (status - Operational) 
-
-Puerto Rico:
-Liberty (status -  Operational)
-
-We are actively working with our carrier partners to resolve the issue,",sp:twilio:fwr5h92x09qt,2026-11-30T18:02:20Z
+2026-11-30T18:35Z,,,Twilio,comms,minor,monitoring,SMS Delivery Status From Twilio Long-Codes to US/CA Carriers,https://stspg.io/9nd2fns7kj1h,"Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Long-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",sp:twilio:q1wq74knn6h9,2026-11-30T18:47:21Z
+2026-11-30T18:12Z,2026-12-01T04:30Z,10.3,Twilio,comms,minor,monitoring,SMS Delivery Status From Twilio Toll-Free to US/CA Carriers,https://stspg.io/v0xpv34hk838,"Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",sp:twilio:q0nqk53hcvtt,2026-11-30T18:17:20Z
+2026-11-30T17:59Z,,,Twilio,comms,minor,monitoring,SMS Delivery Status From Twilio Short-Codes to US/CA Carriers,https://stspg.io/vdwr1j4yrd4n,"Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",sp:twilio:fwr5h92x09qt,2026-11-30T18:02:20Z
 2026-11-30T16:38Z,,,Twilio,comms,minor,identified,Unable to Add Funds via Console,https://stspg.io/ts4hlyv4yxbl,Our engineers have identified the cause of the issue where users are unable to add funds through the Twilio Console and are working to deploy a fix. A potential workaround is to use a larger browser window or zoom out on the browser window when accessing this interface in Console. We expect to provide another update in 24 hours or as soon as more information becomes available.,sp:twilio:hzqht4l00lvs,2026-11-30T16:46:17Z
 2026-11-30T16:10Z,2026-11-30T22:38Z,6.5,Twilio,comms,minor,monitoring,SMS Delivery Delays from Twilio to 1&1 Germany,https://stspg.io/kylzykk72g95,We have observed a recovery in SMS delivery from Twilio to 1&1 network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.,sp:twilio:wlkw4zs7yfwy,2026-11-30T16:15:21Z
 2026-11-30T14:50Z,2026-11-30T14:07Z,-0.7,OpenAI,ai,minor,resolved,Elevated errors when loading or resuming conversations in ChatGPT Work and Codex,https://status.openai.com,We are investigating the issue for the listed services.,sp:openai:01M8PEZ6ST0071XMVZ4067FTR0,2026-11-30T15:00:19Z
@@ -56,7 +36,7 @@ We worked to analyse and mitigate this problem.",sp:cloudflare:sq6rtkl7zldz,2026
 2026-11-29T00:22Z,2026-11-29T01:18Z,0.9,Kraken,crypto,minor,monitoring,Connectivity Issues - Kraken Prop,https://stspg.io/5l7n922qbbgs,A fix has been implemented and we are monitoring the results.,sp:kraken:j3t063p434yl,2026-11-29T00:32:21Z
 2026-11-28T22:23Z,2026-11-28T23:15Z,0.9,Cloudflare,cloud,minor,monitoring,Elevated error rates on subset of R2 requests,https://www.cloudflarestatus.com/incidents/l6xx47tc04v3,A fix has been implemented and we are monitoring the results.,sp:cloudflare:l6xx47tc04v3,2026-11-28T22:30:20Z
 2026-11-28T17:15Z,2026-11-29T01:18Z,8.1,Twilio,comms,minor,identified,MMS Delivery Status From Twilio Short-Codes to US/CA Carriers,https://stspg.io/t7ccw4n8px5w,"Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio  Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",sp:twilio:g6dk8jxfs0y0,2026-11-28T17:26:20Z
-2026-11-28T15:30Z,,,Twilio,comms,minor,identified,SMS Delivery Delays from Twilio to MTN Yemen,https://stspg.io/8gnhykvbr6sg,"Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available.",sp:twilio:028bbnwt1p52,2026-11-28T15:40:17Z
+2026-11-28T15:30Z,,,Twilio,comms,minor,identified,SMS Delivery Delays from Twilio to MTN Yemen,https://stspg.io/8gnhykvbr6sg,"Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",sp:twilio:028bbnwt1p52,2026-11-28T15:40:17Z
 2026-11-28T15:08Z,2026-11-29T06:06Z,15.0,Twilio,comms,minor,monitoring,SMS Delivery Receipt Delays from Twilio to Safaricom Kenya,https://stspg.io/c31gg6w2lqzz,We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.,sp:twilio:r6rwrspv15yg,2026-11-28T15:10:17Z
 2026-11-28T14:40Z,2026-11-28T19:58Z,5.3,Twilio,comms,minor,monitoring,SMS Delivery Delays from Twilio to MTN Ethiopia,https://stspg.io/ynhyryz1z671,We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ethiopia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.,sp:twilio:6gdf6jpstjp8,2026-11-28T14:54:20Z
 2026-11-28T14:33Z,2026-11-28T15:10Z,0.6,Cloudflare,cloud,minor,investigating,"Increased HTTP 5xx Errors in Bangkok, Thailand region",https://www.cloudflarestatus.com/incidents/gi1o8ptw764t,"Cloudflare is investigating an increased level of HTTP 5xx errors in Bangkok, Thailand region (BKK). We are working to analyse and mitigate this problem. More updates to follow shortly.",sp:cloudflare:gi1o8ptw764t,2026-11-28T14:38:20Z
