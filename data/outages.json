@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T00:10Z",
+ "checked": "2026-12-01T03:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -70,6 +70,44 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:coinbase:jmq31z9j8tnq",
+   "first_seen": "2026-12-01T00:40:20Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Paused Sends/Receives - Cosmos (ATOM)",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-01T00:39Z",
+   "url": "https://stspg.io/r8txyjzhp5cf",
+   "text": "The Cosmos team has paused transactions on the Cosmos blockchain. \n\nAs a result, we have paused sends and receives of ATOM and have moved our ATOM trading pairs to limit-only mode on Coinbase Exchange, Coinbase Advanced and Coinbase Prime. Limit orders can be placed and canceled, and matches may occur. Market orders cannot be submitted. Fiat deposits and withdrawals are not affected. \n\nWe will pro"
+  },
+  {
+   "key": "sp:kraken:q5nh2xffrc7x",
+   "first_seen": "2026-12-01T00:25:20Z",
+   "source": "Kraken",
+   "sector": "crypto",
+   "title": "Cosmos (ATOM) – Emergency Chain Halt and Upgrade",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-01T00:22Z",
+   "url": "https://stspg.io/5knl1tm0vftc",
+   "text": "The Cosmos Hub network has been intentionally halted by Cosmos as part of an emergency network-wide response. Deposits and withdrawals may be delayed at this time. All other funding methods are operating normally. We will keep you updated."
+  },
+  {
+   "key": "sp:cloudflare:16xh271yzdvu",
+   "first_seen": "2026-12-01T03:13:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Seoul, South Korea",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-01T00:00Z",
+   "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu",
+   "text": "Between 2026-12-01 00:00 UTC and 2026-12-01 02:06 UTC, customers may have experienced increased latency for traffic connectivity to Seoul, South Korea. This issue is now resolved",
+   "ended": "2026-12-01T02:06Z",
+   "hours": 2.1
+  },
   {
    "key": "sp:cloudflare:zjz0mjlrqcm1",
    "first_seen": "2026-11-30T23:40:17Z",
@@ -146,7 +184,7 @@
    "status": "monitoring",
    "started": "2026-11-30T18:12Z",
    "url": "https://stspg.io/v0xpv34hk838",
-   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:fwr5h92x09qt",
@@ -158,7 +196,7 @@
    "status": "investigating",
    "started": "2026-11-30T17:59Z",
    "url": "https://stspg.io/vdwr1j4yrd4n",
-   "text": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Monitoring)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Monitoring) \n\nPuerto Rico:\nLiberty (status -  Operational)\n\nWe are actively working with our carrier partners to resolve the issue, a"
+   "text": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Operational)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Operational) \n\nPuerto Rico:\nLiberty (status -  Operational)\n\nWe are actively working with our carrier partners to resolve the issue,"
   },
   {
    "key": "sp:twilio:hzqht4l00lvs",
