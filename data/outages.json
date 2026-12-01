@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T12:20Z",
+ "checked": "2026-12-01T15:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -70,6 +70,72 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:hzqht4l00lvs",
+   "first_seen": "2026-11-30T16:46:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Unable to Add Funds via Console",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-01T14:44Z",
+   "url": "https://stspg.io/ts4hlyv4yxbl",
+   "text": "Adding funds through the Twilio Console is now operating normally. We will continue to monitor for system stability. We'll provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+   "first_seen": "2026-12-01T14:51:20Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-01T14:43Z",
+   "url": "https://status.openai.com",
+   "text": "Users are experiencing errors starting and continuing ChatGPT conversations across plans, as well as creating and resuming Codex threads. We are working to mitigate the issue.\n\nWe are working on implementing a mitigation.",
+   "ended": "2026-12-01T15:22Z",
+   "hours": 0.6
+  },
+  {
+   "key": "sp:cloudflare:9j0v2pfm08sk",
+   "first_seen": "2026-12-01T14:06:18Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Analytics API Increased Latency",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-01T13:52Z",
+   "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk",
+   "text": "Cloudflare is investigating an increased latency when interacting Analytics API, this can also affect availability. We are working to analyse and mitigate this problem. More updates to follow shortly.",
+   "ended": "2026-12-01T14:03Z",
+   "hours": 0.2
+  },
+  {
+   "key": "sp:cloudflare:9lpxs06u3wc2",
+   "first_seen": "2026-12-01T13:51:18Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Dashboard and API errors",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-01T13:46Z",
+   "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-01T14:21Z",
+   "hours": 0.6
+  },
+  {
+   "key": "sp:zoom:61klsh4c16ts",
+   "first_seen": "2026-12-01T12:50:20Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-01T12:45Z",
+   "url": "https://stspg.io/bl75vnhj3bjz",
+   "text": "We have successfully identified the root cause affecting Zoom Phone Outbound Calls for a Subset of Users in China.\n\nOur team is actively working with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+  },
   {
    "key": "sp:scaleway:mqz5stx9dm65",
    "first_seen": "2026-12-01T10:19:17Z",
@@ -259,18 +325,6 @@
    "hours": 15.6
   },
   {
-   "key": "sp:twilio:hzqht4l00lvs",
-   "first_seen": "2026-11-30T16:46:17Z",
-   "source": "Twilio",
-   "sector": "comms",
-   "title": "Unable to Add Funds via Console",
-   "impact": "minor",
-   "status": "identified",
-   "started": "2026-11-30T16:38Z",
-   "url": "https://stspg.io/ts4hlyv4yxbl",
-   "text": "Our engineers have identified the cause of the issue where users are unable to add funds through the Twilio Console and are working to deploy a fix. A potential workaround is to use a larger browser window or zoom out on the browser window when accessing this interface in Console. We expect to provide another update in 24 hours or as soon as more information becomes available."
-  },
-  {
    "key": "sp:twilio:wlkw4zs7yfwy",
    "first_seen": "2026-11-30T16:15:21Z",
    "source": "Twilio",
@@ -458,7 +512,9 @@
    "status": "monitoring",
    "started": "2026-11-29T00:52Z",
    "url": "https://stspg.io/5lv9x1tn9t2b",
-   "text": "We have implemented a fix and we can see that the Object Storage functionality has resumed and we are currently not seeing any timeouts or latency. We will continue to monitor the results."
+   "text": "We have implemented a fix and we can see that the Object Storage functionality has resumed and we are currently not seeing any timeouts or latency. We will continue to monitor the results.",
+   "ended": "2026-12-01T12:50Z",
+   "hours": 60.0
   },
   {
    "key": "sp:kraken:j3t063p434yl",
