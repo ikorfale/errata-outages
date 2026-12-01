@@ -1,0 +1,4894 @@
+{
+ "month": "2026-11",
+ "fetched": "2026-12-01T00:37:06Z",
+ "providers": {
+  "Cloudflare": {
+   "sector": "cloud",
+   "truncated": true,
+   "incidents": [
+    {
+     "id": "zjz0mjlrqcm1",
+     "name": "Cloudflare Workers API errors during script uploads",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T23:31:16.510Z",
+     "started_at": "2026-11-30T23:31:16.510Z",
+     "resolved_at": "2026-11-30T23:47:49.019Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+     "components": [
+      "Workers",
+      "Dashboard",
+      "API"
+     ]
+    },
+    {
+     "id": "41yg9vcjbt2a",
+     "name": "R2 elevated 500 errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T12:30:21.123Z",
+     "started_at": "2026-11-30T12:30:21.123Z",
+     "resolved_at": "2026-11-30T13:22:10.460Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+     "components": [
+      "R2"
+     ]
+    },
+    {
+     "id": "w4ln07q2sqx0",
+     "name": "R2 elevated 500 errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T14:08:37.086Z",
+     "started_at": "2026-11-30T06:00:00.000Z",
+     "resolved_at": "2026-11-30T12:41:00.000Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
+     "components": [
+      "R2"
+     ]
+    },
+    {
+     "id": "sq6rtkl7zldz",
+     "name": "Network Performance Issues in Paris, France",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T18:04:58.354Z",
+     "started_at": "2026-11-30T10:16:00.000Z",
+     "resolved_at": "2026-11-30T10:21:00.000Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
+     "components": []
+    },
+    {
+     "id": "l5uf6ck9jgpb",
+     "name": "Availability issues affecting Workers AI Deepgram models",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-29T02:54:01.998Z",
+     "started_at": "2026-11-29T02:54:01.999Z",
+     "resolved_at": "2026-11-29T03:24:47.547Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+     "components": [
+      "Workers AI"
+     ]
+    },
+    {
+     "id": "l6xx47tc04v3",
+     "name": "Elevated error rates on subset of R2 requests",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-28T22:23:57.940Z",
+     "started_at": "2026-11-28T22:23:57.940Z",
+     "resolved_at": "2026-11-28T23:08:07.096Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
+     "components": [
+      "R2"
+     ]
+    },
+    {
+     "id": "gi1o8ptw764t",
+     "name": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-28T14:33:43.305Z",
+     "started_at": "2026-11-28T14:33:43.305Z",
+     "resolved_at": "2026-11-28T15:07:10.809Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
+     "components": []
+    },
+    {
+     "id": "27xnfvjy0n6j",
+     "name": "Email Delivery Delays",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-28T07:21:21.338Z",
+     "started_at": "2026-11-28T07:21:21.338Z",
+     "resolved_at": "2026-11-28T09:23:38.704Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
+     "components": [
+      "Dashboard"
+     ]
+    },
+    {
+     "id": "j7ihgms4mvhb",
+     "name": "Elevated Errors for Cloudflare Workers Subrequests",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-28T04:45:43.228Z",
+     "started_at": "2026-11-28T04:45:43.228Z",
+     "resolved_at": "2026-11-28T05:38:42.819Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
+     "components": [
+      "Workers",
+      "Atlanta, United States - (ATL)",
+      "Columbus, United States - (CMH)",
+      "Dallas, United States - (DFW)",
+      "São Paulo, Brazil - (GRU)"
+     ]
+    },
+    {
+     "id": "955xa7dtx0ca",
+     "name": "Cloudflare University website unavailable",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T14:49:03.546Z",
+     "started_at": "2026-11-27T14:49:03.546Z",
+     "resolved_at": "2026-11-27T15:05:32.622Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca",
+     "components": []
+    },
+    {
+     "id": "xiqj67vl5pqm",
+     "name": "Cloudflare Dashboard and Cloudflare API service issues",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-26T16:03:50.006Z",
+     "started_at": "2026-11-26T16:03:50.006Z",
+     "resolved_at": "2026-11-26T18:17:04.572Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm",
+     "components": [
+      "Dashboard",
+      "API"
+     ]
+    },
+    {
+     "id": "filussqshtfq",
+     "name": "AI Gateway – Elevated errors for Gemini 4 models using Unified Billing",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T14:19:51.141Z",
+     "started_at": "2026-11-26T14:19:51.141Z",
+     "resolved_at": "2026-11-26T18:07:04.835Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/filussqshtfq",
+     "components": [
+      "AI Gateway"
+     ]
+    },
+    {
+     "id": "6crqy1zulybd",
+     "name": "Workers AI - Deepseek Flash increased errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T14:41:21.826Z",
+     "started_at": "2026-11-26T14:41:21.826Z",
+     "resolved_at": "2026-11-26T14:42:37.764Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/6crqy1zulybd",
+     "components": [
+      "Workers AI"
+     ]
+    },
+    {
+     "id": "mkudgr09g9ax",
+     "name": "RealTimeKit Recording Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T09:26:11.090Z",
+     "started_at": "2026-11-26T09:26:11.090Z",
+     "resolved_at": "2026-11-26T10:05:20.593Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/mkudgr09g9ax",
+     "components": [
+      "RealtimeKit"
+     ]
+    },
+    {
+     "id": "qlwszxx4667e",
+     "name": "Cloudflare Billing Issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T09:28:58.473Z",
+     "started_at": "2026-11-26T09:28:58.472Z",
+     "resolved_at": "2026-11-26T09:37:54.438Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/qlwszxx4667e",
+     "components": [
+      "Subscriptions",
+      "R2"
+     ]
+    },
+    {
+     "id": "ef6928vi0mic",
+     "name": "Elevated R2 Latency",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T20:08:42.535Z",
+     "started_at": "2026-11-25T20:08:42.535Z",
+     "resolved_at": "2026-11-26T00:11:05.494Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/ef6928vi0mic",
+     "components": [
+      "Stream",
+      "Pipelines",
+      "R2"
+     ]
+    },
+    {
+     "id": "2quqh864hxdi",
+     "name": "Elevated R2 errors for buckets in APAC region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T16:50:45.239Z",
+     "started_at": "2026-11-25T16:50:45.239Z",
+     "resolved_at": "2026-11-25T20:03:49.798Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi",
+     "components": [
+      "R2"
+     ]
+    },
+    {
+     "id": "vk87u9j2g6if",
+     "name": "Some customers cannot create monitors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T16:42:03.442Z",
+     "started_at": "2026-11-25T16:42:03.442Z",
+     "resolved_at": "2026-11-25T17:48:50.696Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/vk87u9j2g6if",
+     "components": [
+      "Notifications"
+     ]
+    },
+    {
+     "id": "xufkpdtfdglk",
+     "name": "Firewall Configuration Delay",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T07:24:35.866Z",
+     "started_at": "2026-11-25T07:24:35.866Z",
+     "resolved_at": "2026-11-25T09:11:39.926Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/xufkpdtfdglk",
+     "components": [
+      "Network",
+      "Firewall"
+     ]
+    },
+    {
+     "id": "no721jcnlrbh",
+     "name": "Magic Transit Degraded Performance",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-24T11:29:22.902Z",
+     "started_at": "2026-11-24T11:29:22.902Z",
+     "resolved_at": "2026-11-25T08:16:26.220Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/no721jcnlrbh",
+     "components": [
+      "Magic Transit"
+     ]
+    },
+    {
+     "id": "lqojvojhdcjv",
+     "name": "Elevated number of 5xx errors in Frankfurt",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T03:03:35.203Z",
+     "started_at": "2026-11-25T02:35:00.000Z",
+     "resolved_at": "2026-11-25T02:45:00.000Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/lqojvojhdcjv",
+     "components": [
+      "Network",
+      "Frankfurt, Germany - (FRA)"
+     ]
+    },
+    {
+     "id": "k8utv1c3ubf2",
+     "name": "R2 elevated errors and timeouts for requests from South America",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T21:54:25.621Z",
+     "started_at": "2026-11-24T21:54:25.621Z",
+     "resolved_at": "2026-11-25T00:12:11.962Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/k8utv1c3ubf2",
+     "components": [
+      "R2"
+     ]
+    },
+    {
+     "id": "x5ma22sji8wi",
+     "name": "Issues with Email Routing in France",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T13:38:40.144Z",
+     "started_at": "2026-11-24T13:38:40.144Z",
+     "resolved_at": "2026-11-24T22:42:43.265Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/x5ma22sji8wi",
+     "components": [
+      "Email Routing"
+     ]
+    },
+    {
+     "id": "00dp7cliyqqt",
+     "name": "Cloudflare Workers API – Delayed or Inconsistent Responses",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T13:52:11.144Z",
+     "started_at": "2026-11-23T13:52:11.144Z",
+     "resolved_at": "2026-11-24T21:35:41.514Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/00dp7cliyqqt",
+     "components": [
+      "Workers"
+     ]
+    },
+    {
+     "id": "idlaxmxz4unz",
+     "name": "Increased Errors for Durable Objects in Seattle",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T07:25:34.236Z",
+     "started_at": "2026-11-24T07:25:34.236Z",
+     "resolved_at": "2026-11-24T08:26:20.047Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/idlaxmxz4unz",
+     "components": [
+      "Durable Objects",
+      "Seattle, United States - (SEA)"
+     ]
+    },
+    {
+     "id": "pnfv9wfy2q4y",
+     "name": "Increased HTTP 5xx Errors in Brussels",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T02:34:56.549Z",
+     "started_at": "2026-11-23T02:34:56.549Z",
+     "resolved_at": "2026-11-23T02:46:14.797Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/pnfv9wfy2q4y",
+     "components": [
+      "Network",
+      "Brussels, Belgium - (BRU)"
+     ]
+    },
+    {
+     "id": "d2m4kw94ut4f",
+     "name": "Network Performance Issues in Chicago datacenter (ORD)",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-22T00:32:59.264Z",
+     "started_at": "2026-11-22T00:32:59.263Z",
+     "resolved_at": "2026-11-22T01:11:58.075Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f",
+     "components": [
+      "Durable Objects",
+      "D1",
+      "Chicago, United States - (ORD)",
+      "R2"
+     ]
+    },
+    {
+     "id": "oz6to8yacrxe",
+     "name": "Network Performance Issues in Washington, DC datacenter (IAD)",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T20:35:16.792Z",
+     "started_at": "2026-11-20T20:35:16.792Z",
+     "resolved_at": "2026-11-21T07:44:10.787Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/oz6to8yacrxe",
+     "components": [
+      "Network"
+     ]
+    },
+    {
+     "id": "xsgbfncq7of7",
+     "name": "Cache Purging Delays in Amsterdam",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T18:00:33.129Z",
+     "started_at": "2026-11-20T18:00:33.128Z",
+     "resolved_at": "2026-11-20T19:41:49.904Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/xsgbfncq7of7",
+     "components": [
+      "CDN Cache Purge"
+     ]
+    },
+    {
+     "id": "iysf3fasf7wn",
+     "name": "Cloudflare Dashboard and Cloudflare API service issues in EU region",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-20T18:24:29.481Z",
+     "started_at": "2026-11-20T18:24:29.481Z",
+     "resolved_at": "2026-11-20T18:53:14.770Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/iysf3fasf7wn",
+     "components": []
+    },
+    {
+     "id": "4lv21sf5fzhm",
+     "name": "Network Performance Issues in Miami",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T05:00:56.036Z",
+     "started_at": "2026-11-20T05:00:56.036Z",
+     "resolved_at": "2026-11-20T14:28:03.009Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/4lv21sf5fzhm",
+     "components": [
+      "Miami, United States - (MIA)"
+     ]
+    },
+    {
+     "id": "pfwuex7qix27",
+     "name": " R2 and Durable Objects availability issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T02:52:58.156Z",
+     "started_at": "2026-11-20T02:52:58.155Z",
+     "resolved_at": "2026-11-20T04:35:18.149Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/pfwuex7qix27",
+     "components": [
+      "Durable Objects",
+      "R2"
+     ]
+    },
+    {
+     "id": "ljrvdciu7syf",
+     "name": "Observability ingestion delay and query failures",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T16:30:04.141Z",
+     "started_at": "2026-11-19T16:30:04.141Z",
+     "resolved_at": "2026-11-19T21:55:44.489Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/ljrvdciu7syf",
+     "components": [
+      "Workers",
+      "Workers Observability"
+     ]
+    },
+    {
+     "id": "5pe5mb9fefi8",
+     "name": "Durable Objects and D1 – Increased Errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T13:05:04.489Z",
+     "started_at": "2026-11-19T13:05:04.488Z",
+     "resolved_at": "2026-11-19T13:37:02.379Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/5pe5mb9fefi8",
+     "components": [
+      "Durable Objects",
+      "D1"
+     ]
+    },
+    {
+     "id": "sd2sya0mc6df",
+     "name": "Cloudflare Access Issue",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T06:48:06.017Z",
+     "started_at": "2026-11-19T06:48:06.017Z",
+     "resolved_at": "2026-11-19T08:56:14.612Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/sd2sya0mc6df",
+     "components": [
+      "Access"
+     ]
+    },
+    {
+     "id": "f33c51cw0ojd",
+     "name": "Degraded connectivity between Europe and Asia Pacific",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T22:26:41.943Z",
+     "started_at": "2026-11-18T22:26:41.943Z",
+     "resolved_at": "2026-11-19T03:19:28.782Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/f33c51cw0ojd",
+     "components": [
+      "Cache Reserve",
+      "D1",
+      "R2"
+     ]
+    },
+    {
+     "id": "9zpa7own49hb",
+     "name": "Increased latency on Analytics API (GraphQL) queries",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T20:35:12.303Z",
+     "started_at": "2026-11-18T20:35:12.303Z",
+     "resolved_at": "2026-11-18T23:22:32.893Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/9zpa7own49hb",
+     "components": []
+    },
+    {
+     "id": "2wjvsj2kqt07",
+     "name": "R2 Downloads Stalling in Japan",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T13:45:19.653Z",
+     "started_at": "2026-11-18T13:45:19.653Z",
+     "resolved_at": "2026-11-18T15:03:07.334Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/2wjvsj2kqt07",
+     "components": [
+      "R2"
+     ]
+    },
+    {
+     "id": "76lqmua6x3tk",
+     "name": "Network Performance Issues in North America",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T10:56:57.188Z",
+     "started_at": "2026-11-18T07:00:00.000Z",
+     "resolved_at": "2026-11-18T10:00:00.000Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/76lqmua6x3tk",
+     "components": [
+      "Network"
+     ]
+    },
+    {
+     "id": "njt9j3k2zdfw",
+     "name": "Network disruption across multiple colocations in India",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T08:04:29.059Z",
+     "started_at": "2026-11-18T08:04:29.058Z",
+     "resolved_at": "2026-11-18T08:46:42.445Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/njt9j3k2zdfw",
+     "components": [
+      "Ahmedabad, India - (AMD)",
+      "Hyderabad, India - (HYD)",
+      "Kanpur, India - (KNU)",
+      "Mumbai, India - (BOM)",
+      "Nagpur, India - (NAG)",
+      "New Delhi, India - (DEL)",
+      "Patna, India - (PAT)"
+     ]
+    },
+    {
+     "id": "k3r9i5tbre4i",
+     "name": "Network Performance Issues in Paris",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T03:39:01.644Z",
+     "started_at": "2026-11-18T03:39:01.643Z",
+     "resolved_at": "2026-11-18T04:51:31.574Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/k3r9i5tbre4i",
+     "components": [
+      "Network",
+      "Cloud Network Interconnect (CNI)",
+      "Paris, France - (CDG)"
+     ]
+    },
+    {
+     "id": "sv9tnfpjiojf",
+     "name": "Errors and stalled predictions on some models",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T15:02:47.698Z",
+     "started_at": "2026-11-17T15:02:47.698Z",
+     "resolved_at": "2026-11-18T03:23:23.095Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/sv9tnfpjiojf",
+     "components": [
+      "Replicate"
+     ]
+    },
+    {
+     "id": "pi6wgeh78wsn",
+     "name": "Elevated 5xx error rates and latency in Mumbai",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T04:05:37.087Z",
+     "started_at": "2026-11-18T02:31:00.000Z",
+     "resolved_at": "2026-11-18T03:04:00.000Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/pi6wgeh78wsn",
+     "components": [
+      "Mumbai, India - (BOM)"
+     ]
+    },
+    {
+     "id": "0jozucwnpzy0",
+     "name": "Cloudflare Access Issue",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T01:10:14.795Z",
+     "started_at": "2026-11-18T01:10:14.795Z",
+     "resolved_at": "2026-11-18T02:39:55.324Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/0jozucwnpzy0",
+     "components": [
+      "Access"
+     ]
+    },
+    {
+     "id": "ylj5po752g6h",
+     "name": "Issues with Durable Objects and Dependent Services",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T21:56:07.722Z",
+     "started_at": "2026-11-17T21:56:07.721Z",
+     "resolved_at": "2026-11-18T00:17:28.046Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/ylj5po752g6h",
+     "components": [
+      "Durable Objects",
+      "Stream",
+      "Containers"
+     ]
+    },
+    {
+     "id": "gcn9xop0f7zm",
+     "name": "R2 elevated errors and timeouts for requests from South America",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T20:05:29.550Z",
+     "started_at": "2026-11-17T20:05:29.548Z",
+     "resolved_at": "2026-11-17T22:08:34.050Z",
+     "shortlink": "https://www.cloudflarestatus.com/incidents/gcn9xop0f7zm",
+     "components": [
+      "R2"
+     ]
+    }
+   ]
+  },
+  "Akamai": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "jkbdjhj81cx5",
+     "name": "Customer Security Advisory: Remote code execution vulnerability in the Apache HTTP Server's HTTP/2 module",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T09:13:17.669Z",
+     "started_at": "2026-11-17T12:46:32.000Z",
+     "resolved_at": "2026-11-28T08:11:26.970Z",
+     "shortlink": "https://stspg.io/922154lrzy5x",
+     "components": [
+      "Customer Security Advisory"
+     ]
+    },
+    {
+     "id": "b0yvz1f8lw49",
+     "name": "Intermittent edge delivery issues with HTTP/3",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-27T04:26:01.568Z",
+     "started_at": "2026-11-27T04:26:01.559Z",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/38hb8kv3kqcy",
+     "components": [
+      "Edge Delivery"
+     ]
+    },
+    {
+     "id": "bjf3f254x3rd",
+     "name": "Reporting Issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T03:20:17.463Z",
+     "started_at": "2026-11-20T03:20:17.454Z",
+     "resolved_at": "2026-11-23T10:01:37.124Z",
+     "shortlink": "https://stspg.io/h7t3df7yqy78",
+     "components": [
+      "Reporting"
+     ]
+    },
+    {
+     "id": "fpl81fs7k2j9",
+     "name": "Edge Delivery Issues in Singapore and Japan Regions",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T17:40:53.132Z",
+     "started_at": "2026-11-18T12:00:30.000Z",
+     "resolved_at": "2026-11-21T00:04:06.000Z",
+     "shortlink": "https://stspg.io/9bd5p0mp63f7",
+     "components": [
+      "Edge Delivery"
+     ]
+    },
+    {
+     "id": "jhgty2v0v2z8",
+     "name": "Configuration Deployment delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T13:08:00.277Z",
+     "started_at": "2026-11-18T13:39:43.000Z",
+     "resolved_at": "2026-11-18T22:37:19.094Z",
+     "shortlink": "https://stspg.io/28z0jdht2mtx",
+     "components": [
+      "Cloudlets",
+      "Configuration Deployment",
+      "Edge Delivery",
+      "Edge DNS"
+     ]
+    },
+    {
+     "id": "b911nmqjbdwk",
+     "name": "Application Load Balancer reporting availability issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T03:49:00.200Z",
+     "started_at": "2026-11-16T03:49:00.189Z",
+     "resolved_at": "2026-11-16T14:36:40.529Z",
+     "shortlink": "https://stspg.io/5lvsz4syndn9",
+     "components": [
+      "Reporting"
+     ]
+    },
+    {
+     "id": "j6wjy0jkxgfq",
+     "name": "Email Systems Widespread Outage",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T20:53:57.000Z",
+     "started_at": "2026-11-12T20:53:57.000Z",
+     "resolved_at": "2026-11-13T19:06:36.043Z",
+     "shortlink": "https://stspg.io/kc1vk6kf3wlj",
+     "components": [
+      "Email"
+     ]
+    }
+   ]
+  },
+  "DigitalOcean": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "bdr1xgf08wsr",
+     "name": "Increased Error Rates in SFO3",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T04:37:54.324Z",
+     "started_at": "2026-11-19T04:37:54.314Z",
+     "resolved_at": "2026-11-19T18:04:36.598Z",
+     "shortlink": "https://stspg.io/bnb8ltd5ct7l",
+     "components": [
+      "SFO3"
+     ]
+    }
+   ]
+  },
+  "Akamai Linode": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "bq2s328yfgvl",
+     "name": "Service Issue - Object Storage - EU-central (Frankfurt)",
+     "impact": "minor",
+     "status": "monitoring",
+     "created_at": "2026-11-29T00:52:35.263Z",
+     "started_at": "2026-11-29T00:52:35.250Z",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/5lv9x1tn9t2b",
+     "components": [
+      "EU-Central (Frankfurt) Object Storage"
+     ]
+    },
+    {
+     "id": "qmwj3pny6r6t",
+     "name": "Connectivity Issue - US-East (Newark)",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T03:40:27.884Z",
+     "started_at": "2026-11-25T03:40:27.874Z",
+     "resolved_at": "2026-11-25T18:49:43.354Z",
+     "shortlink": "https://stspg.io/spwyr1807mtt",
+     "components": [
+      "US-East (Newark)"
+     ]
+    },
+    {
+     "id": "hgq6wzfbdr71",
+     "name": "Service Issue - Linode Kubernetes Engine",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T08:27:59.645Z",
+     "started_at": "2026-11-20T08:27:59.635Z",
+     "resolved_at": "2026-11-23T13:49:17.728Z",
+     "shortlink": "https://stspg.io/z5hhd4vz7jfv",
+     "components": [
+      "US-ORD (Chicago)",
+      "US-SEA (Seattle)"
+     ]
+    },
+    {
+     "id": "gwb9gmg6wb26",
+     "name": "Service Issue - Cloud Manager and API",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T22:24:19.601Z",
+     "started_at": "2026-11-17T22:24:19.594Z",
+     "resolved_at": "2026-11-17T22:39:52.500Z",
+     "shortlink": "https://stspg.io/nj2x8w4h71ns",
+     "components": [
+      "Cloud Manager and API"
+     ]
+    },
+    {
+     "id": "nkj77pcz1csp",
+     "name": "Emerging Host Issue",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T12:58:50.991Z",
+     "started_at": "2026-11-05T12:58:50.983Z",
+     "resolved_at": "2026-11-05T17:23:16.138Z",
+     "shortlink": "https://stspg.io/g2k856f6xc7k",
+     "components": [
+      "Linode.com"
+     ]
+    },
+    {
+     "id": "nkcp4cg2lcdr",
+     "name": "Connectivity Issue - FR-PAR-2 (Paris 2)",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-02T18:03:40.827Z",
+     "started_at": "2026-11-02T18:03:40.817Z",
+     "resolved_at": "2026-11-02T20:53:28.808Z",
+     "shortlink": "https://stspg.io/9whblgmkt6x6",
+     "components": [
+      "FR-PAR-2 (Paris 2)"
+     ]
+    }
+   ]
+  },
+  "GitHub": {
+   "sector": "dev",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "0fj57jwq889s",
+     "name": "Incident with Actions",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-29T03:22:08.213Z",
+     "started_at": "2026-11-29T03:22:08.204Z",
+     "resolved_at": "2026-11-29T03:48:17.022Z",
+     "shortlink": "https://stspg.io/16fzv2z31r0q",
+     "components": [
+      "Actions"
+     ]
+    },
+    {
+     "id": "m0wvf9pt3l0l",
+     "name": "LFS degradation for some customers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T23:06:54.830Z",
+     "started_at": "2026-11-25T23:06:54.822Z",
+     "resolved_at": "2026-11-26T00:43:01.069Z",
+     "shortlink": "https://stspg.io/ywpzwl4yl621",
+     "components": []
+    },
+    {
+     "id": "qn8mfv6q5hlx",
+     "name": "Investigating degraded experiences across GitHub products",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-25T15:55:19.609Z",
+     "started_at": "2026-11-25T15:55:19.600Z",
+     "resolved_at": "2026-11-25T16:52:16.287Z",
+     "shortlink": "https://stspg.io/5qj9j0p5g4cr",
+     "components": [
+      "Git Operations",
+      "Webhooks",
+      "API Requests",
+      "Issues",
+      "Pull Requests",
+      "Actions",
+      "Packages",
+      "Pages"
+     ]
+    },
+    {
+     "id": "189rrqcfhc75",
+     "name": "MAI Code 2 Degredation",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T11:58:36.151Z",
+     "started_at": "2026-11-25T11:58:36.144Z",
+     "resolved_at": "2026-11-25T12:03:55.253Z",
+     "shortlink": "https://stspg.io/djn1brd9cmzj",
+     "components": [
+      "Copilot AI Model Providers"
+     ]
+    },
+    {
+     "id": "m0wx9qml7yjh",
+     "name": "Disruption with Code Completions and Next Edit Suggestions",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-25T00:08:17.974Z",
+     "started_at": "2026-11-25T00:08:17.965Z",
+     "resolved_at": "2026-11-25T01:15:18.733Z",
+     "shortlink": "https://stspg.io/bk5200jsb13k",
+     "components": []
+    },
+    {
+     "id": "d56dzxzzlw0b",
+     "name": "Degraded Availability for MAI Code 2 in Copilot",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T13:44:07.213Z",
+     "started_at": "2026-11-24T13:44:07.205Z",
+     "resolved_at": "2026-11-24T14:14:05.736Z",
+     "shortlink": "https://stspg.io/d5wbprv122kh",
+     "components": [
+      "Copilot AI Model Providers"
+     ]
+    },
+    {
+     "id": "m310qbkfm3ww",
+     "name": "Disruption with some GitHub services",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T17:06:26.807Z",
+     "started_at": "2026-11-19T17:06:26.800Z",
+     "resolved_at": "2026-11-19T18:17:42.581Z",
+     "shortlink": "https://stspg.io/pvjz2g01trc7",
+     "components": []
+    },
+    {
+     "id": "gp7nhc88bwv9",
+     "name": "Degraded availability for GPT-6 Luna in Copilot",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T15:56:02.730Z",
+     "started_at": "2026-11-19T15:56:02.723Z",
+     "resolved_at": "2026-11-19T16:37:00.866Z",
+     "shortlink": "https://stspg.io/vv0kzmyd9wqs",
+     "components": [
+      "Copilot AI Model Providers"
+     ]
+    },
+    {
+     "id": "891rm8181xdf",
+     "name": "Degraded Availability for MAI Code 2 Flash in Copilot",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T09:00:12.808Z",
+     "started_at": "2026-11-18T09:00:12.799Z",
+     "resolved_at": "2026-11-18T09:34:15.883Z",
+     "shortlink": "https://stspg.io/3sbmvyy2ctyx",
+     "components": [
+      "Copilot AI Model Providers"
+     ]
+    },
+    {
+     "id": "2zfqmghmg3s3",
+     "name": "Incident with Pull Requests",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T11:59:40.900Z",
+     "started_at": "2026-11-16T11:59:40.892Z",
+     "resolved_at": "2026-11-16T16:26:26.775Z",
+     "shortlink": "https://stspg.io/ljtn69jlt087",
+     "components": [
+      "Pull Requests",
+      "Actions"
+     ]
+    },
+    {
+     "id": "51drrqvsv66g",
+     "name": "Copilot experiencing degraded model availability for some GPT models",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T20:13:51.325Z",
+     "started_at": "2026-11-13T20:13:51.316Z",
+     "resolved_at": "2026-11-13T21:27:59.028Z",
+     "shortlink": "https://stspg.io/cppzsh0j19vy",
+     "components": [
+      "Copilot AI Model Providers"
+     ]
+    },
+    {
+     "id": "1xzmt89vv61l",
+     "name": "Incident with Pull Requests",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-13T15:47:12.290Z",
+     "started_at": "2026-11-13T15:47:12.282Z",
+     "resolved_at": "2026-11-13T18:29:31.624Z",
+     "shortlink": "https://stspg.io/qzj7qjdcr8jc",
+     "components": [
+      "Pull Requests"
+     ]
+    },
+    {
+     "id": "nwbjzl7nfrc2",
+     "name": "Disruption with Email Delivery",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T19:36:45.563Z",
+     "started_at": "2026-11-12T19:36:45.556Z",
+     "resolved_at": "2026-11-12T21:43:56.551Z",
+     "shortlink": "https://stspg.io/lr8v4v8t7gs2",
+     "components": []
+    },
+    {
+     "id": "gl7yhd7jx00v",
+     "name": "Incident with Webhooks API",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T18:43:13.817Z",
+     "started_at": "2026-11-12T18:43:13.810Z",
+     "resolved_at": "2026-11-12T19:33:54.248Z",
+     "shortlink": "https://stspg.io/ns57pv7lmynl",
+     "components": [
+      "Webhooks"
+     ]
+    },
+    {
+     "id": "dvy0t3mvh1lg",
+     "name": "Impact across multiple GitHub products including Actions, Pages, and Copilot products.",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-11T20:48:12.265Z",
+     "started_at": "2026-11-11T20:48:12.260Z",
+     "resolved_at": "2026-11-11T21:21:39.473Z",
+     "shortlink": "https://stspg.io/jdjlq5zjyl48",
+     "components": [
+      "Webhooks",
+      "Actions",
+      "Pages",
+      "Copilot"
+     ]
+    },
+    {
+     "id": "1h2wbly1y72t",
+     "name": "Incident with Webhooks",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T20:22:20.729Z",
+     "started_at": "2026-11-11T20:22:20.718Z",
+     "resolved_at": "2026-11-11T20:26:23.897Z",
+     "shortlink": "https://stspg.io/r0jrtx03yvll",
+     "components": [
+      "Webhooks"
+     ]
+    },
+    {
+     "id": "hnf21m9jkl3c",
+     "name": "Incident with Git Operations and Pull Requests",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-10T16:10:52.174Z",
+     "started_at": "2026-11-10T16:10:52.162Z",
+     "resolved_at": "2026-11-10T17:55:03.552Z",
+     "shortlink": "https://stspg.io/16nsnk2th3rv",
+     "components": [
+      "Pull Requests",
+      "Actions"
+     ]
+    },
+    {
+     "id": "6jm5k16vyhfg",
+     "name": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-09T23:16:32.233Z",
+     "started_at": "2026-11-09T23:16:32.224Z",
+     "resolved_at": "2026-11-10T00:05:52.345Z",
+     "shortlink": "https://stspg.io/t5gqmprtrdf2",
+     "components": [
+      "Copilot",
+      "Copilot AI Model Providers"
+     ]
+    },
+    {
+     "id": "tp8cghg7tlc4",
+     "name": "Incident with Actions and Checks API",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-09T18:12:37.242Z",
+     "started_at": "2026-11-09T18:12:37.232Z",
+     "resolved_at": "2026-11-09T18:59:32.565Z",
+     "shortlink": "https://stspg.io/7yw63xl9ztrv",
+     "components": [
+      "Webhooks",
+      "Actions",
+      "Pages"
+     ]
+    },
+    {
+     "id": "xxb3l2bm76dr",
+     "name": "Incident with Webhooks and Actions",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-09T10:00:35.232Z",
+     "started_at": "2026-11-09T10:00:35.209Z",
+     "resolved_at": "2026-11-09T11:50:35.774Z",
+     "shortlink": "https://stspg.io/4vdghm7tycm4",
+     "components": [
+      "Webhooks",
+      "Actions"
+     ]
+    },
+    {
+     "id": "c9px7cw2ghrs",
+     "name": "Increased timeouts due to surge in anonymous users",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T05:59:07.851Z",
+     "started_at": "2026-11-09T05:59:07.841Z",
+     "resolved_at": "2026-11-09T09:09:56.174Z",
+     "shortlink": "https://stspg.io/jztczfplj6yb",
+     "components": []
+    },
+    {
+     "id": "pyynvrm1vskw",
+     "name": "Increase in timeouts for some unauthenticated users",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-08T10:36:05.481Z",
+     "started_at": "2026-11-08T10:36:05.474Z",
+     "resolved_at": "2026-11-08T12:32:35.611Z",
+     "shortlink": "https://stspg.io/5yt31mfmyc6p",
+     "components": [
+      "API Requests"
+     ]
+    },
+    {
+     "id": "pfbmpxxfq1cy",
+     "name": "Degraded performance for multiple GitHub services",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T23:36:06.204Z",
+     "started_at": "2026-11-05T23:36:06.109Z",
+     "resolved_at": "2026-11-06T00:20:49.344Z",
+     "shortlink": "https://stspg.io/s5bs6jn41fwh",
+     "components": [
+      "Git Operations",
+      "Issues",
+      "Actions",
+      "Pages"
+     ]
+    },
+    {
+     "id": "t89g2q1800fr",
+     "name": "Incident with Actions",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T16:50:11.086Z",
+     "started_at": "2026-11-05T16:50:11.078Z",
+     "resolved_at": "2026-11-05T17:42:35.425Z",
+     "shortlink": "https://stspg.io/lv4q3xm9r0rk",
+     "components": [
+      "Actions"
+     ]
+    },
+    {
+     "id": "h02n9572mx9y",
+     "name": "Incident with Actions",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-04T17:40:33.675Z",
+     "started_at": "2026-11-04T17:40:33.662Z",
+     "resolved_at": "2026-11-04T18:16:08.361Z",
+     "shortlink": "https://stspg.io/7pwv28hvkmz8",
+     "components": [
+      "Actions"
+     ]
+    },
+    {
+     "id": "xr3myzj7ms51",
+     "name": "Incident with Actions and Pages",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-04T16:05:31.580Z",
+     "started_at": "2026-11-04T16:05:31.572Z",
+     "resolved_at": "2026-11-04T17:01:11.503Z",
+     "shortlink": "https://stspg.io/pjgptg3cfc6n",
+     "components": [
+      "Webhooks",
+      "Actions",
+      "Pages"
+     ]
+    },
+    {
+     "id": "smtdswd1h2w4",
+     "name": "Incident with Pull Requests, Git Operations and Issues",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-04T09:49:55.685Z",
+     "started_at": "2026-11-04T09:49:55.675Z",
+     "resolved_at": "2026-11-04T11:50:06.424Z",
+     "shortlink": "https://stspg.io/18blsgwnbyy6",
+     "components": [
+      "Git Operations",
+      "API Requests",
+      "Issues",
+      "Pull Requests",
+      "Actions"
+     ]
+    },
+    {
+     "id": "tc28c0wzrnpz",
+     "name": "Increased task-related errors for Copilot Mission Control",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T08:45:00.281Z",
+     "started_at": "2026-11-04T08:45:00.272Z",
+     "resolved_at": "2026-11-04T10:01:44.560Z",
+     "shortlink": "https://stspg.io/hj74883wgn0t",
+     "components": []
+    },
+    {
+     "id": "13b6lyl8d7bz",
+     "name": "Incident with Git Operations",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T20:57:14.438Z",
+     "started_at": "2026-11-03T20:57:14.432Z",
+     "resolved_at": "2026-11-03T22:41:03.289Z",
+     "shortlink": "https://stspg.io/n478rfsspcmr",
+     "components": [
+      "Git Operations"
+     ]
+    },
+    {
+     "id": "rxlj89wpk7px",
+     "name": "Incident with API, Git, and Copilot requests",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T13:25:19.620Z",
+     "started_at": "2026-11-03T13:25:19.609Z",
+     "resolved_at": "2026-11-03T13:56:18.729Z",
+     "shortlink": "https://stspg.io/h1xqhrcn5gqn",
+     "components": [
+      "API Requests",
+      "Issues",
+      "Copilot"
+     ]
+    },
+    {
+     "id": "db4x8hh362t8",
+     "name": "Elevated errors on GPT-5.4 Nano",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-02T17:46:23.166Z",
+     "started_at": "2026-11-02T17:46:23.160Z",
+     "resolved_at": "2026-11-02T18:24:23.169Z",
+     "shortlink": "https://stspg.io/ns6pj9qy9glb",
+     "components": [
+      "Copilot AI Model Providers"
+     ]
+    }
+   ]
+  },
+  "Atlassian": {
+   "sector": "dev",
+   "truncated": false,
+   "incidents": []
+  },
+  "OpenAI": {
+   "sector": "ai",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+     "name": "Elevated errors in ChatGPT",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-30T20:45:58Z",
+     "started_at": null,
+     "resolved_at": "2026-11-30T21:37:34Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M8PEZ6ST0071XMVZ4067FTR0",
+     "name": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T14:50:30Z",
+     "started_at": null,
+     "resolved_at": "2026-11-30T14:07:00Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M89RGC3STKK2MT53TXHFMY4H",
+     "name": "Elevated errors with Codex GitHub reviews and pull request merges",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T16:27:02Z",
+     "started_at": null,
+     "resolved_at": "2026-11-26T14:07:54Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M898HVZGXFV2XC4775CG9GF8",
+     "name": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T11:48:13Z",
+     "started_at": null,
+     "resolved_at": "2026-11-25T16:12:21Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M84HKHX73RF7HTVZQ2A9GFXP",
+     "name": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T15:50:14Z",
+     "started_at": null,
+     "resolved_at": "2026-11-23T16:38:46Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7T8MRF9SDBDNQ62Z6V156ZZ",
+     "name": "Elevated error rates for gpt-6 Luna API requests",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-19T16:01:12Z",
+     "started_at": null,
+     "resolved_at": "2026-11-19T16:58:04Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7N9VNR6X5SEC90M1YCDB36D",
+     "name": "Costs API data is delayed",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T17:46:15Z",
+     "started_at": null,
+     "resolved_at": "2026-11-18T17:15:46Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7Q99XRGP8T4DWJN8DSZXA1X",
+     "name": "Elevated conversation errors for Free and Go users",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T12:15:02Z",
+     "started_at": null,
+     "resolved_at": "2026-11-18T14:13:46Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7ATRS6BMZ61E4JDHJGM79Y0",
+     "name": "Delayed Costs Data in the Compliance API",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T16:10:07Z",
+     "started_at": null,
+     "resolved_at": "2026-11-16T00:17:25Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M78GAT3AK9P9W8Z230KHFVE8",
+     "name": "Elevated errors affecting the Microsoft 365 connector",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T18:29:14Z",
+     "started_at": null,
+     "resolved_at": "2026-11-14T00:18:13Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M79GYA0GA772Y6D089AH5478",
+     "name": "Sites: Publishing failing",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T03:59:08Z",
+     "started_at": null,
+     "resolved_at": "2026-11-13T05:55:44Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M77FAXVFV338GY7G9VRENRS5",
+     "name": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T08:52:35Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T09:25:12Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M76CW2D7FM7K7F8NJ4W0G08N",
+     "name": "Unable to start new Workspace Agent runs",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-11T22:50:17Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T08:32:37Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M765MJQK7F85SC82RMTYN0V3",
+     "name": "Elevated errors affecting logins, sign-ups, and ChatGPT features",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T20:43:51Z",
+     "started_at": null,
+     "resolved_at": "2026-11-11T20:52:40Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7193DWYRFWQM5W6E3VZ7TM7",
+     "name": "Elevated Errors On API",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T23:08:12Z",
+     "started_at": null,
+     "resolved_at": "2026-11-09T23:50:46Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M70RDA2GWD2WXE58ANY0WV5R",
+     "name": "Elevated ChatGPT Conversation Errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T18:16:30Z",
+     "started_at": null,
+     "resolved_at": "2026-11-09T19:08:31Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6XVDCKRT3PSB0YP8J30GTD5",
+     "name": "Elevated errors with image generation",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-08T15:11:15Z",
+     "started_at": null,
+     "resolved_at": "2026-11-08T17:00:42Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6P50GPP1V98EF8MJ9SH393R",
+     "name": "ChatGPT Work and Dots Errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T15:25:03Z",
+     "started_at": null,
+     "resolved_at": "2026-11-06T04:31:37Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6MBCX427A7113A3T4FJ1N6Y",
+     "name": "Elevated error rates across paid ChatGPT plans",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T22:38:12Z",
+     "started_at": null,
+     "resolved_at": "2026-11-05T00:32:37Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6FDZ89W4PKDS19K496J307G",
+     "name": "File upload errors in ChatGPT",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T00:46:58Z",
+     "started_at": null,
+     "resolved_at": "2026-11-03T05:39:36Z",
+     "shortlink": null,
+     "components": []
+    }
+   ]
+  },
+  "Anthropic": {
+   "sector": "ai",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "3vbyqgnswwxq",
+     "name": "Claude for Microsoft 365 add-in missing for some users",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-24T00:10:40.018Z",
+     "started_at": "2026-11-24T00:10:40.012Z",
+     "resolved_at": "2026-11-30T20:45:25.173Z",
+     "shortlink": "https://stspg.io/ffdq2qfv8frk",
+     "components": [
+      "claude.ai"
+     ]
+    },
+    {
+     "id": "0x1yvzkfmmxj",
+     "name": "Degraded performance for Claude Fable 5.2",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-27T10:34:01.804Z",
+     "started_at": "2026-11-27T10:34:01.796Z",
+     "resolved_at": "2026-11-27T10:49:33.790Z",
+     "shortlink": "https://stspg.io/n4l14k7m49zw",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "fbvlx4wx4zx5",
+     "name": "Elevated errors for Claude Haiku 5.5",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-24T17:19:31.951Z",
+     "started_at": "2026-11-24T17:19:31.942Z",
+     "resolved_at": "2026-11-24T17:50:42.776Z",
+     "shortlink": "https://stspg.io/n7769lzz1dvy",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "yzs0s90d8fm8",
+     "name": "Elevated errors for multiple models",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-23T09:49:22.304Z",
+     "started_at": "2026-11-23T09:49:22.296Z",
+     "resolved_at": "2026-11-23T11:07:41.048Z",
+     "shortlink": "https://stspg.io/q2ptbwdjx31m",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "c1kmrkmv5f3d",
+     "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-19T09:10:24.815Z",
+     "started_at": "2026-11-19T09:10:24.807Z",
+     "resolved_at": "2026-11-19T09:33:18.884Z",
+     "shortlink": "https://stspg.io/nlb5fptv28h5",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "b5cq662qf2wm",
+     "name": "Claude Meetings auto-join limited on the Team plan",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T15:10:15.167Z",
+     "started_at": "2026-11-16T15:10:15.160Z",
+     "resolved_at": "2026-11-19T02:15:05.834Z",
+     "shortlink": "https://stspg.io/01qq3kzyyqzl",
+     "components": [
+      "claude.ai"
+     ]
+    },
+    {
+     "id": "6prv10gjdpz1",
+     "name": "Elevated errors affecting the Google Docs connector",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T01:13:15.170Z",
+     "started_at": "2026-11-18T01:13:15.164Z",
+     "resolved_at": "2026-11-18T01:44:40.779Z",
+     "shortlink": "https://stspg.io/qz7tfhb7sl68",
+     "components": [
+      "claude.ai"
+     ]
+    },
+    {
+     "id": "1lglzf469c0z",
+     "name": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-17T18:55:53.499Z",
+     "started_at": "2026-11-17T18:55:53.493Z",
+     "resolved_at": "2026-11-17T21:51:09.266Z",
+     "shortlink": "https://stspg.io/3tl6h35nnzwm",
+     "components": [
+      "claude.ai"
+     ]
+    },
+    {
+     "id": "ct4c2pwf2xpj",
+     "name": "Some users unable to sign up with Apple on the Claude iOS app",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-14T07:11:36.117Z",
+     "started_at": "2026-11-14T07:11:36.111Z",
+     "resolved_at": "2026-11-16T19:52:36.590Z",
+     "shortlink": "https://stspg.io/4858wf40dx89",
+     "components": [
+      "claude.ai"
+     ]
+    },
+    {
+     "id": "r1b4f9bbnsx1",
+     "name": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-16T07:49:55.066Z",
+     "started_at": "2026-11-16T07:49:55.052Z",
+     "resolved_at": "2026-11-16T09:04:39.778Z",
+     "shortlink": "https://stspg.io/n18qjkd7dt4q",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "qrpz8k79qm7x",
+     "name": "Elevated purchasing errors on claude.ai",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-14T02:54:33.309Z",
+     "started_at": "2026-11-14T02:54:33.303Z",
+     "resolved_at": "2026-11-14T04:23:05.193Z",
+     "shortlink": "https://stspg.io/qqf00d9r7pm4",
+     "components": [
+      "claude.ai"
+     ]
+    },
+    {
+     "id": "sqn3fg1l96dl",
+     "name": "Elevated errors affecting the Microsoft 365 connector",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-12T17:52:44.934Z",
+     "started_at": "2026-11-12T17:52:44.926Z",
+     "resolved_at": "2026-11-13T21:49:44.029Z",
+     "shortlink": "https://stspg.io/m0rbx38nmy1c",
+     "components": [
+      "claude.ai",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "34wq7gxnxvvm",
+     "name": "Elevated errors on claude.ai, the Claude API, and Claude Code",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-13T13:09:50.199Z",
+     "started_at": "2026-11-13T13:09:50.189Z",
+     "resolved_at": "2026-11-13T15:38:49.356Z",
+     "shortlink": "https://stspg.io/264r547qtkky",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "nn11wk485zfn",
+     "name": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-13T09:58:58.057Z",
+     "started_at": "2026-11-13T09:58:58.049Z",
+     "resolved_at": "2026-11-13T11:58:45.647Z",
+     "shortlink": "https://stspg.io/6kqyd0c5b1gr",
+     "components": [
+      "claude.ai",
+      "Claude Console (platform.claude.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    },
+    {
+     "id": "kw2lxj1th04c",
+     "name": "Degraded performance for Claude Fable 5.1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-08T08:28:32.818Z",
+     "started_at": "2026-11-08T08:28:32.806Z",
+     "resolved_at": "2026-11-08T08:54:43.667Z",
+     "shortlink": "https://stspg.io/3m3q1nwb142k",
+     "components": [
+      "claude.ai",
+      "Claude API (api.anthropic.com)",
+      "Claude Code",
+      "Claude Cowork"
+     ]
+    }
+   ]
+  },
+  "Zoom": {
+   "sector": "comms",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "wltt2z6h9m71",
+     "name": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T23:31:08.855-08:00",
+     "started_at": "2026-11-24T23:31:08.845-08:00",
+     "resolved_at": "2026-11-25T00:32:10.385-08:00",
+     "shortlink": "https://stspg.io/0ksyj3jq48yb",
+     "components": [
+      "Calling (Inbound/Outbound)"
+     ]
+    },
+    {
+     "id": "h4wq81g6whn4",
+     "name": "Service Degradation Affecting Zoom Phone tab on desktop clients",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-22T16:22:55.727-08:00",
+     "started_at": "2026-11-22T16:22:55.717-08:00",
+     "resolved_at": "2026-11-22T18:56:24.566-08:00",
+     "shortlink": "https://stspg.io/dqmw1j2fr2wy",
+     "components": [
+      "Zoom Phone"
+     ]
+    },
+    {
+     "id": "t0wkzg9j0b08",
+     "name": "Service Degradation Affecting Zoom Phone Inbound Calls for Subset of Jio subscribers in India",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T23:33:40.121-08:00",
+     "started_at": "2026-11-16T23:33:40.111-08:00",
+     "resolved_at": "2026-11-17T05:03:50.266-08:00",
+     "shortlink": "https://stspg.io/3hk2mmfjxlp7",
+     "components": [
+      "Calling (Inbound/Outbound)"
+     ]
+    },
+    {
+     "id": "w32cwc1kp2h9",
+     "name": "Service Degradation Affecting My Files Functionality in Zoom Hub in US Region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T23:08:43.247-08:00",
+     "started_at": "2026-11-16T23:08:43.238-08:00",
+     "resolved_at": "2026-11-17T00:41:21.411-08:00",
+     "shortlink": "https://stspg.io/75bkr1786wml",
+     "components": [
+      "Zoom Hub"
+     ]
+    },
+    {
+     "id": "6890yrxpf05y",
+     "name": "Service Degradation Affecting Outbound SMS due to an underlying carrier issue in the Australia region.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T17:14:19.618-08:00",
+     "started_at": "2026-11-16T17:14:19.605-08:00",
+     "resolved_at": "2026-11-16T18:36:13.591-08:00",
+     "shortlink": "https://stspg.io/l8xtt0jdrgf0",
+     "components": [
+      "SMS/MMS (Inbound/Outbound)",
+      "SMS (Inbound/Outbound)"
+     ]
+    },
+    {
+     "id": "cpn6krxwf1tn",
+     "name": "Service degradation affecting Zoom Calendar service in US and Europe region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T09:17:35.617-08:00",
+     "started_at": "2026-11-16T09:17:35.605-08:00",
+     "resolved_at": "2026-11-16T09:39:24.125-08:00",
+     "shortlink": "https://stspg.io/p42dltc9b7ny",
+     "components": [
+      "Calendar"
+     ]
+    },
+    {
+     "id": "zg1tnj4z21p6",
+     "name": "Service Degradation Affecting Zoom Events custom domain",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-15T01:34:15.530-08:00",
+     "started_at": "2026-11-15T01:34:15.523-08:00",
+     "resolved_at": "2026-11-15T01:57:46.006-08:00",
+     "shortlink": "https://stspg.io/47krtvpb5txr",
+     "components": [
+      "Zoom Events"
+     ]
+    },
+    {
+     "id": "v1v6675sd988",
+     "name": "Service Degradation Affecting Zoom Workflow Service",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-14T19:36:28.223-08:00",
+     "started_at": "2026-11-14T19:36:28.213-08:00",
+     "resolved_at": "2026-11-14T22:26:18.879-08:00",
+     "shortlink": "https://stspg.io/ykwyrzn57ydz",
+     "components": [
+      "Zoom AIC"
+     ]
+    },
+    {
+     "id": "8n4n9nsqcl33",
+     "name": "Service Degradation Affecting Microsoft Integrations due to an underlying vendor issue.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T11:24:50.506-08:00",
+     "started_at": "2026-11-12T11:24:50.493-08:00",
+     "resolved_at": "2026-11-14T01:12:49.327-08:00",
+     "shortlink": "https://stspg.io/jth16cll1kcf",
+     "components": [
+      "Zoom Scheduler",
+      "Microsoft OneDrive for Organizations",
+      "Integrations/Calendar/Plug-In/Add-In"
+     ]
+    },
+    {
+     "id": "n1xq1w9wh418",
+     "name": "Service Degradation Affecting Zoom Phone Calls in China Region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T01:45:37.000-08:00",
+     "started_at": "2026-11-13T01:45:37.000-08:00",
+     "resolved_at": "2026-11-13T08:53:35.722-08:00",
+     "shortlink": "https://stspg.io/7s0ygj0dbwms",
+     "components": [
+      "Calling (Inbound/Outbound)"
+     ]
+    },
+    {
+     "id": "1mgtnfzf421k",
+     "name": "Service Degradation Affecting Outbound SMS Messages for a subset of users in the US region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T18:21:49.265-08:00",
+     "started_at": "2026-11-11T18:21:49.251-08:00",
+     "resolved_at": "2026-11-11T20:45:37.527-08:00",
+     "shortlink": "https://stspg.io/4p9rlpt9fv4v",
+     "components": [
+      "SMS/MMS (Inbound/Outbound)",
+      "SMS/MMS (Inbound/Outbound)",
+      "SMS (Send meeting invite via SMS)"
+     ]
+    },
+    {
+     "id": "w90fknmg0pn6",
+     "name": "Service Degradation Affecting Zoom Conference Room Connector Services Endpoints in the AMS region.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T12:25:54.798-08:00",
+     "started_at": "2026-11-10T12:25:54.785-08:00",
+     "resolved_at": "2026-11-10T15:00:55.296-08:00",
+     "shortlink": "https://stspg.io/g78vk6sd3w42",
+     "components": [
+      "Zoom Conference Room Connector"
+     ]
+    },
+    {
+     "id": "24hyksy87wl0",
+     "name": "Service Degradation Affecting Zoom Inbound SMS Service in the AU region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-08T16:07:48.240-08:00",
+     "started_at": "2026-11-08T16:07:48.221-08:00",
+     "resolved_at": "2026-11-08T17:08:13.169-08:00",
+     "shortlink": "https://stspg.io/kvsn81c4blyx",
+     "components": [
+      "SMS/MMS (Inbound/Outbound)",
+      "SMS (Inbound/Outbound)"
+     ]
+    },
+    {
+     "id": "pmmkv8mbtxln",
+     "name": "Service Degradation Affecting Zoom Mail, Calendar and Scheduler.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T19:32:15.277-08:00",
+     "started_at": "2026-11-05T19:32:15.263-08:00",
+     "resolved_at": "2026-11-05T21:09:23.146-08:00",
+     "shortlink": "https://stspg.io/n6ft1fxrgkw3",
+     "components": [
+      "Calendar",
+      "Mail",
+      "Zoom Scheduler"
+     ]
+    },
+    {
+     "id": "rbz47jx96k44",
+     "name": "Service Degradation Affecting Outbound MMS Services in the US region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T09:18:52.073-08:00",
+     "started_at": "2026-11-03T09:18:52.062-08:00",
+     "resolved_at": "2026-11-03T17:10:18.439-08:00",
+     "shortlink": "https://stspg.io/d46nxybl90r5",
+     "components": [
+      "SMS/MMS (Inbound/Outbound)"
+     ]
+    }
+   ]
+  },
+  "Discord": {
+   "sector": "comms",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "nrwykczfny3n",
+     "name": "Connectivity Issue w/ Discord's Homepage and Marketing Sites",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-09T09:05:03.041-08:00",
+     "started_at": "2026-11-09T09:05:03.029-08:00",
+     "resolved_at": "2026-11-09T09:05:03.172-08:00",
+     "shortlink": "https://stspg.io/0yjb58zpq48y",
+     "components": []
+    }
+   ]
+  },
+  "Twilio": {
+   "sector": "comms",
+   "truncated": true,
+   "incidents": [
+    {
+     "id": "5zr9yh0c6f8g",
+     "name": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T07:56:21.187-08:00",
+     "started_at": "2026-11-18T07:56:21.176-08:00",
+     "resolved_at": "2026-11-30T14:35:44.197-08:00",
+     "shortlink": "https://stspg.io/kckjlns5dw48",
+     "components": [
+      "Voice, Latin America"
+     ]
+    },
+    {
+     "id": "wlkw4zs7yfwy",
+     "name": "SMS Delivery Delays from Twilio to 1&1 Germany",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T08:10:43.479-08:00",
+     "started_at": "2026-11-30T08:10:43.463-08:00",
+     "resolved_at": "2026-11-30T14:31:09.617-08:00",
+     "shortlink": "https://stspg.io/kylzykk72g95",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "9t2168jn6ndf",
+     "name": "Verification Inquiry Creation Failures",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T13:08:38.801-08:00",
+     "started_at": "2026-11-30T13:08:38.791-08:00",
+     "resolved_at": "2026-11-30T14:01:02.754-08:00",
+     "shortlink": "https://stspg.io/t4nrfy1m64ht",
+     "components": [
+      "Trust Hub"
+     ]
+    },
+    {
+     "id": "q1wq74knn6h9",
+     "name": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+     "impact": "minor",
+     "status": "investigating",
+     "created_at": "2026-11-30T10:35:37.382-08:00",
+     "started_at": "2026-11-30T10:35:37.373-08:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/9nd2fns7kj1h",
+     "components": [
+      "SMS Long Code, North America"
+     ]
+    },
+    {
+     "id": "q0nqk53hcvtt",
+     "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+     "impact": "minor",
+     "status": "monitoring",
+     "created_at": "2026-11-30T10:12:01.720-08:00",
+     "started_at": "2026-11-30T10:12:01.709-08:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/v0xpv34hk838",
+     "components": [
+      "SMS Toll-Free, North America"
+     ]
+    },
+    {
+     "id": "fwr5h92x09qt",
+     "name": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+     "impact": "minor",
+     "status": "investigating",
+     "created_at": "2026-11-30T09:59:37.246-08:00",
+     "started_at": "2026-11-30T09:59:37.232-08:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/vdwr1j4yrd4n",
+     "components": [
+      "SMS Short Code, North America"
+     ]
+    },
+    {
+     "id": "dqrbcq7tfy3j",
+     "name": "SMS Delivery Delays from Twilio to Orange Israel",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-29T23:58:44.991-08:00",
+     "started_at": "2026-11-29T23:58:44.977-08:00",
+     "resolved_at": "2026-11-30T09:16:55.321-08:00",
+     "shortlink": "https://stspg.io/5y85d17dy57g",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "hzqht4l00lvs",
+     "name": "Unable to Add Funds via Console",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-30T08:38:02.502-08:00",
+     "started_at": "2026-11-30T08:38:02.492-08:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/ts4hlyv4yxbl",
+     "components": [
+      "Billing"
+     ]
+    },
+    {
+     "id": "kr49sgynyhk2",
+     "name": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-30T05:45:49.962-08:00",
+     "started_at": "2026-11-30T05:45:49.953-08:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/mk7xr8wvfwgz",
+     "components": [
+      "Voice, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "hpft508gmmq7",
+     "name": "Intermittent Delays Loading Messaging Insights in US1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T00:24:20.922-08:00",
+     "started_at": "2026-11-30T00:24:20.912-08:00",
+     "resolved_at": "2026-11-30T04:45:29.213-08:00",
+     "shortlink": "https://stspg.io/9cjn5s26dn78",
+     "components": [
+      "Messaging Insights"
+     ]
+    },
+    {
+     "id": "n1yh8bj6k78l",
+     "name": "SMS Delivery Delays from Twilio to Lycamobile France",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-29T00:15:14.151-08:00",
+     "started_at": "2026-11-29T00:15:14.141-08:00",
+     "resolved_at": "2026-11-29T02:17:25.593-08:00",
+     "shortlink": "https://stspg.io/mbt8j419mlgl",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "r6rwrspv15yg",
+     "name": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-28T07:08:32.081-08:00",
+     "started_at": "2026-11-28T07:08:32.072-08:00",
+     "resolved_at": "2026-11-28T22:05:28.533-08:00",
+     "shortlink": "https://stspg.io/c31gg6w2lqzz",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "g6dk8jxfs0y0",
+     "name": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-28T09:15:19.000-08:00",
+     "started_at": "2026-11-28T09:15:19.000-08:00",
+     "resolved_at": "2026-11-28T17:08:08.015-08:00",
+     "shortlink": "https://stspg.io/t7ccw4n8px5w",
+     "components": [
+      "MMS Short Code, North America"
+     ]
+    },
+    {
+     "id": "6gdf6jpstjp8",
+     "name": "SMS Delivery Delays from Twilio to MTN Ethiopia",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-28T06:40:46.516-08:00",
+     "started_at": "2026-11-28T06:40:46.506-08:00",
+     "resolved_at": "2026-11-28T11:49:22.666-08:00",
+     "shortlink": "https://stspg.io/ynhyryz1z671",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "lj4tfg6b7lrx",
+     "name": "Email Delivery Delays to Apple Private Relay Addresses",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T20:11:29.257-08:00",
+     "started_at": "2026-11-27T20:11:29.250-08:00",
+     "resolved_at": "2026-11-28T09:08:29.843-08:00",
+     "shortlink": "https://stspg.io/t6wqb6v4410n",
+     "components": [
+      "Other"
+     ]
+    },
+    {
+     "id": "028bbnwt1p52",
+     "name": "SMS Delivery Delays from Twilio to MTN Yemen",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-28T07:30:21.011-08:00",
+     "started_at": "2026-11-28T07:30:20.999-08:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/8gnhykvbr6sg",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "gz4f90dym5mg",
+     "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T19:53:11.897-08:00",
+     "started_at": "2026-11-27T19:53:11.886-08:00",
+     "resolved_at": "2026-11-27T22:39:35.524-08:00",
+     "shortlink": "https://stspg.io/lpls35w8mbw6",
+     "components": [
+      "SMS Toll-Free, North America",
+      "SMS"
+     ]
+    },
+    {
+     "id": "2yzm68jqtl5q",
+     "name": "SMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T10:05:28.028-08:00",
+     "started_at": "2026-11-27T11:11:34.000-08:00",
+     "resolved_at": "2026-11-27T20:50:20.894-08:00",
+     "shortlink": "https://stspg.io/vmh0kp4xg1kq",
+     "components": [
+      "SMS Short Code, North America"
+     ]
+    },
+    {
+     "id": "8s075bl36dqp",
+     "name": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T10:30:05.000-08:00",
+     "started_at": "2026-11-27T10:30:05.000-08:00",
+     "resolved_at": "2026-11-27T20:32:47.255-08:00",
+     "shortlink": "https://stspg.io/3wycnywz5m3h",
+     "components": [
+      "SMS Long Code, North America"
+     ]
+    },
+    {
+     "id": "hh13jhqgnmzh",
+     "name": "MMS Delivery Status From Twilio Long Code to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T13:11:02.783-08:00",
+     "started_at": "2026-11-27T13:11:02.770-08:00",
+     "resolved_at": "2026-11-27T18:07:16.665-08:00",
+     "shortlink": "https://stspg.io/z6kc8xc5l037",
+     "components": [
+      "MMS Long Code, North America"
+     ]
+    },
+    {
+     "id": "540h10h47l48",
+     "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T09:07:46.858-08:00",
+     "started_at": "2026-11-27T09:40:40.000-08:00",
+     "resolved_at": "2026-11-27T17:50:17.547-08:00",
+     "shortlink": "https://stspg.io/gyrgw2z3kzpz",
+     "components": [
+      "SMS Toll-Free, North America"
+     ]
+    },
+    {
+     "id": "22slxfqncqr7",
+     "name": "MMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T08:57:50.744-08:00",
+     "started_at": "2026-11-27T08:57:50.733-08:00",
+     "resolved_at": "2026-11-27T17:39:50.592-08:00",
+     "shortlink": "https://stspg.io/4ytn0nz8xcgp",
+     "components": [
+      "MMS Short Code, North America"
+     ]
+    },
+    {
+     "id": "93c38rcb25dz",
+     "name": "MMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T08:53:22.483-08:00",
+     "started_at": "2026-11-27T08:53:22.467-08:00",
+     "resolved_at": "2026-11-27T16:45:10.000-08:00",
+     "shortlink": "https://stspg.io/jbf2vqmwn628",
+     "components": [
+      "MMS Toll-Free, North America"
+     ]
+    },
+    {
+     "id": "17kswrnt7km6",
+     "name": "Issue Affecting Bulk Messaging and Twilio Email",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T10:23:24.089-08:00",
+     "started_at": "2026-11-27T10:23:24.082-08:00",
+     "resolved_at": "2026-11-27T13:14:02.033-08:00",
+     "shortlink": "https://stspg.io/q3vwm7gqy658",
+     "components": [
+      "Mailsend: Comms API"
+     ]
+    },
+    {
+     "id": "5px4q9my59kq",
+     "name": "SMS Delivery Delays from Twilio to Izzi Mexico",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T04:10:31.907-08:00",
+     "started_at": "2026-11-27T04:10:31.899-08:00",
+     "resolved_at": "2026-11-27T11:29:58.494-08:00",
+     "shortlink": "https://stspg.io/xkkw0lh2ttmb",
+     "components": [
+      "SMS, Latin America"
+     ]
+    },
+    {
+     "id": "whgtzwvx619t",
+     "name": "SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T03:23:46.654-08:00",
+     "started_at": "2026-11-27T03:23:46.643-08:00",
+     "resolved_at": "2026-11-27T10:45:26.929-08:00",
+     "shortlink": "https://stspg.io/9q03b85kpbc1",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "wr55v3qb6hjp",
+     "name": "RCS Message Delivery Failures",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T09:18:34.621-08:00",
+     "started_at": "2026-11-27T09:18:34.610-08:00",
+     "resolved_at": "2026-11-27T09:53:47.032-08:00",
+     "shortlink": "https://stspg.io/fqzbq2wdh05w",
+     "components": [
+      "RCS Messaging"
+     ]
+    },
+    {
+     "id": "gjc25j51yq37",
+     "name": "SMS Delivery Failures from Twilio to Econet Telecom Lesotho",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T22:31:58.774-08:00",
+     "started_at": "2026-11-24T22:31:58.768-08:00",
+     "resolved_at": "2026-11-27T07:26:38.682-08:00",
+     "shortlink": "https://stspg.io/72lmzlvqj3bm",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "sv0gq9wsgmvl",
+     "name": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T23:58:11.604-08:00",
+     "started_at": "2026-11-25T23:58:11.593-08:00",
+     "resolved_at": "2026-11-27T07:16:14.415-08:00",
+     "shortlink": "https://stspg.io/rwdp0wm7mlfx",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "kv5wqlt4n24z",
+     "name": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T18:20:41.299-08:00",
+     "started_at": "2026-11-26T18:20:41.288-08:00",
+     "resolved_at": "2026-11-27T06:49:01.067-08:00",
+     "shortlink": "https://stspg.io/7hkn8yf0vc8x",
+     "components": [
+      "MMS Long Code, North America",
+      "MMS Long Code, North America"
+     ]
+    },
+    {
+     "id": "9f6xy0pvfy9r",
+     "name": "SMS Delivery Delays from Twilio to OneNZ New Zealand",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T17:15:26.329-08:00",
+     "started_at": "2026-11-26T17:15:26.316-08:00",
+     "resolved_at": "2026-11-27T03:23:59.079-08:00",
+     "shortlink": "https://stspg.io/bk5cbp5q1s8j",
+     "components": [
+      "SMS, APAC"
+     ]
+    },
+    {
+     "id": "ytyy9mbkhchr",
+     "name": "Gateway API (Lookup API) Failure Increase on Bell Mobility in Canada",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-21T19:50:54.606-08:00",
+     "started_at": "2026-11-21T19:50:54.595-08:00",
+     "resolved_at": "2026-11-26T19:40:49.602-08:00",
+     "shortlink": "https://stspg.io/tsp4vmj649hp",
+     "components": [
+      "Lookup Line Type Intelligence [Legacy API]"
+     ]
+    },
+    {
+     "id": "ksgz9lqsdqmp",
+     "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T14:16:45.838-08:00",
+     "started_at": "2026-11-26T14:16:45.828-08:00",
+     "resolved_at": "2026-11-26T19:23:09.624-08:00",
+     "shortlink": "https://stspg.io/x6c34mr50tbd",
+     "components": [
+      "SMS, Latin America"
+     ]
+    },
+    {
+     "id": "llqf69fxcqvm",
+     "name": "Emergency Calling Configuration Issues for SIP Domains",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T08:28:12.726-08:00",
+     "started_at": "2026-11-23T08:28:12.717-08:00",
+     "resolved_at": "2026-11-26T12:35:02.321-08:00",
+     "shortlink": "https://stspg.io/cvjkwmkmx7d3",
+     "components": [
+      "Console"
+     ]
+    },
+    {
+     "id": "jlx1q8b88c0c",
+     "name": "SMS Delivery Delays from Twilio to Multiple Networks in Bahrain",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T07:46:20.346-08:00",
+     "started_at": "2026-11-26T07:46:20.337-08:00",
+     "resolved_at": "2026-11-26T11:31:14.721-08:00",
+     "shortlink": "https://stspg.io/krpzh4mqjsbl",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "l7553gm3lz12",
+     "name": "Voice Call Post Dial Delay and Failures Between a Subset of Twilio South Africa Phone Numbers and Network Subscribers",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T23:41:32.158-08:00",
+     "started_at": "2026-11-25T23:41:32.146-08:00",
+     "resolved_at": "2026-11-26T10:38:01.586-08:00",
+     "shortlink": "https://stspg.io/0h9sgv6c925j",
+     "components": [
+      "Voice, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "5rbrrc126nq7",
+     "name": "Delay in Outbound SMS Send",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T20:01:45.000-08:00",
+     "started_at": "2026-11-25T20:01:45.000-08:00",
+     "resolved_at": "2026-11-25T22:17:52.479-08:00",
+     "shortlink": "https://stspg.io/61290pdd6tbv",
+     "components": [
+      "SMS"
+     ]
+    },
+    {
+     "id": "j5pydzd50fhm",
+     "name": "SMS Delivery Delays from Twilio to Spusu United Kingdom",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T16:49:43.425-08:00",
+     "started_at": "2026-11-25T16:49:43.414-08:00",
+     "resolved_at": "2026-11-25T20:15:08.672-08:00",
+     "shortlink": "https://stspg.io/ymdrx1zttc6m",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "kmqsql9zjkm3",
+     "name": "SMS Delivery Delays from Twilio to Bouygues Telecom France",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T02:13:57.463-08:00",
+     "started_at": "2026-11-25T02:13:57.454-08:00",
+     "resolved_at": "2026-11-25T15:00:12.441-08:00",
+     "shortlink": "https://stspg.io/6wckhw8p3c7q",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "4vs0xrtv0qs4",
+     "name": "SMS Delivery Delays from Twilio to Multiple Networks in Italy",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T06:49:12.539-08:00",
+     "started_at": "2026-11-25T06:49:12.530-08:00",
+     "resolved_at": "2026-11-25T13:34:00.057-08:00",
+     "shortlink": "https://stspg.io/rp96f6745g5j",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "cblwj02x20d6",
+     "name": "Voice Call Failures from Twilio Phone Numbers to Ireland",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T10:41:18.421-08:00",
+     "started_at": "2026-11-24T10:41:18.408-08:00",
+     "resolved_at": "2026-11-24T20:06:21.937-08:00",
+     "shortlink": "https://stspg.io/pcr7x9y24trq",
+     "components": [
+      "Voice, Europe"
+     ]
+    },
+    {
+     "id": "bt3k6hkjlh01",
+     "name": "KYC Onboarding Issues Affecting Voice Call Branding and Spam Labeling",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T13:03:06.218-08:00",
+     "started_at": "2026-11-24T13:03:06.210-08:00",
+     "resolved_at": "2026-11-24T15:48:27.500-08:00",
+     "shortlink": "https://stspg.io/fpn8qm3pmhry",
+     "components": [
+      "PHONE NUMBERS"
+     ]
+    },
+    {
+     "id": "drcczltslqdc",
+     "name": "SMS Delivery Delays and Failures from Twilio to Telekom Germany",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T02:24:03.091-08:00",
+     "started_at": "2026-11-24T02:24:03.080-08:00",
+     "resolved_at": "2026-11-24T07:13:50.400-08:00",
+     "shortlink": "https://stspg.io/038c3lcnyw43",
+     "components": [
+      "SMS, Europe"
+     ]
+    },
+    {
+     "id": "40yqdkh8kxj6",
+     "name": "SMS Delivery Delays from a Subset of Twilio Long Codes to Vodacom South Africa",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T09:37:31.830-08:00",
+     "started_at": "2026-11-23T09:37:31.820-08:00",
+     "resolved_at": "2026-11-24T06:35:19.076-08:00",
+     "shortlink": "https://stspg.io/91mvmds8qz4y",
+     "components": [
+      "SMS, Middle East & Africa"
+     ]
+    },
+    {
+     "id": "zv1172k6tkkq",
+     "name": "SMS Delivery Receipt Delays from a Subset of Twilio Phone Numbers to Telstra Australia",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T15:12:33.757-08:00",
+     "started_at": "2026-11-23T15:12:33.746-08:00",
+     "resolved_at": "2026-11-23T19:26:34.876-08:00",
+     "shortlink": "https://stspg.io/3b33tn8vdlk0",
+     "components": [
+      "SMS, APAC"
+     ]
+    },
+    {
+     "id": "13bsyxhr1v1l",
+     "name": "Intermittent 403 Errors at the Email and Programmable Messaging APIs",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T14:17:34.910-08:00",
+     "started_at": "2026-11-23T14:17:34.896-08:00",
+     "resolved_at": "2026-11-23T16:22:45.635-08:00",
+     "shortlink": "https://stspg.io/zmn4n7p9kjtg",
+     "components": [
+      "API v3",
+      "Programmable Messaging API",
+      "SendGrid API"
+     ]
+    },
+    {
+     "id": "ss96fj960ls6",
+     "name": "Email Authentication Errors Affecting Mail Send",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T10:16:45.000-08:00",
+     "started_at": "2026-11-23T10:16:45.000-08:00",
+     "resolved_at": "2026-11-23T12:47:22.517-08:00",
+     "shortlink": "https://stspg.io/m0r4pj2z77m1",
+     "components": [
+      "API v3"
+     ]
+    }
+   ]
+  },
+  "Reddit": {
+   "sector": "consumer",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "jzcjy0pjq70s",
+     "name": "Apple iOS App - Apple Account login issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T02:02:29.579-08:00",
+     "started_at": "2026-11-16T02:02:29.571-08:00",
+     "resolved_at": "2026-11-16T13:00:50.072-08:00",
+     "shortlink": "https://stspg.io/p1cwzf1yhftr",
+     "components": [
+      "Native Mobile Apps"
+     ]
+    }
+   ]
+  },
+  "Dropbox": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "h0w7s25x3j7z",
+     "name": "Dropbox is not working as expected for some users",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-20T19:28:42.886Z",
+     "started_at": "2026-11-20T19:28:42.873Z",
+     "resolved_at": "2026-11-20T20:13:28.038Z",
+     "shortlink": "https://stspg.io/njzlzrzr1yyh",
+     "components": [
+      "Website",
+      "Desktop Application",
+      "Mobile Application",
+      "API",
+      "Paper",
+      "Passwords",
+      "Dash",
+      "Protect",
+      "Replay",
+      "DocSend",
+      "MCP Server",
+      "Support Services"
+     ]
+    },
+    {
+     "id": "nxj9fhc24j92",
+     "name": "Sign in with Apple is not working as expected for some users",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-17T19:36:39.703Z",
+     "started_at": "2026-11-17T19:36:39.695Z",
+     "resolved_at": "2026-11-17T22:16:53.575Z",
+     "shortlink": "https://stspg.io/m6867jzjgb18",
+     "components": [
+      "Website",
+      "Desktop Application",
+      "Mobile Application"
+     ]
+    },
+    {
+     "id": "n7nms5rwjl3x",
+     "name": "Elevated Latency on help.dropbox.com",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T22:20:40.476Z",
+     "started_at": "2026-11-12T22:20:40.469Z",
+     "resolved_at": "2026-11-12T22:33:51.692Z",
+     "shortlink": "https://stspg.io/hghgm9x3735x",
+     "components": [
+      "Website"
+     ]
+    }
+   ]
+  },
+  "Box": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "0ssj5ngcpqhs",
+     "name": "[Medium] Issue with Box Forms, File Request, and Box Doc Gen",
+     "impact": "major",
+     "status": "postmortem",
+     "created_at": "2026-11-20T10:48:22.715-08:00",
+     "started_at": "2026-11-20T10:48:22.705-08:00",
+     "resolved_at": "2026-11-20T11:40:32.383-08:00",
+     "shortlink": "https://stspg.io/4m7nwt0yqdq9",
+     "components": [
+      "Box Forms",
+      "Box Doc Gen"
+     ]
+    },
+    {
+     "id": "zwwv3pxkq66v",
+     "name": "[Minor] Issue with Box AI",
+     "impact": "minor",
+     "status": "postmortem",
+     "created_at": "2026-11-03T21:48:44.386-08:00",
+     "started_at": "2026-11-03T21:48:44.376-08:00",
+     "resolved_at": "2026-11-04T01:07:24.985-08:00",
+     "shortlink": "https://stspg.io/hg22gsr327kn",
+     "components": [
+      "Box AI"
+     ]
+    }
+   ]
+  },
+  "Shopify": {
+   "sector": "payments",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "m1grsygpsdbb",
+     "name": "Errors at Online Store Checkout and Point Of Sale Checkout",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-23T12:54:00.000-05:00",
+     "started_at": "2026-11-23T12:54:00.000-05:00",
+     "resolved_at": "2026-11-23T13:47:12.000-05:00",
+     "shortlink": "https://stspg.io/3hqwrkt6w96w",
+     "components": [
+      "Checkout"
+     ]
+    }
+   ]
+  },
+  "Wise": {
+   "sector": "payments",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "h0gkscxtk9sj",
+     "name": "Delays to some EUR payments",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T12:16:22.628+00:00",
+     "started_at": "2026-11-23T12:16:22.612+00:00",
+     "resolved_at": "2026-11-23T12:36:10.463+00:00",
+     "shortlink": "https://stspg.io/rcnc7y4lpkt3",
+     "components": [
+      "💸 Payments",
+      "🔗 API"
+     ]
+    },
+    {
+     "id": "66557h3p9g8z",
+     "name": "Delayed transfers to COP",
+     "impact": "major",
+     "status": "identified",
+     "created_at": "2026-11-19T18:07:27.014+00:00",
+     "started_at": "2026-11-19T18:07:27.000+00:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/2k7qjwf7gp7t",
+     "components": [
+      "💸 Payments"
+     ]
+    },
+    {
+     "id": "h26lwjqjzjwq",
+     "name": "Service disruption",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-05T15:56:39.521+00:00",
+     "started_at": "2026-11-05T15:56:39.512+00:00",
+     "resolved_at": "2026-11-05T18:25:15.562+00:00",
+     "shortlink": "https://stspg.io/jt0hv0yq6xx1",
+     "components": [
+      "💸 Payments",
+      "💳 Debit Card",
+      "🔗 API"
+     ]
+    }
+   ]
+  },
+  "Klarna": {
+   "sector": "payments",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "db98dgfd7xlm",
+     "name": "On-site messaging disruption – Recovery",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T18:09:29.536+01:00",
+     "started_at": "2026-11-23T18:09:29.524+01:00",
+     "resolved_at": "2026-11-23T18:20:59.978+01:00",
+     "shortlink": "https://stspg.io/r906yzw00sdb",
+     "components": [
+      "North America"
+     ]
+    },
+    {
+     "id": "gx63lxklssc8",
+     "name": "Sign-in degradation",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-15T01:24:59.270+01:00",
+     "started_at": "2026-11-15T01:24:59.261+01:00",
+     "resolved_at": "2026-11-15T07:16:16.711+01:00",
+     "shortlink": "https://stspg.io/10ld98l1q6n7",
+     "components": [
+      "Europe"
+     ]
+    },
+    {
+     "id": "gskr1mgdwcx0",
+     "name": "Email sign-in degradation",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T23:28:57.803+01:00",
+     "started_at": "2026-11-12T23:28:57.788+01:00",
+     "resolved_at": "2026-11-13T16:25:33.425+01:00",
+     "shortlink": "https://stspg.io/6l2m1cmq70fv",
+     "components": [
+      "Europe",
+      "North America",
+      "Asia Pacific"
+     ]
+    },
+    {
+     "id": "1mdlzy9kdxkk",
+     "name": "Degradation visualizing new purchases in the app",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T16:39:43.841+01:00",
+     "started_at": "2026-11-11T16:39:43.833+01:00",
+     "resolved_at": "2026-11-11T17:13:11.272+01:00",
+     "shortlink": "https://stspg.io/vh9vjzykjlr2",
+     "components": [
+      "Europe"
+     ]
+    },
+    {
+     "id": "csx5fgs0t996",
+     "name": "Merchant VCN Shopping payments degradation in the US",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T07:29:43.547+01:00",
+     "started_at": "2026-11-09T07:29:43.533+01:00",
+     "resolved_at": "2026-11-09T08:25:03.526+01:00",
+     "shortlink": "https://stspg.io/pl940tf65p41",
+     "components": [
+      "North America"
+     ]
+    }
+   ]
+  },
+  "Plaid": {
+   "sector": "banking",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "01M7JEKB8MRJTMF1SKMY8D776V",
+     "name": "Service Disruption Impacting Chase connections",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-16T15:11:21Z",
+     "started_at": null,
+     "resolved_at": "2026-11-17T00:34:07Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M787SGNTAN61BW79FNTTD86A",
+     "name": "Elevated /signal/evaluate errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T15:59:59Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T16:39:20Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6KQ0CR60CESYG9EV9SZ84SZ",
+     "name": "Transfer RTP Requests are Temporarily Disabled for Some Customers",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-04T16:41:50Z",
+     "started_at": null,
+     "resolved_at": "2026-11-04T17:50:24Z",
+     "shortlink": null,
+     "components": []
+    }
+   ]
+  },
+  "Cash App": {
+   "sector": "payments",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "ccgjkfn218cc",
+     "name": "Connection issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T14:16:42.704-08:00",
+     "started_at": "2026-11-24T14:16:42.694-08:00",
+     "resolved_at": "2026-11-24T17:24:26.368-08:00",
+     "shortlink": "https://stspg.io/0mpsyhld7zyj",
+     "components": [
+      "Offers",
+      "Borrow"
+     ]
+    },
+    {
+     "id": "n96tcdx7mn8h",
+     "name": "Withdrawal Issue",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T08:55:29.575-08:00",
+     "started_at": "2026-11-18T08:55:29.566-08:00",
+     "resolved_at": "2026-11-20T11:44:44.503-08:00",
+     "shortlink": "https://stspg.io/5ktxqvfm51pw",
+     "components": [
+      "Cash Out",
+      "In-App Alert"
+     ]
+    },
+    {
+     "id": "d0kzq3h6j7wn",
+     "name": "Connection issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T14:06:07.393-08:00",
+     "started_at": "2026-11-04T14:06:07.385-08:00",
+     "resolved_at": "2026-11-04T15:17:31.042-08:00",
+     "shortlink": "https://stspg.io/cm48v3wxzs8c",
+     "components": [
+      "In-App Alert",
+      "Deposit paper money"
+     ]
+    }
+   ]
+  },
+  "Mollie": {
+   "error": "HTTPError HTTP Error 404: Not Found"
+  },
+  "GoCardless": {
+   "sector": "banking",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "01M78J4V3QZWSPEKF8Z1WBZ4B3",
+     "name": "BECS NZ Payouts Delayed – November 13, 2026",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T19:00:56Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T21:59:00Z",
+     "shortlink": null,
+     "components": []
+    }
+   ]
+  },
+  "Robinhood": {
+   "sector": "banking",
+   "truncated": false,
+   "incidents": []
+  },
+  "Coinbase": {
+   "sector": "crypto",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "q7sjgtdt3b0t",
+     "name": "CDP Degraded Performance",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-30T00:09:33.901-08:00",
+     "started_at": "2026-11-30T00:09:33.887-08:00",
+     "resolved_at": "2026-11-30T05:16:49.847-08:00",
+     "shortlink": "https://stspg.io/69m9jvf76ztm",
+     "components": [
+      "Onchain Tools",
+      "Webhooks"
+     ]
+    },
+    {
+     "id": "gt9nygt10ks5",
+     "name": "Degraded Performance - Global Derivatives Trading",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T08:30:04.490-08:00",
+     "started_at": "2026-11-20T08:30:04.479-08:00",
+     "resolved_at": "2026-11-20T14:32:54.765-08:00",
+     "shortlink": "https://stspg.io/qbzn0syvk818",
+     "components": [
+      "International Derivatives",
+      "Deribit - Website"
+     ]
+    },
+    {
+     "id": "f11qs65jgf7q",
+     "name": "Delayed Transactions - Stacks Network",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T22:11:54.782-08:00",
+     "started_at": "2026-11-11T22:11:54.771-08:00",
+     "resolved_at": "2026-11-12T10:12:39.242-08:00",
+     "shortlink": "https://stspg.io/yjm1z9f5ymdt",
+     "components": [
+      "Stacks (STX)"
+     ]
+    },
+    {
+     "id": "tyvr2ggx7bvh",
+     "name": "Delayed Transactions - ETH/ERC20",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T16:37:27.079-08:00",
+     "started_at": "2026-11-11T16:37:27.066-08:00",
+     "resolved_at": "2026-11-11T17:38:54.681-08:00",
+     "shortlink": "https://stspg.io/vwhqspp5z8mp",
+     "components": [
+      "Ethereum"
+     ]
+    },
+    {
+     "id": "fh746rkklsz7",
+     "name": "Degraded Performance - Coinbase Payments",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T15:11:42.145-08:00",
+     "started_at": "2026-11-10T15:11:42.133-08:00",
+     "resolved_at": "2026-11-11T09:11:33.191-08:00",
+     "shortlink": "https://stspg.io/vc236k5ywf92",
+     "components": [
+      "Payments"
+     ]
+    },
+    {
+     "id": "wt72fdzhq79h",
+     "name": "Delayed Sends - DASH",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T16:18:34.000-08:00",
+     "started_at": "2026-11-09T16:18:34.000-08:00",
+     "resolved_at": "2026-11-10T07:36:42.410-08:00",
+     "shortlink": "https://stspg.io/t802ysnnnb6c",
+     "components": [
+      "Dash"
+     ]
+    },
+    {
+     "id": "fz4d10rvry23",
+     "name": "Delayed Transactions - DOT Network",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T21:46:27.745-08:00",
+     "started_at": "2026-11-09T21:46:27.734-08:00",
+     "resolved_at": "2026-11-09T22:01:21.316-08:00",
+     "shortlink": "https://stspg.io/0zsqzsvgf2vq",
+     "components": [
+      "Polkadot"
+     ]
+    },
+    {
+     "id": "dcx1v2c47h3g",
+     "name": "Scheduled Maintenance — Aerodrome Finance (AERO) and Velodrome Finance (VELO) Migration",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T06:57:53.606-08:00",
+     "started_at": "2026-11-04T06:57:53.599-08:00",
+     "resolved_at": "2026-11-04T16:01:10.617-08:00",
+     "shortlink": "https://stspg.io/q6kdl9ww045m",
+     "components": [
+      "Coinbase - Website",
+      "Coinbase - Mobile"
+     ]
+    },
+    {
+     "id": "4ztg89fsdw4s",
+     "name": "Delayed Transactions - BTC",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-02T17:20:21.549-08:00",
+     "started_at": "2026-11-02T17:20:21.538-08:00",
+     "resolved_at": "2026-11-02T18:27:15.474-08:00",
+     "shortlink": "https://stspg.io/2ml7jpwyg7sq",
+     "components": [
+      "Bitcoin"
+     ]
+    }
+   ]
+  },
+  "Kraken": {
+   "sector": "crypto",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "ds8pvmsypltz",
+     "name": "Etherlink Funding Delays",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-30T13:47:49.397Z",
+     "started_at": "2026-11-30T13:47:49.386Z",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/w1z9rgyfg3m5",
+     "components": [
+      "Tezos (XTZ) - Etherlink",
+      "xU3O8 (xU3O8) - Etherlink",
+      "Stable Mint (USDSM) - Etherlink"
+     ]
+    },
+    {
+     "id": "j3t063p434yl",
+     "name": "Connectivity Issues - Kraken Prop",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-29T00:22:30.360Z",
+     "started_at": "2026-11-29T00:22:30.333Z",
+     "resolved_at": "2026-11-29T01:09:22.348Z",
+     "shortlink": "https://stspg.io/5l7n922qbbgs",
+     "components": [
+      "User Interface",
+      "User Interface",
+      "Single Sign-On",
+      "Single Sign-On",
+      "REST API",
+      "REST API",
+      "WebSocket API",
+      "Websocket API",
+      "Unified WebSocket",
+      "Cross-Exchange Transfers",
+      "FIX API",
+      "Cross-Exchange Transfers",
+      "Prop Trading"
+     ]
+    },
+    {
+     "id": "fj8rtq8hh1cz",
+     "name": "Prop order execution issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-27T15:04:56.373Z",
+     "started_at": "2026-11-27T15:04:56.362Z",
+     "resolved_at": "2026-11-27T16:07:39.799Z",
+     "shortlink": "https://stspg.io/zr2rv9sqrjx5",
+     "components": [
+      "Prop Trading"
+     ]
+    },
+    {
+     "id": "1n8qtknpxrd7",
+     "name": "Interac e-Transfer (CAD) Withdrawal Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T14:39:17.037Z",
+     "started_at": "2026-11-26T14:39:17.024Z",
+     "resolved_at": "2026-11-27T03:41:50.809Z",
+     "shortlink": "https://stspg.io/d0lhks0rcppy",
+     "components": [
+      "Canadian Dollar (CAD) - Domestic"
+     ]
+    },
+    {
+     "id": "j7sd1r3xvmx2",
+     "name": "CAD Deposit Delays via Apaylo",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T12:52:12.413Z",
+     "started_at": "2026-11-23T12:52:12.406Z",
+     "resolved_at": "2026-11-27T02:06:56.328Z",
+     "shortlink": "https://stspg.io/1ypvb07wv0gq",
+     "components": []
+    },
+    {
+     "id": "xtqfqd49s6gz",
+     "name": "Incorrect Prices Displayed for Some xStocks and Equities",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T14:45:36.071Z",
+     "started_at": "2026-11-23T14:45:36.062Z",
+     "resolved_at": "2026-11-26T16:56:47.791Z",
+     "shortlink": "https://stspg.io/ncr7y1mtqx87",
+     "components": []
+    },
+    {
+     "id": "sxwz18y77ngb",
+     "name": "Deprecation notice: SPV asset naming update on Spot REST API",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T18:40:31.117Z",
+     "started_at": "2026-11-24T18:40:31.112Z",
+     "resolved_at": "2026-11-26T16:26:37.766Z",
+     "shortlink": "https://stspg.io/bf5vw55lw76l",
+     "components": []
+    },
+    {
+     "id": "91v7w0wckz6g",
+     "name": "Interac e-Transfer (CAD) Withdrawal Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-25T06:30:07.323Z",
+     "started_at": "2026-11-25T06:30:07.312Z",
+     "resolved_at": "2026-11-26T04:44:28.835Z",
+     "shortlink": "https://stspg.io/ql36rr6g5bw8",
+     "components": [
+      "Canadian Dollar (CAD) - Domestic"
+     ]
+    },
+    {
+     "id": "yshfxnffsgl2",
+     "name": "Osmosis (OSMO) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-14T11:02:04.223Z",
+     "started_at": "2026-11-14T11:02:04.209Z",
+     "resolved_at": "2026-11-25T10:28:37.981Z",
+     "shortlink": "https://stspg.io/m0v330r5jhjb",
+     "components": [
+      "Osmosis (OSMO)"
+     ]
+    },
+    {
+     "id": "zwvwwl4ykp8f",
+     "name": "Cyber (CYBER) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-21T19:59:17.079Z",
+     "started_at": "2026-11-21T19:59:17.071Z",
+     "resolved_at": "2026-11-25T10:28:04.697Z",
+     "shortlink": "https://stspg.io/c4y7vlf7zbk5",
+     "components": [
+      "Cyber (CYBER) - Optimism"
+     ]
+    },
+    {
+     "id": "q7dyg438dmc6",
+     "name": "NESA (NES) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T06:37:55.884Z",
+     "started_at": "2026-11-23T06:37:55.876Z",
+     "resolved_at": "2026-11-25T10:25:56.603Z",
+     "shortlink": "https://stspg.io/413qfzzlf3s9",
+     "components": [
+      "Nesa (NES) - BNB Chain"
+     ]
+    },
+    {
+     "id": "zn68hn8ytn43",
+     "name": "Hivemapper (HONEY) Funding Delays",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-25T10:18:04.637Z",
+     "started_at": "2026-11-25T10:18:04.630Z",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/1lq6bxp4pv34",
+     "components": [
+      "Hivemapper (HONEY) - Solana"
+     ]
+    },
+    {
+     "id": "n6qwq0c2ht7d",
+     "name": "Transaction Processing Disruption",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T06:50:28.492Z",
+     "started_at": "2026-11-24T06:50:28.485Z",
+     "resolved_at": "2026-11-24T07:21:33.143Z",
+     "shortlink": "https://stspg.io/p0djhkg33zt3",
+     "components": [
+      "Website",
+      "Kraken App",
+      "Krak Card"
+     ]
+    },
+    {
+     "id": "k4nsdzmry0q7",
+     "name": "USDC - ETH withdrawing Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T01:32:04.410Z",
+     "started_at": "2026-11-24T01:32:04.394Z",
+     "resolved_at": "2026-11-24T02:40:21.211Z",
+     "shortlink": "https://stspg.io/546r5lldc9xn",
+     "components": [
+      "USDC (USDC) - Ethereum"
+     ]
+    },
+    {
+     "id": "nmm6jvc0tllc",
+     "name": "Interac e-Transfer Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-22T17:57:48.453Z",
+     "started_at": "2026-11-22T17:57:48.445Z",
+     "resolved_at": "2026-11-22T19:54:56.857Z",
+     "shortlink": "https://stspg.io/8219nh1slls5",
+     "components": [
+      "Canadian Dollar (CAD) - Domestic"
+     ]
+    },
+    {
+     "id": "6yrrplqc5yv0",
+     "name": "Initia (INIT) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T08:23:47.358Z",
+     "started_at": "2026-11-10T08:23:47.344Z",
+     "resolved_at": "2026-11-20T20:57:27.548Z",
+     "shortlink": "https://stspg.io/6m8947xr22xm",
+     "components": [
+      "Initia (INIT)"
+     ]
+    },
+    {
+     "id": "m44tdl2fvbf2",
+     "name": "Futures cancel-after-timeout requests rejected",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T20:06:33.000Z",
+     "started_at": "2026-11-19T20:06:33.000Z",
+     "resolved_at": "2026-11-20T14:03:58.060Z",
+     "shortlink": "https://stspg.io/nc1s89bnyqmk",
+     "components": [
+      "Unified WebSocket"
+     ]
+    },
+    {
+     "id": "0cr915nj4ss1",
+     "name": "Card purchases degraded performance",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T11:01:18.000Z",
+     "started_at": "2026-11-20T11:01:18.000Z",
+     "resolved_at": "2026-11-20T12:29:50.986Z",
+     "shortlink": "https://stspg.io/5khnmf3bhvf9",
+     "components": [
+      "Debit / Credit Cards"
+     ]
+    },
+    {
+     "id": "dk2sjsgq5tx3",
+     "name": "Flare Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T15:37:11.283Z",
+     "started_at": "2026-11-11T15:37:11.272Z",
+     "resolved_at": "2026-11-19T16:25:40.366Z",
+     "shortlink": "https://stspg.io/lws4xdj6r6np",
+     "components": [
+      "Flare (FLR)",
+      "Tether USD (USDT) - Flare"
+     ]
+    },
+    {
+     "id": "bccy6g93gmbf",
+     "name": "Ink Network Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T17:10:11.029Z",
+     "started_at": "2026-11-18T17:10:11.011Z",
+     "resolved_at": "2026-11-19T16:24:52.366Z",
+     "shortlink": "https://stspg.io/2ys0r0wydmtp",
+     "components": [
+      "Bitcoin (kBTC) - Ink",
+      "Constellation (DAG) - Ink",
+      "Ethereum (ETH) - Ink",
+      "Tether USD (USDT) - Ink",
+      "USDC (USDC) - Ink",
+      "USDG (USDG) - Ink",
+      "Hype (kHYPE) - Ink.",
+      "Hyperliquid (HYPE) - Ink (kHYPE)"
+     ]
+    },
+    {
+     "id": "qwyyxqhgk3wj",
+     "name": "Tether USD (USDT) - Tron Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T21:13:36.144Z",
+     "started_at": "2026-11-17T21:13:36.133Z",
+     "resolved_at": "2026-11-17T22:35:13.131Z",
+     "shortlink": "https://stspg.io/yqht12jqry6b",
+     "components": [
+      "Tether USD (USDT) - Tron"
+     ]
+    },
+    {
+     "id": "y5p24gbkbths",
+     "name": "Kava (KAVA) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T06:57:29.306Z",
+     "started_at": "2026-11-16T06:57:29.296Z",
+     "resolved_at": "2026-11-17T21:11:00.819Z",
+     "shortlink": "https://stspg.io/98xctkfmd71x",
+     "components": [
+      "Kava (KAVA)"
+     ]
+    },
+    {
+     "id": "5lmkvc6ylghn",
+     "name": "EthereumPoW Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T10:57:25.766Z",
+     "started_at": "2026-11-16T10:57:25.756Z",
+     "resolved_at": "2026-11-16T12:14:35.261Z",
+     "shortlink": "https://stspg.io/9j0vjq5n7zh0",
+     "components": []
+    },
+    {
+     "id": "9bc6xzp6mx8l",
+     "name": "Aptos (APT) Network Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-14T11:08:00.806Z",
+     "started_at": "2026-11-14T11:08:00.790Z",
+     "resolved_at": "2026-11-14T13:38:07.978Z",
+     "shortlink": "https://stspg.io/krcktpgh4lq8",
+     "components": [
+      "Amnis Finance (AMI) - Aptos",
+      "Aptos (APT)",
+      "KGeN (KGEN) - Aptos",
+      "PACT (PACT) - Aptos",
+      "Tether USD (USDT) - Aptos"
+     ]
+    },
+    {
+     "id": "6yz857nnnkz5",
+     "name": "Concordium (CCD) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-14T11:54:13.773Z",
+     "started_at": "2026-11-14T11:54:13.763Z",
+     "resolved_at": "2026-11-14T12:33:36.660Z",
+     "shortlink": "https://stspg.io/xrnjgl6rg6yv",
+     "components": [
+      "Concordium (CCD)"
+     ]
+    },
+    {
+     "id": "nbqcqss23yr1",
+     "name": "Trade Histories Not Visible",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T13:02:56.572Z",
+     "started_at": "2026-11-13T13:02:56.562Z",
+     "resolved_at": "2026-11-13T13:51:23.655Z",
+     "shortlink": "https://stspg.io/9p3vvn5j8m68",
+     "components": [
+      "Website",
+      "Kraken App",
+      "Kraken Pro App",
+      "Krak App"
+     ]
+    },
+    {
+     "id": "g70pckb34tqc",
+     "name": "Funding Degraded Performance",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T11:08:02.918Z",
+     "started_at": "2026-11-12T11:08:02.911Z",
+     "resolved_at": "2026-11-12T14:38:05.044Z",
+     "shortlink": "https://stspg.io/411jsld2wddm",
+     "components": []
+    },
+    {
+     "id": "b65fk4qjpcl1",
+     "name": "Kraken Derivatives Trading Unavailable",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T22:42:51.783Z",
+     "started_at": "2026-11-11T22:42:51.773Z",
+     "resolved_at": "2026-11-11T22:52:28.470Z",
+     "shortlink": "https://stspg.io/9d29766x97sq",
+     "components": [
+      "User Interface"
+     ]
+    },
+    {
+     "id": "lq19kjjg863l",
+     "name": "Deposit and Withdrawal Delays on Multiple Networks",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T10:19:42.000Z",
+     "started_at": "2026-11-05T10:19:42.000Z",
+     "resolved_at": "2026-11-11T17:59:16.989Z",
+     "shortlink": "https://stspg.io/gtqvkp4mdyvy",
+     "components": [
+      "Sonic (S)"
+     ]
+    },
+    {
+     "id": "9mys861w4snj",
+     "name": "X Layer Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T13:40:22.867Z",
+     "started_at": "2026-11-11T13:40:22.849Z",
+     "resolved_at": "2026-11-11T17:05:50.462Z",
+     "shortlink": "https://stspg.io/x7jp5qgc5rzh",
+     "components": [
+      "Tether USD (USDT) - Xlayer (USDT0)",
+      "USDG (USDG) - Xlayer",
+      "X Layer (OKB)"
+     ]
+    },
+    {
+     "id": "fqgy2v7071c7",
+     "name": "Deposit and Withdrawal Delays on Multiple Blockchain Networks",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T18:14:55.034Z",
+     "started_at": "2026-11-10T18:14:54.978Z",
+     "resolved_at": "2026-11-11T05:01:21.394Z",
+     "shortlink": "https://stspg.io/lq4r21np0jpv",
+     "components": [
+      "AB (AB)",
+      "Arbitrum (ARB)",
+      "AI Rig Complex (ARC) - Solana",
+      "Avalanche (AVAX)",
+      "Berachain (BERA)",
+      "Celo (CELO)",
+      "Conflux (CFX)",
+      "Creditcoin (CTC) - Ethereum",
+      "Cronos (CRO) - Ethereum",
+      "Ethereum (ETH)",
+      "Ethereum Classic (ETC)",
+      "Flare (FLR)",
+      "Gensyn (AI)",
+      "Hyperliquid (HYPE)",
+      "Initia (INIT)",
+      "Katana (KAT)",
+      "Linea (LINEA)",
+      "MegaETH (MEGA)",
+      "Monad (MON)",
+      "Optimism (OP)",
+      "peaq (PEAQ)",
+      "Pharos (PROS) - Ethereum",
+      "Plasma (XPL)",
+      "Polygon (POL)",
+      "Shape (SHAPE)",
+      "Songbird (SGB)",
+      "Sonic (S)",
+      "Stacks (STX)",
+      "Story (IP)",
+      "Tether USD (USDT) - Xlayer (USDT0)",
+      "USDG (USDG) - Xlayer",
+      "WEMIX (WEMIX)",
+      "XDC Network (XDC)",
+      "zkSync (ZK) - zkSync Era"
+     ]
+    },
+    {
+     "id": "1mk59wfdjggk",
+     "name": "BRL PIX Withdrawal Issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T16:03:48.269Z",
+     "started_at": "2026-11-05T16:03:48.259Z",
+     "resolved_at": "2026-11-11T02:33:52.060Z",
+     "shortlink": "https://stspg.io/rrcvk3ml0hld",
+     "components": [
+      "Brazilian Real (BRL) - Domestic"
+     ]
+    },
+    {
+     "id": "wmfdhp7qc1xw",
+     "name": "Deposit and Withdrawal Delays on Multiple Blockchain Networks",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T18:15:42.374Z",
+     "started_at": "2026-11-10T18:15:42.318Z",
+     "resolved_at": "2026-11-10T18:57:21.782Z",
+     "shortlink": "https://stspg.io/hl7bphl8pfgq",
+     "components": [
+      "AB (AB)",
+      "Arbitrum (ARB)",
+      "AI Rig Complex (ARC) - Solana",
+      "Avalanche (AVAX)",
+      "Berachain (BERA)",
+      "Celo (CELO)",
+      "Conflux (CFX)",
+      "Creditcoin (CTC) - Ethereum",
+      "Cronos (CRO) - Ethereum",
+      "Ethereum (ETH)",
+      "Ethereum Classic (ETC)",
+      "Flare (FLR)",
+      "Gensyn (AI)",
+      "Hyperliquid (HYPE)",
+      "Initia (INIT)",
+      "Katana (KAT)",
+      "Linea (LINEA)",
+      "MegaETH (MEGA)",
+      "Monad (MON)",
+      "Optimism (OP)",
+      "peaq (PEAQ)",
+      "Pharos (PROS) - Ethereum",
+      "Plasma (XPL)",
+      "Polygon (POL)",
+      "Shape (SHAPE)",
+      "Songbird (SGB)",
+      "Sonic (S)",
+      "Stacks (STX)",
+      "Story (IP)",
+      "Tether USD (USDT) - Xlayer (USDT0)",
+      "USDG (USDG) - Xlayer",
+      "WEMIX (WEMIX)",
+      "XDC Network (XDC)",
+      "zkSync (ZK) - zkSync Era"
+     ]
+    },
+    {
+     "id": "wfwxn353pk62",
+     "name": "Spot REST API market data errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T21:38:48.460Z",
+     "started_at": "2026-11-09T21:38:48.433Z",
+     "resolved_at": "2026-11-09T22:49:01.173Z",
+     "shortlink": "https://stspg.io/llf4khzv3prs",
+     "components": [
+      "REST"
+     ]
+    },
+    {
+     "id": "ltqk3bv2r649",
+     "name": "Injective (INJ) Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T13:12:25.218Z",
+     "started_at": "2026-11-09T13:12:25.201Z",
+     "resolved_at": "2026-11-09T22:48:01.438Z",
+     "shortlink": "https://stspg.io/tygl42q9v3bg",
+     "components": [
+      "Injective (INJ)"
+     ]
+    },
+    {
+     "id": "cyfkt3ylmm4t",
+     "name": "Vaulta - A [EOS Network] Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-08T23:52:38.038Z",
+     "started_at": "2026-11-08T23:52:38.025Z",
+     "resolved_at": "2026-11-09T17:52:36.548Z",
+     "shortlink": "https://stspg.io/2y9rxgtt25t3",
+     "components": [
+      "EOS (EOS)"
+     ]
+    },
+    {
+     "id": "y6t0n8f1qgxt",
+     "name": "Delays in Chart Updates - Kraken Pro Prop",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T12:53:34.081Z",
+     "started_at": "2026-11-05T12:53:34.071Z",
+     "resolved_at": "2026-11-05T13:28:36.908Z",
+     "shortlink": "https://stspg.io/nqsf7q4dmkd1",
+     "components": [
+      "Prop Trading"
+     ]
+    },
+    {
+     "id": "5sf6xkjqtrw0",
+     "name": "Brazilian Real (BRL) PIX Funding Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T20:39:20.326Z",
+     "started_at": "2026-11-03T20:39:20.315Z",
+     "resolved_at": "2026-11-05T12:16:04.676Z",
+     "shortlink": "https://stspg.io/7ztgln6zqfmj",
+     "components": [
+      "Brazilian Real (BRL) - Domestic"
+     ]
+    },
+    {
+     "id": "jkm5tq0rzsc3",
+     "name": "Plaid US Withdrawal Delays",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T17:33:26.614Z",
+     "started_at": "2026-11-04T17:33:26.599Z",
+     "resolved_at": "2026-11-04T18:04:29.291Z",
+     "shortlink": "https://stspg.io/ghmfg4qnvdpk",
+     "components": [
+      "US Dollar (USD) - Domestic"
+     ]
+    },
+    {
+     "id": "27b7ccx9s67k",
+     "name": "Incorrect liquidation prices displayed on Kraken Pro",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T18:40:31.162Z",
+     "started_at": "2026-11-03T18:40:31.155Z",
+     "resolved_at": "2026-11-03T21:16:13.115Z",
+     "shortlink": "https://stspg.io/t4pgrslrf39r",
+     "components": [
+      "Kraken Pro App"
+     ]
+    }
+   ]
+  },
+  "Gemini (exchange)": {
+   "sector": "crypto",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "v5ttl683wgnw",
+     "name": "Cosmos Hub has halted upstream.",
+     "impact": "minor",
+     "status": "investigating",
+     "created_at": "2026-11-30T18:23:50.867-05:00",
+     "started_at": "2026-11-30T18:23:50.854-05:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/18zktdl2d36m",
+     "components": [
+      "Cosmos Deposits and Withdrawals"
+     ]
+    },
+    {
+     "id": "cr6vm27hr05t",
+     "name": "ACH Deposits Cancelled",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-15T01:54:37.481-05:00",
+     "started_at": "2026-11-15T01:54:37.473-05:00",
+     "resolved_at": "2026-11-24T21:47:02.187-05:00",
+     "shortlink": "https://stspg.io/6chkzqnf684k",
+     "components": [
+      "Recurring Orders",
+      "Fiat Deposits and Withdrawals"
+     ]
+    },
+    {
+     "id": "gv5cqt9klvy1",
+     "name": "TRON deposits and withdrawals are temporarily unavailable.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T08:20:36.155-05:00",
+     "started_at": "2026-11-23T08:20:36.143-05:00",
+     "resolved_at": "2026-11-23T16:24:13.974-05:00",
+     "shortlink": "https://stspg.io/57cflvty6831",
+     "components": [
+      "TRON Deposits and Withdrawals"
+     ]
+    },
+    {
+     "id": "99tlzdfj1fys",
+     "name": "Account Service Unavailable",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T19:56:00.347-05:00",
+     "started_at": "2026-11-17T19:56:00.335-05:00",
+     "resolved_at": "2026-11-17T20:38:55.323-05:00",
+     "shortlink": "https://stspg.io/d54drmvvx9qs",
+     "components": [
+      "Gemini ActiveTrader™",
+      "Wire Transfer Deposit and Withdrawals",
+      "Fiat Deposits and Withdrawals",
+      "Crypto Deposits and Withdrawals"
+     ]
+    },
+    {
+     "id": "d07jvrs9r3r9",
+     "name": "Standard Interface (Simple) currently experiencing issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T12:23:13.915-05:00",
+     "started_at": "2026-11-10T12:23:13.904-05:00",
+     "resolved_at": "2026-11-10T12:39:42.613-05:00",
+     "shortlink": "https://stspg.io/prsmtykp608y",
+     "components": [
+      "Gemini Mobile App: Uptime SLA 99.95%",
+      "Gemini Web UI: Uptime SLA 99.95%"
+     ]
+    },
+    {
+     "id": "hdjp11spwccg",
+     "name": "Crypto Withdrawals and Deposits Paused via EVM chain(excluding Ethereum)",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-06T14:10:43.939-05:00",
+     "started_at": "2026-11-06T14:10:44.000-05:00",
+     "resolved_at": "2026-11-06T22:59:40.113-05:00",
+     "shortlink": "https://stspg.io/6hw2bvxnbvsg",
+     "components": [
+      "Crypto Deposits and Withdrawals"
+     ]
+    },
+    {
+     "id": "2nr3vq485vqt",
+     "name": "Users may not be able to login or trade.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T17:50:52.296-05:00",
+     "started_at": "2026-11-04T17:50:52.286-05:00",
+     "resolved_at": "2026-11-04T17:59:46.275-05:00",
+     "shortlink": "https://stspg.io/q0yvxl3sbp5t",
+     "components": [
+      "Gemini ActiveTrader™",
+      "Gemini.com website"
+     ]
+    }
+   ]
+  },
+  "Epic Games": {
+   "sector": "consumer",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "57jvsbk07xvm",
+     "name": "Fortnite Login and Matchmaking Issues",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-18T18:41:15.413Z",
+     "started_at": "2026-11-18T18:41:15.389Z",
+     "resolved_at": "2026-11-18T19:19:10.348Z",
+     "shortlink": "https://stspg.io/sj043808mycb",
+     "components": [
+      "Matchmaking",
+      "Matchmaking",
+      "Game Services",
+      "Login",
+      "Parties, Friends, and Messaging",
+      "Voice Chat",
+      "Matchmaking",
+      "Stats and Leaderboards",
+      "Item Shop",
+      "Fortnite Crew",
+      "Matchmaking"
+     ]
+    },
+    {
+     "id": "tz43my3bl0n3",
+     "name": "EOS session search by attribute value may fail for large integer values",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T20:26:54.418Z",
+     "started_at": "2026-11-10T20:26:54.403Z",
+     "resolved_at": "2026-11-10T22:41:45.303Z",
+     "shortlink": "https://stspg.io/l6ngykph2vh0",
+     "components": [
+      "Sessions"
+     ]
+    }
+   ]
+  },
+  "Vercel": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "l0msz49j1f81",
+     "name": "Errors when starting Sandboxes from private Container Registry images",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-24T13:00:00.000Z",
+     "started_at": "2026-11-24T13:00:00.000Z",
+     "resolved_at": "2026-11-24T13:00:00.000Z",
+     "shortlink": "https://stspg.io/txm5qwd8t2p0",
+     "components": []
+    },
+    {
+     "id": "c83fx5n8008f",
+     "name": "Delays in observability data",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-18T20:44:33.567Z",
+     "started_at": "2026-11-18T20:44:33.556Z",
+     "resolved_at": "2026-11-18T23:53:54.342Z",
+     "shortlink": "https://stspg.io/mskmcg5p67tp",
+     "components": [
+      "AI Gateway",
+      "Observability",
+      "Queues",
+      "Workflow"
+     ]
+    },
+    {
+     "id": "5m8qxy05bly7",
+     "name": "Elevated Sandbox and Blob request latency and errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T21:04:28.549Z",
+     "started_at": "2026-11-10T21:04:28.535Z",
+     "resolved_at": "2026-11-10T21:04:28.649Z",
+     "shortlink": "https://stspg.io/16064cy91gh1",
+     "components": [
+      "Blob",
+      "Sandbox"
+     ]
+    },
+    {
+     "id": "w661l7k3kf4p",
+     "name": "Build delays and degraded Vercel Dashboard performance",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T18:25:10.527Z",
+     "started_at": "2026-11-05T18:25:10.513Z",
+     "resolved_at": "2026-11-05T18:50:23.107Z",
+     "shortlink": "https://stspg.io/y6fmg7s9m5t2",
+     "components": [
+      "Dashboard",
+      "Builds"
+     ]
+    }
+   ]
+  },
+  "Netlify": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "gp2vrj0fls9x",
+     "name": "Elevated errors for builds",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-23T22:20:18.297Z",
+     "started_at": "2026-11-23T22:20:18.288Z",
+     "resolved_at": "2026-11-23T22:30:41.229Z",
+     "shortlink": "https://stspg.io/5t1xrtx1x9d9",
+     "components": [
+      "Build Pipeline"
+     ]
+    },
+    {
+     "id": "84jj827kqwzf",
+     "name": "Delayed Support Email Delivery to Microsoft 365 and Outlook Mailboxes",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T10:29:28.829Z",
+     "started_at": "2026-11-13T10:29:28.822Z",
+     "resolved_at": "2026-11-14T05:53:54.423Z",
+     "shortlink": "https://stspg.io/pz0hkk5cxxmc",
+     "components": [
+      "Netlify Helpdesk"
+     ]
+    },
+    {
+     "id": "cwf4lj7wnyt0",
+     "name": "Elevated build and deploy failures",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T17:15:39.013Z",
+     "started_at": "2026-11-04T17:15:39.004Z",
+     "resolved_at": "2026-11-04T17:21:17.856Z",
+     "shortlink": "https://stspg.io/6r14dm987bfh",
+     "components": [
+      "Build Pipeline"
+     ]
+    },
+    {
+     "id": "kcdfq4x1w113",
+     "name": "Delays in build logs appearing in the UI",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-02T00:15:36.287Z",
+     "started_at": "2026-11-02T00:15:36.275Z",
+     "resolved_at": "2026-11-02T09:12:31.585Z",
+     "shortlink": "https://stspg.io/fyjt00sdjpd0",
+     "components": [
+      "Build Pipeline",
+      "Netlify Application UI"
+     ]
+    }
+   ]
+  },
+  "Render": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "hdcv6vm9zw11",
+     "name": "API Performance Issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T13:17:28.221Z",
+     "started_at": "2026-11-11T13:17:28.212Z",
+     "resolved_at": "2026-11-11T13:35:42.856Z",
+     "shortlink": "https://stspg.io/pqn6dk6w8xbj",
+     "components": [
+      "Render Dashboard",
+      "Render Platform API",
+      "Render REST API"
+     ]
+    },
+    {
+     "id": "0wyp8l2z055n",
+     "name": "Issues affecting connections to a subset of Postgres Databases",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T20:12:20.000Z",
+     "started_at": "2026-11-05T20:12:20.000Z",
+     "resolved_at": "2026-11-05T23:56:10.305Z",
+     "shortlink": "https://stspg.io/nqfmqybn05d5",
+     "components": [
+      "PostgreSQL",
+      "PostgreSQL",
+      "PostgreSQL",
+      "PostgreSQL"
+     ]
+    }
+   ]
+  },
+  "Supabase": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "01M85A4AS1YN8A7ZZEFED974TR",
+     "name": "API endpoint degradation observed Nov 13-16",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T22:58:49Z",
+     "started_at": null,
+     "resolved_at": "2026-11-26T09:45:12Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7XA6SG5X8V4AH2PW2SKZ9VB",
+     "name": "Gateway availability disruption ",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T20:26:14Z",
+     "started_at": null,
+     "resolved_at": "2026-11-20T18:00:00Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7NKK4DEZ9Q8WBV1XBGD92NN",
+     "name": "Edge Function Issues in ap-northeast-1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T20:36:21Z",
+     "started_at": null,
+     "resolved_at": "2026-11-17T23:43:21Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M7M28VB7RPQ89T93T9T1SBZ2",
+     "name": "‘Project not specified’ errors reported for users in ap-northeast-2",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T06:14:23Z",
+     "started_at": null,
+     "resolved_at": "2026-11-17T09:26:02Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M78QJT3GQX4V7VV88MBTQ5X3",
+     "name": "Database Connection Errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T20:35:57Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T23:40:00Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M78X5M8A8EY7FHDQC0EMKR59",
+     "name": "Elevated Error rates for All Supabase project APIs",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T22:13:36Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T23:31:07Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M783P2MAAXZ8TR7ZRJSTNJEZ",
+     "name": "Storage request degradation in eu-west-1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T14:48:12Z",
+     "started_at": null,
+     "resolved_at": "2026-11-12T14:56:11Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M75QY01FTMG52WQ9WPN3EYYV",
+     "name": "Project Lifecycle Issues in ap-northeast-1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T16:44:20Z",
+     "started_at": null,
+     "resolved_at": "2026-11-11T21:32:28Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6SM91Q83VAJW12ZRRFC6JBH",
+     "name": "Increased Errors with Project Lifecycle Operations in US-West-2",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-06T23:49:35Z",
+     "started_at": null,
+     "resolved_at": "2026-11-07T02:17:30Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6PZSAS3Q36YESDRFF8QF8JS",
+     "name": "Intermittent 502/503 errors for pg_net calls to Edge Functions",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T23:12:59Z",
+     "started_at": null,
+     "resolved_at": "2026-11-05T23:55:13Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6KY01FH05AQXRJS94ZNCBWP",
+     "name": "Storage issues in us-east-1 and eu-central-1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T18:43:59Z",
+     "started_at": null,
+     "resolved_at": "2026-11-05T11:02:26Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6JARR0HG39EDQ8VZEKV69M4",
+     "name": "Intermittent errors on Supavisor Shared Pooler in us-east-2",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T03:48:42Z",
+     "started_at": null,
+     "resolved_at": "2026-11-04T04:17:32Z",
+     "shortlink": null,
+     "components": []
+    },
+    {
+     "id": "01M6F2ZNF7YMPS3V144BFQ72BD",
+     "name": "Storage uploads failing in us-east-1",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-02T21:34:57Z",
+     "started_at": null,
+     "resolved_at": "2026-11-02T22:48:45Z",
+     "shortlink": null,
+     "components": []
+    }
+   ]
+  },
+  "Scaleway": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "4rw09j6z8hwd",
+     "name": "[Billing] - Service instability",
+     "impact": "minor",
+     "status": "investigating",
+     "created_at": "2026-11-30T15:43:15.663+01:00",
+     "started_at": "2026-11-30T15:43:15.650+01:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/kfdygkt0glc6",
+     "components": [
+      "Billing"
+     ]
+    },
+    {
+     "id": "nc8jdlpl8br6",
+     "name": "[DC3] Two Public Switch down in room S44 rack C11 & C12",
+     "impact": "minor",
+     "status": "investigating",
+     "created_at": "2026-11-29T19:26:05.087+01:00",
+     "started_at": "2026-11-29T19:26:05.073+01:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/b8gt4p45tw18",
+     "components": [
+      "Dedibox"
+     ]
+    },
+    {
+     "id": "zjql86lpd74l",
+     "name": "[DC5][FR-PAR-2] Public Switch down in room S1 rack B13",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-29T14:20:42.454+01:00",
+     "started_at": "2026-11-29T14:20:42.446+01:00",
+     "resolved_at": "2026-11-29T16:00:53.947+01:00",
+     "shortlink": "https://stspg.io/3vvbl6bssjt8",
+     "components": [
+      "Dedibox"
+     ]
+    },
+    {
+     "id": "cyfrlk0fc6m6",
+     "name": "[Serverless Functions/Containers] - [fr-par] - DNS records for newly created functions and containers' default endpoints can take a while to resolve",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-26T16:14:34.100+01:00",
+     "started_at": "2026-11-26T16:14:34.083+01:00",
+     "resolved_at": "2026-11-26T18:52:03.656+01:00",
+     "shortlink": "https://stspg.io/pcbtqkrr39s3",
+     "components": [
+      "fr-par-1",
+      "fr-par-2",
+      "fr-par-3",
+      "Serverless Container",
+      "Serverless Functions"
+     ]
+    },
+    {
+     "id": "cqb16vbsmw7b",
+     "name": "[Network] [nl-ams] Backbone connectivity issue from Amazon to Scaleway nl-ams",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T17:38:42.479+01:00",
+     "started_at": "2026-11-19T17:38:42.459+01:00",
+     "resolved_at": "2026-11-26T18:27:32.473+01:00",
+     "shortlink": "https://stspg.io/x6nl2spz9hp3",
+     "components": [
+      "nl-ams-1",
+      "nl-ams-2",
+      "nl-ams-3",
+      "Network"
+     ]
+    },
+    {
+     "id": "75q8z83rqssz",
+     "name": "[Serverless Containers] - [nl-ams] - a few requests might end up in 5xx (or connection closed)",
+     "impact": "minor",
+     "status": "investigating",
+     "created_at": "2026-11-26T10:23:52.825+01:00",
+     "started_at": "2026-11-26T10:23:52.814+01:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/sfkf7c1zpglb",
+     "components": [
+      "nl-ams-1",
+      "nl-ams-2",
+      "nl-ams-3",
+      "Serverless Container"
+     ]
+    },
+    {
+     "id": "txpt1hvyshc2",
+     "name": "[VPC-DNS] - [fr-par-1] Transient DNS resolution failures on 169.254.169.254",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-25T12:17:51.285+01:00",
+     "started_at": "2026-11-25T12:17:51.275+01:00",
+     "resolved_at": "2026-11-25T14:59:44.182+01:00",
+     "shortlink": "https://stspg.io/yy47dd0j9yg1",
+     "components": [
+      "fr-par-1",
+      "Serverless Container"
+     ]
+    },
+    {
+     "id": "sqp309r1w1y0",
+     "name": "[COCKPIT] - [World] - Access to Cockpit via Scaleway console is unavailable",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T14:22:15.295+01:00",
+     "started_at": "2026-11-24T14:22:15.284+01:00",
+     "resolved_at": "2026-11-24T16:29:37.472+01:00",
+     "shortlink": "https://stspg.io/pjmfdgs571vh",
+     "components": [
+      "Cockpit"
+     ]
+    },
+    {
+     "id": "39p7qz7ytcgq",
+     "name": "[COCKPIT] [FR-PAR] - Ingestion and queries on all Cockpit datasources unavailable",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T15:10:02.215+01:00",
+     "started_at": "2026-11-24T15:10:02.203+01:00",
+     "resolved_at": "2026-11-24T16:10:01.017+01:00",
+     "shortlink": "https://stspg.io/dh0tf395x63d",
+     "components": [
+      "Cockpit"
+     ]
+    },
+    {
+     "id": "hsst7vqkblry",
+     "name": "[LB] [World] -Some failure during resize and lb failover operation",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T15:25:07.837+01:00",
+     "started_at": "2026-11-24T15:25:07.828+01:00",
+     "resolved_at": "2026-11-24T15:38:30.774+01:00",
+     "shortlink": "https://stspg.io/d979c449nrwd",
+     "components": [
+      "Load Balancer"
+     ]
+    },
+    {
+     "id": "gtcxjsgfwtrf",
+     "name": "[APPLE SILICON] - FR-PAR-1 - Macs cannot reach Scaleway public API",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-18T09:17:18.077+01:00",
+     "started_at": "2026-11-18T09:17:18.061+01:00",
+     "resolved_at": "2026-11-24T14:28:36.695+01:00",
+     "shortlink": "https://stspg.io/nzdzxrtvm4gl",
+     "components": [
+      "fr-par-1",
+      "Apple Silicon"
+     ]
+    },
+    {
+     "id": "qql32mxcy66q",
+     "name": "[BILLING] - No invoice update",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-24T07:23:25.094+01:00",
+     "started_at": "2026-11-24T07:23:25.086+01:00",
+     "resolved_at": "2026-11-24T14:25:35.769+01:00",
+     "shortlink": "https://stspg.io/s6wjxdk6334s",
+     "components": [
+      "Billing"
+     ]
+    },
+    {
+     "id": "38plk0qfsz6n",
+     "name": "[Support] Delays in ticket processing",
+     "impact": "minor",
+     "status": "identified",
+     "created_at": "2026-11-24T13:27:41.996+01:00",
+     "started_at": "2026-11-24T13:27:41.984+01:00",
+     "resolved_at": null,
+     "shortlink": "https://stspg.io/d57nwzcqyzrt",
+     "components": [
+      "Excellence"
+     ]
+    },
+    {
+     "id": "zlmqpybqq1x9",
+     "name": "[Network] [NL-AMS] - Emergency maintenance on one of AMS backbone router",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T12:03:24.000+01:00",
+     "started_at": "2026-11-23T12:03:24.000+01:00",
+     "resolved_at": "2026-11-23T12:49:19.468+01:00",
+     "shortlink": "https://stspg.io/0zcmprvszvm7",
+     "components": [
+      "nl-ams-1",
+      "nl-ams-2",
+      "nl-ams-3",
+      "Network"
+     ]
+    },
+    {
+     "id": "fw00ybs88zzh",
+     "name": "[BLOCKSTORAGE] - [fr-par-2] - R/W Latency spike on a fr-par-2 block storage cluster for sbs-5k and sbs-15k volumes",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-22T11:27:38.701+01:00",
+     "started_at": "2026-11-22T11:27:38.691+01:00",
+     "resolved_at": "2026-11-22T11:49:16.132+01:00",
+     "shortlink": "https://stspg.io/24y7q5b03jw8",
+     "components": [
+      "fr-par-2",
+      "Block Storage"
+     ]
+    },
+    {
+     "id": "wg0rgd2d0b8r",
+     "name": "[Transactional Email] - [world] - Onboarding IP pool rate limited by Orange",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T10:40:17.004+01:00",
+     "started_at": "2026-11-20T10:40:16.994+01:00",
+     "resolved_at": "2026-11-20T18:55:07.146+01:00",
+     "shortlink": "https://stspg.io/tw6x5vgh1cvl",
+     "components": [
+      "Transactional Email"
+     ]
+    },
+    {
+     "id": "dp69f54653bg",
+     "name": "[DC5] Public switch issue in DC5; room 1 ; Rack C20",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T08:57:11.841+01:00",
+     "started_at": "2026-11-20T08:57:11.820+01:00",
+     "resolved_at": "2026-11-20T13:45:50.857+01:00",
+     "shortlink": "https://stspg.io/gwfw9zz3k2bz",
+     "components": [
+      "Dedibox",
+      "DC5"
+     ]
+    },
+    {
+     "id": "9x131q4wrvm3",
+     "name": "[Cockpit] [fr-par] Partial unavailability of Scaleway metrics ingestion and queries",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T17:17:22.907+01:00",
+     "started_at": "2026-11-18T17:17:22.888+01:00",
+     "resolved_at": "2026-11-20T10:34:32.666+01:00",
+     "shortlink": "https://stspg.io/w1vp2s124487",
+     "components": [
+      "fr-par-1",
+      "fr-par-2",
+      "fr-par-3",
+      "Cockpit"
+     ]
+    },
+    {
+     "id": "tbhrg81nkl83",
+     "name": "[MANAGED DATABASE] - Public and private endpoint are not correctly displayed in the console",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-18T17:30:42.749+01:00",
+     "started_at": "2026-11-18T17:30:42.738+01:00",
+     "resolved_at": "2026-11-19T14:59:15.459+01:00",
+     "shortlink": "https://stspg.io/snq83jq2wyrh",
+     "components": [
+      "Managed Inference"
+     ]
+    },
+    {
+     "id": "lf06zyn27x59",
+     "name": "[GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T15:43:45.350+01:00",
+     "started_at": "2026-11-17T15:43:45.342+01:00",
+     "resolved_at": "2026-11-19T14:20:55.105+01:00",
+     "shortlink": "https://stspg.io/psyhyg4czq4q",
+     "components": [
+      "Generative API"
+     ]
+    },
+    {
+     "id": "0d6vd3kp5g9n",
+     "name": "[Block Storage] - [fr-par-1] - Write latencies increased overnight",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T10:56:12.999+01:00",
+     "started_at": "2026-11-19T10:56:12.983+01:00",
+     "resolved_at": "2026-11-19T12:06:24.580+01:00",
+     "shortlink": "https://stspg.io/4nf5t3vj3sp5",
+     "components": [
+      "fr-par-1",
+      "Block Storage"
+     ]
+    },
+    {
+     "id": "ckprkyc68xxl",
+     "name": "[Generative API] - [global] - GLM-5.3 timeouts",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-16T15:06:20.522+01:00",
+     "started_at": "2026-11-16T15:06:20.512+01:00",
+     "resolved_at": "2026-11-18T10:09:22.878+01:00",
+     "shortlink": "https://stspg.io/1dp6578twk7b",
+     "components": [
+      "Generative API"
+     ]
+    },
+    {
+     "id": "rfv9z6171g5g",
+     "name": "[VPC] - [FR-PAR-1] Metadata API through VPC is experiencing slow response time",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-03T12:08:37.000+01:00",
+     "started_at": "2026-11-03T12:08:37.000+01:00",
+     "resolved_at": "2026-11-18T08:45:30.574+01:00",
+     "shortlink": "https://stspg.io/g1wdb8lnqrp6",
+     "components": [
+      "fr-par-1",
+      "VPC"
+     ]
+    },
+    {
+     "id": "mdhs2bsl529m",
+     "name": "[IAM] - Cannot add or update organization-level policy rules",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-17T14:30:10.891+01:00",
+     "started_at": "2026-11-17T14:30:10.880+01:00",
+     "resolved_at": "2026-11-17T15:36:41.868+01:00",
+     "shortlink": "https://stspg.io/816ly8s5mg04",
+     "components": [
+      "IAM"
+     ]
+    },
+    {
+     "id": "gzjyjbyhx1tg",
+     "name": "[ElasticMetal] - [world] - The private_network option is not working as expected in the Terraform provider.",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T17:55:02.307+01:00",
+     "started_at": "2026-11-10T17:55:02.278+01:00",
+     "resolved_at": "2026-11-17T11:29:48.498+01:00",
+     "shortlink": "https://stspg.io/q99175d41vql",
+     "components": [
+      "Elastic Metal"
+     ]
+    },
+    {
+     "id": "ts772lgrhnbd",
+     "name": "[VPS] - Paris - servers stuck in maintenance",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-13T10:40:47.621+01:00",
+     "started_at": "2026-11-13T10:40:47.611+01:00",
+     "resolved_at": "2026-11-16T11:23:52.273+01:00",
+     "shortlink": "https://stspg.io/w423wc6pdjx4",
+     "components": [
+      "Dedibox VPS"
+     ]
+    },
+    {
+     "id": "vyc7z0zdp42y",
+     "name": "[Transactional Email] - world - Delayed email delivery to Microsoft domains (Outlook/Hotmail)",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T21:07:31.000+01:00",
+     "started_at": "2026-11-12T21:07:31.000+01:00",
+     "resolved_at": "2026-11-16T10:54:17.269+01:00",
+     "shortlink": "https://stspg.io/vktcg2t6rw3q",
+     "components": [
+      "Transactional Email"
+     ]
+    },
+    {
+     "id": "9m82r70dtw7p",
+     "name": "[Network] [DC3]- Room S45 rack D14 - Public switch reboot",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T17:43:10.607+01:00",
+     "started_at": "2026-11-12T17:43:10.594+01:00",
+     "resolved_at": "2026-11-13T12:35:22.605+01:00",
+     "shortlink": "https://stspg.io/c6pzjvhr384k",
+     "components": [
+      "Dedibox",
+      "DC3"
+     ]
+    },
+    {
+     "id": "s3fk4cppkb92",
+     "name": "[Containers/Functions] - [fr-par] - private endpoints might not be available",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T15:29:43.237+01:00",
+     "started_at": "2026-11-12T15:29:43.221+01:00",
+     "resolved_at": "2026-11-12T18:36:28.003+01:00",
+     "shortlink": "https://stspg.io/3whfny6hct8b",
+     "components": [
+      "fr-par-1",
+      "fr-par-2",
+      "fr-par-3",
+      "Serverless Container",
+      "Serverless Functions"
+     ]
+    },
+    {
+     "id": "prsrb159mlm1",
+     "name": "[Generative-Apis] [fr-par] - mistral-small-3.2-24b-instruct-2506 outage",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-12T10:49:30.270+01:00",
+     "started_at": "2026-11-12T10:49:30.254+01:00",
+     "resolved_at": "2026-11-12T10:50:22.109+01:00",
+     "shortlink": "https://stspg.io/x5j54cj4bds9",
+     "components": [
+      "fr-par-1",
+      "fr-par-2",
+      "fr-par-3",
+      "Generative API"
+     ]
+    },
+    {
+     "id": "c5v0w6wlm154",
+     "name": "[Dedibox VPS] - VPS provisioning failed",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T10:08:33.430+01:00",
+     "started_at": "2026-11-09T10:08:33.415+01:00",
+     "resolved_at": "2026-11-12T08:31:05.561+01:00",
+     "shortlink": "https://stspg.io/l34kb8cp4vty",
+     "components": [
+      "Dedibox VPS"
+     ]
+    },
+    {
+     "id": "f57vt2t9j0mk",
+     "name": "[LOAD BALANCER] - [PAR1] - Monitoring PN down leading to autohealing mechanism stopped",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-03T10:54:40.930+01:00",
+     "started_at": "2026-11-03T10:54:41.000+01:00",
+     "resolved_at": "2026-11-10T14:53:44.345+01:00",
+     "shortlink": "https://stspg.io/k816rm9ygb41",
+     "components": [
+      "fr-par-1",
+      "Load Balancer"
+     ]
+    },
+    {
+     "id": "r02pz2gnwkqh",
+     "name": "[COCKPIT] - fr-par - Grafana access issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T14:59:58.976+01:00",
+     "started_at": "2026-11-09T14:59:58.961+01:00",
+     "resolved_at": "2026-11-10T11:55:42.617+01:00",
+     "shortlink": "https://stspg.io/ykp15yk4hs4r",
+     "components": [
+      "Cockpit"
+     ]
+    },
+    {
+     "id": "hqxg9v70tq4v",
+     "name": "[DC3] Switch issues in room 4-4 rack B14 / B15",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-06T11:35:43.191+01:00",
+     "started_at": "2026-11-06T11:35:43.172+01:00",
+     "resolved_at": "2026-11-10T09:52:33.646+01:00",
+     "shortlink": "https://stspg.io/ycqzhtnwplq4",
+     "components": [
+      "Dedibox",
+      "DC3"
+     ]
+    },
+    {
+     "id": "rql2d9kz60hd",
+     "name": "[DEDIBOX] - RPNv1 network unavailability in DC3 room 4-4 corridors C and D",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-06T16:20:51.000+01:00",
+     "started_at": "2026-11-06T16:20:51.000+01:00",
+     "resolved_at": "2026-11-10T09:51:48.438+01:00",
+     "shortlink": "https://stspg.io/grqxwf59mzh2",
+     "components": [
+      "RPN"
+     ]
+    },
+    {
+     "id": "ks6w90j7dlkv",
+     "name": "[Network infrastructure] - AMS1 ; Room H6 Rack 50 - RPN Switch down",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-09T09:23:27.531+01:00",
+     "started_at": "2026-11-09T09:23:27.509+01:00",
+     "resolved_at": "2026-11-09T10:01:41.784+01:00",
+     "shortlink": "https://stspg.io/lv8rp4z2b7gn",
+     "components": [
+      "AMS",
+      "RPN"
+     ]
+    },
+    {
+     "id": "gxw928l3p4yp",
+     "name": "[Block Storage] - fr-par-1 - Write latency increase due to background operations",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-07T08:22:58.403+01:00",
+     "started_at": "2026-11-07T08:22:58.389+01:00",
+     "resolved_at": "2026-11-07T12:28:43.283+01:00",
+     "shortlink": "https://stspg.io/24767ppw1jzs",
+     "components": [
+      "fr-par-1",
+      "Block Storage"
+     ]
+    },
+    {
+     "id": "kpdnmppv771c",
+     "name": "[Serverless Functions/Containers] - [nl-ams] - Connectivity issues",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-05T12:22:44.669+01:00",
+     "started_at": "2026-11-05T12:22:44.656+01:00",
+     "resolved_at": "2026-11-05T16:52:05.296+01:00",
+     "shortlink": "https://stspg.io/95wxm27mjwz0",
+     "components": [
+      "nl-ams-1",
+      "nl-ams-2",
+      "nl-ams-3",
+      "Serverless Container",
+      "Serverless Functions"
+     ]
+    }
+   ]
+  },
+  "MongoDB Cloud": {
+   "sector": "cloud",
+   "truncated": false,
+   "incidents": []
+  },
+  "npm": {
+   "sector": "dev",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "cc0t2r4403sy",
+     "name": "Minor issues impacting package publish",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-07T14:28:25.152Z",
+     "started_at": "2026-11-07T14:28:25.140Z",
+     "resolved_at": "2026-11-07T15:05:04.230Z",
+     "shortlink": "https://stspg.io/tf64mpt4xjfv",
+     "components": [
+      "Package publishing"
+     ]
+    }
+   ]
+  },
+  "CircleCI": {
+   "sector": "dev",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "v6cg1xq1wtq1",
+     "name": "Delays in starting Docker jobs",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-24T16:01:56.706Z",
+     "started_at": "2026-11-24T16:01:56.697Z",
+     "resolved_at": "2026-11-24T16:25:56.149Z",
+     "shortlink": "https://stspg.io/x01wmr3nq5ft",
+     "components": [
+      "Docker Jobs"
+     ]
+    },
+    {
+     "id": "shx3q3z0y3g1",
+     "name": "Issues logging in for BitBucket users",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T14:51:28.648Z",
+     "started_at": "2026-11-23T14:51:28.641Z",
+     "resolved_at": "2026-11-23T15:24:13.943Z",
+     "shortlink": "https://stspg.io/lsklslsk9s9h",
+     "components": [
+      "Atlassian Bitbucket API"
+     ]
+    },
+    {
+     "id": "vlz24tmd3tpd",
+     "name": "Jobs using IP ranges failing with infrastructure errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-20T21:22:21.768Z",
+     "started_at": "2026-11-20T21:22:21.762Z",
+     "resolved_at": "2026-11-20T23:48:21.999Z",
+     "shortlink": "https://stspg.io/m8bpg1brfjcw",
+     "components": [
+      "Docker Jobs"
+     ]
+    },
+    {
+     "id": "s501b363k4hs",
+     "name": "Delays and intermittent failures running Smarter Testing",
+     "impact": "minor",
+     "status": "postmortem",
+     "created_at": "2026-11-19T16:34:11.594Z",
+     "started_at": "2026-11-19T18:30:34.000Z",
+     "resolved_at": "2026-11-19T19:22:09.927Z",
+     "shortlink": "https://stspg.io/g20zht6r8c4w",
+     "components": [
+      "Docker Jobs",
+      "Machine Jobs",
+      "macOS Jobs",
+      "Windows Jobs"
+     ]
+    },
+    {
+     "id": "qqh50c0z6mn3",
+     "name": "Increased wait time for Machine and Remote Docker jobs",
+     "impact": "minor",
+     "status": "postmortem",
+     "created_at": "2026-11-03T14:14:39.000Z",
+     "started_at": "2026-11-03T14:14:39.000Z",
+     "resolved_at": "2026-11-03T15:08:13.535Z",
+     "shortlink": "https://stspg.io/pf820dqbcwhc",
+     "components": [
+      "Machine Jobs"
+     ]
+    }
+   ]
+  },
+  "Sentry": {
+   "sector": "dev",
+   "truncated": false,
+   "incidents": [
+    {
+     "id": "9zyn7f748jg5",
+     "name": "Delay in task execution",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-23T19:52:12.526Z",
+     "started_at": "2026-11-23T19:52:12.508Z",
+     "resolved_at": "2026-11-23T20:21:19.484Z",
+     "shortlink": "https://stspg.io/j8nwt149t86x",
+     "components": [
+      "EU Error Ingestion",
+      "EU Transaction Ingestion",
+      "EU Errors Alerting",
+      "EU Attachment Ingestion",
+      "EU Transactions Alerting",
+      "EU Spans Alerting"
+     ]
+    },
+    {
+     "id": "bl8xbtknygk9",
+     "name": "Event latency in our EU region",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-19T22:00:05.244Z",
+     "started_at": "2026-11-19T22:00:05.231Z",
+     "resolved_at": "2026-11-19T22:35:59.615Z",
+     "shortlink": "https://stspg.io/kzd0jnw40w9s",
+     "components": [
+      "EU Error Ingestion",
+      "EU Transaction Ingestion",
+      "EU Span Ingestion"
+     ]
+    },
+    {
+     "id": "w3d8pyd1hpnz",
+     "name": "US issues feed throwing intermittent errors",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-11T19:20:55.837Z",
+     "started_at": "2026-11-11T19:20:55.830Z",
+     "resolved_at": "2026-11-11T20:12:28.151Z",
+     "shortlink": "https://stspg.io/ytb9fypsf16x",
+     "components": [
+      "Dashboard"
+     ]
+    },
+    {
+     "id": "f51kdttk60mx",
+     "name": "Account emails not being delivered",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-11T07:52:15.818Z",
+     "started_at": "2026-11-11T07:52:15.804Z",
+     "resolved_at": "2026-11-11T08:34:48.232Z",
+     "shortlink": "https://stspg.io/xw3t76yx14km",
+     "components": [
+      "Email"
+     ]
+    },
+    {
+     "id": "5cm0pk2bsn0z",
+     "name": "EU region replay ingestion latency",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-10T21:21:16.448Z",
+     "started_at": "2026-11-10T21:21:16.430Z",
+     "resolved_at": "2026-11-10T22:09:34.325Z",
+     "shortlink": "https://stspg.io/19vq5m53z3gt",
+     "components": [
+      "EU Replay Ingestion"
+     ]
+    },
+    {
+     "id": "d3vnbbngqcrb",
+     "name": "Ingestion delays across all data",
+     "impact": "minor",
+     "status": "resolved",
+     "created_at": "2026-11-04T17:31:30.344Z",
+     "started_at": "2026-11-04T17:31:30.324Z",
+     "resolved_at": "2026-11-04T18:41:32.904Z",
+     "shortlink": "https://stspg.io/4rjtbgqcn89v",
+     "components": [
+      "US Error Ingestion",
+      "US Transaction Ingestion",
+      "US Attachment Ingestion",
+      "US Profile Ingestion",
+      "US Replay Ingestion",
+      "US Span Ingestion",
+      "US Cron Monitoring",
+      "Custom Metrics (beta)"
+     ]
+    },
+    {
+     "id": "mc3nt1t8nb4j",
+     "name": "Delays in spans and transactions processing",
+     "impact": "major",
+     "status": "resolved",
+     "created_at": "2026-11-03T15:40:37.817Z",
+     "started_at": "2026-11-03T15:40:37.806Z",
+     "resolved_at": "2026-11-03T17:25:41.808Z",
+     "shortlink": "https://stspg.io/wgpfsgjdvv1b",
+     "components": [
+      "US Transaction Ingestion",
+      "US Span Ingestion"
+     ]
+    },
+    {
+     "id": "d5k96p3sczrc",
+     "name": "Sentry.io dashboard and API is down",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-03T14:57:34.679Z",
+     "started_at": "2026-11-03T14:57:34.670Z",
+     "resolved_at": "2026-11-03T16:30:08.746Z",
+     "shortlink": "https://stspg.io/bnj5tlg8wh70",
+     "components": [
+      "Dashboard",
+      "API"
+     ]
+    },
+    {
+     "id": "35sw8wr49l3p",
+     "name": "Sentry dashboard is down",
+     "impact": "critical",
+     "status": "resolved",
+     "created_at": "2026-11-02T15:20:31.011Z",
+     "started_at": "2026-11-02T15:20:31.004Z",
+     "resolved_at": "2026-11-02T19:41:31.459Z",
+     "shortlink": "https://stspg.io/0dpg5g7pt090",
+     "components": [
+      "Dashboard",
+      "API"
+     ]
+    }
+   ]
+  }
+ }
+}
