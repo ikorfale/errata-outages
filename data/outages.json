@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T09:18Z",
+ "checked": "2026-12-01T12:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -70,6 +70,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:mqz5stx9dm65",
+   "first_seen": "2026-12-01T10:19:17Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[WebHosting] - Email deliverability degradation due to Spamhaus SBL listings",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-01T10:09Z",
+   "url": "https://stspg.io/qp46ywp5dbqr",
+   "text": "We are continuing to investigate this issue."
+  },
   {
    "key": "sp:zoom:2vw9yymhjrq3",
    "first_seen": "2026-12-01T07:32:17Z",
@@ -242,7 +254,9 @@
    "status": "monitoring",
    "started": "2026-11-30T17:59Z",
    "url": "https://stspg.io/vdwr1j4yrd4n",
-   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-01T09:33Z",
+   "hours": 15.6
   },
   {
    "key": "sp:twilio:hzqht4l00lvs",
@@ -967,10 +981,10 @@
    "sector": "cloud",
    "title": "[Serverless Containers] - [nl-ams] - a few requests might end up in 5xx (or connection closed)",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-11-26T09:23Z",
    "url": "https://stspg.io/sfkf7c1zpglb",
-   "text": "We are continuing to investigate this issue."
+   "text": "After investigation, we noticed the issue was sporadically happening for a few weeks (since 10/20).\nWe deployed a mitigation, and the situation should be better now.\nWe are still monitoring."
   },
   {
    "key": "sp:twilio:sv0gq9wsgmvl",
