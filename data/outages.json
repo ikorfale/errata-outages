@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T18:20Z",
+ "checked": "2026-12-02T21:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,42 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:sblmb84k3hgw",
+   "first_seen": "2026-12-02T19:05:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Viettel Vietnam",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T19:02Z",
+   "url": "https://stspg.io/fp7gy6dmzbck",
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric and Long Codes to Viettel network subscribers in Vietnam and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:cloudflare:90i6uc320kvj",
+   "first_seen": "2026-12-02T19:05:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Dallas–Fort Worth",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T18:57Z",
+   "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
+   "text": "A fix has been implemented and we are monitoring the results."
+  },
+  {
+   "key": "sp:mongodb:j96tfhrn3z9k",
+   "first_seen": "2026-12-02T18:35:20Z",
+   "source": "MongoDB Cloud",
+   "sector": "cloud",
+   "title": "Stream Processing in Degraded State",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-02T18:31Z",
+   "url": "https://stspg.io/kjp6yp8ks1m1",
+   "text": "Stream processors have recovered and we are continuing to monitor for any further issues."
+  },
+  {
    "key": "sp:klarna:y1dnjqzl1whz",
    "first_seen": "2026-12-02T18:20:19Z",
    "source": "Klarna",
@@ -83,7 +119,9 @@
    "status": "identified",
    "started": "2026-12-02T18:15Z",
    "url": "https://stspg.io/q9t1cty8cg6m",
-   "text": "The issue has been identified and we are working on a fix."
+   "text": "The issue has been identified and we are working on a fix.",
+   "ended": "2026-12-02T21:21Z",
+   "hours": 3.1
   },
   {
    "key": "sp:mongodb:trnbk721cd5h",
@@ -95,7 +133,9 @@
    "status": "monitoring",
    "started": "2026-12-02T17:19Z",
    "url": "https://stspg.io/kb281r3jc86n",
-   "text": "We have observed full recovery in our systems, identified a root cause, and are deploying additional measures to prevent recurrence."
+   "text": "We have observed full recovery in our systems, identified a root cause, and are deploying additional measures to prevent recurrence.",
+   "ended": "2026-12-02T19:05Z",
+   "hours": 1.8
   },
   {
    "key": "sp:github:121bhnw0ptrb",
@@ -107,7 +147,9 @@
    "status": "investigating",
    "started": "2026-12-02T16:26Z",
    "url": "https://stspg.io/1vhl5mtky7g3",
-   "text": "We are adding capacity to address the underlying cause of delays affecting GitHub Actions, Notifications, webhooks, Issues, Projects, pull requests and Slack integration. Some background work has been temporarily paused to prevent loss and will be processed once service recovers, so you may see delays before it catches up. Some Actions workflow runs may still be delayed or fail to start. We will p"
+   "text": "Notifications are now recovering and we are processing the backlog of delayed notifications. Other affected services, including GitHub Actions, have recovered. Some workflow-triggering events from earlier in the incident were not processed and may need to be repeated by pushing a new commit, updating the pull request, or re-running the workflow. We will provide another update within 30 minutes.",
+   "ended": "2026-12-02T21:06Z",
+   "hours": 4.7
   },
   {
    "key": "sp:scaleway:hzrw9y0xs6f2",
@@ -561,7 +603,9 @@
    "status": "monitoring",
    "started": "2026-12-01T00:22Z",
    "url": "https://stspg.io/5knl1tm0vftc",
-   "text": "The Cosmos Hub network has resumed, and Cosmos (ATOM) deposits and withdrawals are processing normally. We are monitoring to ensure full stability."
+   "text": "The Cosmos Hub network has resumed, and Cosmos (ATOM) deposits and withdrawals are processing normally. We are monitoring to ensure full stability.",
+   "ended": "2026-12-02T18:50Z",
+   "hours": 42.5
   },
   {
    "key": "sp:cloudflare:16xh271yzdvu",
