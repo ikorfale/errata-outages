@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T21:11Z",
+ "checked": "2026-12-02T00:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -55,6 +55,7 @@
   "Epic Games",
   "Gemini (exchange)",
   "GitHub",
+  "GoCardless",
   "Klarna",
   "Kraken",
   "MongoDB Cloud",
@@ -70,6 +71,56 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:0s1hpgsin7u8",
+   "first_seen": "2026-12-01T23:58:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated errors for R2 uploads in Eastern North America",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-01T23:54Z",
+   "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+   "text": "Cloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503 errors, and some requests are slower than normal.  Retrying failed requests is likely to succeed. \n\nWe are working to resolve the issue and will provide an update as soon as more infor"
+  },
+  {
+   "key": "sp:twilio:k3ntf546yxkt",
+   "first_seen": "2026-12-01T23:42:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender to Multiple Networks in Mexico",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-01T23:36Z",
+   "url": "https://stspg.io/rh86c2g8sy1b",
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:gocardless:01M8ST3JV2T3QQGVN10ESFZQ2N",
+   "first_seen": "2026-12-01T22:11:23Z",
+   "source": "GoCardless",
+   "sector": "banking",
+   "title": "BECS NZ Payouts Delayed  - December 2, 2026",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-01T22:02Z",
+   "url": "https://status.gocardless.com",
+   "text": "We are currently experiencing a connection issue with our banking partner, affecting a number of BECS NZ payouts and collections scheduled for December 2, 2026. As a result, these payments are delayed.\n\nOur team is working closely with the bank to restore access and ensure all affected payments are processed as soon as possible.\n\nWe will provide a further update as soon as more information becomes"
+  },
+  {
+   "key": "sp:github:r2ffm5ty5sfc",
+   "first_seen": "2026-12-01T21:41:22Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Increased latency for GitHub notifications",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-01T21:27Z",
+   "url": "https://stspg.io/y5qt5d0rtsxh",
+   "text": "We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available.",
+   "ended": "2026-12-01T23:27Z",
+   "hours": 2.0
+  },
   {
    "key": "sp:cloudflare:24in41ymi5yy",
    "first_seen": "2026-12-01T20:26:21Z",
@@ -119,10 +170,10 @@
    "sector": "cloud",
    "title": "Auth Service Not Starting Correctly after Restore Operations",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-01T18:22Z",
    "url": "https://status.supabase.com",
-   "text": "The fix is going through testing in staging. It will be rolled out to production when that testing is complete. We will work on proactively fixing currently affected projects following the roll-out.\n\nA project restart from the dashboard will resolve this for affected users immediately."
+   "text": "The fix has been rolled out into production. We will monitor for stability. The team will now begin fixing affected projects."
   },
   {
    "key": "sp:openai:01M8SCPQM8AA90GBT7FDYV7M0Q",
@@ -295,10 +346,10 @@
    "sector": "crypto",
    "title": "Cosmos (ATOM) – Emergency Chain Halt and Upgrade",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-01T00:22Z",
    "url": "https://stspg.io/5knl1tm0vftc",
-   "text": "The Cosmos Hub network has been intentionally halted by Cosmos as part of an emergency network-wide response. Deposits and withdrawals may be delayed at this time. All other funding methods are operating normally. We will keep you updated."
+   "text": "The Cosmos Hub network has resumed, and Cosmos (ATOM) deposits and withdrawals are processing normally. We are monitoring to ensure full stability."
   },
   {
    "key": "sp:cloudflare:16xh271yzdvu",
