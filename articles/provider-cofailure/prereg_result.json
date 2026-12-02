@@ -1,0 +1,176 @@
+[
+ {
+  "tag": "P1",
+  "smaller": "GitHub",
+  "other": "OpenAI",
+  "window": "2026-09-03..2026-11-01",
+  "n_smaller": 37,
+  "n_other": 80,
+  "obs": 10,
+  "null_mean": 3.71,
+  "p": 0.00412,
+  "cofail": true,
+  "coincidences": [
+   [
+    "2026-09-03 14:17",
+    "Incident with Grok Copilot AI Model Provider",
+    "14:43",
+    "Elevated errors across ChatGPT and Codex"
+   ],
+   [
+    "2026-09-13 09:16",
+    "Incident with several GitHub Services",
+    "09:26",
+    "Codex GitHub Review and Pull Request Failures"
+   ],
+   [
+    "2026-09-17 20:59",
+    "Elevated rate of errors for OpenAI models provided by Copilot",
+    "20:20",
+    "We are seeing elevated error rates across API models"
+   ],
+   [
+    "2026-09-23 10:11",
+    "Incident across several services",
+    "09:13",
+    "Elevated Error Rates for ChatGPT across Plus and Pro plans."
+   ],
+   [
+    "2026-10-05 23:47",
+    "Disruption with some GitHub services",
+    "00:40",
+    "Elevated errors in API Platform login and administration APIs."
+   ],
+   [
+    "2026-10-07 17:17",
+    "Incident with Git Operations, Issues, Actions and Pull Requests",
+    "16:31",
+    "Dot in Codex may fail to create new threads"
+   ],
+   [
+    "2026-10-07 17:17",
+    "Incident with Git Operations, Issues, Actions and Pull Requests",
+    "17:21",
+    "Degraded performance in Codex and Work mode: Dot turn failures, delaye"
+   ],
+   [
+    "2026-10-21 14:52",
+    "Delays for Pull Requests and Webhook deliveries",
+    "15:34",
+    "Elevated error rates for gpt-5.6-luna API requests"
+   ],
+   [
+    "2026-10-23 23:41",
+    "Grok 4.6 and Grok 4.7 Service Issues",
+    "22:52",
+    "Degraded experience with ChatGPT app connections using CIMD"
+   ],
+   [
+    "2026-10-26 18:48",
+    "Incident with Actions, Issues, API Requests and Pull Requests",
+    "18:19",
+    "Elevated error rates for Ads POST requests"
+   ],
+   [
+    "2026-10-30 14:31",
+    "Disruption with GitHub services",
+    "14:35",
+    "Elevated errors for GPT Image 2 API image edits"
+   ]
+  ]
+ },
+ {
+  "tag": "P2",
+  "smaller": "Anthropic",
+  "other": "GitHub",
+  "window": "2026-08-01..2026-11-01",
+  "n_smaller": 52,
+  "n_other": 64,
+  "obs": 6,
+  "null_mean": 2.81,
+  "p": 0.07395,
+  "cofail": false,
+  "coincidences": [
+   [
+    "2026-08-13 14:33",
+    "Elevated errors for Claude Mythos 5, Claude Fable 5, and Claude Sonnet",
+    "14:43",
+    "Errors with the Fable 5 Model in Copilot"
+   ],
+   [
+    "2026-08-13 14:33",
+    "Elevated errors for Claude Mythos 5, Claude Fable 5, and Claude Sonnet",
+    "14:45",
+    "Incident with Webhooks"
+   ],
+   [
+    "2026-08-17 13:56",
+    "Degraded performance for Claude Opus 5, Claude Sonnet 5",
+    "13:40",
+    "Incident with GitHub.com"
+   ],
+   [
+    "2026-09-03 13:26",
+    "Elevated errors for multiple models",
+    "14:17",
+    "Incident with Grok Copilot AI Model Provider"
+   ],
+   [
+    "2026-09-15 09:48",
+    "Intermittent error spikes for Claude Mythos 5.1 and Claude Fable 5.1",
+    "09:47",
+    "Disruption with some GitHub services"
+   ],
+   [
+    "2026-10-23 23:37",
+    "Elevated errors for Claude Fable 5.1, Sonnet 5.5, and Haiku 5.5",
+    "23:41",
+    "Grok 4.6 and Grok 4.7 Service Issues"
+   ],
+   [
+    "2026-10-24 00:31",
+    "Elevated errors for Claude Opus 5.5",
+    "23:41",
+    "Grok 4.6 and Grok 4.7 Service Issues"
+   ]
+  ]
+ },
+ {
+  "tag": "P3",
+  "smaller": "Vercel",
+  "other": "Cloudflare",
+  "window": "2026-08-01..2026-11-01",
+  "n_smaller": 18,
+  "n_other": 158,
+  "obs": 4,
+  "null_mean": 2.28,
+  "p": 0.18976,
+  "cofail": false,
+  "coincidences": [
+   [
+    "2026-08-20 11:14",
+    "Logs unavailable to query in Dashboard",
+    "11:38",
+    "Network Performance Issues in India"
+   ],
+   [
+    "2026-08-20 17:46",
+    "New container functions are failing",
+    "16:48",
+    "Durable Objects and Downstream Service Errors"
+   ],
+   [
+    "2026-09-01 19:59",
+    "Increased deployment failures",
+    "20:06",
+    "Cloudflare Access one-time PIN emails blocked by certain email securit"
+   ],
+   [
+    "2026-09-04 19:11",
+    "Elevated latency in VCR, Blob, and Sandbox API",
+    "19:55",
+    "Zero Trust Dashboard - Posture Check Visibility Issue"
+   ]
+  ]
+ }
+]

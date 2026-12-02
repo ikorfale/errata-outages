@@ -1,0 +1,751 @@
+[
+{
+"id": "01M8T24AK7PJH9Z9TBXH58SY6X",
+"title": "Elevated errors with ChatGPT conversations",
+"last": "Wed, 02 Dec 2026 01:38:43 GMT",
+"start": "2026-12-02T00:23:04Z",
+"n_ts": 7
+},
+{
+"id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
+"title": "Degraded performance with Dots and Chat",
+"last": "Tue, 01 Dec 2026 19:03:57 GMT",
+"start": "2026-12-01T18:08:38Z",
+"n_ts": 9
+},
+{
+"id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+"title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+"last": "Tue, 01 Dec 2026 15:18:04 GMT",
+"start": "2026-12-01T14:43:33Z",
+"n_ts": 9
+},
+{
+"id": "01M8R1HB3Z8JBC95KCZCD4DBJA",
+"title": "Errors viewing API usage",
+"last": "Tue, 01 Dec 2026 06:20:11 GMT",
+"start": "2026-12-01T05:34:13Z",
+"n_ts": 8
+},
+{
+"id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+"title": "Elevated errors in ChatGPT",
+"last": "Mon, 30 Nov 2026 21:37:34 GMT",
+"start": "2026-11-30T20:45:58Z",
+"n_ts": 13
+},
+{
+"id": "01M8PEZ6ST0071XMVZ4067FTR0",
+"title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+"last": "Mon, 30 Nov 2026 14:07:00 GMT",
+"start": "2026-11-30T13:08:00Z",
+"n_ts": 7
+},
+{
+"id": "01M89RGC3STKK2MT53TXHFMY4H",
+"title": "Elevated errors with Codex GitHub reviews and pull request merges",
+"last": "Thu, 26 Nov 2026 14:07:54 GMT",
+"start": "2026-11-25T16:27:02Z",
+"n_ts": 7
+},
+{
+"id": "01M898HVZGXFV2XC4775CG9GF8",
+"title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
+"last": "Wed, 25 Nov 2026 16:12:21 GMT",
+"start": "2026-11-25T11:48:13Z",
+"n_ts": 13
+},
+{
+"id": "01M84HKHX73RF7HTVZQ2A9GFXP",
+"title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
+"last": "Mon, 23 Nov 2026 16:38:46 GMT",
+"start": "2026-11-23T15:50:14Z",
+"n_ts": 8
+},
+{
+"id": "01M7T8MRF9SDBDNQ62Z6V156ZZ",
+"title": "Elevated error rates for gpt-6 Luna API requests",
+"last": "Thu, 19 Nov 2026 16:58:04 GMT",
+"start": "2026-11-19T16:01:12Z",
+"n_ts": 10
+},
+{
+"id": "01M7N9VNR6X5SEC90M1YCDB36D",
+"title": "Costs API data is delayed",
+"last": "Thu, 19 Nov 2026 02:42:30 GMT",
+"start": "2026-11-17T17:46:15Z",
+"n_ts": 10
+},
+{
+"id": "01M7Q99XRGP8T4DWJN8DSZXA1X",
+"title": "Elevated conversation errors for Free and Go users",
+"last": "Wed, 18 Nov 2026 14:13:46 GMT",
+"start": "2026-11-18T12:15:02Z",
+"n_ts": 5
+},
+{
+"id": "01M7ATRS6BMZ61E4JDHJGM79Y0",
+"title": "Delayed Costs Data in the Compliance API",
+"last": "Mon, 16 Nov 2026 00:17:25 GMT",
+"start": "2026-11-13T16:10:07Z",
+"n_ts": 9
+},
+{
+"id": "01M7C40W0N5MZHNW0YM09QV962",
+"title": "Elevated errors with ChatGPT billing and Ads billing",
+"last": "Sat, 14 Nov 2026 05:27:53 GMT",
+"start": "2026-11-14T04:11:04Z",
+"n_ts": 4
+},
+{
+"id": "01M78GAT3AK9P9W8Z230KHFVE8",
+"title": "Elevated errors affecting the Microsoft 365 connector",
+"last": "Sat, 14 Nov 2026 00:18:13 GMT",
+"start": "2026-11-12T18:29:14Z",
+"n_ts": 7
+},
+{
+"id": "01M79GYA0GA772Y6D089AH5478",
+"title": "Sites: Publishing failing",
+"last": "Fri, 13 Nov 2026 05:55:44 GMT",
+"start": "2026-11-13T01:17:00Z",
+"n_ts": 6
+},
+{
+"id": "01M77FAXVFV338GY7G9VRENRS5",
+"title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
+"last": "Thu, 12 Nov 2026 09:25:12 GMT",
+"start": "2026-11-12T08:52:35Z",
+"n_ts": 9
+},
+{
+"id": "01M76CW2D7FM7K7F8NJ4W0G08N",
+"title": "Unable to start new Workspace Agent runs",
+"last": "Thu, 12 Nov 2026 08:32:37 GMT",
+"start": "2026-11-11T22:50:17Z",
+"n_ts": 5
+},
+{
+"id": "01M765MJQK7F85SC82RMTYN0V3",
+"title": "Elevated errors affecting logins, sign-ups, and ChatGPT features",
+"last": "Wed, 11 Nov 2026 20:52:40 GMT",
+"start": "2026-11-11T20:43:51Z",
+"n_ts": 14
+},
+{
+"id": "01M6S2FV5TZWQ753NHRB7BF5K7",
+"title": "Elevated error rates with some U.S. business Mastercards",
+"last": "Tue, 10 Nov 2026 16:06:18 GMT",
+"start": "2026-11-06T18:38:43Z",
+"n_ts": 8
+},
+{
+"id": "01M71W79MAGEXEX93QTVTBYJ4K",
+"title": "Incorrect cost data in Costs API exports",
+"last": "Tue, 10 Nov 2026 07:02:33 GMT",
+"start": "2026-11-10T04:42:21Z",
+"n_ts": 4
+},
+{
+"id": "01M7193DWYRFWQM5W6E3VZ7TM7",
+"title": "Elevated Errors On API",
+"last": "Mon, 09 Nov 2026 23:50:46 GMT",
+"start": "2026-11-09T23:08:12Z",
+"n_ts": 18
+},
+{
+"id": "01M70RDA2GWD2WXE58ANY0WV5R",
+"title": "Elevated ChatGPT Conversation Errors",
+"last": "Mon, 09 Nov 2026 19:08:31 GMT",
+"start": "2026-11-09T18:16:30Z",
+"n_ts": 5
+},
+{
+"id": "01M6XVDCKRT3PSB0YP8J30GTD5",
+"title": "Elevated errors with image generation",
+"last": "Sun, 08 Nov 2026 17:00:42 GMT",
+"start": "2026-11-08T15:11:15Z",
+"n_ts": 7
+},
+{
+"id": "01M6P50GPP1V98EF8MJ9SH393R",
+"title": "ChatGPT Work and Dots Errors",
+"last": "Fri, 06 Nov 2026 04:31:37 GMT",
+"start": "2026-11-05T15:25:03Z",
+"n_ts": 14
+},
+{
+"id": "01M6MBCX427A7113A3T4FJ1N6Y",
+"title": "Elevated error rates across paid ChatGPT plans",
+"last": "Thu, 05 Nov 2026 00:32:37 GMT",
+"start": "2026-11-04T22:38:12Z",
+"n_ts": 6
+},
+{
+"id": "01M6FDZ89W4PKDS19K496J307G",
+"title": "File upload errors in ChatGPT",
+"last": "Tue, 03 Nov 2026 05:39:36 GMT",
+"start": "2026-11-03T00:46:58Z",
+"n_ts": 11
+},
+{
+"id": "01M6754SR14HCQ3E9FX426E2N7",
+"title": "Elevated errors with search in Dots, ChatGPT Work, and certain ChatGPT thinking experiences",
+"last": "Fri, 30 Oct 2026 21:14:12 GMT",
+"start": "2026-10-30T19:38:47Z",
+"n_ts": 6
+},
+{
+"id": "01M66KSDH67V5BQ73PE8AD2W8S",
+"title": "Elevated errors for GPT Image 2 API image edits",
+"last": "Fri, 30 Oct 2026 18:36:55 GMT",
+"start": "2026-10-30T14:35:28Z",
+"n_ts": 7
+},
+{
+"id": "01M5YY4A3TQETEQ53DVSK8SW10",
+"title": "6.1 Sol Degraded Model Performance",
+"last": "Tue, 27 Oct 2026 16:20:06 GMT",
+"start": "2026-10-27T15:02:15Z",
+"n_ts": 9
+},
+{
+"id": "01M5Y60NQGGN514EB3943V94EN",
+"title": "Elevated error rates for most hosted Code Reviews and Security Reviews on private GitHub repositories",
+"last": "Tue, 27 Oct 2026 08:30:00 GMT",
+"start": "2026-10-27T08:00:50Z",
+"n_ts": 6
+},
+{
+"id": "01M5WPZTT0385GMEV1353ZC4AM",
+"title": "Elevated error rates for Ads POST requests",
+"last": "Mon, 26 Oct 2026 18:30:18 GMT",
+"start": "2026-10-26T18:19:00Z",
+"n_ts": 7
+},
+{
+"id": "01M5NFF94XCJ6CGTD4S78A9BEB",
+"title": "Degraded experience with ChatGPT app connections using CIMD",
+"last": "Fri, 23 Oct 2026 23:43:22 GMT",
+"start": "2026-10-23T22:52:56Z",
+"n_ts": 9
+},
+{
+"id": "01M5NAR5GZC5M7D0S7AQ6CGEEN",
+"title": "Help Center Chat Support Degraded",
+"last": "Fri, 23 Oct 2026 22:02:57 GMT",
+"start": "2026-10-23T21:30:25Z",
+"n_ts": 6
+},
+{
+"id": "01M5KDJ4079XQTZDSRX40NMN6H",
+"title": "Delays in customer support responses",
+"last": "Fri, 23 Oct 2026 05:58:06 GMT",
+"start": "2026-10-23T03:41:03Z",
+"n_ts": 10
+},
+{
+"id": "01M5JHVJVC8WAXB4WRYFMKG6HP",
+"title": "New Ad Accounts failing to provision admins",
+"last": "Fri, 23 Oct 2026 00:07:55 GMT",
+"start": "2026-10-22T19:36:53Z",
+"n_ts": 10
+},
+{
+"id": "01M5JF8DR3EGQJNTXPZ24AKX2G",
+"title": "Degraded Performance of Dots on Enterprise",
+"last": "Thu, 22 Oct 2026 20:55:48 GMT",
+"start": "2026-10-22T18:51:28Z",
+"n_ts": 7
+},
+{
+"id": "01M5GPE9C4E19HE461P8JAMYXD",
+"title": "Elevated ChatGPT conversation and Responses API errors",
+"last": "Thu, 22 Oct 2026 08:50:43 GMT",
+"start": "2026-10-22T02:18:32Z",
+"n_ts": 9
+},
+{
+"id": "01M5FD63HHDRPQPM5YMQWJ5HTN",
+"title": "Elevated FedRAMP API error rates for Astra and Sol",
+"last": "Wed, 21 Oct 2026 19:34:58 GMT",
+"start": "2026-10-21T13:42:00Z",
+"n_ts": 9
+},
+{
+"id": "01M5FHKHPQJMSHCE2B2WDPZW2N",
+"title": "Elevated error rates for gpt-5.6-luna API requests",
+"last": "Wed, 21 Oct 2026 16:44:09 GMT",
+"start": "2026-10-21T15:34:47Z",
+"n_ts": 8
+},
+{
+"id": "01M5E4G39TD1BW1QWHZG6RFA5H",
+"title": "Degraded performance in ChatGPT, Codex, and APIs",
+"last": "Wed, 21 Oct 2026 03:28:00 GMT",
+"start": "2026-10-21T02:26:28Z",
+"n_ts": 39
+},
+{
+"id": "01M5G9QQ9V4CYDWFRYF9BWZ5GG",
+"title": "Authentication errors for some users",
+"last": "Tue, 20 Oct 2026 17:35:00 GMT",
+"start": "2026-10-20T16:35:00Z",
+"n_ts": 10
+},
+{
+"id": "01M5A5S1ATN3QB2WCHQ3VDZC81",
+"title": "File Download errors",
+"last": "Mon, 19 Oct 2026 14:14:03 GMT",
+"start": "2026-10-19T13:31:52Z",
+"n_ts": 9
+},
+{
+"id": "01M4XNQX7C6RCBNGX9H711WFSG",
+"title": "Delayed Costs data in the Compliance API",
+"last": "Fri, 16 Oct 2026 10:44:58 GMT",
+"start": "2026-10-14T17:00:44Z",
+"n_ts": 11
+},
+{
+"id": "01M506BA4XRSWH7THR53HQGN3Z",
+"title": "Widespread feature degradation",
+"last": "Thu, 15 Oct 2026 18:56:00 GMT",
+"start": "2026-10-15T14:30:00Z",
+"n_ts": 10
+},
+{
+"id": "01M4WYPP5QA0CJ3JV76KH285K8",
+"title": "Limited availability on gpt-image-2.5-flare and gpt-image-2.5-sunburst",
+"last": "Wed, 14 Oct 2026 10:58:07 GMT",
+"start": "2026-10-14T10:18:07Z",
+"n_ts": 7
+},
+{
+"id": "01M4WKPE1EY48ZB4RZJ80YH7ES",
+"title": "Degraded performance in Codex and ChatGPT Work",
+"last": "Wed, 14 Oct 2026 09:53:11 GMT",
+"start": "2026-10-14T07:05:44Z",
+"n_ts": 8
+},
+{
+"id": "01M4T4ZCM54D3ZPTQXRSWFG0XS",
+"title": "Degraded performance in GPT-6.1 Sol Codex and Work mode",
+"last": "Tue, 13 Oct 2026 16:36:42 GMT",
+"start": "2026-10-13T08:10:00Z",
+"n_ts": 15
+},
+{
+"id": "01M4GV1M2A3K38T73JCVCD9G0R",
+"title": "Delayed Costs data in the Compliance API",
+"last": "Mon, 12 Oct 2026 16:02:47 GMT",
+"start": "2026-10-09T17:23:18Z",
+"n_ts": 11
+},
+{
+"id": "01M4H7FKXDA425TDNP2CRGEYA3",
+"title": "Some ChatGPT content may be unavailable on Android",
+"last": "Sat, 10 Oct 2026 00:26:44 GMT",
+"start": "2026-10-09T21:00:39Z",
+"n_ts": 5
+},
+{
+"id": "01M4HA7BCCXVHTR5DCYMSBQF2H",
+"title": "Workspace admins may be unable to manage plugins",
+"last": "Fri, 09 Oct 2026 23:26:59 GMT",
+"start": "2026-10-09T21:48:34Z",
+"n_ts": 6
+},
+{
+"id": "01M4CR8GCAFC1RYQXZDXAZP2VT",
+"title": "Some APAC users are seeing errors in ChatGPT Work, conversations, and GPTs.",
+"last": "Thu, 08 Oct 2026 04:51:39 GMT",
+"start": "2026-10-08T03:17:40Z",
+"n_ts": 7
+},
+{
+"id": "01M4CBXZ62A9SVH8D74KVYQC8M",
+"title": "Elevated errors with GPT-5.6 Instant in FedRAMP workspaces",
+"last": "Thu, 08 Oct 2026 00:03:18 GMT",
+"start": "2026-10-07T23:42:12Z",
+"n_ts": 6
+},
+{
+"id": "01M4BP5JE7DKJSP3VG2S2DCWF2",
+"title": "Degraded performance in Codex and Work mode: Dot turn failures, delayed responses, and reduced proactivity",
+"last": "Wed, 07 Oct 2026 18:23:25 GMT",
+"start": "2026-10-07T17:21:52Z",
+"n_ts": 5
+},
+{
+"id": "01M4BK9J2M83R4SSC71D9FXW45",
+"title": "Dot in Codex may fail to create new threads",
+"last": "Wed, 07 Oct 2026 18:06:37 GMT",
+"start": "2026-10-07T16:31:37Z",
+"n_ts": 7
+},
+{
+"id": "01M4ADHMMBK7K92NJFJ0DXRYJM",
+"title": "Unable to create new ChatGPT Work threads in latest version of desktop app",
+"last": "Wed, 07 Oct 2026 11:53:35 GMT",
+"start": "2026-10-07T02:00:00Z",
+"n_ts": 12
+},
+{
+"id": "01M49YQE6WZT02WYF0KBXVMQ5G",
+"title": "Workspace Agents Degraded and Responses Impacted",
+"last": "Wed, 07 Oct 2026 03:00:54 GMT",
+"start": "2026-10-06T22:52:00Z",
+"n_ts": 10
+},
+{
+"id": "01M493CZ0CB14KPC0EER83MNVB",
+"title": "Computer Use Is Experiencing Issues",
+"last": "Tue, 06 Oct 2026 20:00:46 GMT",
+"start": "2026-10-06T17:15:23Z",
+"n_ts": 5
+},
+{
+"id": "01M48Y8E81QAFF9XKVGE118E6X",
+"title": "Errors processing large PDFs in the Responses API",
+"last": "Tue, 06 Oct 2026 17:50:00 GMT",
+"start": "2026-10-06T05:00:00Z",
+"n_ts": 8
+},
+{
+"id": "01M48PT6B8SDTW023NC9XZTBC0",
+"title": "Elevated error rates in ChatGPT Go conversations",
+"last": "Tue, 06 Oct 2026 14:40:31 GMT",
+"start": "2026-10-06T13:35:25Z",
+"n_ts": 6
+},
+{
+"id": "01M3Q4RK1SM4EMK445GGPG7C0N",
+"title": "Elevated errors across ChatGPT, Codex, and the API including the Agents API",
+"last": "Tue, 06 Oct 2026 08:26:10 GMT",
+"start": "2026-09-29T17:52:52Z",
+"n_ts": 47
+},
+{
+"id": "01M47HC9SGHGFPBN44KGC6SKAQ",
+"title": "Elevated errors affecting multiple products including ChatGPT (conversations), Image generations, Spaces and Pages, API rehydration, and Dots.",
+"last": "Tue, 06 Oct 2026 03:17:11 GMT",
+"start": "2026-10-06T02:41:12Z",
+"n_ts": 11
+},
+{
+"id": "01M45E0JFFJZ6EQ3BWYPW74R2Z",
+"title": "Elevated Work Mode errors",
+"last": "Tue, 06 Oct 2026 02:10:00 GMT",
+"start": "2026-10-05T07:03:53Z",
+"n_ts": 11
+},
+{
+"id": "01M47AFBNRNXKJWN549T3PMYV8",
+"title": "Elevated errors in API Platform login and administration APIs.",
+"last": "Tue, 06 Oct 2026 01:35:53 GMT",
+"start": "2026-10-06T00:40:32Z",
+"n_ts": 7
+},
+{
+"id": "01M46G248GGHV9RSAJE82BZY1X",
+"title": "Elevated errors in ChatGPT conversations",
+"last": "Tue, 06 Oct 2026 00:01:04 GMT",
+"start": "2026-10-05T16:58:56Z",
+"n_ts": 8
+},
+{
+"id": "01M46KED6KQ6PR195KZYYVNY8W",
+"title": "Elevated error rates in Codex Cloud",
+"last": "Tue, 06 Oct 2026 00:01:00 GMT",
+"start": "2026-10-05T17:58:04Z",
+"n_ts": 6
+},
+{
+"id": "01M46C47WYYD9NMZVGH83X3ZR1",
+"title": "Admin Console Intermittently Inaccessible",
+"last": "Mon, 05 Oct 2026 21:07:22 GMT",
+"start": "2026-10-05T15:50:11Z",
+"n_ts": 6
+},
+{
+"id": "01M461GYDMCVJJK8330PVCH42C",
+"title": "Issues saving and editing Pages",
+"last": "Mon, 05 Oct 2026 13:04:30 GMT",
+"start": "2026-10-05T12:44:53Z",
+"n_ts": 5
+},
+{
+"id": "01M3YNNVTSCXS8YM2V1YMHMVSE",
+"title": "Issues with data analysis and file creation in ChatGPT",
+"last": "Fri, 02 Oct 2026 16:51:13 GMT",
+"start": "2026-10-02T16:03:10Z",
+"n_ts": 5
+},
+{
+"id": "01M3R1T4FCR1337FBBYY9K2RPB",
+"title": "Elevated errors in ChatGPT Space Pages",
+"last": "Thu, 01 Oct 2026 23:44:57 GMT",
+"start": "2026-09-30T02:20:32Z",
+"n_ts": 14
+},
+{
+"id": "01M3WCKTAN41RZ01SBRRTY4AYM",
+"title": "Issues with login, signup, and ads",
+"last": "Thu, 01 Oct 2026 19:39:30 GMT",
+"start": "2026-10-01T18:46:17Z",
+"n_ts": 13
+},
+{
+"id": "01M3SMF1Q0TDCQVNYSXYG37QMR",
+"title": "Elevated latency for some API requests",
+"last": "Wed, 30 Sep 2026 20:35:46 GMT",
+"start": "2026-09-30T17:05:46Z",
+"n_ts": 12
+},
+{
+"id": "01M3RDNY37CAPQGRKPBVMNRT4K",
+"title": "Elevated error rates for ChatGPT Pro and Plus users",
+"last": "Wed, 30 Sep 2026 13:23:37 GMT",
+"start": "2026-09-30T05:47:57Z",
+"n_ts": 8
+},
+{
+"id": "01M3Q4HMNP8SZ27DTZKW6F5BJ4",
+"title": "Support available via email",
+"last": "Tue, 29 Sep 2026 23:18:57 GMT",
+"start": "2026-09-29T17:49:05Z",
+"n_ts": 10
+},
+{
+"id": "01M3DCNWMW57HYK8FJ5FBFPA39",
+"title": "Issues with Codex ",
+"last": "Fri, 25 Sep 2026 23:54:41 GMT",
+"start": "2026-09-25T22:58:48Z",
+"n_ts": 16
+},
+{
+"id": "01M3ACKDE4GYY67FXXNRRSC0CE",
+"title": "Elevated Error Rates on GPT-6 Astra Pro",
+"last": "Thu, 24 Sep 2026 19:46:28 GMT",
+"start": "2026-09-24T18:59:44Z",
+"n_ts": 6
+},
+{
+"id": "01M389CDQ97B11QPMSRAAYSE5S",
+"title": "Mobile users unable to see Work Mode and the Model Picker",
+"last": "Wed, 23 Sep 2026 23:49:06 GMT",
+"start": "2026-09-23T23:25:00Z",
+"n_ts": 20
+},
+{
+"id": "01M36RMC01ZFWQ861WYJKC4XE1",
+"title": "Elevated Error Rates for ChatGPT across Plus and Pro plans.",
+"last": "Wed, 23 Sep 2026 09:54:16 GMT",
+"start": "2026-09-23T09:13:00Z",
+"n_ts": 7
+},
+{
+"id": "01M34TAFM9WBGEBE3G1GBH4SE8",
+"title": "Elevated Error Rates for ChatGPT Work, across Plus, Pro, Business, Enterprise and Education plans.",
+"last": "Tue, 22 Sep 2026 15:58:32 GMT",
+"start": "2026-09-22T15:04:05Z",
+"n_ts": 7
+},
+{
+"id": "01M348TX2DX7KPM9X857N4APNV",
+"title": "Increased error rate for Plus and Pro users.",
+"last": "Tue, 22 Sep 2026 10:37:42 GMT",
+"start": "2026-09-22T09:58:28Z",
+"n_ts": 5
+},
+{
+"id": "01M2VA7X37P1ASADSNZ1CG4N4D",
+"title": "Overbilling for OpenAI-hosted containers in the Agent API",
+"last": "Sat, 19 Sep 2026 07:52:40 GMT",
+"start": "2026-09-18T22:29:53Z",
+"n_ts": 10
+},
+{
+"id": "01M2V76GEPJB0HQGRA0QERRZ3T",
+"title": "Delayed support responses",
+"last": "Sat, 19 Sep 2026 01:10:40 GMT",
+"start": "2026-09-18T21:36:41Z",
+"n_ts": 6
+},
+{
+"id": "01M2VBZB1RYSMXHZNRA25ZJ36X",
+"title": "SSO sign-in and SCIM provisioning issues",
+"last": "Fri, 18 Sep 2026 23:18:55 GMT",
+"start": "2026-09-18T22:40:00Z",
+"n_ts": 6
+},
+{
+"id": "01M2RMCS2HVBXGBFKEZ9RZR4FA",
+"title": "We are seeing elevated error rates across API models",
+"last": "Thu, 17 Sep 2026 21:50:36 GMT",
+"start": "2026-09-17T20:20:00Z",
+"n_ts": 16
+},
+{
+"id": "01M2RC0WHGTX8EHDH7D60JJ7FC",
+"title": "Elevated errors affecting ChatGPT Work mode",
+"last": "Thu, 17 Sep 2026 20:24:45 GMT",
+"start": "2026-09-17T19:03:17Z",
+"n_ts": 9
+},
+{
+"id": "01M2NRHTYAM3K3M93X1D068MCY",
+"title": "Elevated errors in ChatGPT Work",
+"last": "Wed, 16 Sep 2026 19:34:36 GMT",
+"start": "2026-09-16T18:44:32Z",
+"n_ts": 9
+},
+{
+"id": "01M2KQNE5C42NEZPX6V01NHH5W",
+"title": "Elevated errors with gpt-image-2.5-flare",
+"last": "Wed, 16 Sep 2026 00:30:48 GMT",
+"start": "2026-09-15T23:50:32Z",
+"n_ts": 7
+},
+{
+"id": "01M2JZR57HRQTKQGTCWG31M3AS",
+"title": "Ads Manager login issues",
+"last": "Tue, 15 Sep 2026 16:54:01 GMT",
+"start": "2026-09-15T07:30:00Z",
+"n_ts": 6
+},
+{
+"id": "01M2HYH64J2CZMZ63HEV2FCQFA",
+"title": "Elevated errors from GPT-5.6 and GPT-5.6 Instant on paid plans",
+"last": "Tue, 15 Sep 2026 07:53:36 GMT",
+"start": "2026-09-15T07:12:04Z",
+"n_ts": 7
+},
+{
+"id": "01M2GA8XTS6VB3QCDEGZ0HNAQ5",
+"title": "Elevated errors affecting Work Mode in ChatGPT",
+"last": "Tue, 15 Sep 2026 03:11:36 GMT",
+"start": "2026-09-14T07:08:00Z",
+"n_ts": 6
+},
+{
+"id": "01M2H3J1D6Y7RHAP49GRWGJAY0",
+"title": "Degraded Performance affecting Agents API",
+"last": "Mon, 14 Sep 2026 23:39:21 GMT",
+"start": "2026-09-14T20:30:00Z",
+"n_ts": 6
+},
+{
+"id": "01M2EWYR55J47M2BPG9WC76VEG",
+"title": "Elevated error rates for Codex and ChatGPT Work",
+"last": "Mon, 14 Sep 2026 03:57:19 GMT",
+"start": "2026-09-14T02:46:48Z",
+"n_ts": 8
+},
+{
+"id": "01M2DV6788RRSDZ5K98S5HN0A8",
+"title": "Elevated errors for ChatGPT users in Europe",
+"last": "Sun, 13 Sep 2026 17:47:55 GMT",
+"start": "2026-09-13T16:56:41Z",
+"n_ts": 7
+},
+{
+"id": "01M2D1CZG0862JB4JHVW56QF89",
+"title": "Codex GitHub Review and Pull Request Failures",
+"last": "Sun, 13 Sep 2026 10:53:10 GMT",
+"start": "2026-09-13T09:26:00Z",
+"n_ts": 11
+},
+{
+"id": "01M28MEQWTQJDRCRPFD9FWQ0H3",
+"title": "1% of ChatGPT Work (mobile/web) turns are failing for existing threads",
+"last": "Sat, 12 Sep 2026 01:57:37 GMT",
+"start": "2026-09-11T16:22:48Z",
+"n_ts": 13
+},
+{
+"id": "01M27VK1VN54RQJGJEHB5JTQJJ",
+"title": "Elevated errors for GPT-5.6 Sol on the API",
+"last": "Fri, 11 Sep 2026 11:21:43 GMT",
+"start": "2026-09-11T09:08:15Z",
+"n_ts": 8
+},
+{
+"id": "01M27Q9GH7WVKNA61ZR3RDMSY5",
+"title": "Elevated errors for ChatGPT users in Europe",
+"last": "Fri, 11 Sep 2026 10:16:31 GMT",
+"start": "2026-09-11T07:53:08Z",
+"n_ts": 7
+},
+{
+"id": "01M26E3PPAYJMMRHX2MZJCTHMF",
+"title": "Delays in customer support responses",
+"last": "Thu, 10 Sep 2026 21:48:32 GMT",
+"start": "2026-09-10T19:53:26Z",
+"n_ts": 10
+},
+{
+"id": "01M26DX2PP1AFHGJK5E4M6S2J6",
+"title": "Elevated errors affecting ChatGPT Work",
+"last": "Thu, 10 Sep 2026 21:30:02 GMT",
+"start": "2026-09-10T19:49:49Z",
+"n_ts": 9
+},
+{
+"id": "01M24HYC9SX2Q4471EVMY6EXQE",
+"title": "Unable to open shared ChatGPT Project using direct link",
+"last": "Thu, 10 Sep 2026 14:28:15 GMT",
+"start": "2026-09-10T02:21:57Z",
+"n_ts": 11
+},
+{
+"id": "01M23KG62KKK448RN434CQ64Z8",
+"title": "Investigating unexpected usage limit resets",
+"last": "Wed, 09 Sep 2026 17:54:12 GMT",
+"start": "2026-09-09T17:29:55Z",
+"n_ts": 8
+},
+{
+"id": "01M23BNX5V1XT9P3NP0PX56FTN",
+"title": "Increased Error Rate For Pro and Plus Plan Conversations",
+"last": "Wed, 09 Sep 2026 16:21:45 GMT",
+"start": "2026-09-09T14:51:00Z",
+"n_ts": 8
+},
+{
+"id": "01M20PYYYGRT9303VHAPA7YNT2",
+"title": "Elevated errors for image generation",
+"last": "Tue, 08 Sep 2026 21:59:24 GMT",
+"start": "2026-09-08T14:32:42Z",
+"n_ts": 14
+},
+{
+"id": "01M20QBACYZMK2PRCJQCBSWTYJ",
+"title": "File uploads are delayed or failing",
+"last": "Tue, 08 Sep 2026 19:16:08 GMT",
+"start": "2026-09-08T14:39:27Z",
+"n_ts": 14
+},
+{
+"id": "01M1NKFZH5EEYEREC54HNAHY35",
+"title": "Users in APAC region may face increased error in ChatGPT, Work, image generation, file upload, Voice, and Codex Cloud",
+"last": "Fri, 04 Sep 2026 10:46:54 GMT",
+"start": "2026-09-04T07:00:26Z",
+"n_ts": 11
+},
+{
+"id": "01M1KWEDH417T2CF44YYHZDFCR",
+"title": "Elevated errors across ChatGPT and Codex",
+"last": "Thu, 03 Sep 2026 16:55:49 GMT",
+"start": "2026-09-03T14:43:00Z",
+"n_ts": 25
+},
+{
+"id": "01M1J99EDCYED5GP2W8GZ3N2NA",
+"title": "ChatGPT Work Mode High Error Rates",
+"last": "Thu, 03 Sep 2026 00:10:45 GMT",
+"start": "2026-09-03T00:04:23Z",
+"n_ts": 18
+}
+]
