@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T15:17Z",
+ "checked": "2026-12-02T18:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -73,6 +73,56 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:klarna:y1dnjqzl1whz",
+   "first_seen": "2026-12-02T18:20:19Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "One-Time Card degradation",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-02T18:15Z",
+   "url": "https://stspg.io/q9t1cty8cg6m",
+   "text": "The issue has been identified and we are working on a fix."
+  },
+  {
+   "key": "sp:mongodb:trnbk721cd5h",
+   "first_seen": "2026-12-02T17:35:17Z",
+   "source": "MongoDB Cloud",
+   "sector": "cloud",
+   "title": "Degraded Atlas Login",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T17:19Z",
+   "url": "https://stspg.io/kb281r3jc86n",
+   "text": "We have observed full recovery in our systems, identified a root cause, and are deploying additional measures to prevent recurrence."
+  },
+  {
+   "key": "sp:github:121bhnw0ptrb",
+   "first_seen": "2026-12-02T16:34:20Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with Webhooks and Actions",
+   "impact": "critical",
+   "status": "investigating",
+   "started": "2026-12-02T16:26Z",
+   "url": "https://stspg.io/1vhl5mtky7g3",
+   "text": "We are adding capacity to address the underlying cause of delays affecting GitHub Actions, Notifications, webhooks, Issues, Projects, pull requests and Slack integration. Some background work has been temporarily paused to prevent loss and will be processed once service recovers, so you may see delays before it catches up. Some Actions workflow runs may still be delayed or fail to start. We will p"
+  },
+  {
+   "key": "sp:scaleway:hzrw9y0xs6f2",
+   "first_seen": "2026-12-02T16:02:20Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[EDGE SERVICES][fr-par]  Pipeline configuration propagation issue",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-02T15:02Z",
+   "url": "https://stspg.io/q53pd7zv68gx",
+   "text": "Pipeline configuration changes may not be propagated to the cache nodes since yesterday, resulting in some 503 errors",
+   "ended": "2026-12-02T15:11Z",
+   "hours": 0.2
+  },
   {
    "key": "sp:github:4vb3myg6142y",
    "first_seen": "2026-12-02T12:45:27Z",
@@ -179,7 +229,9 @@
    "status": "monitoring",
    "started": "2026-12-02T06:47Z",
    "url": "https://stspg.io/wy365lhqj8y3",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-02T16:34Z",
+   "hours": 9.8
   },
   {
    "key": "sp:twilio:gx7qzrz2pyqb",
