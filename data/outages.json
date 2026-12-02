@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T09:15Z",
+ "checked": "2026-12-02T12:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -32,6 +32,7 @@
   "Render",
   "Robinhood",
   "Scaleway",
+  "Selectel",
   "Sentry",
   "Shopify",
   "Supabase",
@@ -62,6 +63,7 @@
   "Netlify",
   "OpenAI",
   "Scaleway",
+  "Selectel",
   "Sentry",
   "Shopify",
   "Supabase",
@@ -72,16 +74,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:wise:gsmzzn480xgv",
+   "first_seen": "2026-12-02T11:30:26Z",
+   "source": "Wise",
+   "sector": "payments",
+   "title": "Temporary suspension of GHS transfers",
+   "impact": "major",
+   "status": "identified",
+   "started": "2026-12-02T11:20Z",
+   "url": "https://stspg.io/wjxsgfj9q9tt",
+   "text": "Transfers to Ghanaian cedi (GHS) are currently paused due to an ongoing issue affecting financial institutions in Ghana. Your money remains safe. We’ll update this page as soon as transfers are back to normal."
+  },
+  {
    "key": "sp:twilio:8vkcf8kjgb8y",
    "first_seen": "2026-12-02T09:15:23Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-02T09:06Z",
    "url": "https://stspg.io/55f9xwxswkt5",
-   "text": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) and failure responses for Lookup API transactions on T-Mobile in the United States. Our team is actively investigating the issue. API transactions may temporarily fail over to secondary methods like SMS OTP. We will provide another update in 1 hour or as soon as more informati"
+   "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) and the recovery for Lookup API transactions involving T-Mobile in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:0b740t7vfcyh",
@@ -102,10 +116,12 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Entel Peru",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-02T07:51Z",
    "url": "https://stspg.io/vhz6gx03xrbk",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Entel network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Entel network subscribers in Peru and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-02T10:45Z",
+   "hours": 2.9
   },
   {
    "key": "sp:supabase:01M8TV6JPZPD1B5X3C7F9CG8YY",
@@ -143,7 +159,7 @@
    "status": "identified",
    "started": "2026-12-02T06:47Z",
    "url": "https://stspg.io/wy365lhqj8y3",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:gx7qzrz2pyqb",
@@ -206,12 +222,12 @@
    "first_seen": "2026-12-01T23:42:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-01T23:36Z",
    "url": "https://stspg.io/rh86c2g8sy1b",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Senders and Short Codes to network subscribers on multiple networks in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:gocardless:01M8ST3JV2T3QQGVN10ESFZQ2N",
@@ -2046,6 +2062,18 @@
    "hours": 0.8
   },
   {
+   "key": "spl:selectel:413405",
+   "first_seen": "2026-12-02T11:15:26Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "API готового облака 1С находится в режиме Только чтение. Пул ru-3.",
+   "impact": "minor",
+   "status": "issue",
+   "started": "2026-11-23T15:32Z",
+   "url": "https://selectel.live/incidents/413405",
+   "text": "Уважаемые клиенты.\r\n\r\nВ данный момент API готового облака 1С переведено в режим \"Только чтение\"(read-only) для пула ru-3.\r\n\r\nМогут возникает ошибки при попытках создания/управления/удаления ресурсов готового облака.\r\nRead-Only режим работает в рамках функционала кластеров и ИБ.\r\n\r\nПрофильный отдел уже занимается решением проблемы.\r\n\r\nПриносим извинения за доставленные неудобства."
+  },
+  {
    "key": "sp:circleci:shx3q3z0y3g1",
    "first_seen": "2026-11-29T02:04:02Z",
    "source": "CircleCI",
@@ -3256,6 +3284,6 @@
    "text": "We are continuing to monitor for any further issues."
   }
  ],
- "dropped_war_words": 1,
+ "dropped_war_words": 2,
  "dropped_noise": 13
 }
