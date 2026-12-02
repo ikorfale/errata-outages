@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T12:15Z",
+ "checked": "2026-12-02T15:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,20 @@
  ],
  "incidents": [
   {
+   "key": "sp:github:4vb3myg6142y",
+   "first_seen": "2026-12-02T12:45:27Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Disruption with some GitHub services",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-02T12:37Z",
+   "url": "https://stspg.io/pf9wn8kj0jh1",
+   "text": "We are investigating reports of impacted performance for some GitHub services.",
+   "ended": "2026-12-02T13:00Z",
+   "hours": 0.4
+  },
+  {
    "key": "sp:wise:gsmzzn480xgv",
    "first_seen": "2026-12-02T11:30:26Z",
    "source": "Wise",
@@ -95,7 +109,9 @@
    "status": "monitoring",
    "started": "2026-12-02T09:06Z",
    "url": "https://stspg.io/55f9xwxswkt5",
-   "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) and the recovery for Lookup API transactions involving T-Mobile in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on T-Mobile in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-02T13:45Z",
+   "hours": 4.7
   },
   {
    "key": "sp:scaleway:0b740t7vfcyh",
@@ -107,7 +123,9 @@
    "status": "investigating",
    "started": "2026-12-02T09:06Z",
    "url": "https://stspg.io/pmcd85nct8y1",
-   "text": "Data ingestion on Cockpit in the NL-AMS region is now back to a nominal state."
+   "text": "Data ingestion on Cockpit in the NL-AMS region is now back to a nominal state.",
+   "ended": "2026-12-02T13:45Z",
+   "hours": 4.7
   },
   {
    "key": "sp:twilio:98gtnlv3ss9f",
@@ -133,7 +151,9 @@
    "status": "monitoring",
    "started": "2026-12-02T07:41Z",
    "url": "https://status.supabase.com",
-   "text": "We have increased capacity in the impacted region and are seeing rate limit errors decreasing. We will continue to monitor for further issues. "
+   "text": "We have increased capacity in the impacted region and are seeing rate limit errors decreasing. We will continue to monitor for further issues. ",
+   "ended": "2026-12-02T12:45Z",
+   "hours": 5.1
   },
   {
    "key": "sp:cloudflare:nebo0t3d5ylv",
@@ -156,10 +176,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Claro Colombia",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-02T06:47Z",
    "url": "https://stspg.io/wy365lhqj8y3",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:gx7qzrz2pyqb",
@@ -222,12 +242,14 @@
    "first_seen": "2026-12-01T23:42:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
    "impact": "minor",
    "status": "monitoring",
    "started": "2026-12-01T23:36Z",
    "url": "https://stspg.io/rh86c2g8sy1b",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Senders and Short Codes to network subscribers on multiple networks in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-02T14:00Z",
+   "hours": 14.4
   },
   {
    "key": "sp:gocardless:01M8ST3JV2T3QQGVN10ESFZQ2N",
@@ -1331,7 +1353,9 @@
    "status": "monitoring",
    "started": "2026-11-26T09:23Z",
    "url": "https://stspg.io/sfkf7c1zpglb",
-   "text": "After investigation, we noticed the issue was sporadically happening for a few weeks (since 10/20).\nWe deployed a mitigation, and the situation should be better now.\nWe are still monitoring."
+   "text": "After investigation, we noticed the issue was sporadically happening for a few weeks (since 10/20).\nWe deployed a mitigation, and the situation should be better now.\nWe are still monitoring.",
+   "ended": "2026-12-02T12:30Z",
+   "hours": 147.1
   },
   {
    "key": "sp:twilio:sv0gq9wsgmvl",
@@ -3269,7 +3293,7 @@
    "status": "identified",
    "started": "2026-11-02T05:41Z",
    "url": "https://stspg.io/tbsjgc4grpsw",
-   "text": "We are continuing to work on a fix for this issue."
+   "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:mongodb:yhvvsfvwyf1h",
