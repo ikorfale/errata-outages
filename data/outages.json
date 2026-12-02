@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T06:15Z",
+ "checked": "2026-12-02T09:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -72,6 +72,80 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:8vkcf8kjgb8y",
+   "first_seen": "2026-12-02T09:15:23Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-02T09:06Z",
+   "url": "https://stspg.io/55f9xwxswkt5",
+   "text": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) and failure responses for Lookup API transactions on T-Mobile in the United States. Our team is actively investigating the issue. API transactions may temporarily fail over to secondary methods like SMS OTP. We will provide another update in 1 hour or as soon as more informati"
+  },
+  {
+   "key": "sp:scaleway:0b740t7vfcyh",
+   "first_seen": "2026-12-02T09:15:23Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[nl-ams] [Kubernetes , Registry, Observability] multiple cluster failed on NS-AMS",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-02T09:06Z",
+   "url": "https://stspg.io/pmcd85nct8y1",
+   "text": "Data ingestion on Cockpit in the NL-AMS region is now back to a nominal state."
+  },
+  {
+   "key": "sp:twilio:98gtnlv3ss9f",
+   "first_seen": "2026-12-02T08:00:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Entel Peru",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-02T07:51Z",
+   "url": "https://stspg.io/vhz6gx03xrbk",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Entel network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:supabase:01M8TV6JPZPD1B5X3C7F9CG8YY",
+   "first_seen": "2026-12-02T07:45:21Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Image Transformation errors in us-east-1",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T07:41Z",
+   "url": "https://status.supabase.com",
+   "text": "We have increased capacity in the impacted region and are seeing rate limit errors decreasing. We will continue to monitor for further issues. "
+  },
+  {
+   "key": "sp:cloudflare:nebo0t3d5ylv",
+   "first_seen": "2026-12-02T07:00:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Istanbul, Turkey ",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T06:52Z",
+   "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-02T09:15Z",
+   "hours": 2.4
+  },
+  {
+   "key": "sp:twilio:5ypjlh182j89",
+   "first_seen": "2026-12-02T07:00:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Claro Colombia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-02T06:47Z",
+   "url": "https://stspg.io/wy365lhqj8y3",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:gx7qzrz2pyqb",
    "first_seen": "2026-12-02T04:13:25Z",
    "source": "Twilio",
@@ -81,7 +155,9 @@
    "status": "monitoring",
    "started": "2026-12-02T03:59Z",
    "url": "https://stspg.io/bssf3b591842",
-   "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-02T07:15Z",
+   "hours": 3.3
   },
   {
    "key": "sp:anthropic:fm226sc92blq",
@@ -767,7 +843,7 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
