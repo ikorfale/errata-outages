@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T00:13Z",
+ "checked": "2026-12-02T03:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -72,28 +72,44 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01M8T24AK7PJH9Z9TBXH58SY6X",
+   "first_seen": "2026-12-02T00:28:20Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with ChatGPT conversations",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T00:23Z",
+   "url": "https://status.openai.com",
+   "text": "We’ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update.",
+   "ended": "2026-12-02T01:43Z",
+   "hours": 1.3
+  },
+  {
    "key": "sp:cloudflare:0s1hpgsin7u8",
    "first_seen": "2026-12-01T23:58:20Z",
    "source": "Cloudflare",
    "sector": "cloud",
    "title": "Elevated errors for R2 uploads in Eastern North America",
    "impact": "major",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-01T23:54Z",
    "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
-   "text": "Cloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503 errors, and some requests are slower than normal.  Retrying failed requests is likely to succeed. \n\nWe are working to resolve the issue and will provide an update as soon as more infor"
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-02T02:28Z",
+   "hours": 2.6
   },
   {
    "key": "sp:twilio:k3ntf546yxkt",
    "first_seen": "2026-12-01T23:42:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender to Multiple Networks in Mexico",
+   "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-01T23:36Z",
    "url": "https://stspg.io/rh86c2g8sy1b",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:gocardless:01M8ST3JV2T3QQGVN10ESFZQ2N",
@@ -105,7 +121,9 @@
    "status": "investigating",
    "started": "2026-12-01T22:02Z",
    "url": "https://status.gocardless.com",
-   "text": "We are currently experiencing a connection issue with our banking partner, affecting a number of BECS NZ payouts and collections scheduled for December 2, 2026. As a result, these payments are delayed.\n\nOur team is working closely with the bank to restore access and ensure all affected payments are processed as soon as possible.\n\nWe will provide a further update as soon as more information becomes"
+   "text": "We are currently experiencing a connection issue with our banking partner, affecting a number of BECS NZ payouts and collections scheduled for December 2, 2026. As a result, these payments are delayed.\n\nOur team is working closely with the bank to restore access and ensure all affected payments are processed as soon as possible.\n\nWe will provide a further update as soon as more information becomes",
+   "ended": "2026-12-02T01:13Z",
+   "hours": 3.2
   },
   {
    "key": "sp:github:r2ffm5ty5sfc",
@@ -173,7 +191,9 @@
    "status": "monitoring",
    "started": "2026-12-01T18:22Z",
    "url": "https://status.supabase.com",
-   "text": "The fix has been rolled out into production. We will monitor for stability. The team will now begin fixing affected projects."
+   "text": "The fix has been rolled out into production. We will monitor for stability. The team will now begin fixing affected projects.",
+   "ended": "2026-12-02T02:58Z",
+   "hours": 8.6
   },
   {
    "key": "sp:openai:01M8SCPQM8AA90GBT7FDYV7M0Q",
@@ -269,7 +289,7 @@
    "status": "identified",
    "started": "2026-12-01T12:45Z",
    "url": "https://stspg.io/bl75vnhj3bjz",
-   "text": "We have successfully identified the root cause affecting Zoom Phone Outbound Calls for a Subset of Users in China.\n\nOur team is actively working with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "Our team continues to work with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made."
   },
   {
    "key": "sp:scaleway:mqz5stx9dm65",
@@ -716,12 +736,12 @@
    "first_seen": "2026-11-28T15:40:17Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen",
    "impact": "minor",
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender ID to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
