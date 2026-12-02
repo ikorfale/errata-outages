@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T03:13Z",
+ "checked": "2026-12-02T06:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -72,6 +72,32 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:gx7qzrz2pyqb",
+   "first_seen": "2026-12-02T04:13:25Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-02T03:59Z",
+   "url": "https://stspg.io/bssf3b591842",
+   "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:anthropic:fm226sc92blq",
+   "first_seen": "2026-12-02T03:58:25Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Delays in the arrival of purchased Claude credits",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-02T03:56Z",
+   "url": "https://stspg.io/k6j638b4nthq",
+   "text": "We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible.",
+   "ended": "2026-12-02T05:14Z",
+   "hours": 1.3
+  },
+  {
    "key": "sp:openai:01M8T24AK7PJH9Z9TBXH58SY6X",
    "first_seen": "2026-12-02T00:28:20Z",
    "source": "OpenAI",
@@ -104,12 +130,12 @@
    "first_seen": "2026-12-01T23:42:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Failures between a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-01T23:36Z",
    "url": "https://stspg.io/rh86c2g8sy1b",
-   "text": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:gocardless:01M8ST3JV2T3QQGVN10ESFZQ2N",
