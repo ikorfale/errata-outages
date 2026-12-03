@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T06:11Z",
+ "checked": "2026-12-03T09:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -73,6 +73,30 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:t2fd6zvbtr80",
+   "first_seen": "2026-12-03T08:13:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from Twilio to A1 Austria",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-03T08:09Z",
+   "url": "https://stspg.io/wryc5tyxm74r",
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to A1 network subscribers in Austria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:2x897fd55bv9",
+   "first_seen": "2026-12-03T07:42:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-03T07:41Z",
+   "url": "https://stspg.io/5w95ylfjfpys",
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
   {
    "key": "sp:github:fz3np48rbd0h",
    "first_seen": "2026-12-02T22:37:20Z",
