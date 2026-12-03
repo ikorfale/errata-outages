@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T12:13Z",
+ "checked": "2026-12-03T12:43Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -104,12 +104,14 @@
    "first_seen": "2026-12-03T11:13:24Z",
    "source": "Cloudflare",
    "sector": "cloud",
-   "title": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
+   "title": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
    "impact": "minor",
    "status": "monitoring",
    "started": "2026-12-03T11:12Z",
    "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-03T12:43Z",
+   "hours": 1.5
   },
   {
    "key": "sp:dropbox:kt1s6jh7c03p",
@@ -885,7 +887,7 @@
    "url": "https://status.openai.com",
    "text": "We are investigating the issue for the listed services.",
    "ended": "2026-11-30T14:07Z",
-   "hours": -0.7
+   "time_conflict": "provider start time is after its resolve time"
   },
   {
    "key": "sp:twilio:kr49sgynyhk2",
