@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T18:16Z",
+ "checked": "2026-12-03T21:18Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,66 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:d9zakjmbx6h6",
+   "first_seen": "2026-12-03T21:02:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Issues with Sending Email on recent workers paid accounts",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-03T20:51Z",
+   "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
+   "text": "Cloudflare is  investigating issues with enabling email sending on accounts which are newly upgraded to workers paid starting 11:30UTC",
+   "ended": "2026-12-03T20:58Z",
+   "hours": 0.1
+  },
+  {
+   "key": "sp:scaleway:07mfqplh7qs4",
+   "first_seen": "2026-12-03T19:17:17Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[SERVERLESS-CONTAINERS] - [all regions] - Container creation in console blocked",
+   "impact": "maintenance",
+   "status": "investigating",
+   "started": "2026-12-03T19:08Z",
+   "url": "https://stspg.io/rpjn1xtbb457",
+   "text": "Since: 3 December 2027 - 15:00 UTC\nServerless Container creation in the console is stuck. \nThis is only related to the console and affects only Serverless Containers.\nIt's still possible to create Serverless Containers via CLI or other methods (see dedicated doc: https://www.scaleway.com/en/docs/serverless-containers/deployment/deploy-container-methods/ )."
+  },
+  {
+   "key": "sp:cloudflare:ocom6bohjq7l",
+   "first_seen": "2026-12-03T18:31:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Dallas and Amsterdam",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-03T18:25Z",
+   "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+   "text": "A fix has been implemented and we are monitoring the results."
+  },
+  {
+   "key": "sp:twilio:ynhhctd2h83b",
+   "first_seen": "2026-12-03T18:31:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-03T18:19Z",
+   "url": "https://stspg.io/q91gtmbf96rt",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:gxbmpdd7hg6q",
    "first_seen": "2026-12-03T18:16:20Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-03T18:14Z",
    "url": "https://stspg.io/8lzqflgz0vgm",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M8YGKJMGFVG13923WRTB9PB2",
@@ -108,7 +158,7 @@
    "status": "identified",
    "started": "2026-12-03T16:55Z",
    "url": "https://stspg.io/75v7w67ks461",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
@@ -120,7 +170,7 @@
    "status": "identified",
    "started": "2026-12-03T16:01Z",
    "url": "https://stspg.io/ygwpgqbh92sw",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:40nytx0grk7p",
@@ -141,10 +191,12 @@
    "sector": "cloud",
    "title": "Delays in Atlas Cluster Management Operations",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-03T15:56Z",
    "url": "https://stspg.io/7ph31wqblrh7",
-   "text": "We are continuing to investigate this issue."
+   "text": "We have deployed a fix and are monitoring for any residual errors.",
+   "ended": "2026-12-03T20:02Z",
+   "hours": 4.1
   },
   {
    "key": "sp:twilio:2hsyny07kd5g",
@@ -181,10 +233,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-03T13:41Z",
    "url": "https://stspg.io/cxc79lxyrz0s",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:lbbq2yyw2mw2",
@@ -196,7 +248,7 @@
    "status": "identified",
    "started": "2026-12-03T13:26Z",
    "url": "https://stspg.io/zr93qdpxsrng",
-   "text": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:digitalocean:xwt4pl9m092s",
@@ -205,10 +257,10 @@
    "sector": "cloud",
    "title": "Managed Kubernetes Worker Node Connectivity",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-03T13:03Z",
    "url": "https://stspg.io/v5c1nmrzf8v3",
-   "text": "Our Engineering team is currently investigating an issue affecting Managed Kubernetes clusters. Customers may experience connectivity issues with newly provisioned worker nodes, impacting workload deployments and scaling operations.\n\nWe are actively investigating and working to mitigate the impact. We will share further updates as more information becomes available.\n\nWe apologize for the inconveni"
+   "text": "Our Engineering team has implemented a fix to restore connectivity for newly provisioned Managed Kubernetes worker nodes. Further investigation confirmed that the disruption also affected Droplets added to tag-based Cloud Firewalls and team creation operations.\n\nCustomers should no longer experience connectivity failures with newly provisioned Managed Kubernetes worker nodes or errors when adding "
   },
   {
    "key": "sp:scaleway:kbv763h5c69q",
@@ -342,7 +394,9 @@
    "status": "monitoring",
    "started": "2026-12-02T18:57Z",
    "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-03T19:17Z",
+   "hours": 24.3
   },
   {
    "key": "sp:mongodb:j96tfhrn3z9k",
