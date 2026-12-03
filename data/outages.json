@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T00:24Z",
+ "checked": "2026-12-03T03:10Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -555,7 +555,9 @@
    "status": "monitoring",
    "started": "2026-12-01T12:45Z",
    "url": "https://stspg.io/bl75vnhj3bjz",
-   "text": "The service degradation affecting Zoom Phone Outbound Calls for a Subset of Users in China has been successfully resolved.\n \nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+   "text": "The service degradation affecting Zoom Phone Outbound Calls for a Subset of Users in China has been successfully resolved.\n \nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-03T01:09Z",
+   "hours": 36.4
   },
   {
    "key": "sp:scaleway:mqz5stx9dm65",
@@ -1009,7 +1011,9 @@
    "status": "identified",
    "started": "2026-11-28T15:30Z",
    "url": "https://stspg.io/8gnhykvbr6sg",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
+   "ended": "2026-12-03T00:54Z",
+   "hours": 105.4
   },
   {
    "key": "sp:twilio:r6rwrspv15yg",
