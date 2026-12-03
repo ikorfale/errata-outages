@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T15:15Z",
+ "checked": "2026-12-03T18:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -62,6 +62,7 @@
   "MongoDB Cloud",
   "Netlify",
   "OpenAI",
+  "Plaid",
   "Scaleway",
   "Selectel",
   "Sentry",
@@ -74,16 +75,90 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:gxbmpdd7hg6q",
+   "first_seen": "2026-12-03T18:16:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-03T18:14Z",
+   "url": "https://stspg.io/8lzqflgz0vgm",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:plaid:01M8YGKJMGFVG13923WRTB9PB2",
+   "first_seen": "2026-12-03T18:01:20Z",
+   "source": "Plaid",
+   "sector": "banking",
+   "title": "Older logs missing from the Plaid Dashboard",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-03T17:53Z",
+   "url": "https://status.plaid.com",
+   "text": "Starting at 2:44 PM PT (22:44 UTC) on December 2, the Logs page in the Plaid Dashboard stopped showing API, Link, and webhook logs. API requests, Link sessions, and webhook delivery were not affected. Only the Dashboard’s view of their logs was.\nNew logs are appearing in the Dashboard as usual again, and logs from 1:40 PM PT on December 2 onward have been restored. Logs from before then are still "
+  },
+  {
+   "key": "sp:twilio:fgdrpf1bnjh1",
+   "first_seen": "2026-12-03T17:01:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-03T16:55Z",
+   "url": "https://stspg.io/75v7w67ks461",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:4dc3f6gcrsbt",
+   "first_seen": "2026-12-03T16:15:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-03T16:01Z",
+   "url": "https://stspg.io/ygwpgqbh92sw",
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:scaleway:40nytx0grk7p",
+   "first_seen": "2026-12-03T16:00:20Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Object storage] - [pl-waw] - Elevated latencies",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-03T15:58Z",
+   "url": "https://stspg.io/xsv60q621l9v",
+   "text": "We did the necessary interventions to resolve the issue. latencies started stabilizing at 5:30 p.m. CEST."
+  },
+  {
+   "key": "sp:mongodb:35s563pmhwvc",
+   "first_seen": "2026-12-03T16:00:20Z",
+   "source": "MongoDB Cloud",
+   "sector": "cloud",
+   "title": "Delays in Atlas Cluster Management Operations",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-03T15:56Z",
+   "url": "https://stspg.io/7ph31wqblrh7",
+   "text": "We are continuing to investigate this issue."
+  },
+  {
    "key": "sp:twilio:2hsyny07kd5g",
    "first_seen": "2026-12-03T14:45:17Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-03T14:34Z",
    "url": "https://stspg.io/y4t028zdbpr4",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-03T17:46Z",
+   "hours": 3.2
   },
   {
    "key": "sp:zoom:84spswllgdxr",
@@ -95,7 +170,9 @@
    "status": "monitoring",
    "started": "2026-12-03T14:06Z",
    "url": "https://stspg.io/1p78yn3v4n4q",
-   "text": "The issue affecting Zoom Phone inbound and outbound calls in Colombia region has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+   "text": "The issue affecting Zoom Phone inbound and outbound calls in Colombia region has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-03T16:00Z",
+   "hours": 1.9
   },
   {
    "key": "sp:twilio:18j2zrfpxpvm",
@@ -107,7 +184,7 @@
    "status": "investigating",
    "started": "2026-12-03T13:41Z",
    "url": "https://stspg.io/cxc79lxyrz0s",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:lbbq2yyw2mw2",
@@ -119,7 +196,7 @@
    "status": "identified",
    "started": "2026-12-03T13:26Z",
    "url": "https://stspg.io/zr93qdpxsrng",
-   "text": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:digitalocean:xwt4pl9m092s",
@@ -197,7 +274,7 @@
    "status": "investigating",
    "started": "2026-12-03T10:02Z",
    "url": "https://stspg.io/6xc84r6d01f7",
-   "text": "[Start time]: Tue 01 December\nFrequently, clients received 4001 unauthorized when performing any operation on the Container Registry"
+   "text": "[Start time]: Tue 01 December\nFrequently, clients received 401 unauthorized when performing any operation on the Container Registry"
   },
   {
    "key": "sp:twilio:t2fd6zvbtr80",
