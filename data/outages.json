@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T09:10Z",
+ "checked": "2026-12-04T12:11Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -89,16 +89,84 @@
    "hours": 1.9
   },
   {
+   "key": "sp:twilio:y8gwjx9vrtcm",
+   "first_seen": "2026-12-04T11:56:19Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Programmable Messaging API Delays",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T11:51Z",
+   "url": "https://stspg.io/dlt5sdzfkc4m",
+   "text": "We are investigating an issue with the Programmable Messaging API due to a third-party provider. Users may experience elevated API latency when sending messages. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "ended": "2026-12-04T12:11Z",
+   "hours": 0.3
+  },
+  {
+   "key": "sp:twilio:v01wg42xzlds",
+   "first_seen": "2026-12-04T10:56:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Lebara France",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T10:42Z",
+   "url": "https://stspg.io/3xfd1mpn58h1",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:scaleway:2fh5yy8rs6l8",
+   "first_seen": "2026-12-04T10:41:16Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[DC2] Public switch down in room S101, rack K31",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T10:35Z",
+   "url": "https://stspg.io/pdhjk44w6rkv",
+   "text": "A problem has been detected with a public network switch in room S101, rack K31 in DC2, causing public connectivity loss. Our technical teams are actively troubleshooting to restore service."
+  },
+  {
+   "key": "sp:sentry:9h4pyysfk8k4",
+   "first_seen": "2026-12-04T09:56:15Z",
+   "source": "Sentry",
+   "sector": "dev",
+   "title": "JS Event ingestion delayed",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-04T09:42Z",
+   "url": "https://stspg.io/45qn8g27zx8y",
+   "text": "We have identified an issue with Javascript Symbolication and rolled out a fix.",
+   "ended": "2026-12-04T10:11Z",
+   "hours": 0.5
+  },
+  {
+   "key": "sp:twilio:ls3zq9qjht8s",
+   "first_seen": "2026-12-04T09:25:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Errors Loading Flex Insights",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-04T09:12Z",
+   "url": "https://stspg.io/pq6c22ql2hxl",
+   "text": "Flex Insights is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
+   "ended": "2026-12-04T10:26Z",
+   "hours": 1.2
+  },
+  {
    "key": "sp:zoom:sj6cgwyt5p5r",
    "first_seen": "2026-12-04T09:10:20Z",
    "source": "Zoom",
    "sector": "comms",
-   "title": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "title": "Service Degradation Affecting Zoom Billing and Payments Pages.",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-04T09:00Z",
    "url": "https://stspg.io/9njbq9flk6d0",
-   "text": "We have identified a service degradation affecting Zoom Billing and Payments web pages.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+   "text": "The issue affecting loading and entry of new credit card information on landing pages has been resolved.\n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-04T10:11Z",
+   "hours": 1.2
   },
   {
    "key": "sp:twilio:8mbm0yphhrq3",
@@ -110,7 +178,7 @@
    "status": "identified",
    "started": "2026-12-04T08:07Z",
    "url": "https://stspg.io/zk748tk2rjhs",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:1473y4dr2746",
@@ -122,7 +190,9 @@
    "status": "monitoring",
    "started": "2026-12-04T08:01Z",
    "url": "https://stspg.io/tv7y7tmb1bg8",
-   "text": "The incident occurred from 3:30 a.m. to 8:45 a.m. CET. We have deployed a mitigation and are continuing to monitor the situation."
+   "text": "The incident occurred from 3:30 a.m. to 8:45 a.m. CET. We have deployed a mitigation and are continuing to monitor the situation.",
+   "ended": "2026-12-04T11:26Z",
+   "hours": 3.4
   },
   {
    "key": "sp:akamai:zggvypzht0wm",
@@ -131,10 +201,10 @@
    "sector": "cloud",
    "title": "Latency issues in Web Security Analytics",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-04T04:19Z",
    "url": "https://stspg.io/hyj0x1v0vvgt",
-   "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001jABsbCAG. We will provide the next update as we make progress."
+   "text": "We have implemented a fix for this issue as of 9:30 UTC on December 4, 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001jABsbCAG. We will continue to monitor to ensure that the impact has been fully mitigated."
   },
   {
    "key": "sp:github:v78mpshn6902",
@@ -174,7 +244,9 @@
    "status": "investigating",
    "started": "2026-12-03T19:08Z",
    "url": "https://stspg.io/rpjn1xtbb457",
-   "text": "Since: 3 December 2027 - 15:00 UTC\nServerless Container creation in the console is stuck. \nThis is only related to the console and affects only Serverless Containers.\nIt's still possible to create Serverless Containers via CLI or other methods (see dedicated doc: https://www.scaleway.com/en/docs/serverless-containers/deployment/deploy-container-methods/ )."
+   "text": "Since: 3 December 2027 - 15:00 UTC\nServerless Container creation in the console is stuck. \nThis is only related to the console and affects only Serverless Containers.\nIt's still possible to create Serverless Containers via CLI or other methods (see dedicated doc: https://www.scaleway.com/en/docs/serverless-containers/deployment/deploy-container-methods/ ).",
+   "ended": "2026-12-04T09:56Z",
+   "hours": 14.8
   },
   {
    "key": "sp:cloudflare:ocom6bohjq7l",
@@ -214,7 +286,7 @@
    "status": "monitoring",
    "started": "2026-12-03T18:14Z",
    "url": "https://stspg.io/8lzqflgz0vgm",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M8YGKJMGFVG13923WRTB9PB2",
@@ -240,7 +312,7 @@
    "status": "monitoring",
    "started": "2026-12-03T16:55Z",
    "url": "https://stspg.io/75v7w67ks461",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
@@ -266,7 +338,9 @@
    "status": "monitoring",
    "started": "2026-12-03T15:58Z",
    "url": "https://stspg.io/xsv60q621l9v",
-   "text": "We did the necessary interventions to resolve the issue. latencies started stabilizing at 5:30 p.m. CEST."
+   "text": "We did the necessary interventions to resolve the issue. latencies started stabilizing at 5:30 p.m. CEST.",
+   "ended": "2026-12-04T10:26Z",
+   "hours": 18.5
   },
   {
    "key": "sp:mongodb:35s563pmhwvc",
