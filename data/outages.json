@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T00:20Z",
+ "checked": "2026-12-04T03:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,34 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:2t8v134lo6g8",
+   "first_seen": "2026-12-04T01:05:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Helsinki",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-04T21:07Z",
+   "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+   "text": "Cloudflare identified an issue that affected network performance at our Helsinki facility between 21:07 and 22:59 UTC on December 03, 2026. During this time, customers may have experienced increased latency for traffic handled by this facility. \n\nThis incident has been resolved.",
+   "ended": "2026-12-04T22:59Z",
+   "hours": 1.9
+  },
+  {
+   "key": "sp:github:v78mpshn6902",
+   "first_seen": "2026-12-04T01:05:21Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with Actions",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-04T01:00Z",
+   "url": "https://stspg.io/ty2lj8g7ps5q",
+   "text": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog.",
+   "ended": "2026-12-04T02:36Z",
+   "hours": 1.6
+  },
+  {
    "key": "sp:cloudflare:d9zakjmbx6h6",
    "first_seen": "2026-12-03T21:02:21Z",
    "source": "Cloudflare",
@@ -110,7 +138,9 @@
    "status": "monitoring",
    "started": "2026-12-03T18:25Z",
    "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-04T02:06Z",
+   "hours": 7.7
   },
   {
    "key": "sp:twilio:ynhhctd2h83b",
@@ -155,12 +185,12 @@
    "first_seen": "2026-12-03T17:01:17Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom",
+   "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-03T16:55Z",
    "url": "https://stspg.io/75v7w67ks461",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
@@ -169,10 +199,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-03T16:01Z",
    "url": "https://stspg.io/ygwpgqbh92sw",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:40nytx0grk7p",
@@ -238,7 +268,9 @@
    "status": "monitoring",
    "started": "2026-12-03T13:41Z",
    "url": "https://stspg.io/cxc79lxyrz0s",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-04T01:51Z",
+   "hours": 12.2
   },
   {
    "key": "sp:twilio:lbbq2yyw2mw2",
