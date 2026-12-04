@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T12:11Z",
+ "checked": "2026-12-04T15:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -89,6 +89,66 @@
    "hours": 1.9
   },
   {
+   "key": "sp:circleci:jd568lzt1ryg",
+   "first_seen": "2026-12-04T15:13:18Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Issues with loading pipeline data",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T15:01Z",
+   "url": "https://stspg.io/24z0y8jyls4w",
+   "text": "We are currently having an issue with loading pipeline data. Some pages may be slow when trying to view pipeline data (jobs and pipelines). We are investigating the issue and will share more details when we have them."
+  },
+  {
+   "key": "sp:twilio:83bjmhsq2yj4",
+   "first_seen": "2026-12-04T14:43:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Telefonica Peru",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T14:30Z",
+   "url": "https://stspg.io/32l2pd73fvbx",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:scaleway:6ztwb40r5tgc",
+   "first_seen": "2026-12-04T14:27:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Instance Orchestration] Terraform state reconciliation issue with Placement Groups",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T14:18Z",
+   "url": "https://stspg.io/pr0wfc4mk9cf",
+   "text": "We have identified a regression in the interactions between the Instance v2alpha1 API and the terraform provider (>=2.80.0) where the terraform state of  max_availability Placement Groups created with the Instances APIv1 in the enforced mode cannot be reconciled, blocking some terraform workflows.\nWe are actively working on a fix"
+  },
+  {
+   "key": "sp:twilio:yj5rhgrbppbq",
+   "first_seen": "2026-12-04T13:42:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from Twilio Long Codes to Bouygues Telecom France",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-04T13:40Z",
+   "url": "https://stspg.io/jl4kw0ykdndh",
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:cloudflare:d8gph0w0uzdx",
+   "first_seen": "2026-12-04T12:56:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Observability Dashboard / API",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T12:52Z",
+   "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
+   "text": "Cloudflare is investigating issues with Cloudflare Observability product and related APIs. \nThese issues do not affect the serving of cached files via the Cloudflare CDN, other security features at the Cloudflare Edge, or Workers functionality. \nCustomers using the Observability pages on the Dashboard / Cloudflare APIs are impacted as requests might fail and/or errors may be displayed."
+  },
+  {
    "key": "sp:twilio:y8gwjx9vrtcm",
    "first_seen": "2026-12-04T11:56:19Z",
    "source": "Twilio",
@@ -112,7 +172,7 @@
    "status": "investigating",
    "started": "2026-12-04T10:42Z",
    "url": "https://stspg.io/3xfd1mpn58h1",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:2fh5yy8rs6l8",
@@ -125,6 +185,20 @@
    "started": "2026-12-04T10:35Z",
    "url": "https://stspg.io/pdhjk44w6rkv",
    "text": "A problem has been detected with a public network switch in room S101, rack K31 in DC2, causing public connectivity loss. Our technical teams are actively troubleshooting to restore service."
+  },
+  {
+   "key": "sp:cloudflare:7a387ufsxmo3",
+   "first_seen": "2026-12-04T13:11:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Western North America",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-04T10:30Z",
+   "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
+   "text": "Cloudflare is aware of, and has resolved, issues with network performance in Western North America. This was caused by maintenance in our Portland, Oregon data center.",
+   "ended": "2026-12-04T10:45Z",
+   "hours": 0.2
   },
   {
    "key": "sp:sentry:9h4pyysfk8k4",
@@ -173,12 +247,12 @@
    "first_seen": "2026-12-04T08:10:17Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-04T08:07Z",
    "url": "https://stspg.io/zk748tk2rjhs",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:1473y4dr2746",
@@ -286,7 +360,9 @@
    "status": "monitoring",
    "started": "2026-12-03T18:14Z",
    "url": "https://stspg.io/8lzqflgz0vgm",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "ended": "2026-12-04T12:56Z",
+   "hours": 18.7
   },
   {
    "key": "sp:plaid:01M8YGKJMGFVG13923WRTB9PB2",
@@ -312,7 +388,9 @@
    "status": "monitoring",
    "started": "2026-12-03T16:55Z",
    "url": "https://stspg.io/75v7w67ks461",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "ended": "2026-12-04T13:42Z",
+   "hours": 20.8
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
