@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T06:23Z",
+ "checked": "2026-12-04T09:10Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -89,13 +89,49 @@
    "hours": 1.9
   },
   {
+   "key": "sp:zoom:sj6cgwyt5p5r",
+   "first_seen": "2026-12-04T09:10:20Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-04T09:00Z",
+   "url": "https://stspg.io/9njbq9flk6d0",
+   "text": "We have identified a service degradation affecting Zoom Billing and Payments web pages.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+  },
+  {
+   "key": "sp:twilio:8mbm0yphhrq3",
+   "first_seen": "2026-12-04T08:10:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-04T08:07Z",
+   "url": "https://stspg.io/zk748tk2rjhs",
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:scaleway:1473y4dr2746",
+   "first_seen": "2026-12-04T08:10:17Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Object storage] - [fr-par] - Elevated latencies and error rate",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-04T08:01Z",
+   "url": "https://stspg.io/tv7y7tmb1bg8",
+   "text": "The incident occurred from 3:30 a.m. to 8:45 a.m. CET. We have deployed a mitigation and are continuing to monitor the situation."
+  },
+  {
    "key": "sp:akamai:zggvypzht0wm",
    "first_seen": "2026-12-04T04:21:21Z",
    "source": "Akamai",
    "sector": "cloud",
    "title": "Latency issues in Web Security Analytics",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-04T04:19Z",
    "url": "https://stspg.io/hyj0x1v0vvgt",
    "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001jABsbCAG. We will provide the next update as we make progress."
@@ -178,7 +214,7 @@
    "status": "monitoring",
    "started": "2026-12-03T18:14Z",
    "url": "https://stspg.io/8lzqflgz0vgm",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M8YGKJMGFVG13923WRTB9PB2",
@@ -204,7 +240,7 @@
    "status": "monitoring",
    "started": "2026-12-03T16:55Z",
    "url": "https://stspg.io/75v7w67ks461",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
@@ -3762,7 +3798,9 @@
    "status": "identified",
    "started": "2026-11-02T05:41Z",
    "url": "https://stspg.io/tbsjgc4grpsw",
-   "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.",
+   "ended": "2026-12-04T06:54Z",
+   "hours": 769.2
   },
   {
    "key": "sp:mongodb:yhvvsfvwyf1h",
