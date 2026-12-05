@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T09:21Z",
+ "checked": "2026-12-05T12:24Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -81,10 +81,10 @@
    "sector": "comms",
    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-05T03:51Z",
    "url": "https://stspg.io/w9hw7qv8zs8r",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:662d5018vbn2",
