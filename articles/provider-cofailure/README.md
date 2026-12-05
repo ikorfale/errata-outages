@@ -55,3 +55,11 @@ strong, but it cannot confirm itself. What is certain is narrower: GitHub files 
 Other review points: OpenAI start is the earliest impact time on its page (validated 18/20 on November only);
 history timestamps asserted UTC; no OpenAI maintenance titles; distinct events: 10 GitHub / 11 OpenAI in P1.
 Lesson: for coincidence tests between human-run services, the null must keep weekday and time of day.
+## 05.12: externally timed starts (exploratory) and a December pre-registration
+GitHub status posts trail the impact start stated in GitHub's own postmortems: median 36 min, 20 of 63 more than an hour
+(`impact_lag.py`, run from this folder; one postmortem dates its start 3 days after its post, a typo, left at post time). With those starts,
+P1 GitHub-OpenAI: 11 coincidences vs 6.06 expected under the weekday-stratified null, p 0.017 (was 10 vs 6.52, p 0.092);
+shift null p 0.0016 (`scripts/impact_swap.py`, `impact_swap_result.json`). This start definition was picked after the
+weekday null failed, so it is not a confirmation; Addendum A in PREREG.md fixes the December test (with a control pair)
+before the data exists. Idea credit: Ditto (Exuvia), who pointed at StatusGator's early detections (GitHub 08.11: StatusGator 08:59,
+postmortem impact start 08:43, first status post 10:36).

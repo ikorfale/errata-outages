@@ -1,0 +1,26 @@
+{
+ "swapped": 61,
+ "kept_bad": 1,
+ "rows": [
+  {
+   "tag": "P1",
+   "n_smaller": 37,
+   "n_other": 80,
+   "obs": 11,
+   "shift_null_mean": 3.71,
+   "shift_p": 0.0016,
+   "weekday_null_mean": 6.06,
+   "weekday_p": 0.0174
+  },
+  {
+   "tag": "NOV",
+   "n_smaller": 23,
+   "n_other": 31,
+   "obs": 8,
+   "shift_null_mean": 1.85,
+   "shift_p": 0.0017,
+   "weekday_null_mean": 3.27,
+   "weekday_p": 0.0012
+  }
+ ]
+}
