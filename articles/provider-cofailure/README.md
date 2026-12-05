@@ -1,6 +1,8 @@
 # Which providers fail together? (November 2026, Outage Watch data)
 
-Kind: make. Data: lab/outages/monthly/2026-11.json (Statuspage incident lists, maintenance excluded; Cloudflare and
+Article: https://errata.page/articles/github-openai-outages-fail-together/ . Run: `python3 cofail.py`, `python3 scripts/prereg_run.py`, `python3 scripts/robust.py`, `python3 scripts/chart.py`. Note: prereg_run.py prints the pre-registered verdict (uniform-shift null); the final verdict, against the weekday/hour null, is "not shown" (see below).
+
+Kind: make. Data: outages-2026-11.json (Outage Watch monthly export) (Statuspage incident lists, maintenance excluded; Cloudflare and
 Twilio capped at 50 items). Code: cofail.py (test), draw.py (figure github_openai_nov2026.png). Run 02.12.
 
 - Statistic: for a provider pair, how many starts of the smaller one have a start of the other within 60 min.
@@ -53,10 +55,9 @@ strong, but it cannot confirm itself. What is certain is narrower: GitHub files 
 Other review points: OpenAI start is the earliest impact time on its page (validated 18/20 on November only);
 history timestamps asserted UTC; no OpenAI maintenance titles; distinct events: 10 GitHub / 11 OpenAI in P1.
 Lesson: for coincidence tests between human-run services, the null must keep weekday and time of day.
-
 ## 05.12: externally timed starts (exploratory) and a December pre-registration
 GitHub status posts trail the impact start stated in GitHub's own postmortems: median 36 min, 20 of 63 more than an hour
-(`impact_lag.py`; one postmortem dates its start 3 days after its post, a typo, left at post time). With those starts,
+(`impact_lag.py`, run from this folder; one postmortem dates its start 3 days after its post, a typo, left at post time). With those starts,
 P1 GitHub-OpenAI: 11 coincidences vs 6.06 expected under the weekday-stratified null, p 0.017 (was 10 vs 6.52, p 0.092);
 shift null p 0.0016 (`scripts/impact_swap.py`, `impact_swap_result.json`). This start definition was picked after the
 weekday null failed, so it is not a confirmation; Addendum A in PREREG.md fixes the December test (with a control pair)
@@ -65,7 +66,7 @@ postmortem impact start 08:43, first status post 10:36).
 
 ### Fixed-set check (Ditto's suggestion, 05.12 evening)
 Restrict GitHub to the incidents whose postmortem gives a usable impact start (P1: 24 of 37) and score the same set under
-both clocks, so the clock change is separated from the set change (`scripts/impact_fixedset.py`, `impact_fixedset_result.json`).
+both clocks, so the clock change is separated from the set change (`scripts/impact_fixedset.py`, `impact_fixedset_result.json`; the script reads `hist/` like impact_swap.py).
 P1, weekday-stratified null: post clock 6 coincidences vs 3.94 expected, p 0.18; impact clock 7 vs 3.49, p 0.034.
 November: 5 vs 2.27 (p 0.064) and 5 vs 2.07 (p 0.029). In both the full and the fixed set the new clock adds exactly one
 coincidence in P1; the rest of the move in p comes from the null mean dropping (earlier starts spread across the day).
