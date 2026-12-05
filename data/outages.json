@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T18:11Z",
+ "checked": "2026-12-05T21:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -166,7 +166,9 @@
    "status": "monitoring",
    "started": "2026-12-04T22:46Z",
    "url": "https://status.openai.com",
-   "text": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds."
+   "text": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
+   "ended": "2026-12-05T19:27Z",
+   "hours": 20.7
   },
   {
    "key": "sp:cloudflare:8xps7rlanp4j",
@@ -290,7 +292,7 @@
    "status": "identified",
    "started": "2026-12-04T13:40Z",
    "url": "https://stspg.io/jl4kw0ykdndh",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:d8gph0w0uzdx",
