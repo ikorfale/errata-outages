@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T21:15Z",
+ "checked": "2026-12-05T00:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,56 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:662d5018vbn2",
+   "first_seen": "2026-12-04T23:15:24Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Calls API Modify Errors",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-04T23:10Z",
+   "url": "https://stspg.io/97xhbf0s3vyf",
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:openai:01M91KSA0G2CSC3N9HSRBXSWJC",
+   "first_seen": "2026-12-04T23:00:23Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated error rates in the Agents API",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-04T22:46Z",
+   "url": "https://status.openai.com",
+   "text": "We’re continuing to investigate elevated error rates in the Agents API. We’ll update as we know more."
+  },
+  {
+   "key": "sp:cloudflare:8xps7rlanp4j",
+   "first_seen": "2026-12-04T22:45:23Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Workers for Platforms deploy errors in Wrangler",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-04T22:39Z",
+   "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
+   "text": "Cloudflare has identified an issue impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the issue.",
+   "ended": "2026-12-04T23:45Z",
+   "hours": 1.1
+  },
+  {
+   "key": "sp:twilio:sxlg5n9zm5n4",
+   "first_seen": "2026-12-04T22:00:22Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-04T21:57Z",
+   "url": "https://stspg.io/zc4pqvvgk91v",
+   "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
    "key": "sp:cloudflare:2t8v134lo6g8",
    "first_seen": "2026-12-04T01:05:21Z",
    "source": "Cloudflare",
@@ -98,7 +148,9 @@
    "status": "monitoring",
    "started": "2026-12-04T15:57Z",
    "url": "https://stspg.io/0gqfwlwxl9bx",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-04T23:15Z",
+   "hours": 7.3
   },
   {
    "key": "sp:cloudflare:9g6zesv79jq6",
@@ -121,10 +173,10 @@
    "sector": "dev",
    "title": "Issues with loading pipeline data",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-04T15:01Z",
    "url": "https://stspg.io/24z0y8jyls4w",
-   "text": "We have implemented some mitigations and are actively working through the backlog of work. Average delays in updates are down to approximately 45 minutes and reducing.\n\nAll other expectations remain the same and pipelines continue to run successfully.  We will update again in 30 minutes or sooner if we get more clarity on expected recovery time."
+   "text": "Outbound webhooks have recovered and all systems and interfaces are behaving as expected.\n\nWe will monitor for any further issues and update again in 30 minutes to confirm resolution."
   },
   {
    "key": "sp:twilio:83bjmhsq2yj4",
@@ -136,7 +188,9 @@
    "status": "monitoring",
    "started": "2026-12-04T14:30Z",
    "url": "https://stspg.io/32l2pd73fvbx",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-04T22:15Z",
+   "hours": 7.7
   },
   {
    "key": "sp:scaleway:6ztwb40r5tgc",
@@ -199,10 +253,12 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Lebara France",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-04T10:42Z",
    "url": "https://stspg.io/3xfd1mpn58h1",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-05T00:00Z",
+   "hours": 13.3
   },
   {
    "key": "sp:scaleway:2fh5yy8rs6l8",
