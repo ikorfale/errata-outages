@@ -1,0 +1,60 @@
+{
+ "pages_with_start": {
+  "2026-09": 38,
+  "2026-10": 42,
+  "2026-11": 23,
+  "2026-12": 4
+ },
+ "with_stated_impact": {
+  "2026-09": 4,
+  "2026-10": 2
+ },
+ "lags_min": [
+  0,
+  0,
+  7,
+  20,
+  23,
+  26
+ ],
+ "median_lag_min": 13.5,
+ "over_60": 0,
+ "rows": [
+  {
+   "id": "01M1J99EDCYED5GP2W8GZ3N2NA",
+   "posted_start": "2026-09-03T00:04:23Z",
+   "stated_impact": "2026-09-02T23:44Z",
+   "lag_min": 20
+  },
+  {
+   "id": "01M1KWEDH417T2CF44YYHZDFCR",
+   "posted_start": "2026-09-03T14:43:00Z",
+   "stated_impact": "2026-09-03T14:43Z",
+   "lag_min": 0
+  },
+  {
+   "id": "01M3DCNWMW57HYK8FJ5FBFPA39",
+   "posted_start": "2026-09-25T22:58:48Z",
+   "stated_impact": "2026-09-25T22:33Z",
+   "lag_min": 26
+  },
+  {
+   "id": "01M3Q4RK1SM4EMK445GGPG7C0N",
+   "posted_start": "2026-09-29T17:52:52Z",
+   "stated_impact": "2026-09-29T17:30Z",
+   "lag_min": 23
+  },
+  {
+   "id": "01M3WCKTAN41RZ01SBRRTY4AYM",
+   "posted_start": "2026-10-01T18:46:17Z",
+   "stated_impact": "2026-10-01T18:39Z",
+   "lag_min": 7
+  },
+  {
+   "id": "01M5G9QQ9V4CYDWFRYF9BWZ5GG",
+   "posted_start": "2026-10-20T16:35:00Z",
+   "stated_impact": "2026-10-20T16:35Z",
+   "lag_min": 0
+  }
+ ]
+}
