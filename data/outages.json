@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T03:17Z",
+ "checked": "2026-12-05T06:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:ycwqz0sbrgzm",
+   "first_seen": "2026-12-05T04:03:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-05T03:51Z",
+   "url": "https://stspg.io/w9hw7qv8zs8r",
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:662d5018vbn2",
    "first_seen": "2026-12-04T23:15:24Z",
@@ -222,7 +234,7 @@
    "status": "identified",
    "started": "2026-12-04T13:40Z",
    "url": "https://stspg.io/jl4kw0ykdndh",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:d8gph0w0uzdx",
@@ -344,7 +356,9 @@
    "status": "identified",
    "started": "2026-12-04T08:07Z",
    "url": "https://stspg.io/zk748tk2rjhs",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to SingTel network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
+   "ended": "2026-12-05T06:05Z",
+   "hours": 22.0
   },
   {
    "key": "sp:scaleway:1473y4dr2746",
