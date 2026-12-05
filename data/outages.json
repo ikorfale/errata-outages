@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T00:15Z",
+ "checked": "2026-12-05T03:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,9 @@
    "status": "monitoring",
    "started": "2026-12-04T23:10Z",
    "url": "https://stspg.io/97xhbf0s3vyf",
-   "text": "Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-05T00:45Z",
+   "hours": 1.6
   },
   {
    "key": "sp:openai:01M91KSA0G2CSC3N9HSRBXSWJC",
@@ -93,10 +95,10 @@
    "sector": "ai",
    "title": "Elevated error rates in the Agents API",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-04T22:46Z",
    "url": "https://status.openai.com",
-   "text": "We’re continuing to investigate elevated error rates in the Agents API. We’ll update as we know more."
+   "text": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds."
   },
   {
    "key": "sp:cloudflare:8xps7rlanp4j",
@@ -122,7 +124,9 @@
    "status": "monitoring",
    "started": "2026-12-04T21:57Z",
    "url": "https://stspg.io/zc4pqvvgk91v",
-   "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-05T02:16Z",
+   "hours": 4.3
   },
   {
    "key": "sp:cloudflare:2t8v134lo6g8",
@@ -176,7 +180,9 @@
    "status": "monitoring",
    "started": "2026-12-04T15:01Z",
    "url": "https://stspg.io/24z0y8jyls4w",
-   "text": "Outbound webhooks have recovered and all systems and interfaces are behaving as expected.\n\nWe will monitor for any further issues and update again in 30 minutes to confirm resolution."
+   "text": "Outbound webhooks have recovered and all systems and interfaces are behaving as expected.\n\nWe will monitor for any further issues and update again in 30 minutes to confirm resolution.",
+   "ended": "2026-12-05T01:00Z",
+   "hours": 10.0
   },
   {
    "key": "sp:twilio:83bjmhsq2yj4",
