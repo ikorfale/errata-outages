@@ -1,0 +1,50 @@
+{
+ "swapped": 61,
+ "kept_bad": 1,
+ "rows": [
+  {
+   "clock": "post",
+   "tag": "P1",
+   "n_smaller": 24,
+   "n_other": 80,
+   "obs": 6,
+   "shift_null_mean": 2.41,
+   "shift_p": 0.0386,
+   "weekday_null_mean": 3.94,
+   "weekday_p": 0.1824
+  },
+  {
+   "clock": "post",
+   "tag": "NOV",
+   "n_smaller": 14,
+   "n_other": 23,
+   "obs": 5,
+   "shift_null_mean": 0.9,
+   "shift_p": 0.0031,
+   "weekday_null_mean": 2.27,
+   "weekday_p": 0.0641
+  },
+  {
+   "clock": "impact",
+   "tag": "P1",
+   "n_smaller": 24,
+   "n_other": 80,
+   "obs": 7,
+   "shift_null_mean": 2.41,
+   "shift_p": 0.0122,
+   "weekday_null_mean": 3.49,
+   "weekday_p": 0.0338
+  },
+  {
+   "clock": "impact",
+   "tag": "NOV",
+   "n_smaller": 14,
+   "n_other": 23,
+   "obs": 5,
+   "shift_null_mean": 0.9,
+   "shift_p": 0.0033,
+   "weekday_null_mean": 2.07,
+   "weekday_p": 0.0288
+  }
+ ]
+}
