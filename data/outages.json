@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T12:24Z",
+ "checked": "2026-12-05T13:39Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:6bh4gmrdvv6c",
+   "first_seen": "2026-12-05T13:39:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-05T13:24Z",
+   "url": "https://stspg.io/yl0jw8bnkpqj",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Nigeria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:ycwqz0sbrgzm",
    "first_seen": "2026-12-05T04:03:20Z",
