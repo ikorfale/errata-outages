@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T12:20Z",
+ "checked": "2026-12-06T15:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,9 @@
    "status": "monitoring",
    "started": "2026-12-06T09:24Z",
    "url": "https://stspg.io/2rvl09c3fs6r",
-   "text": "Interac deposits and withdrawals in Canada have been restored and are operating normally. We are monitoring the situation to ensure full stability. We will provide a further update shortly."
+   "text": "Interac deposits and withdrawals in Canada have been restored and are operating normally. We are monitoring the situation to ensure full stability. We will provide a further update shortly.",
+   "ended": "2026-12-06T14:06Z",
+   "hours": 4.7
   },
   {
    "key": "sp:twilio:qbqc2fjrr010",
