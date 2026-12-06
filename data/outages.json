@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T06:16Z",
+ "checked": "2026-12-06T09:18Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,20 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:qbqc2fjrr010",
+   "first_seen": "2026-12-06T06:46:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Issue Preventing Account-Related Emails",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-06T06:14Z",
+   "url": "https://stspg.io/wjy8zzlkhn04",
+   "text": "We are currently experiencing an issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent. Our team is investigating and working to restore delivery.We will provide another update in 1 hour or as soon as more information becomes available.",
+   "ended": "2026-12-06T08:02Z",
+   "hours": 1.8
+  },
   {
    "key": "sp:openai:01M94FTRJS73YW2AP7XEB4WSES",
    "first_seen": "2026-12-06T01:44:21Z",
