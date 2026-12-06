@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T21:13Z",
+ "checked": "2026-12-06T00:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,32 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01M944191D1M1Z7RX5S060K8Y5",
+   "first_seen": "2026-12-05T22:13:20Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors in ChatGPT conversations",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-05T22:08Z",
+   "url": "https://status.openai.com",
+   "text": "Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds."
+  },
+  {
+   "key": "sp:cloudflare:nkg8k3b47m44",
+   "first_seen": "2026-12-05T21:43:19Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated R2 errors for buckets in Western North America",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-05T21:28Z",
+   "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+   "text": "We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates.",
+   "ended": "2026-12-05T22:28Z",
+   "hours": 1.0
+  },
+  {
    "key": "sp:epic:k7gvnvwhj870",
    "first_seen": "2026-12-05T17:11:19Z",
    "source": "Epic Games",
@@ -140,7 +166,9 @@
    "status": "monitoring",
    "started": "2026-12-05T03:51Z",
    "url": "https://stspg.io/w9hw7qv8zs8r",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "ended": "2026-12-05T23:13Z",
+   "hours": 19.4
   },
   {
    "key": "sp:twilio:662d5018vbn2",
@@ -664,7 +692,9 @@
    "status": "monitoring",
    "started": "2026-12-03T13:03Z",
    "url": "https://stspg.io/v5c1nmrzf8v3",
-   "text": "Our Engineering team has implemented a fix to restore connectivity for newly provisioned Managed Kubernetes worker nodes. Further investigation confirmed that the disruption also affected Droplets added to tag-based Cloud Firewalls and team creation operations.\n\nCustomers should no longer experience connectivity failures with newly provisioned Managed Kubernetes worker nodes or errors when adding "
+   "text": "Our Engineering team has implemented a fix to restore connectivity for newly provisioned Managed Kubernetes worker nodes. Further investigation confirmed that the disruption also affected Droplets added to tag-based Cloud Firewalls and team creation operations.\n\nCustomers should no longer experience connectivity failures with newly provisioned Managed Kubernetes worker nodes or errors when adding ",
+   "ended": "2026-12-05T23:58Z",
+   "hours": 58.9
   },
   {
    "key": "sp:scaleway:kbv763h5c69q",
