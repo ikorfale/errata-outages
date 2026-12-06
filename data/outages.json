@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T09:18Z",
+ "checked": "2026-12-06T12:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:coinbase:5mkcx5vmpgky",
+   "first_seen": "2026-12-06T09:33:20Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Bank Payment Unavailable - Interac (Canada)",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-06T09:24Z",
+   "url": "https://stspg.io/2rvl09c3fs6r",
+   "text": "Interac deposits and withdrawals in Canada have been restored and are operating normally. We are monitoring the situation to ensure full stability. We will provide a further update shortly."
+  },
   {
    "key": "sp:twilio:qbqc2fjrr010",
    "first_seen": "2026-12-06T06:46:20Z",
