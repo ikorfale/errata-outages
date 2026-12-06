@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T18:23Z",
+ "checked": "2026-12-06T21:10Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,20 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:o8s8o1hjhjmi",
+   "first_seen": "2026-12-06T19:09:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated R2 errors in Tel Aviv region",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-06T19:09Z",
+   "url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-06T19:39Z",
+   "hours": 0.5
+  },
   {
    "key": "sp:coinbase:5mkcx5vmpgky",
    "first_seen": "2026-12-06T09:33:20Z",
@@ -1568,7 +1582,7 @@
    "status": "identified",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
