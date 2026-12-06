@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T00:13Z",
+ "checked": "2026-12-06T03:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,20 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01M94FTRJS73YW2AP7XEB4WSES",
+   "first_seen": "2026-12-06T01:44:21Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Delayed sign-in verification in ChatGPT",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-06T01:34Z",
+   "url": "https://status.openai.com",
+   "text": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.\n\nWe are working on implementing a mitigation.",
+   "ended": "2026-12-06T03:00Z",
+   "hours": 1.4
+  },
+  {
    "key": "sp:openai:01M944191D1M1Z7RX5S060K8Y5",
    "first_seen": "2026-12-05T22:13:20Z",
    "source": "OpenAI",
@@ -84,7 +98,9 @@
    "status": "monitoring",
    "started": "2026-12-05T22:08Z",
    "url": "https://status.openai.com",
-   "text": "Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds."
+   "text": "Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.",
+   "ended": "2026-12-06T01:29Z",
+   "hours": 3.3
   },
   {
    "key": "sp:cloudflare:nkg8k3b47m44",

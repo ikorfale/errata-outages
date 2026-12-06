@@ -1,5 +1,8 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
-2026-12-05T22:08Z,,,OpenAI,ai,minor,monitoring,Elevated errors in ChatGPT conversations,https://status.openai.com,Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.,sp:openai:01M944191D1M1Z7RX5S060K8Y5,2026-12-05T22:13:20Z
+2026-12-06T01:34Z,2026-12-06T03:00Z,1.4,OpenAI,ai,minor,identified,Delayed sign-in verification in ChatGPT,https://status.openai.com,"We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.
+
+We are working on implementing a mitigation.",sp:openai:01M94FTRJS73YW2AP7XEB4WSES,2026-12-06T01:44:21Z
+2026-12-05T22:08Z,2026-12-06T01:29Z,3.3,OpenAI,ai,minor,monitoring,Elevated errors in ChatGPT conversations,https://status.openai.com,Error rates for ChatGPT conversations have decreased after mitigation. We’re monitoring to make sure the improvement holds.,sp:openai:01M944191D1M1Z7RX5S060K8Y5,2026-12-05T22:13:20Z
 2026-12-05T21:28Z,2026-12-05T22:28Z,1.0,Cloudflare,cloud,minor,investigating,Elevated R2 errors for buckets in Western North America,https://www.cloudflarestatus.com/incidents/nkg8k3b47m44,We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates.,sp:cloudflare:nkg8k3b47m44,2026-12-05T21:43:19Z
 2026-12-05T16:27Z,2026-12-05T16:38Z,0.2,Epic Games,consumer,major,resolved,Fortnite Login & Matchmaking Issues,https://stspg.io/tncskr23h4jb,"We're working to resolve an issue where some players may have difficulty logging into or matchmaking in Fortnite.
 
