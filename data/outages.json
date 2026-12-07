@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T09:15Z",
+ "checked": "2026-12-07T12:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:s98xd8b3wjx5",
+   "first_seen": "2026-12-07T12:15:26Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to BSNL India",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T12:12Z",
+   "url": "https://stspg.io/qdwkwhd02lw4",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to BSNL network subscribers in India. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:h15xwj648p3d",
+   "first_seen": "2026-12-07T11:45:25Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-07T11:42Z",
+   "url": "https://stspg.io/nw3dgnssxp1j",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:scaleway:kgddrwcnjwqz",
    "first_seen": "2026-12-07T08:30:21Z",
    "source": "Scaleway",
@@ -107,12 +131,12 @@
    "first_seen": "2026-12-07T07:30:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to United States",
+   "title": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to T-Mobile United States",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-07T07:22Z",
    "url": "https://stspg.io/9zcnpyrkjgdq",
-   "text": "Twilio customers may be experiencing voice call failures and post dial delay from a Subset of Twilio Phone Numbers to network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures and post dial delay from Twilio Phone Numbers to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01M9771AXPCZWVY3RR7NRE11N6",
