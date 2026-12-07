@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T15:18Z",
+ "checked": "2026-12-07T18:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,58 @@
  ],
  "incidents": [
   {
+   "key": "sp:dropbox:m97lds94mkhm",
+   "first_seen": "2026-12-07T18:05:19Z",
+   "source": "Dropbox",
+   "sector": "cloud",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T17:53Z",
+   "url": "https://stspg.io/h4n93dydh55g",
+   "text": "We are currently investigating this issue."
+  },
+  {
+   "key": "sp:klarna:vsq6lcssq97v",
+   "first_seen": "2026-12-07T17:19:21Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "Klarna Payments degradation",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T17:17Z",
+   "url": "https://stspg.io/zxwtnxpvpl1q",
+   "text": "We are currently experiencing a degradation to Klarna Payments. We are working to restore the service as soon as possible. Thank you for your patience.",
+   "ended": "2026-12-07T17:50Z",
+   "hours": 0.6
+  },
+  {
+   "key": "sp:cloudflare:sx0zydi694sa",
+   "first_seen": "2026-12-07T16:19:18Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Network Interconnect Performance Issues",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-07T16:12Z",
+   "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-07T18:20Z",
+   "hours": 2.1
+  },
+  {
    "key": "spl:selectel:415743",
    "first_seen": "2026-12-07T15:18:20Z",
    "source": "Selectel",
    "sector": "cloud",
    "title": "Проблемы с доступностью зарубежных ресурсов. SPB, MSK.",
-   "impact": "minor",
-   "status": "issue",
+   "impact": "major",
+   "status": "monitoring",
    "started": "2026-12-07T15:09Z",
    "url": "https://selectel.live/incidents/415743",
-   "text": "На данный момент наблюдается проблема с доступом зарубежных ресурсов из локаций: Санкт-Петербург, Москва.\r\n\r\nСетевые инженеры уже занимаются диагностикой и решением проблемы.\r\nОбновленная информация появится в нашей статус-панели.\r\n\r\nПриносим извинения за доставленные неудобства."
+   "text": "С нашей стороны были внесены изменения в работу сети.\r\nПродолжаем следить за ситуацией.\r\n\r\nРекомендуется проверить работу и доступность ресурсов повторно.",
+   "ended": "2026-12-07T17:19Z",
+   "hours": 2.2
   },
   {
    "key": "sp:twilio:ccv96c1v4h02",
@@ -96,7 +138,7 @@
    "status": "investigating",
    "started": "2026-12-07T14:41Z",
    "url": "https://stspg.io/5jy8z2wghdkn",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:z3r4n1dpy4rk",
@@ -106,9 +148,9 @@
    "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
    "impact": "minor",
    "status": "investigating",
-   "started": "2026-12-07T13:28Z",
+   "started": "2026-12-07T14:28Z",
    "url": "https://stspg.io/b0jtf2vjtzkn",
-   "text": "We are still experiencing an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 2 hours or as soon as m"
+   "text": "We continue to experience an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 4 hours or as soon as m"
   },
   {
    "key": "sp:twilio:s98xd8b3wjx5",
@@ -120,7 +162,9 @@
    "status": "monitoring",
    "started": "2026-12-07T12:12Z",
    "url": "https://stspg.io/qdwkwhd02lw4",
-   "text": "We have observed a recovery in SMS delivery from Twilio to BSNL network subscribers in India and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to BSNL network subscribers in India and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-07T16:19Z",
+   "hours": 4.1
   },
   {
    "key": "sp:twilio:h15xwj648p3d",
@@ -129,10 +173,12 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Airtel Nigeria",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-07T11:42Z",
    "url": "https://stspg.io/nw3dgnssxp1j",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Airtel network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-07T17:50Z",
+   "hours": 6.1
   },
   {
    "key": "sp:scaleway:kgddrwcnjwqz",
@@ -172,7 +218,9 @@
    "status": "monitoring",
    "started": "2026-12-07T07:22Z",
    "url": "https://stspg.io/9zcnpyrkjgdq",
-   "text": "We have observed a recovery in voice calls from a Subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a Subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-07T16:19Z",
+   "hours": 8.9
   },
   {
    "key": "sp:openai:01M9771AXPCZWVY3RR7NRE11N6",
@@ -184,7 +232,9 @@
    "status": "monitoring",
    "started": "2026-12-07T02:58Z",
    "url": "https://status.openai.com",
-   "text": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery."
+   "text": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+   "ended": "2026-12-07T17:35Z",
+   "hours": 14.6
   },
   {
    "key": "sp:cloudflare:o8s8o1hjhjmi",
@@ -490,7 +540,9 @@
    "status": "monitoring",
    "started": "2026-12-04T13:40Z",
    "url": "https://stspg.io/jl4kw0ykdndh",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-07T15:33Z",
+   "hours": 73.9
   },
   {
    "key": "sp:cloudflare:d8gph0w0uzdx",
