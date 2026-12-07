@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T12:15Z",
+ "checked": "2026-12-07T15:18Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,52 @@
  ],
  "incidents": [
   {
+   "key": "spl:selectel:415743",
+   "first_seen": "2026-12-07T15:18:20Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "Проблемы с доступностью зарубежных ресурсов. SPB, MSK.",
+   "impact": "minor",
+   "status": "issue",
+   "started": "2026-12-07T15:09Z",
+   "url": "https://selectel.live/incidents/415743",
+   "text": "На данный момент наблюдается проблема с доступом зарубежных ресурсов из локаций: Санкт-Петербург, Москва.\r\n\r\nСетевые инженеры уже занимаются диагностикой и решением проблемы.\r\nОбновленная информация появится в нашей статус-панели.\r\n\r\nПриносим извинения за доставленные неудобства."
+  },
+  {
+   "key": "sp:twilio:ccv96c1v4h02",
+   "first_seen": "2026-12-07T14:47:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Romania",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T14:41Z",
+   "url": "https://stspg.io/5jy8z2wghdkn",
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:z3r4n1dpy4rk",
+   "first_seen": "2026-12-07T13:32:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T13:28Z",
+   "url": "https://stspg.io/b0jtf2vjtzkn",
+   "text": "We are still experiencing an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 2 hours or as soon as m"
+  },
+  {
    "key": "sp:twilio:s98xd8b3wjx5",
    "first_seen": "2026-12-07T12:15:26Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to BSNL India",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-07T12:12Z",
    "url": "https://stspg.io/qdwkwhd02lw4",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to BSNL network subscribers in India. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to BSNL network subscribers in India and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:h15xwj648p3d",
@@ -96,7 +132,7 @@
    "status": "identified",
    "started": "2026-12-07T11:42Z",
    "url": "https://stspg.io/nw3dgnssxp1j",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:kgddrwcnjwqz",
@@ -131,12 +167,12 @@
    "first_seen": "2026-12-07T07:30:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures and Post Dial Delay from Twilio Phone Numbers to T-Mobile United States",
+   "title": "Voice Call Failures and Post Dial Delay From a Subset of Twilio Phone Numbers to T-Mobile United States",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-07T07:22Z",
    "url": "https://stspg.io/9zcnpyrkjgdq",
-   "text": "Twilio customers may be experiencing voice call failures and post dial delay from Twilio Phone Numbers to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a Subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01M9771AXPCZWVY3RR7NRE11N6",
@@ -451,10 +487,10 @@
    "sector": "comms",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-04T13:40Z",
    "url": "https://stspg.io/jl4kw0ykdndh",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:d8gph0w0uzdx",
