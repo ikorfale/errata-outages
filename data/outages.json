@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T18:20Z",
+ "checked": "2026-12-07T21:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,60 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:bo4qdywxb4v1",
+   "first_seen": "2026-12-07T20:21:18Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Stream Subscription Update Issue",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-07T20:20Z",
+   "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1",
+   "text": "Cloudflare has identified an issue with the checkout flow where a small subset of customers are unable to update or add Stream subscriptions. We are currently applying a fix.",
+   "ended": "2026-12-07T21:06Z",
+   "hours": 0.8
+  },
+  {
+   "key": "sp:github:53t083fsgv4t",
+   "first_seen": "2026-12-07T19:36:17Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Disruption with GitHub Actions",
+   "impact": "critical",
+   "status": "monitoring",
+   "started": "2026-12-07T19:29Z",
+   "url": "https://stspg.io/cnznxb68y8n8",
+   "text": "The issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation. We are continuing to monitor to confirm stability before resolving the incident.",
+   "ended": "2026-12-07T20:21Z",
+   "hours": 0.9
+  },
+  {
+   "key": "sp:cloudflare:wwzyc199f9ae",
+   "first_seen": "2026-12-07T18:35:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Degraded R2 download performance in Western North America",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T18:20Z",
+   "url": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae",
+   "text": "Cloudflare is aware of, and investigating an with degraded R2 download performance in Western North America.",
+   "ended": "2026-12-07T18:50Z",
+   "hours": 0.5
+  },
+  {
    "key": "sp:dropbox:m97lds94mkhm",
    "first_seen": "2026-12-07T18:05:19Z",
    "source": "Dropbox",
    "sector": "cloud",
    "title": "Dropbox is not working as expected for some users",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-07T17:53Z",
    "url": "https://stspg.io/h4n93dydh55g",
-   "text": "We are currently investigating this issue."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-07T20:51Z",
+   "hours": 3.0
   },
   {
    "key": "sp:klarna:vsq6lcssq97v",
@@ -150,7 +194,7 @@
    "status": "investigating",
    "started": "2026-12-07T14:28Z",
    "url": "https://stspg.io/b0jtf2vjtzkn",
-   "text": "We continue to experience an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 4 hours or as soon as m"
+   "text": "We continue to experience an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 8 hours or as soon as m"
   },
   {
    "key": "sp:twilio:s98xd8b3wjx5",
