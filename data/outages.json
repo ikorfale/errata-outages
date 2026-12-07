@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T06:15Z",
+ "checked": "2026-12-07T09:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,46 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:kgddrwcnjwqz",
+   "first_seen": "2026-12-07T08:30:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Dedibox] - Loss of RPN Connectivity - DC5 - Room 1 - Rack C54",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T08:20Z",
+   "url": "https://stspg.io/wfqb8pkmn25b",
+   "text": "Due to an issue on a network device located in DC5 Room 1 Rack C54, servers located in the same rack and connected to this switch have loss their RPN connectivity.\nPublic access is not affected",
+   "ended": "2026-12-07T09:15Z",
+   "hours": 0.9
+  },
+  {
+   "key": "sp:anthropic:ghh37vs48662",
+   "first_seen": "2026-12-07T07:45:20Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Elevated errors for multiple models",
+   "impact": "critical",
+   "status": "identified",
+   "started": "2026-12-07T07:30Z",
+   "url": "https://stspg.io/cqvbn61lxbwh",
+   "text": "We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible.",
+   "ended": "2026-12-07T08:30Z",
+   "hours": 1.0
+  },
+  {
+   "key": "sp:twilio:yfds4v5qxn2s",
+   "first_seen": "2026-12-07T07:30:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to United States",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-07T07:22Z",
+   "url": "https://stspg.io/9zcnpyrkjgdq",
+   "text": "Twilio customers may be experiencing voice call failures and post dial delay from a Subset of Twilio Phone Numbers to network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
   {
    "key": "sp:openai:01M9771AXPCZWVY3RR7NRE11N6",
    "first_seen": "2026-12-07T03:13:18Z",
@@ -1594,7 +1634,7 @@
    "status": "identified",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
