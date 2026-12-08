@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T06:11Z",
+ "checked": "2026-12-08T09:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,34 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:s2g82n3biqra",
+   "first_seen": "2026-12-08T09:13:18Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated latency and 5xx errors in Auckland",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-08T07:16Z",
+   "url": "https://www.cloudflarestatus.com/incidents/s2g82n3biqra",
+   "text": "Between 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion.",
+   "ended": "2026-12-08T07:43Z",
+   "hours": 0.5
+  },
+  {
+   "key": "sp:openai:01M9A77Y1ESXC8R0B0SV7Q3M8F",
+   "first_seen": "2026-12-08T07:11:22Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with ChatGPT conversations",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-08T07:00Z",
+   "url": "https://status.openai.com",
+   "text": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation.",
+   "ended": "2026-12-08T07:04Z",
+   "hours": 0.1
+  },
+  {
    "key": "sp:twilio:p0jm5bbqmk93",
    "first_seen": "2026-12-08T00:08:20Z",
    "source": "Twilio",
@@ -93,10 +121,10 @@
    "sector": "comms",
    "title": "SMS Delivery Failures from Twilio to Natcom Haiti",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-07T23:23Z",
    "url": "https://stspg.io/002c31kd7x44",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Natcom network subscribers in Haiti. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Natcom network subscribers in Haiti and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:linode:bvqhymrdbdc0",
@@ -220,7 +248,9 @@
    "status": "identified",
    "started": "2026-12-07T14:41Z",
    "url": "https://stspg.io/5jy8z2wghdkn",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-08T06:26Z",
+   "hours": 15.8
   },
   {
    "key": "sp:twilio:z3r4n1dpy4rk",
