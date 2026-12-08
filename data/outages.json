@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T03:11Z",
+ "checked": "2026-12-08T06:11Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,12 +79,12 @@
    "first_seen": "2026-12-08T00:08:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Bulk Messaging Event Stream Issues",
+   "title": "Bulk Messaging Lifecycle Event Issues",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-08T00:05Z",
    "url": "https://stspg.io/7dl7qprc04zw",
-   "text": "We are investigating an issue with Messaging Bulk. Users may experience duplicate lifecycle events and delayed processing of new lifecycle events in event streams. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Our monitoring shows overall improvement in duplicate event sending and are we continuing to observe timely delivery of new lifecycle events. We will continue monitoring the issue to ensure a full recovery."
   },
   {
    "key": "sp:twilio:q16s5r5776cp",
@@ -229,10 +229,12 @@
    "sector": "comms",
    "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-07T14:28Z",
    "url": "https://stspg.io/b0jtf2vjtzkn",
-   "text": "We continue to experience an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 8 hours or as soon as m"
+   "text": "We've detected that a fix has been implemented for the issue affecting the Exclusive Number Order submission workflow. New requests submitted through the form are now appearing in our support queues as expected, and we are monitoring to ensure continued stability. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "ended": "2026-12-08T05:56Z",
+   "hours": 15.5
   },
   {
    "key": "sp:twilio:s98xd8b3wjx5",
