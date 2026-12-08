@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T09:13Z",
+ "checked": "2026-12-08T12:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,20 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:netlify:cn7t01y9gf8b",
+   "first_seen": "2026-12-08T10:43:20Z",
+   "source": "Netlify",
+   "sector": "cloud",
+   "title": "Analytics and Billing Usage Metrics Delayed or Unavailable",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-08T10:35Z",
+   "url": "https://stspg.io/dr4wrm0czywz",
+   "text": "A fix has been applied and Netlify Analytics data and billing usage metrics are recovering. No data was lost. Data from the affected period may take some time to appear. We are monitoring the results and will post another update within 30 minutes.",
+   "ended": "2026-12-08T10:58Z",
+   "hours": 0.4
+  },
   {
    "key": "sp:cloudflare:s2g82n3biqra",
    "first_seen": "2026-12-08T09:13:18Z",

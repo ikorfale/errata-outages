@@ -1,4 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-08T10:35Z,2026-12-08T10:58Z,0.4,Netlify,cloud,major,monitoring,Analytics and Billing Usage Metrics Delayed or Unavailable,https://stspg.io/dr4wrm0czywz,A fix has been applied and Netlify Analytics data and billing usage metrics are recovering. No data was lost. Data from the affected period may take some time to appear. We are monitoring the results and will post another update within 30 minutes.,sp:netlify:cn7t01y9gf8b,2026-12-08T10:43:20Z
 2026-12-08T07:16Z,2026-12-08T07:43Z,0.5,Cloudflare,cloud,minor,resolved,Elevated latency and 5xx errors in Auckland,https://www.cloudflarestatus.com/incidents/s2g82n3biqra,"Between 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion.",sp:cloudflare:s2g82n3biqra,2026-12-08T09:13:18Z
 2026-12-08T07:00Z,2026-12-08T07:04Z,0.1,OpenAI,ai,minor,resolved,Elevated errors with ChatGPT conversations,https://status.openai.com,"We have identified that users are experiencing elevated errors for the impacted services.
 
