@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T15:15Z",
+ "checked": "2026-12-08T18:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,44 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:nmqedpx9x5rc",
+   "first_seen": "2026-12-08T18:15:22Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Unable to Change CNI Configuration",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-08T18:14Z",
+   "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
+   "text": "Cloudflare is aware of, and investigating an issue with CNI configurations. Existing CNIs are unaffected but modifications are failing."
+  },
+  {
+   "key": "sp:dropbox:9fjv6x2hhk1t",
+   "first_seen": "2026-12-08T18:00:22Z",
+   "source": "Dropbox",
+   "sector": "cloud",
+   "title": "Dropbox is not working as expected for some users",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-08T18:00Z",
+   "url": "https://stspg.io/3nkxmczlvvft",
+   "text": "We are currently investigating this issue."
+  },
+  {
+   "key": "sp:cloudflare:uyxfli4eltgp",
+   "first_seen": "2026-12-08T17:30:22Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Access Configuration Update Delays",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-08T17:20Z",
+   "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp",
+   "text": "Cloudflare engineering is investigating and issue causing application and policy updates to be delayed. Application authentication and policy enforcement is not impacted.",
+   "ended": "2026-12-08T18:00Z",
+   "hours": 0.7
+  },
+  {
    "key": "sp:netlify:s5c71nrz121q",
    "first_seen": "2026-12-08T15:15:19Z",
    "source": "Netlify",
@@ -84,7 +122,9 @@
    "status": "monitoring",
    "started": "2026-12-08T15:00Z",
    "url": "https://stspg.io/849dwrdljcb8",
-   "text": "Between 14:18 and 14:44 UTC, some Agent Runner code changes did not push to Netlify Git. Deploys still went live. We rolled back the change that caused this and are monitoring the results."
+   "text": "Between 14:18 and 14:44 UTC, some Agent Runner code changes did not push to Netlify Git. Deploys still went live. We rolled back the change that caused this and are monitoring the results.",
+   "ended": "2026-12-08T17:30Z",
+   "hours": 2.5
   },
   {
    "key": "sp:twilio:q55gr9tqd0ny",
@@ -93,10 +133,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-08T13:49Z",
    "url": "https://stspg.io/qzrgmlrfn8fr",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:5v6pt74jndgz",
@@ -105,10 +145,12 @@
    "sector": "comms",
    "title": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-08T12:52Z",
    "url": "https://stspg.io/h93jgm9hdr87",
-   "text": "We are still investigating an issue affecting the Twilio Console user interface. Users may experience errors or failures when attempting to send or manage invitations and when viewing or loading organization domain listing pages. Our engineering team is actively working to determine the root cause and restore normal functionality. We will provide an update in 2 hours or as soon as more information"
+   "text": "Users who previously experienced errors or failures when sending or managing invitations, or when viewing and loading organization domain listing pages, should now find these services operating normally. We are continuing to monitor system stability and will provide another update within one hour, or sooner if additional information becomes available.",
+   "ended": "2026-12-08T16:45Z",
+   "hours": 3.9
   },
   {
    "key": "sp:netlify:cn7t01y9gf8b",
