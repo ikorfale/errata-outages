@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T12:13Z",
+ "checked": "2026-12-08T15:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,42 @@
  ],
  "incidents": [
   {
+   "key": "sp:netlify:s5c71nrz121q",
+   "first_seen": "2026-12-08T15:15:19Z",
+   "source": "Netlify",
+   "sector": "cloud",
+   "title": "Some Agent Runner changes not pushing to Netlify Git",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-08T15:00Z",
+   "url": "https://stspg.io/849dwrdljcb8",
+   "text": "Between 14:18 and 14:44 UTC, some Agent Runner code changes did not push to Netlify Git. Deploys still went live. We rolled back the change that caused this and are monitoring the results."
+  },
+  {
+   "key": "sp:twilio:q55gr9tqd0ny",
+   "first_seen": "2026-12-08T14:00:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-08T13:49Z",
+   "url": "https://stspg.io/qzrgmlrfn8fr",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:5v6pt74jndgz",
+   "first_seen": "2026-12-08T12:59:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-08T12:52Z",
+   "url": "https://stspg.io/h93jgm9hdr87",
+   "text": "We are still investigating an issue affecting the Twilio Console user interface. Users may experience errors or failures when attempting to send or manage invitations and when viewing or loading organization domain listing pages. Our engineering team is actively working to determine the root cause and restore normal functionality. We will provide an update in 2 hours or as soon as more information"
+  },
+  {
    "key": "sp:netlify:cn7t01y9gf8b",
    "first_seen": "2026-12-08T10:43:20Z",
    "source": "Netlify",
@@ -138,7 +174,9 @@
    "status": "monitoring",
    "started": "2026-12-07T23:23Z",
    "url": "https://stspg.io/002c31kd7x44",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Natcom network subscribers in Haiti and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Natcom network subscribers in Haiti and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-08T12:28Z",
+   "hours": 13.1
   },
   {
    "key": "sp:linode:bvqhymrdbdc0",
