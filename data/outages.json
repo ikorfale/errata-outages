@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T21:21Z",
+ "checked": "2026-12-08T00:24Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,42 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:p0jm5bbqmk93",
+   "first_seen": "2026-12-08T00:08:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Messaging Bulk Event Processing Issues",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-08T00:05Z",
+   "url": "https://stspg.io/7dl7qprc04zw",
+   "text": "We are investigating an issue with Messaging Bulk. Users may experience duplicate lifecycle events and delays in lifecycle event processing. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:q16s5r5776cp",
+   "first_seen": "2026-12-07T23:38:19Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from Twilio to Natcom Haiti",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T23:23Z",
+   "url": "https://stspg.io/002c31kd7x44",
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Natcom network subscribers in Haiti. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:linode:bvqhymrdbdc0",
+   "first_seen": "2026-12-07T22:53:17Z",
+   "source": "Akamai Linode",
+   "sector": "cloud",
+   "title": "Connectivity Issue - ORD & IAD: 1 (INVESTIGATING)",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-07T22:46Z",
+   "url": "https://stspg.io/wpx33tv3hwdy",
+   "text": "Our team is investigating an issue affecting connectivity in our ORD & IAD data centers. During this time, users may experience intermittent connection timeouts and errors for all services deployed in this data center. We will share additional updates as we have more information."
+  },
   {
    "key": "sp:cloudflare:bo4qdywxb4v1",
    "first_seen": "2026-12-07T20:21:18Z",
@@ -177,12 +213,12 @@
    "first_seen": "2026-12-07T14:47:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Romania",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Digi.Mobil Romania",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-07T14:41Z",
    "url": "https://stspg.io/5jy8z2wghdkn",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to Digi.Mobil network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:z3r4n1dpy4rk",
@@ -1790,7 +1826,7 @@
    "status": "identified",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
