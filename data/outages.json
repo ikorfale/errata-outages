@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T00:16Z",
+ "checked": "2026-12-09T03:19Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,48 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:7jm8cdh0n2m2",
+   "first_seen": "2026-12-09T02:33:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Marketing Campaigns Console Errors",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-09T02:25Z",
+   "url": "https://stspg.io/kw0hrtyd87qz",
+   "text": "Marketing Campaigns in the Console are now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
+   "ended": "2026-12-09T03:04Z",
+   "hours": 0.7
+  },
+  {
+   "key": "sp:anthropic:9hy5kp9hjyd2",
+   "first_seen": "2026-12-09T01:31:21Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Some users unable to make purchases in the Claude iOS app",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-09T01:17Z",
+   "url": "https://stspg.io/w8qh6bxhn3vr",
+   "text": "We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible.",
+   "ended": "2026-12-09T02:17Z",
+   "hours": 1.0
+  },
+  {
+   "key": "sp:cloudflare:iobqz9kw2ahz",
+   "first_seen": "2026-12-09T02:02:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-09T00:27Z",
+   "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+   "text": "Cloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate this problem. \n\nMore updates to follow shortly.",
+   "ended": "2026-12-09T00:48Z",
+   "hours": 0.4
+  },
   {
    "key": "sp:cloudflare:nmqedpx9x5rc",
    "first_seen": "2026-12-08T18:15:22Z",
@@ -208,7 +250,9 @@
    "status": "monitoring",
    "started": "2026-12-08T00:05Z",
    "url": "https://stspg.io/7dl7qprc04zw",
-   "text": "Our monitoring shows overall improvement in duplicate event sending and are we continuing to observe timely delivery of new lifecycle events. We will continue monitoring the issue to ensure a full recovery."
+   "text": "Our monitoring shows overall improvement in duplicate event sending and are we continuing to observe timely delivery of new lifecycle events. We will continue monitoring the issue to ensure a full recovery.",
+   "ended": "2026-12-09T01:16Z",
+   "hours": 25.2
   },
   {
    "key": "sp:twilio:q16s5r5776cp",
