@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T18:15Z",
+ "checked": "2026-12-09T21:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,82 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:snoxwzsrkfqo",
+   "first_seen": "2026-12-09T21:15:34Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased errors with Cloudflare Workers and Pages Uploads",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-09T21:13Z",
+   "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
+   "text": "We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly."
+  },
+  {
+   "key": "sp:twilio:8s2j0lgm0vjg",
+   "first_seen": "2026-12-09T20:15:33Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Portability Check Errors for US Port-in Numbers",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-09T20:09Z",
+   "url": "https://stspg.io/834smrz10bmd",
+   "text": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:cloudflare:g80h2zlfznd0",
+   "first_seen": "2026-12-09T19:30:32Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Dashboard issues",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-09T19:24Z",
+   "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-09T20:45Z",
+   "hours": 1.4
+  },
+  {
+   "key": "sp:twilio:g92szn67gr29",
+   "first_seen": "2026-12-09T19:15:31Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-09T19:05Z",
+   "url": "https://stspg.io/8dgjml24j9zj",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:7k7ydzpxt8yc",
+   "first_seen": "2026-12-09T19:15:31Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to MTN Ghana",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-09T19:03Z",
+   "url": "https://stspg.io/ymqcqxzdnjgl",
+   "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:zoom:46gxqcgp3jyt",
+   "first_seen": "2026-12-09T18:45:31Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-09T18:34Z",
+   "url": "https://stspg.io/9d72b8zl0lyg",
+   "text": "The service degradation affecting a subset of users with ZoomMate has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-09T19:30Z",
+   "hours": 0.9
+  },
+  {
    "key": "sp:kraken:9hgfk32gmvcx",
    "first_seen": "2026-12-09T18:15:30Z",
    "source": "Kraken",
@@ -87,16 +163,30 @@
    "text": "We have identified an issue with the US Dollar (USD) - Domestic funding gateway via Customers Bank. Deposits and withdrawals may be delayed at this time with this provider only. All other funding methods and providers are operating normally. We are working diligently to resolve the issue and will keep you updated."
   },
   {
+   "key": "sp:cloudflare:4x5x2l0xduu8",
+   "first_seen": "2026-12-09T19:00:31Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased HTTP Errors in Oran, Algeria",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-09T17:00Z",
+   "url": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8",
+   "text": "Cloudflare identified an issue that caused an increased level of HTTP errors in Oran, Algeria (ORN) between 17:00 and 18:12 UTC on December 9, 2026. During this time, customers may have experienced HTTP errors. \n\nThis incident has been resolved.",
+   "ended": "2026-12-09T18:12Z",
+   "hours": 1.2
+  },
+  {
    "key": "sp:twilio:zksp7rxf7cqq",
    "first_seen": "2026-12-09T16:00:26Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Chile",
+   "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
    "impact": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started": "2026-12-09T15:49Z",
    "url": "https://stspg.io/hzrdvb2pltwy",
-   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:b5j7tkb3urz5",
@@ -4759,6 +4849,6 @@
    "text": "We are continuing to monitor for any further issues."
   }
  ],
- "dropped_war_words": 3,
+ "dropped_war_words": 5,
  "dropped_noise": 13
 }
