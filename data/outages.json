@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T09:14Z",
+ "checked": "2026-12-09T12:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,20 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:1vkzmh3ntj3p",
+   "first_seen": "2026-12-09T12:00:20Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Generative APIs] - Instabilities on GLM 5.3 model",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-09T11:21Z",
+   "url": "https://stspg.io/nw3r6tgpvwcn",
+   "text": "GLM 5.3 is currently experiencing instabilities, leading to client's requests ending up in error.\nThe team is actively working on resolving the issue.",
+   "ended": "2026-12-09T11:29Z",
+   "hours": 0.1
+  },
+  {
    "key": "sp:scaleway:jndnzs5ynbrk",
    "first_seen": "2026-12-09T08:43:21Z",
    "source": "Scaleway",
@@ -93,10 +107,10 @@
    "sector": "comms",
    "title": "Legacy Marketing Campaigns Contact Data Issues",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-09T08:27Z",
    "url": "https://stspg.io/q6qh9b976x3y",
-   "text": "We have identified the issue of contact data not appearing in Legacy Marketing Campaigns. Some customers may be unable to use existing contact lists for campaign sends. This does not impact mail send. We are working to restore affected contact data, and some customers have already confirmed their contacts are available again. We will provide another update in 1 hour or as soon as more information "
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Customer contact data has been restored for affected Legacy Marketing Campaigns accounts. This does not impact mail send. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ry8wl6dsh02g",
@@ -122,7 +136,7 @@
    "status": "identified",
    "started": "2026-12-09T03:26Z",
    "url": "https://stspg.io/kfh3n4fz3qpx",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7jm8cdh0n2m2",
