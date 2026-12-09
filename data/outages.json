@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T15:15Z",
+ "checked": "2026-12-09T18:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:kraken:9hgfk32gmvcx",
+   "first_seen": "2026-12-09T18:15:30Z",
+   "source": "Kraken",
+   "sector": "crypto",
+   "title": "US Dollar (USD) - Domestic Funding Delays via Customers Bank",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-09T18:03Z",
+   "url": "https://stspg.io/5xs7t35gs3f7",
+   "text": "We have identified an issue with the US Dollar (USD) - Domestic funding gateway via Customers Bank. Deposits and withdrawals may be delayed at this time with this provider only. All other funding methods and providers are operating normally. We are working diligently to resolve the issue and will keep you updated."
+  },
+  {
+   "key": "sp:twilio:zksp7rxf7cqq",
+   "first_seen": "2026-12-09T16:00:26Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Chile",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-09T15:49Z",
+   "url": "https://stspg.io/hzrdvb2pltwy",
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
    "key": "sp:cloudflare:b5j7tkb3urz5",
    "first_seen": "2026-12-09T15:00:25Z",
    "source": "Cloudflare",
@@ -133,12 +157,12 @@
    "first_seen": "2026-12-09T08:28:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Legacy Marketing Campaigns Contact Data Issues",
+   "title": "Legacy Marketing Campaigns Issues",
    "impact": "minor",
    "status": "monitoring",
    "started": "2026-12-09T08:27Z",
    "url": "https://stspg.io/q6qh9b976x3y",
-   "text": "Our engineers have mitigated the issue and are monitoring system performance. Customer contact data has been restored for affected Legacy Marketing Campaigns accounts. This does not impact mail send. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Contact data has been restored for affected customers in Legacy Marketing Campaigns, and we are continuing to monitor the service to ensure it remains stable. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ry8wl6dsh02g",
