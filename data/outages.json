@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T06:20Z",
+ "checked": "2026-12-09T09:14Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:jndnzs5ynbrk",
+   "first_seen": "2026-12-09T08:43:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "FR-PAR-2 — Traffic Disruptions on AZ internal communications (VPC & Public)",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-09T08:40Z",
+   "url": "https://stspg.io/3fxwxmd3kdyy",
+   "text": "A fix was made at 9:32 a.m.\nWe are monitoring the situation."
+  },
+  {
+   "key": "sp:twilio:4b8xxyq2j3p5",
+   "first_seen": "2026-12-09T08:28:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Legacy Marketing Campaigns Contact Data Issues",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-09T08:27Z",
+   "url": "https://stspg.io/q6qh9b976x3y",
+   "text": "We have identified the issue of contact data not appearing in Legacy Marketing Campaigns. Some customers may be unable to use existing contact lists for campaign sends. This does not impact mail send. We are working to restore affected contact data, and some customers have already confirmed their contacts are available again. We will provide another update in 1 hour or as soon as more information "
+  },
+  {
    "key": "sp:twilio:ry8wl6dsh02g",
    "first_seen": "2026-12-09T05:04:20Z",
    "source": "Twilio",
@@ -98,7 +122,7 @@
    "status": "identified",
    "started": "2026-12-09T03:26Z",
    "url": "https://stspg.io/kfh3n4fz3qpx",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7jm8cdh0n2m2",
@@ -208,7 +232,7 @@
    "status": "identified",
    "started": "2026-12-08T13:49Z",
    "url": "https://stspg.io/qzrgmlrfn8fr",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:5v6pt74jndgz",
