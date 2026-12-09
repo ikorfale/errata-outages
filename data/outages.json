@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T21:15Z",
+ "checked": "2026-12-09T00:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,9 @@
    "status": "monitoring",
    "started": "2026-12-08T18:14Z",
    "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-09T00:16Z",
+   "hours": 6.0
   },
   {
    "key": "sp:dropbox:9fjv6x2hhk1t",
@@ -138,7 +140,7 @@
    "status": "identified",
    "started": "2026-12-08T13:49Z",
    "url": "https://stspg.io/qzrgmlrfn8fr",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:5v6pt74jndgz",
