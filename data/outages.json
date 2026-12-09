@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T03:19Z",
+ "checked": "2026-12-09T06:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,32 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:ry8wl6dsh02g",
+   "first_seen": "2026-12-09T05:04:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS SMPP API Inbound Message Failures",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-09T04:50Z",
+   "url": "https://stspg.io/tlp9qdv7zhyw",
+   "text": "This incident has been resolved. Between approximately 03:53 and 05:05 UTC, some inbound SMS messages(MOs) sent through the SMS SMPP API were not delivered, and some delivery receipts (DLRs) for outbound messages were delayed. The issue has been fixed and the service is operating normally.",
+   "ended": "2026-12-09T05:50Z",
+   "hours": 1.0
+  },
+  {
+   "key": "sp:twilio:j6dttmzb6kc5",
+   "first_seen": "2026-12-09T03:34:18Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-09T03:26Z",
+   "url": "https://stspg.io/kfh3n4fz3qpx",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:7jm8cdh0n2m2",
    "first_seen": "2026-12-09T02:33:20Z",
