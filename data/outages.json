@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T17:53Z",
+ "checked": "2026-12-10T18:24Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:github:t1q0vzcsl87y",
+   "first_seen": "2026-12-10T18:08:21Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with Copilot",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T18:01Z",
+   "url": "https://stspg.io/1c77lncpsvrs",
+   "text": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes."
+  },
   {
    "key": "sp:github:07jlls0lbzmr",
    "first_seen": "2026-12-10T17:23:19Z",
@@ -335,6 +347,20 @@
    "text": "We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly.",
    "ended": "2026-12-09T21:30Z",
    "hours": 0.3
+  },
+  {
+   "key": "sp:cloudflare:q0xt1rlnok88",
+   "first_seen": "2026-12-10T18:08:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Temporary disruption in logpush delivery",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-09T20:40Z",
+   "url": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88",
+   "text": "Logpush delivery to some destinations were delayed for 40 minutes between 20:40 UTC and 21:20 UTC on 9th December.",
+   "ended": "2026-12-09T21:20Z",
+   "hours": 0.7
   },
   {
    "key": "sp:twilio:8s2j0lgm0vjg",
