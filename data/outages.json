@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T20:56Z",
+ "checked": "2026-12-10T21:11Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,9 @@
    "status": "identified",
    "started": "2026-12-10T19:39Z",
    "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
-   "text": "Cloudflare is aware of, and investigating, an issue which potentially causes delays during domain transactions."
+   "text": "Cloudflare is aware of, and investigating, an issue which potentially causes delays during domain transactions.",
+   "ended": "2026-12-10T21:11Z",
+   "hours": 1.5
   },
   {
    "key": "sp:twilio:xskzbp5dv8qf",
@@ -426,7 +428,7 @@
    "status": "monitoring",
    "started": "2026-12-09T19:05Z",
    "url": "https://stspg.io/8dgjml24j9zj",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7k7ydzpxt8yc",
