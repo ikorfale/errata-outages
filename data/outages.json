@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T18:55Z",
+ "checked": "2026-12-10T19:55Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:elh0a0nqx1s3",
+   "first_seen": "2026-12-10T19:40:19Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Delayed Domain Registration",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T19:39Z",
+   "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
+   "text": "Cloudflare is aware of, and investigating, an issue which potentially causes delays during domain transactions."
+  },
+  {
+   "key": "sp:twilio:xskzbp5dv8qf",
+   "first_seen": "2026-12-10T19:40:19Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays From a Subset of Twilio Short Codes to Multiple Networks in United States",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T19:28Z",
+   "url": "https://stspg.io/4md3jz0ydz48",
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Short Codes to network subscribers on multiple networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:github:t1q0vzcsl87y",
    "first_seen": "2026-12-10T18:08:21Z",
    "source": "GitHub",
@@ -84,7 +108,9 @@
    "status": "investigating",
    "started": "2026-12-10T18:01Z",
    "url": "https://stspg.io/1c77lncpsvrs",
-   "text": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again."
+   "text": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+   "ended": "2026-12-10T19:10Z",
+   "hours": 1.1
   },
   {
    "key": "sp:github:07jlls0lbzmr",
