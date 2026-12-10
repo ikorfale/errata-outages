@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T06:19Z",
+ "checked": "2026-12-10T07:04Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:ts8g482mbn9q",
+   "first_seen": "2026-12-10T06:34:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T06:24Z",
+   "url": "https://stspg.io/2z6mq6d5s8g5",
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:plaid:01M9ETNVKK824W5GDJAD6M88T5",
    "first_seen": "2026-12-10T02:01:20Z",
    "source": "Plaid",
@@ -149,10 +161,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-09T19:05Z",
    "url": "https://stspg.io/8dgjml24j9zj",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7k7ydzpxt8yc",
