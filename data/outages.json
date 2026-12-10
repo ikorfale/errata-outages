@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T11:22Z",
+ "checked": "2026-12-10T12:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,32 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:xgmf2gi54roi",
+   "first_seen": "2026-12-10T12:07:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "SSL Certificate Provisioning Delays",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T11:53Z",
+   "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+   "text": "Cloudflare is investigating delays in provisioning SSL certificates specific to Google. New SSL certificate provisioning is taking up to 120 minutes. SSL certificates already in production remain unaffected and are operating normally."
+  },
+  {
+   "key": "sp:circleci:2dwz8ny2sds7",
+   "first_seen": "2026-12-10T11:52:21Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Some ARM Gen2 Docker jobs delayed",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T11:43Z",
+   "url": "https://stspg.io/dqm2d0b36rqj",
+   "text": "We are working on unblocking the remaining queued jobs. It is possible some jobs will have infra failed, and will need to be rerun",
+   "ended": "2026-12-10T12:22Z",
+   "hours": 0.6
+  },
+  {
    "key": "sp:scaleway:yf15yc0tknrr",
    "first_seen": "2026-12-10T10:51:20Z",
    "source": "Scaleway",
@@ -119,10 +145,10 @@
    "sector": "cloud",
    "title": "AMS3 Network Connectivity",
    "impact": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started": "2026-12-10T09:21Z",
    "url": "https://stspg.io/yzqznjf8kv5b",
-   "text": "Our Engineering team has implemented mitigations for the connectivity issues affecting Droplets, DNS, and Load Balancer in the AMS3 region. Customers should now be able to access their virtual machines, experience normal DNS resolution, and reach load-balanced applications.\n\nWe are currently monitoring the situation to ensure that the service has returned to normal operation and remains stable. We"
+   "text": "Our Engineering team has identified contributing factors affecting the network connectivity degradation in AMS3 and is actively working on a fix.\n\nFollowing our earlier mitigation, we have observed further impact. At this time, users with Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in the AMS3 region may continue to exper"
   },
   {
    "key": "spl:selectel:416363",
@@ -171,10 +197,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Vodafone Ghana",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T07:22Z",
    "url": "https://stspg.io/nfslph22y1b4",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Vodafone network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Vodafone network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ts8g482mbn9q",
