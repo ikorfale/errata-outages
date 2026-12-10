@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T03:17Z",
+ "checked": "2026-12-10T06:04Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -121,10 +121,12 @@
    "sector": "comms",
    "title": "Portability Check Errors for US Port-in Numbers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-09T20:09Z",
    "url": "https://stspg.io/834smrz10bmd",
-   "text": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Porting operations are currently paused for all new submissions and resubmissions while our team actively investigates the issue. We will provide another update in 4 hours or"
+   "text": "Portability Check API for numbers routed through our US port-in provider is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
+   "ended": "2026-12-10T05:49Z",
+   "hours": 9.7
   },
   {
    "key": "sp:cloudflare:g80h2zlfznd0",
@@ -216,7 +218,7 @@
    "status": "monitoring",
    "started": "2026-12-09T15:49Z",
    "url": "https://stspg.io/hzrdvb2pltwy",
-   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:1nr1elmmgf2x",
@@ -436,7 +438,9 @@
    "status": "monitoring",
    "started": "2026-12-08T13:49Z",
    "url": "https://stspg.io/qzrgmlrfn8fr",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Airtel Tigo network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Airtel Tigo network subscribers in Ghana and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-10T04:03Z",
+   "hours": 38.2
   },
   {
    "key": "sp:twilio:5v6pt74jndgz",
