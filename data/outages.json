@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T13:37Z",
+ "checked": "2026-12-10T14:37Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -81,10 +81,12 @@
    "sector": "cloud",
    "title": "BLOCK STORAGE - fr-par-2 - blkv1 partial unavailability",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-10T12:50Z",
    "url": "https://stspg.io/3ncfvrp12577",
-   "text": "We are experiencing performance fluctuations on our blkv1 (b_ssd) cluster. Significant delays are currently occurring."
+   "text": "We are continuing to monitor for any further issues.",
+   "ended": "2026-12-10T14:07Z",
+   "hours": 1.3
   },
   {
    "key": "sp:cloudflare:xgmf2gi54roi",
@@ -131,10 +133,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-10T10:40Z",
    "url": "https://stspg.io/qt9645svhttv",
-   "text": "We continue to investigate a service degradation affecting users ability to share Google Drive Files in Zoom Client.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+   "text": "We have successfully identified the root cause affecting users ability to share Google Drive Files in Zoom Client. \n\nOur team is actively working on a resolution with our Vendor, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
   },
   {
    "key": "sp:openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
@@ -157,10 +159,10 @@
    "sector": "cloud",
    "title": "AMS3 Network Connectivity",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T09:21Z",
    "url": "https://stspg.io/yzqznjf8kv5b",
-   "text": "Our Engineering team has identified contributing factors affecting the network connectivity degradation in AMS3 and is actively working on a fix.\n\nFollowing our earlier mitigation, we have observed further impact. At this time, users with Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in the AMS3 region may continue to exper"
+   "text": "Our Engineering team has mitigated the network connectivity degradation in AMS3 and is monitoring the situation.\n\nAt this time, customers using Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 should no longer experience packet loss, increased latency, or timeouts.\n\nWe will post an update once the issue is fully resolv"
   },
   {
    "key": "spl:selectel:416363",
@@ -214,7 +216,9 @@
    "status": "monitoring",
    "started": "2026-12-10T07:22Z",
    "url": "https://stspg.io/nfslph22y1b4",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Vodafone network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Vodafone network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-10T14:37Z",
+   "hours": 7.3
   },
   {
    "key": "sp:twilio:ts8g482mbn9q",
