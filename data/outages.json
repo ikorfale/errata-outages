@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T07:04Z",
+ "checked": "2026-12-10T08:05Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,42 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:nngw5r0k0gd9",
+   "first_seen": "2026-12-10T08:05:18Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Shelcomm United States",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T08:03Z",
+   "url": "https://stspg.io/m8c3k4bgw8wg",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Shelcomm network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:8hzgcyx9r0f8",
+   "first_seen": "2026-12-10T07:35:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T07:24Z",
+   "url": "https://stspg.io/lt3cqspz53w4",
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Lycamobile network subscribers in the United Kingdom. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:t5lsyxj8jgzw",
+   "first_seen": "2026-12-10T07:35:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Vodafone Ghana",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T07:22Z",
+   "url": "https://stspg.io/nfslph22y1b4",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Vodafone network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:ts8g482mbn9q",
    "first_seen": "2026-12-10T06:34:20Z",
    "source": "Twilio",
@@ -84,7 +120,7 @@
    "status": "identified",
    "started": "2026-12-10T06:24Z",
    "url": "https://stspg.io/2z6mq6d5s8g5",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M9ETNVKK824W5GDJAD6M88T5",
@@ -110,7 +146,9 @@
    "status": "identified",
    "started": "2026-12-09T21:31Z",
    "url": "https://stspg.io/dcdbh3ms7rfc",
-   "text": "We continue to work with our underlying vendor on Number feature changes affecting a subset of telephone numbers in North America\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you for your patience."
+   "text": "The service degradation affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-10T08:05Z",
+   "hours": 10.6
   },
   {
    "key": "sp:cloudflare:snoxwzsrkfqo",
