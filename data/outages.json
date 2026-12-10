@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T21:11Z",
+ "checked": "2026-12-10T21:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -161,10 +161,10 @@
    "sector": "cloud",
    "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T14:57Z",
    "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-   "text": "We are continuing to work on a fix for the issue."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:scaleway:zgrr7gk7y123",
