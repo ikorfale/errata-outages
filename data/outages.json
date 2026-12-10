@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T18:24Z",
+ "checked": "2026-12-10T18:55Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,7 @@
    "status": "investigating",
    "started": "2026-12-10T18:01Z",
    "url": "https://stspg.io/1c77lncpsvrs",
-   "text": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes."
+   "text": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again."
   },
   {
    "key": "sp:github:07jlls0lbzmr",
