@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T21:15Z",
+ "checked": "2026-12-10T00:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:zoom:qk87c6g0q94f",
+   "first_seen": "2026-12-09T21:45:35Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-09T21:31Z",
+   "url": "https://stspg.io/dcdbh3ms7rfc",
+   "text": "We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America\n\nOur team is actively working with our underlying carrier on a resolution. We will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+  },
+  {
    "key": "sp:cloudflare:snoxwzsrkfqo",
    "first_seen": "2026-12-09T21:15:34Z",
    "source": "Cloudflare",
@@ -84,7 +96,9 @@
    "status": "investigating",
    "started": "2026-12-09T21:13Z",
    "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
-   "text": "We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly."
+   "text": "We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly.",
+   "ended": "2026-12-09T21:30Z",
+   "hours": 0.3
   },
   {
    "key": "sp:twilio:8s2j0lgm0vjg",
@@ -96,7 +110,7 @@
    "status": "investigating",
    "started": "2026-12-09T20:09Z",
    "url": "https://stspg.io/834smrz10bmd",
-   "text": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Porting operations are currently paused for all new submissions and resubmissions while our team actively investigates the issue. We will provide another update in 4 hours or"
   },
   {
    "key": "sp:cloudflare:g80h2zlfznd0",
@@ -122,7 +136,7 @@
    "status": "identified",
    "started": "2026-12-09T19:05Z",
    "url": "https://stspg.io/8dgjml24j9zj",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7k7ydzpxt8yc",
@@ -134,7 +148,9 @@
    "status": "monitoring",
    "started": "2026-12-09T19:03Z",
    "url": "https://stspg.io/ymqcqxzdnjgl",
-   "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-09T23:15Z",
+   "hours": 4.2
   },
   {
    "key": "sp:zoom:46gxqcgp3jyt",
@@ -183,10 +199,24 @@
    "sector": "comms",
    "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-09T15:49Z",
    "url": "https://stspg.io/hzrdvb2pltwy",
-   "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:cloudflare:1nr1elmmgf2x",
+   "first_seen": "2026-12-09T22:00:35Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Temporary Audit logs ingestion issues",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-09T14:10Z",
+   "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x",
+   "text": "Cloudflare experienced temporary ingestion issues for our Audit Logs v1 product between 14:10 to 18:45UTC on 9th December 2026. Ingestion is now restored, logs not ingested during the affected period will be backfilled.",
+   "ended": "2026-12-09T18:45Z",
+   "hours": 4.6
   },
   {
    "key": "sp:cloudflare:b5j7tkb3urz5",
@@ -247,12 +277,12 @@
    "first_seen": "2026-12-09T08:28:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Legacy Marketing Campaigns Issues",
+   "title": "Legacy Marketing Campaigns Contact List Issues",
    "impact": "minor",
    "status": "monitoring",
    "started": "2026-12-09T08:27Z",
    "url": "https://stspg.io/q6qh9b976x3y",
-   "text": "Our engineers have mitigated the issue and are monitoring system performance. Contact data has been restored for affected customers in Legacy Marketing Campaigns, and we are continuing to monitor the service to ensure it remains stable. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Contact lists restoration for affected Legacy Marketing Campaigns customers is in progress. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ry8wl6dsh02g",
@@ -390,7 +420,7 @@
    "status": "identified",
    "started": "2026-12-08T13:49Z",
    "url": "https://stspg.io/qzrgmlrfn8fr",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:5v6pt74jndgz",
