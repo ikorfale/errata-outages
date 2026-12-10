@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T16:38Z",
+ "checked": "2026-12-10T17:53Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,20 @@
  ],
  "incidents": [
   {
+   "key": "sp:github:07jlls0lbzmr",
+   "first_seen": "2026-12-10T17:23:19Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Disruption with some GitHub services",
+   "impact": "critical",
+   "status": "investigating",
+   "started": "2026-12-10T17:16Z",
+   "url": "https://stspg.io/63dlnl09zxzw",
+   "text": "Issues is experiencing degraded availability. We are continuing to investigate.",
+   "ended": "2026-12-10T17:38Z",
+   "hours": 0.4
+  },
+  {
    "key": "sp:twilio:71b9qjs66nfj",
    "first_seen": "2026-12-10T15:38:17Z",
    "source": "Twilio",
@@ -84,7 +98,9 @@
    "status": "monitoring",
    "started": "2026-12-10T15:24Z",
    "url": "https://stspg.io/7swhy388dnhm",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-10T17:08Z",
+   "hours": 1.7
   },
   {
    "key": "sp:scaleway:8gdfwbrvhk1q",
@@ -103,12 +119,12 @@
    "first_seen": "2026-12-10T15:07:25Z",
    "source": "Cloudflare",
    "sector": "cloud",
-   "title": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
+   "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-10T14:57Z",
    "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-   "text": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) and Luanda, Angola (LAD) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors."
+   "text": "We are continuing to work on a fix for the issue."
   },
   {
    "key": "sp:scaleway:zgrr7gk7y123",
