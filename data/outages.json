@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T08:05Z",
+ "checked": "2026-12-10T09:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,28 @@
  ],
  "incidents": [
   {
+   "key": "spl:selectel:416363",
+   "first_seen": "2026-12-10T09:20:20Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "Problems with resolving s3.storage.selcloud.ru",
+   "impact": "minor",
+   "status": "issue",
+   "started": "2026-12-10T09:04Z",
+   "url": "https://selectel.live/incidents/416363",
+   "text": "Problems are observed with resolving the domain s3.storage.selcloud.ru."
+  },
+  {
    "key": "sp:twilio:nngw5r0k0gd9",
    "first_seen": "2026-12-10T08:05:18Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Shelcomm United States",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-10T08:03Z",
    "url": "https://stspg.io/m8c3k4bgw8wg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Shelcomm network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Shelcomm network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:8hzgcyx9r0f8",
@@ -96,7 +108,7 @@
    "status": "investigating",
    "started": "2026-12-10T07:24Z",
    "url": "https://stspg.io/lt3cqspz53w4",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Lycamobile network subscribers in the United Kingdom. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Lycamobile network subscribers in the United Kingdom. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:t5lsyxj8jgzw",
@@ -108,7 +120,7 @@
    "status": "identified",
    "started": "2026-12-10T07:22Z",
    "url": "https://stspg.io/nfslph22y1b4",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Vodafone network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Vodafone network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ts8g482mbn9q",
@@ -202,7 +214,7 @@
    "status": "monitoring",
    "started": "2026-12-09T19:05Z",
    "url": "https://stspg.io/8dgjml24j9zj",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7k7ydzpxt8yc",
