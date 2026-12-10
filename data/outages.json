@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T15:38Z",
+ "checked": "2026-12-10T16:38Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -81,10 +81,10 @@
    "sector": "comms",
    "title": "Portability Check Errors for US Port-in Numbers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-10T15:24Z",
    "url": "https://stspg.io/7swhy388dnhm",
-   "text": "Our engineers are investigating an issue regarding errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:scaleway:8gdfwbrvhk1q",
@@ -103,12 +103,12 @@
    "first_seen": "2026-12-10T15:07:25Z",
    "source": "Cloudflare",
    "sector": "cloud",
-   "title": "Increased HTTP Errors in Beirut, Lebanon",
+   "title": "Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-10T14:57Z",
    "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-   "text": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors."
+   "text": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) and Luanda, Angola (LAD) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors."
   },
   {
    "key": "sp:scaleway:zgrr7gk7y123",
@@ -134,7 +134,9 @@
    "status": "identified",
    "started": "2026-12-10T11:53Z",
    "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
-   "text": "The issue has been identified and a fix is being implemented."
+   "text": "The issue has been identified and a fix is being implemented.",
+   "ended": "2026-12-10T16:38Z",
+   "hours": 4.8
   },
   {
    "key": "sp:circleci:2dwz8ny2sds7",
@@ -160,7 +162,9 @@
    "status": "monitoring",
    "started": "2026-12-10T10:43Z",
    "url": "https://stspg.io/mgl62j772g5l",
-   "text": "Update: Actions have been taken. Email delivery now exceeds ingestion, and the spool is progressively clearing"
+   "text": "Update: Actions have been taken. Email delivery now exceeds ingestion, and the spool is progressively clearing",
+   "ended": "2026-12-10T15:53Z",
+   "hours": 5.2
   },
   {
    "key": "sp:zoom:xd6vg7qtykrf",
@@ -200,7 +204,9 @@
    "status": "monitoring",
    "started": "2026-12-10T09:21Z",
    "url": "https://stspg.io/yzqznjf8kv5b",
-   "text": "Our Engineering team has mitigated the network connectivity degradation in AMS3 and is monitoring the situation.\n\nAt this time, customers using Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 should no longer experience packet loss, increased latency, or timeouts.\n\nWe will post an update once the issue is fully resolv"
+   "text": "Our Engineering team has mitigated the network connectivity degradation in AMS3 and is monitoring the situation.\n\nAt this time, customers using Droplets, Managed Kubernetes, App Platform, Load Balancers, VPC Networking, Managed Databases, and Block Storage Volumes in AMS3 should no longer experience packet loss, increased latency, or timeouts.\n\nWe will post an update once the issue is fully resolv",
+   "ended": "2026-12-10T16:08Z",
+   "hours": 6.8
   },
   {
    "key": "spl:selectel:416363",
