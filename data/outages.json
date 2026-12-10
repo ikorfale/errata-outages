@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T12:37Z",
+ "checked": "2026-12-10T13:37Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:zgrr7gk7y123",
+   "first_seen": "2026-12-10T12:52:22Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "BLOCK STORAGE - fr-par-2 - blkv1 partial unavailability",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T12:50Z",
+   "url": "https://stspg.io/3ncfvrp12577",
+   "text": "We are experiencing performance fluctuations on our blkv1 (b_ssd) cluster. Significant delays are currently occurring."
+  },
+  {
    "key": "sp:cloudflare:xgmf2gi54roi",
    "first_seen": "2026-12-10T12:07:21Z",
    "source": "Cloudflare",
    "sector": "cloud",
    "title": "SSL Certificate Provisioning Delays",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-10T11:53Z",
    "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
-   "text": "Cloudflare is investigating delays in provisioning SSL certificates specific to Google. New SSL certificate provisioning is taking up to 120 minutes. SSL certificates already in production remain unaffected and are operating normally."
+   "text": "The issue has been identified and a fix is being implemented."
   },
   {
    "key": "sp:circleci:2dwz8ny2sds7",
@@ -107,10 +119,10 @@
    "sector": "cloud",
    "title": "[TEM] Instability in email ingestion",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-10T10:43Z",
    "url": "https://stspg.io/mgl62j772g5l",
-   "text": "11:00 (CET): Instability observed during email ingestion (via API or SMTP) and latency in the email delivery process."
+   "text": "Update: Actions have been taken. Email delivery now exceeds ingestion, and the spool is progressively clearing"
   },
   {
    "key": "sp:zoom:xd6vg7qtykrf",
@@ -122,7 +134,7 @@
    "status": "investigating",
    "started": "2026-12-10T10:40Z",
    "url": "https://stspg.io/qt9645svhttv",
-   "text": "We are currently investigating a service degradation affecting users ability to share Google Drive Files in Zoom Client.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+   "text": "We continue to investigate a service degradation affecting users ability to share Google Drive Files in Zoom Client.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
   },
   {
    "key": "sp:openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
@@ -188,7 +200,9 @@
    "status": "monitoring",
    "started": "2026-12-10T07:24Z",
    "url": "https://stspg.io/lt3cqspz53w4",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Lycamobile network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Lycamobile network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-10T13:37Z",
+   "hours": 6.2
   },
   {
    "key": "sp:twilio:t5lsyxj8jgzw",
@@ -212,7 +226,9 @@
    "status": "identified",
    "started": "2026-12-10T06:24Z",
    "url": "https://stspg.io/2z6mq6d5s8g5",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-10T13:37Z",
+   "hours": 7.2
   },
   {
    "key": "sp:plaid:01M9ETNVKK824W5GDJAD6M88T5",
@@ -294,7 +310,7 @@
    "status": "monitoring",
    "started": "2026-12-09T19:05Z",
    "url": "https://stspg.io/8dgjml24j9zj",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:7k7ydzpxt8yc",
@@ -360,7 +376,7 @@
    "status": "monitoring",
    "started": "2026-12-09T15:49Z",
    "url": "https://stspg.io/hzrdvb2pltwy",
-   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:1nr1elmmgf2x",
