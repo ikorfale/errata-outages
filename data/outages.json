@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T10:21Z",
+ "checked": "2026-12-10T11:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,16 +75,42 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:yf15yc0tknrr",
+   "first_seen": "2026-12-10T10:51:20Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[TEM] Instability in email ingestion",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T10:43Z",
+   "url": "https://stspg.io/mgl62j772g5l",
+   "text": "11:00 (CET): Instability observed during email ingestion (via API or SMTP) and latency in the email delivery process."
+  },
+  {
+   "key": "sp:zoom:xd6vg7qtykrf",
+   "first_seen": "2026-12-10T10:51:20Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T10:40Z",
+   "url": "https://stspg.io/qt9645svhttv",
+   "text": "We are currently investigating a service degradation affecting users ability to share Google Drive Files in Zoom Client.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+  },
+  {
    "key": "sp:openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
    "first_seen": "2026-12-10T09:35:20Z",
    "source": "OpenAI",
    "sector": "ai",
    "title": "Elevated errors with ChatGPT web and Codex Web",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T09:32Z",
    "url": "https://status.openai.com",
-   "text": "We have identified the cause of elevated errors affecting ChatGPT on the web and are deploying a fix to mitigate the issue.\nUsers may experience difficulties loading conversations, Dots, Projects, GPTs, Pages, and Sites, accessing the Admin Console, downloading files, or using ChatGPT Work and Codex Web.\nWe will continue to monitor the impact as the fix rolls out and provide further updates."
+   "text": "We have applied a mitigation for elevated errors affecting ChatGPT web features, including conversations, Dots, Projects, GPTs, Pages, Space, Sites, Admin Console access and file downloads, as well as ChatGPT Work and Codex Web. We are monitoring recovery; some metrics show improvement, and ChatGPT Work is broadly recovering.",
+   "ended": "2026-12-10T10:51Z",
+   "hours": 1.3
   },
   {
    "key": "sp:digitalocean:35b72d67n9qw",
@@ -93,10 +119,10 @@
    "sector": "cloud",
    "title": "AMS3 Network Connectivity",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T09:21Z",
    "url": "https://stspg.io/yzqznjf8kv5b",
-   "text": "Our Engineering team has identified contributing factors affecting the network connectivity of Droplets, Managed Kubernetes, Managed Databases, DNS, and Load Balancers in the AMS3 region. The team is actively working to implement a fix.\n\nDuring this time, customers may continue to experience service unavailability, packet loss, and connectivity issues affecting their Droplets, DNS services, and lo"
+   "text": "Our Engineering team has implemented mitigations for the connectivity issues affecting Droplets, DNS, and Load Balancer in the AMS3 region. Customers should now be able to access their virtual machines, experience normal DNS resolution, and reach load-balanced applications.\n\nWe are currently monitoring the situation to ensure that the service has returned to normal operation and remains stable. We"
   },
   {
    "key": "spl:selectel:416363",
@@ -122,7 +148,9 @@
    "status": "monitoring",
    "started": "2026-12-10T08:03Z",
    "url": "https://stspg.io/m8c3k4bgw8wg",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Shelcomm network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Shelcomm network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-10T11:22Z",
+   "hours": 3.3
   },
   {
    "key": "sp:twilio:8hzgcyx9r0f8",
@@ -131,10 +159,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-10T07:24Z",
    "url": "https://stspg.io/lt3cqspz53w4",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Lycamobile network subscribers in the United Kingdom. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Lycamobile network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:t5lsyxj8jgzw",
@@ -146,7 +174,7 @@
    "status": "identified",
    "started": "2026-12-10T07:22Z",
    "url": "https://stspg.io/nfslph22y1b4",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Vodafone network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Vodafone network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ts8g482mbn9q",
@@ -1586,7 +1614,9 @@
    "status": "investigating",
    "started": "2026-12-03T10:02Z",
    "url": "https://stspg.io/6xc84r6d01f7",
-   "text": "[Start time]: Tue 01 December\nFrequently, clients received 401 unauthorized when performing any operation on the Container Registry"
+   "text": "[Start time]: Tue 01 December\nFrequently, clients received 401 unauthorized when performing any operation on the Container Registry",
+   "ended": "2026-12-10T10:51Z",
+   "hours": 168.8
   },
   {
    "key": "sp:twilio:t2fd6zvbtr80",
