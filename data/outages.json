@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T09:20Z",
+ "checked": "2026-12-10T10:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+   "first_seen": "2026-12-10T09:35:20Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with ChatGPT web and Codex Web",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T09:32Z",
+   "url": "https://status.openai.com",
+   "text": "We have identified the cause of elevated errors affecting ChatGPT on the web and are deploying a fix to mitigate the issue.\nUsers may experience difficulties loading conversations, Dots, Projects, GPTs, Pages, and Sites, accessing the Admin Console, downloading files, or using ChatGPT Work and Codex Web.\nWe will continue to monitor the impact as the fix rolls out and provide further updates."
+  },
+  {
+   "key": "sp:digitalocean:35b72d67n9qw",
+   "first_seen": "2026-12-10T09:35:20Z",
+   "source": "DigitalOcean",
+   "sector": "cloud",
+   "title": "AMS3 Network Connectivity",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T09:21Z",
+   "url": "https://stspg.io/yzqznjf8kv5b",
+   "text": "Our Engineering team has identified contributing factors affecting the network connectivity of Droplets, Managed Kubernetes, Managed Databases, DNS, and Load Balancers in the AMS3 region. The team is actively working to implement a fix.\n\nDuring this time, customers may continue to experience service unavailability, packet loss, and connectivity issues affecting their Droplets, DNS services, and lo"
+  },
+  {
    "key": "spl:selectel:416363",
    "first_seen": "2026-12-10T09:20:20Z",
    "source": "Selectel",
@@ -84,7 +108,9 @@
    "status": "issue",
    "started": "2026-12-10T09:04Z",
    "url": "https://selectel.live/incidents/416363",
-   "text": "Problems are observed with resolving the domain s3.storage.selcloud.ru."
+   "text": "Problems are observed with resolving the domain s3.storage.selcloud.ru.",
+   "ended": "2026-12-10T09:35Z",
+   "hours": 0.5
   },
   {
    "key": "sp:twilio:nngw5r0k0gd9",
@@ -93,10 +119,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Shelcomm United States",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T08:03Z",
    "url": "https://stspg.io/m8c3k4bgw8wg",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Shelcomm network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Shelcomm network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:8hzgcyx9r0f8",
@@ -132,7 +158,7 @@
    "status": "identified",
    "started": "2026-12-10T06:24Z",
    "url": "https://stspg.io/2z6mq6d5s8g5",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M9ETNVKK824W5GDJAD6M88T5",
