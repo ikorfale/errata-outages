@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T15:22Z",
+ "checked": "2026-12-10T15:38Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:71b9qjs66nfj",
+   "first_seen": "2026-12-10T15:38:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Portability Check Errors for US Port-in Numbers",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-10T15:24Z",
+   "url": "https://stspg.io/7swhy388dnhm",
+   "text": "Our engineers are investigating an issue regarding errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:scaleway:8gdfwbrvhk1q",
    "first_seen": "2026-12-10T15:22:26Z",
@@ -160,7 +172,9 @@
    "status": "monitoring",
    "started": "2026-12-10T10:40Z",
    "url": "https://stspg.io/qt9645svhttv",
-   "text": "The issue affecting users ability to share Google Drive Files in Zoom Client has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+   "text": "The issue affecting users ability to share Google Drive Files in Zoom Client has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-10T15:38Z",
+   "hours": 5.0
   },
   {
    "key": "sp:openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
