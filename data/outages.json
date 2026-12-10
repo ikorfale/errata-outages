@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T14:37Z",
+ "checked": "2026-12-10T15:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:8gdfwbrvhk1q",
+   "first_seen": "2026-12-10T15:22:26Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Dedibox VPS] - La Paz - Location down due to hardware issues",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-10T15:12Z",
+   "url": "https://stspg.io/4l770f7c43d8",
+   "text": "Following a maintenance in La Paz, Bolivia, faulty hardware was found, the team is doing its best to source the required pieces to restore service to that location"
+  },
+  {
+   "key": "sp:cloudflare:fcxza02y1yhq",
+   "first_seen": "2026-12-10T15:07:25Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased HTTP Errors in Beirut, Lebanon",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-10T14:57Z",
+   "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+   "text": "Cloudflare identified an issue that caused an increased level of HTTP errors in Beirut, Lebanon (BEY) between 14:13 and 14:52 UTC on December 10, 2026. During this time, customers may have experienced HTTP errors."
+  },
+  {
    "key": "sp:scaleway:zgrr7gk7y123",
    "first_seen": "2026-12-10T12:52:22Z",
    "source": "Scaleway",
@@ -133,10 +157,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-10T10:40Z",
    "url": "https://stspg.io/qt9645svhttv",
-   "text": "We have successfully identified the root cause affecting users ability to share Google Drive Files in Zoom Client. \n\nOur team is actively working on a resolution with our Vendor, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "The issue affecting users ability to share Google Drive Files in Zoom Client has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
   },
   {
    "key": "sp:openai:01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
