@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T06:28Z",
+ "checked": "2026-12-11T07:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,9 @@
    "status": "monitoring",
    "started": "2026-12-11T02:20Z",
    "url": "https://stspg.io/wk5fxtbx7503",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-11T06:43Z",
+   "hours": 4.4
   },
   {
    "key": "sp:anthropic:ny2cxjf1b0hr",
