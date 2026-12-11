@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T03:13Z",
+ "checked": "2026-12-11T04:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,12 +79,12 @@
    "first_seen": "2026-12-11T02:28:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada",
+   "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-11T02:20Z",
    "url": "https://stspg.io/wk5fxtbx7503",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:anthropic:ny2cxjf1b0hr",
