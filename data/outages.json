@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T00:11Z",
+ "checked": "2026-12-11T00:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:anthropic:ny2cxjf1b0hr",
+   "first_seen": "2026-12-11T00:56:23Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-11T00:49Z",
+   "url": "https://stspg.io/pdz23zjf7lbg",
+   "text": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery."
+  },
   {
    "key": "sp:cloudflare:elh0a0nqx1s3",
    "first_seen": "2026-12-10T19:40:19Z",
