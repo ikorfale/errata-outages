@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T17:00Z",
+ "checked": "2026-12-11T18:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:plaid:01M9K2APEC3FTR2SEX3YK3RZA0",
+   "first_seen": "2026-12-11T17:31:17Z",
+   "source": "Plaid",
+   "sector": "banking",
+   "title": "Link performance degradation",
+   "impact": "major",
+   "status": "identified",
+   "started": "2026-12-11T17:27Z",
+   "url": "https://status.plaid.com",
+   "text": "We are experiencing degraded performance with Link. Users in the Instant Micro-deposits flow may see an error, and Same Day and Automated Micro-deposits may arrive later than usual. We have identified the root cause of the issue and are actively working to mitigate the impact."
+  },
+  {
    "key": "sp:cloudflare:j1mkfnyzehvm",
    "first_seen": "2026-12-11T16:15:27Z",
    "source": "Cloudflare",
@@ -99,19 +111,21 @@
    "status": "monitoring",
    "started": "2026-12-11T16:03Z",
    "url": "https://stspg.io/wz67d6jrgvjk",
-   "text": "We have taken action to mitigate the availability issues and are continuing to monitor."
+   "text": "We have taken action to mitigate the availability issues and are continuing to monitor.",
+   "ended": "2026-12-11T18:01Z",
+   "hours": 2.0
   },
   {
    "key": "sp:plaid:01M9JW5DDVCKSYSS8DV85AMN85",
    "first_seen": "2026-12-11T16:00:27Z",
    "source": "Plaid",
    "sector": "banking",
-   "title": "Transfer RTP Requests are Temporarily Disabled",
+   "title": "Transfer Payments Delayed or Unavailable",
    "impact": "major",
    "status": "monitoring",
    "started": "2026-12-11T15:39Z",
    "url": "https://status.plaid.com",
-   "text": "As of approximately 11:15 AM ET, Same Day ACH and standard ACH transfer requests are also temporarily unavailable. New ACH, RTP, wires, and Request for Payment requests will return an error until service is restored. Movements of funds between Plaid Ledger balances may also be delayed.\n\nWe're working with our bank partner to restore service and will share updates here as they become available."
+   "text": "Transfer is experiencing delays impacting payment processing. This applies to Same-Day ACH, Standard ACH, Instant Payouts (RTP and FedNow) and Request For Payments.\n\nACH and Same-Day ACH creation requests will be accepted as usual via /transfer/create, but processing these payments is temporarily paused. RTP and RfP creation will return InstantPaymentRailsUnavailable error\n\nWe are actively monitor"
   },
   {
    "key": "sp:scaleway:3k11zrzf0g38",
