@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T18:16Z",
+ "checked": "2026-12-11T19:02Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -125,7 +125,7 @@
    "status": "monitoring",
    "started": "2026-12-11T15:39Z",
    "url": "https://status.plaid.com",
-   "text": "RTP and wire transfers have been restored and are processing normally. Payments that failed earlier today can now be resent.\n\nSame Day ACH and standard ACH transfers remain delayed. New ACH transfer requests are still being accepted and will be held until service is restored, then sent automatically. If the outage continues, we may stop accepting new ACH requests and return an error instead, and w"
+   "text": "As of approximately 1:30 PM ET, Instant Payouts (RTP and FedNow) are unavailable again. New RTP creation requests via /transfer/create will return an InstantPaymentRailsUnavailable error until service is restored. Payments that fail can be resent once service is back.\n\nSame Day ACH and standard ACH transfers remain delayed. New ACH transfer requests are still being accepted and will be held until "
   },
   {
    "key": "sp:scaleway:3k11zrzf0g38",
