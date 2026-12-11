@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T19:02Z",
+ "checked": "2026-12-11T20:02Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -134,10 +134,10 @@
    "sector": "cloud",
    "title": "[SERVERLESS JOBS] - [fr-par] - Delay in the execution of job runs",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-11T13:52Z",
    "url": "https://stspg.io/0tw5qdf1d9fl",
-   "text": "Client can experience timeout errors when creating, updating, or deleting their CRON triggers."
+   "text": "A fix has been deployed. Situation is going back to normal. We’ll monitor closely the situation during the weekend. \n\nJobs runs started between 8am UTC and 19pm UTC can be stuck in non-terminal states. These states will be reconciled on December 14th. \n\nJob runs created after 19pm UTC are now executed normally. \n\nCreating, updating, and deleting CRON triggers is behaving normally.\n\nSorry for the i"
   },
   {
    "key": "sp:openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A",

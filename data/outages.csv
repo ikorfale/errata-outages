@@ -6,7 +6,15 @@ We are working to mitigate the issue and will provide further updates shortly.",
 2026-12-11T15:39Z,,,Plaid,banking,major,monitoring,Transfer Payments Delayed or Unavailable,https://status.plaid.com,"As of approximately 1:30 PM ET, Instant Payouts (RTP and FedNow) are unavailable again. New RTP creation requests via /transfer/create will return an InstantPaymentRailsUnavailable error until service is restored. Payments that fail can be resent once service is back.
 
 Same Day ACH and standard ACH transfers remain delayed. New ACH transfer requests are still being accepted and will be held until ",sp:plaid:01M9JW5DDVCKSYSS8DV85AMN85,2026-12-11T16:00:27Z
-2026-12-11T13:52Z,,,Scaleway,cloud,minor,investigating,[SERVERLESS JOBS] - [fr-par] - Delay in the execution of job runs,https://stspg.io/0tw5qdf1d9fl,"Client can experience timeout errors when creating, updating, or deleting their CRON triggers.",sp:scaleway:3k11zrzf0g38,2026-12-11T14:00:24Z
+2026-12-11T13:52Z,,,Scaleway,cloud,minor,monitoring,[SERVERLESS JOBS] - [fr-par] - Delay in the execution of job runs,https://stspg.io/0tw5qdf1d9fl,"A fix has been deployed. Situation is going back to normal. We’ll monitor closely the situation during the weekend. 
+
+Jobs runs started between 8am UTC and 19pm UTC can be stuck in non-terminal states. These states will be reconciled on December 14th. 
+
+Job runs created after 19pm UTC are now executed normally. 
+
+Creating, updating, and deleting CRON triggers is behaving normally.
+
+Sorry for the i",sp:scaleway:3k11zrzf0g38,2026-12-11T14:00:24Z
 2026-12-11T12:19Z,2026-12-11T13:15Z,0.9,OpenAI,ai,minor,monitoring,"Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",https://status.openai.com,"We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe.
 We are continuing to monitor recovery to ensure service stability.",sp:openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A,2026-12-11T12:30:22Z
 2026-12-11T09:04Z,2026-12-11T16:00Z,6.9,npm,dev,minor,monitoring,Delays in package publish with provenance,https://stspg.io/f171ft06yffh,A fix has been implemented and we are monitoring the results.,sp:npm:mt54q6hdbt5g,2026-12-11T09:15:18Z
