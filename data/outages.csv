@@ -1,4 +1,7 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-11T12:19Z,,,OpenAI,ai,minor,identified,"Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",https://status.openai.com,"We are continuing to investigate elevated errors affecting primarily affecting users in Europe on ChatGPT Business, Education and Team plans, as well as ChatGPT Work.
+
+We will provide further updates as our investigation progresses.",sp:openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A,2026-12-11T12:30:22Z
 2026-12-11T09:04Z,,,npm,dev,minor,identified,Delays in package publish with provenance,https://stspg.io/f171ft06yffh,We are continuing to work on a fix for this issue.,sp:npm:mt54q6hdbt5g,2026-12-11T09:15:18Z
 2026-12-11T08:16Z,,,Scaleway,cloud,minor,investigating,[Dedibox RPN] - DC3 Room 4-4 Rack D14 - RPN Connectivity Fault,https://stspg.io/9bhx8bb7kdnz,"Network Device holding RPN connectivity in DC3 Room 4-4 Rack D14 is faulty since 07:35 UTC. 
 Team are currently investigating the root cause and will proceed to resolve the issue ASAP",sp:scaleway:x518hbzcc3kp,2026-12-11T08:29:21Z
