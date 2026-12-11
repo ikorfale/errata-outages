@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T04:13Z",
+ "checked": "2026-12-11T05:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -81,10 +81,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-11T02:20Z",
    "url": "https://stspg.io/wk5fxtbx7503",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:anthropic:ny2cxjf1b0hr",
@@ -526,7 +526,7 @@
    "status": "monitoring",
    "started": "2026-12-09T15:49Z",
    "url": "https://stspg.io/hzrdvb2pltwy",
-   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:1nr1elmmgf2x",
