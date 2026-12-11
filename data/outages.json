@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T15:45Z",
+ "checked": "2026-12-11T17:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,44 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:j1mkfnyzehvm",
+   "first_seen": "2026-12-11T16:15:27Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated R2 error rates in Western North America region",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-11T16:15Z",
+   "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+   "text": "Cloudflare is investigating elevated error rates affecting requests to buckets in Western North America (WNAM). \nWe are working to mitigate the issue and will provide further updates shortly.",
+   "ended": "2026-12-11T16:30Z",
+   "hours": 0.3
+  },
+  {
+   "key": "sp:sentry:jxmb2sv2dh0y",
+   "first_seen": "2026-12-11T16:15:27Z",
+   "source": "Sentry",
+   "sector": "dev",
+   "title": "UI/API unavailable",
+   "impact": "critical",
+   "status": "monitoring",
+   "started": "2026-12-11T16:03Z",
+   "url": "https://stspg.io/wz67d6jrgvjk",
+   "text": "We have taken action to mitigate the availability issues and are continuing to monitor."
+  },
+  {
+   "key": "sp:plaid:01M9JW5DDVCKSYSS8DV85AMN85",
+   "first_seen": "2026-12-11T16:00:27Z",
+   "source": "Plaid",
+   "sector": "banking",
+   "title": "Transfer RTP Requests are Temporarily Disabled",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-11T15:39Z",
+   "url": "https://status.plaid.com",
+   "text": "As of approximately 11:15 AM ET, Same Day ACH and standard ACH transfer requests are also temporarily unavailable. New ACH, RTP, wires, and Request for Payment requests will return an error until service is restored. Movements of funds between Plaid Ledger balances may also be delayed.\n\nWe're working with our bank partner to restore service and will share updates here as they become available."
+  },
+  {
    "key": "sp:scaleway:3k11zrzf0g38",
    "first_seen": "2026-12-11T14:00:24Z",
    "source": "Scaleway",
@@ -85,7 +123,7 @@
    "status": "investigating",
    "started": "2026-12-11T13:52Z",
    "url": "https://stspg.io/0tw5qdf1d9fl",
-   "text": "Since 10/12/2026 some clients may have observed a delay in the execution of their job runs. We are doing actions to fix this delay."
+   "text": "Client can experience timeout errors when creating, updating, or deleting their CRON triggers."
   },
   {
    "key": "sp:openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
@@ -111,7 +149,9 @@
    "status": "monitoring",
    "started": "2026-12-11T09:04Z",
    "url": "https://stspg.io/f171ft06yffh",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-11T16:00Z",
+   "hours": 6.9
   },
   {
    "key": "sp:scaleway:x518hbzcc3kp",
