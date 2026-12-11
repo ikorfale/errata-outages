@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T13:45Z",
+ "checked": "2026-12-11T14:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:3k11zrzf0g38",
+   "first_seen": "2026-12-11T14:00:24Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[SERVERLESS JOBS] - [fr-par] - Delay in the execution of job runs",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-11T13:52Z",
+   "url": "https://stspg.io/0tw5qdf1d9fl",
+   "text": "Since 10/12/2026 some clients may have observed a delay in the execution of their job runs. We are doing actions to fix this delay."
+  },
   {
    "key": "sp:openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
    "first_seen": "2026-12-11T12:30:22Z",
@@ -541,7 +553,9 @@
    "status": "identified",
    "started": "2026-12-09T18:03Z",
    "url": "https://stspg.io/5xs7t35gs3f7",
-   "text": "We have identified an issue with the US Dollar (USD) - Domestic funding gateway via Customers Bank. Deposits and withdrawals may be delayed at this time with this provider only. All other funding methods and providers are operating normally. We are working diligently to resolve the issue and will keep you updated."
+   "text": "We have identified an issue with the US Dollar (USD) - Domestic funding gateway via Customers Bank. Deposits and withdrawals may be delayed at this time with this provider only. All other funding methods and providers are operating normally. We are working diligently to resolve the issue and will keep you updated.",
+   "ended": "2026-12-11T14:15Z",
+   "hours": 44.2
   },
   {
    "key": "sp:cloudflare:4x5x2l0xduu8",
