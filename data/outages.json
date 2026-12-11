@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T09:15Z",
+ "checked": "2026-12-11T09:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -82,10 +82,10 @@
    "sector": "dev",
    "title": "Delays in package publish with provenance",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-11T09:04Z",
    "url": "https://stspg.io/f171ft06yffh",
-   "text": "Publishing with provenance may fail, and publish attestations for some recently published packages may be delayed."
+   "text": "We are continuing to work on a fix for this issue."
   },
   {
    "key": "sp:scaleway:x518hbzcc3kp",
