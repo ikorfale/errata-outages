@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T07:28Z",
+ "checked": "2026-12-11T08:29Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -74,6 +74,18 @@
   "Zoom"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:x518hbzcc3kp",
+   "first_seen": "2026-12-11T08:29:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Dedibox RPN] - DC3 Room 4-4 Rack D14 - RPN Connectivity Fault",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-11T08:16Z",
+   "url": "https://stspg.io/9bhx8bb7kdnz",
+   "text": "Network Device holding RPN connectivity in DC3 Room 4-4 Rack D14 is faulty since 07:35 UTC. \nTeam are currently investigating the root cause and will proceed to resolve the issue ASAP"
+  },
   {
    "key": "sp:twilio:2wqtj4gw1tkx",
    "first_seen": "2026-12-11T02:28:20Z",
