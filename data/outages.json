@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T00:56Z",
+ "checked": "2026-12-11T02:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,7 +84,9 @@
    "status": "monitoring",
    "started": "2026-12-11T00:49Z",
    "url": "https://stspg.io/pdz23zjf7lbg",
-   "text": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery."
+   "text": "A fix has been deployed for Claude Mythos 5.2 and Claude Fable 5.2 and we are monitoring for recovery.",
+   "ended": "2026-12-11T01:26Z",
+   "hours": 0.6
   },
   {
    "key": "sp:cloudflare:elh0a0nqx1s3",
@@ -178,7 +180,9 @@
    "status": "monitoring",
    "started": "2026-12-10T14:57Z",
    "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-11T01:11Z",
+   "hours": 10.2
   },
   {
    "key": "sp:scaleway:zgrr7gk7y123",
