@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T21:02Z",
+ "checked": "2026-12-11T21:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -80,12 +80,12 @@
    "first_seen": "2026-12-11T20:32:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-11T20:17Z",
    "url": "https://stspg.io/ft960bmqwg8g",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to Telenor network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M9K2APEC3FTR2SEX3YK3RZA0",
