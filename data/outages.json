@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T12:45Z",
+ "checked": "2026-12-11T13:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -82,10 +82,12 @@
    "sector": "ai",
    "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-11T12:19Z",
    "url": "https://status.openai.com",
-   "text": "We are continuing to investigate elevated errors affecting primarily affecting users in Europe on ChatGPT Business, Education and Team plans, as well as ChatGPT Work.\n\nWe will provide further updates as our investigation progresses."
+   "text": "We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe.\nWe are continuing to monitor recovery to ensure service stability.",
+   "ended": "2026-12-11T13:15Z",
+   "hours": 0.9
   },
   {
    "key": "sp:npm:mt54q6hdbt5g",
