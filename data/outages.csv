@@ -1,5 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
-2026-12-12T00:01Z,,,Zoom,comms,minor,identified,Service Degradation Affecting Zoom Clinical Notes in United States,https://stspg.io/msv0jnr2p56g,"We have successfully identified the root cause affecting Clinical Notes in United States.
+2026-12-12T00:01Z,2026-12-12T01:05Z,1.1,Zoom,comms,minor,identified,Service Degradation Affecting Zoom Clinical Notes in United States,https://stspg.io/msv0jnr2p56g,"We have successfully identified the root cause affecting Clinical Notes in United States.
 
 Our team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. 
 

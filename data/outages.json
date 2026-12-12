@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T00:20Z",
+ "checked": "2026-12-12T01:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,7 +85,9 @@
    "status": "identified",
    "started": "2026-12-12T00:01Z",
    "url": "https://stspg.io/msv0jnr2p56g",
-   "text": "We have successfully identified the root cause affecting Clinical Notes in United States.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "We have successfully identified the root cause affecting Clinical Notes in United States.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
+   "ended": "2026-12-12T01:05Z",
+   "hours": 1.1
   },
   {
    "key": "sp:twilio:z7l0d6syzdkq",
