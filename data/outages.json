@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T18:13Z",
+ "checked": "2026-12-12T19:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,7 +85,7 @@
    "status": "monitoring",
    "started": "2026-12-12T05:40Z",
    "url": "https://stspg.io/2wycn328r2dw",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to network subscribers on multiple networks in India and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to network subscribers on multiple networks in India and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:1hfsh5rf9z2j",
@@ -120,12 +120,12 @@
    "first_seen": "2026-12-11T23:49:50Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Yahoo Spam Reports Not Being Received",
+   "title": "Yahoo Spam Report Delays",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-11T23:43Z",
    "url": "https://stspg.io/trstbj1ln1d7",
-   "text": "We have identified the issue of spam reports not being received for Yahoo. This does not impact mail send. Users may experience reduced or no spam complaints for some messages. We will provide another update as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Spam reports for Yahoo recipients have returned to normal levels. This does not impact mail send. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:9l7nrhgl678r",
@@ -2763,7 +2763,7 @@
    "status": "monitoring",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
