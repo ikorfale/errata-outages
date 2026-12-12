@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T19:13Z",
+ "checked": "2026-12-12T20:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,20 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:coinbase:b3stsy4l09hj",
+   "first_seen": "2026-12-12T19:58:22Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Degraded Performance - Global Derivatives Spot Trading",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-12T19:50Z",
+   "url": "https://stspg.io/w3ydsc8pc73q",
+   "text": "Some customers may be unable to place spot or spot margin trades from their Global Derivatives portfolio. Our team is investigating this issue and will provide an update as soon as possible.",
+   "ended": "2026-12-12T20:13Z",
+   "hours": 0.4
+  },
   {
    "key": "sp:twilio:2jyqv5jnbqmb",
    "first_seen": "2026-12-12T05:51:18Z",
