@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T02:20Z",
+ "checked": "2026-12-12T03:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,7 +85,7 @@
    "status": "identified",
    "started": "2026-12-12T02:05Z",
    "url": "https://stspg.io/94kcsk4ylxpj",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:zoom:yrmsrrbg9153",
