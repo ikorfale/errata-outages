@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T13:55Z",
+ "checked": "2026-12-12T14:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -220,6 +220,18 @@
    "text": "We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe.\nWe are continuing to monitor recovery to ensure service stability.",
    "ended": "2026-12-11T13:15Z",
    "hours": 0.9
+  },
+  {
+   "key": "sp:kraken:k2gh1rvx4jfk",
+   "first_seen": "2026-12-12T14:10:53Z",
+   "source": "Kraken",
+   "sector": "crypto",
+   "title": "USD Wire Funding - Cross River Bank Account Setup Issues",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-11T09:52Z",
+   "url": "https://stspg.io/5ybzbw89fqwr",
+   "text": "Our banking partner, Cross River Bank, is currently experiencing issues preventing US retail clients from setting up USD wire deposits and withdrawals for the first time.\n\nClients who have already set up this funding method remain unaffected and can continue to deposit and withdraw as normal. Alternative USD funding methods remain available.\n\nWe will provide updates as more information becomes ava"
   },
   {
    "key": "sp:npm:mt54q6hdbt5g",

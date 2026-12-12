@@ -28,6 +28,11 @@ Creating, updating, and deleting CRON triggers is behaving normally.
 Sorry for the i",sp:scaleway:3k11zrzf0g38,2026-12-11T14:00:24Z
 2026-12-11T12:19Z,2026-12-11T13:15Z,0.9,OpenAI,ai,minor,monitoring,"Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",https://status.openai.com,"We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe.
 We are continuing to monitor recovery to ensure service stability.",sp:openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A,2026-12-11T12:30:22Z
+2026-12-11T09:52Z,,,Kraken,crypto,minor,investigating,USD Wire Funding - Cross River Bank Account Setup Issues,https://stspg.io/5ybzbw89fqwr,"Our banking partner, Cross River Bank, is currently experiencing issues preventing US retail clients from setting up USD wire deposits and withdrawals for the first time.
+
+Clients who have already set up this funding method remain unaffected and can continue to deposit and withdraw as normal. Alternative USD funding methods remain available.
+
+We will provide updates as more information becomes ava",sp:kraken:k2gh1rvx4jfk,2026-12-12T14:10:53Z
 2026-12-11T09:04Z,2026-12-11T16:00Z,6.9,npm,dev,minor,monitoring,Delays in package publish with provenance,https://stspg.io/f171ft06yffh,A fix has been implemented and we are monitoring the results.,sp:npm:mt54q6hdbt5g,2026-12-11T09:15:18Z
 2026-12-11T08:16Z,,,Scaleway,cloud,minor,investigating,[Dedibox RPN] - DC3 Room 4-4 Rack D14 - RPN Connectivity Fault,https://stspg.io/9bhx8bb7kdnz,"Network Device holding RPN connectivity in DC3 Room 4-4 Rack D14 is faulty since 07:35 UTC. 
 Team are currently investigating the root cause and will proceed to resolve the issue ASAP",sp:scaleway:x518hbzcc3kp,2026-12-11T08:29:21Z
