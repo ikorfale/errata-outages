@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T23:19Z",
+ "checked": "2026-12-12T00:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:zoom:yrmsrrbg9153",
+   "first_seen": "2026-12-12T00:04:50Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-12T00:01Z",
+   "url": "https://stspg.io/msv0jnr2p56g",
+   "text": "We have successfully identified the root cause affecting Clinical Notes in United States.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+  },
+  {
+   "key": "sp:twilio:z7l0d6syzdkq",
+   "first_seen": "2026-12-11T23:49:50Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Yahoo Spam Reports Not Being Received",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-11T23:43Z",
+   "url": "https://stspg.io/trstbj1ln1d7",
+   "text": "We have identified the issue of spam reports not being received for Yahoo. This does not impact mail send. Users may experience reduced or no spam complaints for some messages. We will provide another update as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:9l7nrhgl678r",
    "first_seen": "2026-12-11T20:32:21Z",
    "source": "Twilio",
@@ -85,7 +109,7 @@
    "status": "identified",
    "started": "2026-12-11T20:17Z",
    "url": "https://stspg.io/ft960bmqwg8g",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M9K2APEC3FTR2SEX3YK3RZA0",
