@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T07:36Z",
+ "checked": "2026-12-12T08:53Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -94,10 +94,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Avea Turkey",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-12T02:05Z",
    "url": "https://stspg.io/94kcsk4ylxpj",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:zoom:yrmsrrbg9153",
