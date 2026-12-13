@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T11:00Z",
+ "checked": "2026-12-13T12:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,20 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:21nr44vfl9we",
+   "first_seen": "2026-12-13T12:01:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Performance Issues in Paris, France",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-13T10:56Z",
+   "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
+   "text": "Cloudflare is aware that between 10:56 and 11:00 UTC, there were Network Performance issues in Paris, France (CDG) datacenter. Users may have seen an increase in HTTP errors.  This has since been recovered.",
+   "ended": "2026-12-13T11:00Z",
+   "hours": 0.1
+  },
   {
    "key": "sp:coinbase:b3stsy4l09hj",
    "first_seen": "2026-12-12T19:58:22Z",
@@ -153,7 +167,7 @@
    "status": "monitoring",
    "started": "2026-12-11T20:17Z",
    "url": "https://stspg.io/ft960bmqwg8g",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:plaid:01M9K2APEC3FTR2SEX3YK3RZA0",
