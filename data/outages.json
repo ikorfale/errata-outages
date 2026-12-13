@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T17:32Z",
+ "checked": "2026-12-13T18:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -75,6 +75,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:box:z4z29n5t7wkr",
+   "first_seen": "2026-12-13T18:02:21Z",
+   "source": "Box",
+   "sector": "cloud",
+   "title": "[Medium] Issues with Box for Office",
+   "impact": "major",
+   "status": "identified",
+   "started": "2026-12-13T17:49Z",
+   "url": "https://stspg.io/g5bs1jm2bwls",
+   "text": "Box continues remediation efforts to restore full functionality to Box for Microsoft Office integrations, including for desktop, iOS, and Android. Box for Microsoft Office for web remains unaffected. We are in touch with the Microsoft team and will provide more information as soon as it is available."
+  },
   {
    "key": "sp:cloudflare:21nr44vfl9we",
    "first_seen": "2026-12-13T12:01:20Z",
