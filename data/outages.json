@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T17:00Z",
+ "checked": "2026-12-15T18:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,42 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:zoom:4pdgpnr84hfs",
+   "first_seen": "2026-12-15T18:00:24Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-15T17:48Z",
+   "url": "https://stspg.io/4tpr1q19vhv8",
+   "text": "We are currently investigating an issue affecting Inbound Calls for Zoom Contact Center in US region. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+  },
+  {
+   "key": "sp:vercel:k7gbhq72cbbr",
+   "first_seen": "2026-12-15T17:30:23Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Errors sending notifications",
+   "impact": "major",
+   "status": "identified",
+   "started": "2026-12-15T17:20Z",
+   "url": "https://stspg.io/zmk08z76blrl",
+   "text": "We have identified an issue causing notifications to fail to send. This began at approximately 16:28 UTC and affects all notifications. Some customers may also see errors when they set up multi-factor authentication (MFA), generate new MFA recovery codes, or request account deletion.\n\nWe are working on a fix and will share updates as they become available."
+  },
+  {
+   "key": "sp:twilio:7lw1kj3y849x",
+   "first_seen": "2026-12-15T17:15:23Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T17:03Z",
+   "url": "https://stspg.io/p4l802tp50rk",
+   "text": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers in Portugal to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:cloudflare:v7x1svm4k0n6",
    "first_seen": "2026-12-15T16:30:22Z",
@@ -351,7 +387,7 @@
    "status": "identified",
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
