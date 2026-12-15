@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T08:13Z",
+ "checked": "2026-12-15T09:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,9 @@
    "status": "investigating",
    "started": "2026-12-15T07:51Z",
    "url": "https://stspg.io/47mzgsdlh69j",
-   "text": "Some users in Poland may experience latency or degraded performance when making direct buys with BLIK due to an issue with our payment provider. Our team is investigating this issue and will provide an update shortly. Your funds are safe."
+   "text": "Some users in Poland may experience latency or degraded performance when making direct buys with BLIK due to an issue with our payment provider. Our team is investigating this issue and will provide an update shortly. Your funds are safe.",
+   "ended": "2026-12-15T09:13Z",
+   "hours": 1.4
   },
   {
    "key": "sp:box:cj5qqnq1r88w",
@@ -385,7 +387,7 @@
    "status": "investigating",
    "started": "2026-12-14T10:19Z",
    "url": "https://stspg.io/5bq8cdyrypqs",
-   "text": "Since 10 AM UTC, we are observing email processing slow downs. Investigation on-going."
+   "text": "The Transactional Email slow-down is still ongoing. Our teams have been actively investigating since yesterday. The situation improved overnight due to lower traffic, but congestion signals are reappearing this morning as traffic ramps up. We'll provide the next update as soon as we have more information."
   },
   {
    "key": "sp:zoom:19x7tlf7cnb8",
