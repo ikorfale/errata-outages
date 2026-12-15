@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T21:15Z",
+ "checked": "2026-12-15T22:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:4zqhgc4qwx9q",
+   "first_seen": "2026-12-15T22:00:29Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-15T21:58Z",
+   "url": "https://stspg.io/jtf1q03fjf6t",
+   "text": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:openai:01M9XP3AVEKE64AMNNWTR9T4TC",
    "first_seen": "2026-12-15T20:30:28Z",
    "source": "OpenAI",
@@ -152,7 +164,7 @@
    "status": "monitoring",
    "started": "2026-12-15T17:03Z",
    "url": "https://stspg.io/p4l802tp50rk",
-   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:v7x1svm4k0n6",
@@ -246,7 +258,9 @@
    "status": "monitoring",
    "started": "2026-12-15T03:07Z",
    "url": "https://stspg.io/nnrj218g51zj",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-15T21:45Z",
+   "hours": 18.6
   },
   {
    "key": "sp:twilio:vpn0260rkvmv",
@@ -428,12 +442,12 @@
    "first_seen": "2026-12-14T15:39:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
@@ -3434,7 +3448,9 @@
    "status": "monitoring",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to Vodafone network subscribers in Egypt and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to Vodafone network subscribers in Egypt and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-15T21:45Z",
+   "hours": 368.0
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
