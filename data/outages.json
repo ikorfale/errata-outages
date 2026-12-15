@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T12:14Z",
+ "checked": "2026-12-15T14:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,9 @@
    "status": "monitoring",
    "started": "2026-12-15T09:46Z",
    "url": "https://status.openai.com",
-   "text": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery."
+   "text": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+   "ended": "2026-12-15T14:00Z",
+   "hours": 4.2
   },
   {
    "key": "sp:coinbase:wzct5td1z5n7",
@@ -401,7 +403,7 @@
    "status": "investigating",
    "started": "2026-12-14T10:19Z",
    "url": "https://stspg.io/5bq8cdyrypqs",
-   "text": "The Transactional Email slow-down is still ongoing. Our teams have been actively investigating since yesterday. The situation improved overnight due to lower traffic, but congestion signals are reappearing this morning as traffic ramps up. We'll provide the next update as soon as we have more information."
+   "text": "We are taking steps to mitigate the slowdown. \nMeasures are currently being implemented to ensure the continuity of the flow."
   },
   {
    "key": "sp:zoom:19x7tlf7cnb8",
