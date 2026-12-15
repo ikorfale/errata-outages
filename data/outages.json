@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T07:13Z",
+ "checked": "2026-12-15T08:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,32 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:coinbase:wzct5td1z5n7",
+   "first_seen": "2026-12-15T07:58:27Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Degraded Performance - Direct Buys with BLIK",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-15T07:51Z",
+   "url": "https://stspg.io/47mzgsdlh69j",
+   "text": "Some users in Poland may experience latency or degraded performance when making direct buys with BLIK due to an issue with our payment provider. Our team is investigating this issue and will provide an update shortly. Your funds are safe."
+  },
+  {
+   "key": "sp:box:cj5qqnq1r88w",
+   "first_seen": "2026-12-15T07:28:27Z",
+   "source": "Box",
+   "sector": "cloud",
+   "title": "[Critical] Issue with Zip Downloads",
+   "impact": "critical",
+   "status": "monitoring",
+   "started": "2026-12-15T07:15Z",
+   "url": "https://stspg.io/ry7gwkjhgj47",
+   "text": "Our team has taken steps to remediate this issue and is seeing improvement for ZIP downloads service. We are continuing to monitor for any additional impact.",
+   "ended": "2026-12-15T07:58Z",
+   "hours": 0.7
+  },
   {
    "key": "sp:twilio:xv9xtnrgk5qv",
    "first_seen": "2026-12-15T03:58:22Z",
@@ -204,7 +230,7 @@
    "status": "identified",
    "started": "2026-12-14T19:55Z",
    "url": "https://stspg.io/h98bx5mqnszz",
-   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "spl:selectel:417138",
