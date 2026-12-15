@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T18:15Z",
+ "checked": "2026-12-15T19:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,16 +77,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:opouehn312z5",
+   "first_seen": "2026-12-15T18:45:25Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Workers API Error",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-15T18:34Z",
+   "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+   "text": "API is recovering",
+   "ended": "2026-12-15T19:00Z",
+   "hours": 0.4
+  },
+  {
    "key": "sp:zoom:4pdgpnr84hfs",
    "first_seen": "2026-12-15T18:00:24Z",
    "source": "Zoom",
    "sector": "comms",
-   "title": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region",
+   "title": "Service Degradation Affecting Inbound Calls for Zoom Contact Center",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-15T17:48Z",
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "text": "We are currently investigating an issue affecting Inbound Calls for Zoom Contact Center in US region. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+   "text": "We have successfully identified the root cause affecting a subset of Microsoft Edge browser users with inbound calls. Users can switch to Chrome as a work around as we continue to work towards a permanent fix. \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
   },
   {
    "key": "sp:vercel:k7gbhq72cbbr",
@@ -98,7 +112,7 @@
    "status": "monitoring",
    "started": "2026-12-15T17:20Z",
    "url": "https://stspg.io/zmk08z76blrl",
-   "text": "A fix has been implemented and new notifications are being sent out. We are investigating the status of notifications that were attempted during the impacted period, and we will share more details when they are available."
+   "text": "Notifications have recovered and new notifications are continuing to be sent out. We are continuing to investigate the status of notifications that were attempted during the impact period and will provide another update shortly."
   },
   {
    "key": "sp:twilio:7lw1kj3y849x",
@@ -110,7 +124,7 @@
    "status": "identified",
    "started": "2026-12-15T17:03Z",
    "url": "https://stspg.io/p4l802tp50rk",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers in Portugal to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers in Portugal to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:v7x1svm4k0n6",
@@ -308,7 +322,9 @@
    "status": "issue",
    "started": "2026-12-14T19:37Z",
    "url": "https://selectel.live/incidents/417138",
-   "text": "In the ru-7 pool, there are partially observed issues with the 1C licensing servers.\r\n\r\nWe are already working on fixing the problem."
+   "text": "In the ru-7 pool, there are partially observed issues with the 1C licensing servers.\r\n\r\nWe are already working on fixing the problem.",
+   "ended": "2026-12-15T18:45Z",
+   "hours": 23.1
   },
   {
    "key": "sp:akamai:vmj2bszgktcj",
