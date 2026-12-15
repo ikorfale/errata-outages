@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T02:58Z",
+ "checked": "2026-12-15T03:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:05716w8b8m3z",
+   "first_seen": "2026-12-15T03:13:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T03:07Z",
+   "url": "https://stspg.io/nnrj218g51zj",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telenor network subscribers in Pakistan. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:vpn0260rkvmv",
    "first_seen": "2026-12-15T00:58:00Z",
