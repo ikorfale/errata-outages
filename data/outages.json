@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T09:28Z",
+ "checked": "2026-12-15T10:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:openai:01M9WHGEF3X6GW7EP189WBZ7A3",
+   "first_seen": "2026-12-15T09:58:30Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with Responses API background mode",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T09:46Z",
+   "url": "https://status.openai.com",
+   "text": "We’re continuing to work on the mitigation. Thank you for your patience."
+  },
   {
    "key": "sp:coinbase:wzct5td1z5n7",
    "first_seen": "2026-12-15T07:58:27Z",
