@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T20:00Z",
+ "checked": "2026-12-15T21:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01M9XP3AVEKE64AMNNWTR9T4TC",
+   "first_seen": "2026-12-15T20:30:28Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Some private plugin skills may not load in ChatGPT",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T20:25Z",
+   "url": "https://status.openai.com",
+   "text": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses."
+  },
+  {
    "key": "sp:plaid:01M9XHCZXSHCQSS7CRVVAN87CD",
    "first_seen": "2026-12-15T19:15:26Z",
    "source": "Plaid",
@@ -86,7 +98,9 @@
    "status": "investigating",
    "started": "2026-12-15T19:03Z",
    "url": "https://status.plaid.com",
-   "text": "We are experiencing elevated error rates on the Plaid Dashboard related to card payments not being accepted. This is a vendor issue that we have escalated."
+   "text": "We are experiencing elevated error rates on the Plaid Dashboard related to card payments not being accepted. This is a vendor issue that we have escalated.",
+   "ended": "2026-12-15T20:30Z",
+   "hours": 1.5
   },
   {
    "key": "sp:cloudflare:opouehn312z5",
@@ -232,7 +246,7 @@
    "status": "monitoring",
    "started": "2026-12-15T03:07Z",
    "url": "https://stspg.io/nnrj218g51zj",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:vpn0260rkvmv",
@@ -312,7 +326,7 @@
    "status": "identified",
    "started": "2026-12-14T22:26Z",
    "url": "https://stspg.io/d000jmrv6mqf",
-   "text": "We have mitigated the Event Webhook expirations and resolved the majority of the delivery delays. We are continuing to work on the complete remediation. We will provide another update in 18 hours or as soon as more information becomes available."
+   "text": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, affected customers may contact Support to request an export of event data for a limited timeframe. We will provide another update in 4 hours or as soon as more info"
   },
   {
    "key": "sp:twilio:2v0jzzt5x5w4",
@@ -324,7 +338,9 @@
    "status": "monitoring",
    "started": "2026-12-14T19:55Z",
    "url": "https://stspg.io/h98bx5mqnszz",
-   "text": "We have observed a recovery in MMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in MMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-15T21:15Z",
+   "hours": 25.3
   },
   {
    "key": "spl:selectel:417138",
