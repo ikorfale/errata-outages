@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T19:00Z",
+ "checked": "2026-12-15T20:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:plaid:01M9XHCZXSHCQSS7CRVVAN87CD",
+   "first_seen": "2026-12-15T19:15:26Z",
+   "source": "Plaid",
+   "sector": "banking",
+   "title": "Elevated dashboard.plaid.com error rates",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-15T19:03Z",
+   "url": "https://status.plaid.com",
+   "text": "We are experiencing elevated error rates on the Plaid Dashboard related to card payments not being accepted. This is a vendor issue that we have escalated."
+  },
+  {
    "key": "sp:cloudflare:opouehn312z5",
    "first_seen": "2026-12-15T18:45:25Z",
    "source": "Cloudflare",
@@ -95,12 +107,12 @@
    "first_seen": "2026-12-15T18:00:24Z",
    "source": "Zoom",
    "sector": "comms",
-   "title": "Service Degradation Affecting Inbound Calls for Zoom Contact Center",
+   "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-15T17:48Z",
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "text": "We have successfully identified the root cause affecting a subset of Microsoft Edge browser users with inbound calls. Users can switch to Chrome as a work around as we continue to work towards a permanent fix. \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "We have identified the root cause of an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159). As a workaround, users can switch to the Chrome web client while we continue working toward a permanent fix.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updat"
   },
   {
    "key": "sp:vercel:k7gbhq72cbbr",
@@ -112,7 +124,9 @@
    "status": "monitoring",
    "started": "2026-12-15T17:20Z",
    "url": "https://stspg.io/zmk08z76blrl",
-   "text": "Notifications have recovered and new notifications are continuing to be sent out. We are continuing to investigate the status of notifications that were attempted during the impact period and will provide another update shortly."
+   "text": "Notifications have recovered and new notifications are continuing to be sent out. We are continuing to investigate the status of notifications that were attempted during the impact period and will provide another update shortly.",
+   "ended": "2026-12-15T19:45Z",
+   "hours": 2.4
   },
   {
    "key": "sp:twilio:7lw1kj3y849x",
@@ -121,10 +135,10 @@
    "sector": "comms",
    "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-15T17:03Z",
    "url": "https://stspg.io/p4l802tp50rk",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers in Portugal to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:v7x1svm4k0n6",
@@ -307,10 +321,10 @@
    "sector": "comms",
    "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-14T19:55Z",
    "url": "https://stspg.io/h98bx5mqnszz",
-   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in MMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "spl:selectel:417138",
@@ -3399,12 +3413,12 @@
    "first_seen": "2026-11-30T14:00:18Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-11-30T13:45Z",
    "url": "https://stspg.io/mk7xr8wvfwgz",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to Vodafone network subscribers in Egypt and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:41yg9vcjbt2a",
