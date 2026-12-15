@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T03:13Z",
+ "checked": "2026-12-15T03:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:xv9xtnrgk5qv",
+   "first_seen": "2026-12-15T03:58:22Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Claro Chile",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T03:55Z",
+   "url": "https://stspg.io/p40kq14vw8hs",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:twilio:4dn4g36fs4xx",
+   "first_seen": "2026-12-15T03:43:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Receipt Delays from a Subset of Twilio Alphanumeric Sender Type to SoftBank Mobile Japan",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T03:37Z",
+   "url": "https://stspg.io/jvyjk9zwnzrx",
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from a subset of Twilio Alphanumeric Sender Type to SoftBank Mobile network subscribers in Japan. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:05716w8b8m3z",
    "first_seen": "2026-12-15T03:13:20Z",
@@ -176,7 +200,7 @@
    "status": "identified",
    "started": "2026-12-14T19:55Z",
    "url": "https://stspg.io/h98bx5mqnszz",
-   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "spl:selectel:417138",
