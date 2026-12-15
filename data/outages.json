@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T00:42Z",
+ "checked": "2026-12-15T01:43Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,16 +77,54 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:vpn0260rkvmv",
+   "first_seen": "2026-12-15T00:58:00Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-15T00:52Z",
+   "url": "https://stspg.io/8wvrcsj1jy09",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:openai:01M9VJT5YX934SDTK57YZT3N62",
+   "first_seen": "2026-12-15T00:58:00Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated error rates across ChatGPT, Codex",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-15T00:49Z",
+   "url": "https://status.openai.com",
+   "text": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery."
+  },
+  {
+   "key": "sp:box:0rhdk4zp4x9v",
+   "first_seen": "2026-12-15T01:13:00Z",
+   "source": "Box",
+   "sector": "cloud",
+   "title": "[Medium] Issue with Uploads, Downloads, and Box API",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-12-15T00:03Z",
+   "url": "https://stspg.io/w7861qj15q86",
+   "text": "From approximately 4:03 PM to 4:08 PM PST on December 14, 2026, we observed an issue impacting Uploads, Downloads, and the Box API. Users may have experienced errors or degraded performance when uploading, downloading, or making API requests. There is no current impact and no further updates will be provided here. If you continue to experience any issues, please contact Support at https://support.",
+   "ended": "2026-12-15T00:03Z",
+   "hours": 0.0
+  },
+  {
    "key": "sp:openai:01M9VE1PE09RNXST33PT0ZTXPT",
    "first_seen": "2026-12-14T23:27:21Z",
    "source": "OpenAI",
    "sector": "ai",
    "title": "Delays opening and sharing files in ChatGPT",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-14T23:26Z",
    "url": "https://status.openai.com",
-   "text": "We’ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We’re working to reduce processing delays and restore access to affected files."
+   "text": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery."
   },
   {
    "key": "sp:openai:01M9VARJQ2DT0ARA9MM5PCSP4H",
@@ -124,7 +162,7 @@
    "status": "identified",
    "started": "2026-12-14T19:55Z",
    "url": "https://stspg.io/h98bx5mqnszz",
-   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "spl:selectel:417138",
