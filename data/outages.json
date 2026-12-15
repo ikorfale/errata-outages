@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T16:00Z",
+ "checked": "2026-12-15T17:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:v7x1svm4k0n6",
+   "first_seen": "2026-12-15T16:30:22Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "AI Gateway Meta models returning 503 errors",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-15T16:23Z",
+   "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+   "text": "We are currently investigating an issue where requests to Meta models through AI Gateway unified billing are returning 503 errors. \nOur team is currently investigating this issue."
+  },
   {
    "key": "sp:openai:01M9WHGEF3X6GW7EP189WBZ7A3",
    "first_seen": "2026-12-15T09:58:30Z",
