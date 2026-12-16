@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T07:30Z",
+ "checked": "2026-12-16T08:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:6owxhywx68cl",
+   "first_seen": "2026-12-16T08:15:46Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "R2 performance issues in Chicago, Illinois",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-16T08:09Z",
+   "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl",
+   "text": "Cloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly."
+  },
   {
    "key": "sp:kraken:wdx4cwtklfzf",
    "first_seen": "2026-12-16T04:00:40Z",
@@ -370,7 +382,9 @@
    "status": "monitoring",
    "started": "2026-12-14T22:26Z",
    "url": "https://stspg.io/d000jmrv6mqf",
-   "text": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-16T08:15Z",
+   "hours": 33.8
   },
   {
    "key": "sp:twilio:2v0jzzt5x5w4",
