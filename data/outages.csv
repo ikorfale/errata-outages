@@ -1,4 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-16T16:20Z,,,Cloudflare,cloud,minor,monitoring,Magic Transit packet loss in São Paulo,https://www.cloudflarestatus.com/incidents/228mnyxy3xlo,A fix has been implemented and we are monitoring the results.,sp:cloudflare:228mnyxy3xlo,2026-12-16T16:30:58Z
 2026-12-16T10:59Z,2026-12-16T10:59Z,0.0,Scaleway,cloud,minor,resolved,"[Serverless Containers] - [fr-par] - faulty node caused containers to be stuck in ""updating"" or unresponsive",https://stspg.io/fzbx19kzqp5n,"From 12/15 8:00 UTC to 9:00 UTC, a faulty node in our fr-par infrastructure caused containers (~20) to be either stuck in ""updating"" status or completely unresponsive.
 
 This is now fixed (since 9:00 UTC), but during the period mentioned above, affected containers might have been unreachable.

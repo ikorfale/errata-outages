@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T16:00Z",
+ "checked": "2026-12-16T17:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:228mnyxy3xlo",
+   "first_seen": "2026-12-16T16:30:58Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Magic Transit packet loss in São Paulo",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-16T16:20Z",
+   "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
+   "text": "A fix has been implemented and we are monitoring the results."
+  },
   {
    "key": "sp:scaleway:hmlt456pn85x",
    "first_seen": "2026-12-16T11:00:49Z",
