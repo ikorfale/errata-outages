@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T08:30Z",
+ "checked": "2026-12-16T09:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -110,7 +110,7 @@
    "status": "monitoring",
    "started": "2026-12-15T23:38Z",
    "url": "https://stspg.io/zcy1880828x3",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:4zqhgc4qwx9q",
