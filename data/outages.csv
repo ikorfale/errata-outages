@@ -4,7 +4,11 @@ started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
 This is now fixed (since 9:00 UTC), but during the period mentioned above, affected containers might have been unreachable.
 
 We apologize for any inconvenience.",sp:scaleway:hmlt456pn85x,2026-12-16T11:00:49Z
-2026-12-16T09:57Z,,,Scaleway,cloud,minor,investigating,[Serverless Containers] - [fr-par] - some requests made to containers are abnormally slow or failing,https://stspg.io/g8f7fd660g5k,We are continuing to investigate this issue.,sp:scaleway:hyq3ml4pvtkn,2026-12-16T10:00:48Z
+2026-12-16T09:57Z,,,Scaleway,cloud,minor,monitoring,[Serverless Containers] - [fr-par] - some requests made to containers are abnormally slow or failing,https://stspg.io/g8f7fd660g5k,"We have fixed the issue.
+
+A network partition between different nodes of our fr-par infrastructure was causing requests to be stuck. Our gateways couldn't connect to some containers, but only on some nodes, and this was leading mostly to HTTP 504.
+
+Some requests were still successful though, as there are many routes to go from the gateway to the users containers. Only 1 route (over 3) was affected",sp:scaleway:hyq3ml4pvtkn,2026-12-16T10:00:48Z
 2026-12-16T08:09Z,2026-12-16T09:30Z,1.4,Cloudflare,cloud,minor,investigating,"R2 performance issues in Chicago, Illinois",https://www.cloudflarestatus.com/incidents/6owxhywx68cl,Cloudflare is investigating R2 performance issues in Chicago. Users may experience elevated error rates. More updates to follow shortly.,sp:cloudflare:6owxhywx68cl,2026-12-16T08:15:46Z
 2026-12-16T03:53Z,2026-12-16T11:15Z,7.4,Kraken,crypto,minor,monitoring,Deposits and Withdrawals Delays,https://stspg.io/ckxgpqnn0l1v,A fix has been implemented and we are monitoring the results.,sp:kraken:wdx4cwtklfzf,2026-12-16T04:00:40Z
 2026-12-15T23:38Z,2026-12-16T14:15Z,14.6,Twilio,comms,minor,monitoring,SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil,https://stspg.io/zcy1880828x3,We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.,sp:twilio:9lythkzxljb3,2026-12-15T23:45:32Z

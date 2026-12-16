@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T15:15Z",
+ "checked": "2026-12-16T16:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -97,10 +97,10 @@
    "sector": "cloud",
    "title": "[Serverless Containers] - [fr-par] - some requests made to containers are abnormally slow or failing",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-16T09:57Z",
    "url": "https://stspg.io/g8f7fd660g5k",
-   "text": "We are continuing to investigate this issue."
+   "text": "We have fixed the issue.\n\nA network partition between different nodes of our fr-par infrastructure was causing requests to be stuck. Our gateways couldn't connect to some containers, but only on some nodes, and this was leading mostly to HTTP 504.\n\nSome requests were still successful though, as there are many routes to go from the gateway to the users containers. Only 1 route (over 3) was affected"
   },
   {
    "key": "sp:cloudflare:6owxhywx68cl",
