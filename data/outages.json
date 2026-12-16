@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T19:01Z",
+ "checked": "2026-12-16T20:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,10 +83,10 @@
    "sector": "cloud",
    "title": "[Critical] Issue with Microsoft Online Powerpoint",
    "impact": "critical",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-16T18:19Z",
    "url": "https://stspg.io/tc4rmlwp1092",
-   "text": "We are continuing to investigate this issue."
+   "text": "We are continuing to work on a fix for this issue."
   },
   {
    "key": "sp:cloudflare:p99730j8ttvg",
@@ -98,7 +98,9 @@
    "status": "monitoring",
    "started": "2026-12-16T18:10Z",
    "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
-   "text": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence."
+   "text": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.",
+   "ended": "2026-12-16T19:46Z",
+   "hours": 1.6
   },
   {
    "key": "sp:cloudflare:228mnyxy3xlo",
