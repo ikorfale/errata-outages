@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T22:01Z",
+ "checked": "2026-12-16T23:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -100,7 +100,7 @@
    "status": "investigating",
    "started": "2026-12-16T21:03Z",
    "url": "https://stspg.io/nfrntrxdb6ry",
-   "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001lqJsdCAE. We will provide an update within the next 60 minutes."
+   "text": "We are continuing to investigate this issue. We will provide an update within the next 60 minutes."
   },
   {
    "key": "sp:box:lj0jgbgc18tp",
