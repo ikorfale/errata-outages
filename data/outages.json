@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T10:30Z",
+ "checked": "2026-12-16T11:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,20 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:hmlt456pn85x",
+   "first_seen": "2026-12-16T11:00:49Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Serverless Containers] - [fr-par] - faulty node caused containers to be stuck in \"updating\" or unresponsive",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-16T10:59Z",
+   "url": "https://stspg.io/fzbx19kzqp5n",
+   "text": "From 12/15 8:00 UTC to 9:00 UTC, a faulty node in our fr-par infrastructure caused containers (~20) to be either stuck in \"updating\" status or completely unresponsive.\n\nThis is now fixed (since 9:00 UTC), but during the period mentioned above, affected containers might have been unreachable.\n\nWe apologize for any inconvenience.",
+   "ended": "2026-12-16T10:59Z",
+   "hours": 0.0
+  },
+  {
    "key": "sp:scaleway:hyq3ml4pvtkn",
    "first_seen": "2026-12-16T10:00:48Z",
    "source": "Scaleway",
@@ -112,7 +126,9 @@
    "status": "monitoring",
    "started": "2026-12-16T03:53Z",
    "url": "https://stspg.io/ckxgpqnn0l1v",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-16T11:15Z",
+   "hours": 7.4
   },
   {
    "key": "sp:twilio:9lythkzxljb3",
