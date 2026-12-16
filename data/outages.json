@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T01:15Z",
+ "checked": "2026-12-16T02:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -98,7 +98,7 @@
    "status": "identified",
    "started": "2026-12-15T21:58Z",
    "url": "https://stspg.io/jtf1q03fjf6t",
-   "text": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01M9XP3AVEKE64AMNNWTR9T4TC",
@@ -110,7 +110,7 @@
    "status": "identified",
    "started": "2026-12-15T20:25Z",
    "url": "https://status.openai.com",
-   "text": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses."
+   "text": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses."
   },
   {
    "key": "sp:plaid:01M9XHCZXSHCQSS7CRVVAN87CD",
@@ -176,7 +176,7 @@
    "status": "monitoring",
    "started": "2026-12-15T17:03Z",
    "url": "https://stspg.io/p4l802tp50rk",
-   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:v7x1svm4k0n6",
@@ -349,12 +349,12 @@
    "first_seen": "2026-12-14T22:41:31Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Event Webhook Delays or Expired",
+   "title": "Event Webhook Delays or Expires",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-14T22:26Z",
    "url": "https://stspg.io/d000jmrv6mqf",
-   "text": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, affected customers may contact Support to request an export of event data for a limited timeframe. We will provide another update in 4 hours or as soon as more info"
+   "text": "We have identified the issue of delayed or expired Event Webhook posts for some customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, customers may contact Support to request an export of affected events for a limited time. We will provide another update in 8 hours or as soon as more informat"
   },
   {
    "key": "sp:twilio:2v0jzzt5x5w4",
