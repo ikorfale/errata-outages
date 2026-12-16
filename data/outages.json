@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T18:01Z",
+ "checked": "2026-12-16T18:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:p99730j8ttvg",
+   "first_seen": "2026-12-16T18:16:00Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated write errors for R2 Object Storage",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-16T18:10Z",
+   "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+   "text": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence."
+  },
+  {
    "key": "sp:cloudflare:228mnyxy3xlo",
    "first_seen": "2026-12-16T16:30:58Z",
    "source": "Cloudflare",
@@ -86,7 +98,9 @@
    "status": "monitoring",
    "started": "2026-12-16T16:20Z",
    "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-16T18:16Z",
+   "hours": 1.9
   },
   {
    "key": "sp:scaleway:hmlt456pn85x",
