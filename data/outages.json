@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T21:01Z",
+ "checked": "2026-12-16T21:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:github:d3qyz0m9fr1n",
+   "first_seen": "2026-12-16T21:16:04Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Disruption with some GitHub services due to Docker outage",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-16T21:05Z",
+   "url": "https://stspg.io/hg6l0hwynzn8",
+   "text": "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners."
+  },
+  {
+   "key": "sp:akamai:xnw2thqvw520",
+   "first_seen": "2026-12-16T21:16:04Z",
+   "source": "Akamai",
+   "sector": "cloud",
+   "title": "CPS Issues for DV certificates",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-16T21:03Z",
+   "url": "https://stspg.io/nfrntrxdb6ry",
+   "text": "We are investigating an emerging issue with CPS Custom affecting the ability to provision, deploy, migrate, modify and validate DV certificates. The issue appears to have started at around 16:15 UTC on December 16th, 2026. We are actively investigating the issue and will provide another update within the next 30 minutes. We will soon be posting more details for customers and partners with a valid "
+  },
   {
    "key": "sp:box:lj0jgbgc18tp",
    "first_seen": "2026-12-16T18:31:01Z",
