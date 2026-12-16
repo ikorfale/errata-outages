@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T17:00Z",
+ "checked": "2026-12-16T18:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -532,10 +532,10 @@
    "sector": "comms",
    "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
-   "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
