@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T06:30Z",
+ "checked": "2026-12-16T07:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -122,7 +122,9 @@
    "status": "identified",
    "started": "2026-12-15T20:25Z",
    "url": "https://status.openai.com",
-   "text": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses."
+   "text": "We’ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We’ll share another update as the rollout progresses.",
+   "ended": "2026-12-16T07:00Z",
+   "hours": 10.6
   },
   {
    "key": "sp:plaid:01M9XHCZXSHCQSS7CRVVAN87CD",
@@ -363,12 +365,12 @@
    "first_seen": "2026-12-14T22:41:31Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Event Webhook Delays or Expires",
+   "title": "Event Webhook Delays and Expires",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-14T22:26Z",
    "url": "https://stspg.io/d000jmrv6mqf",
-   "text": "We have identified the issue of delayed or expired Event Webhook posts for some customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, customers may contact Support to request an export of affected events for a limited time. We will provide another update in 8 hours or as soon as more informat"
+   "text": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:2v0jzzt5x5w4",
