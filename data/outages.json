@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T21:16Z",
+ "checked": "2026-12-16T22:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,10 +83,12 @@
    "sector": "dev",
    "title": "Disruption with some GitHub services due to Docker outage",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-16T21:05Z",
    "url": "https://stspg.io/hg6l0hwynzn8",
-   "text": "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners."
+   "text": "The degradation has been mitigated. We are monitoring to ensure stability.",
+   "ended": "2026-12-16T22:01Z",
+   "hours": 0.9
   },
   {
    "key": "sp:akamai:xnw2thqvw520",
@@ -98,7 +100,7 @@
    "status": "investigating",
    "started": "2026-12-16T21:03Z",
    "url": "https://stspg.io/nfrntrxdb6ry",
-   "text": "We are investigating an emerging issue with CPS Custom affecting the ability to provision, deploy, migrate, modify and validate DV certificates. The issue appears to have started at around 16:15 UTC on December 16th, 2026. We are actively investigating the issue and will provide another update within the next 30 minutes. We will soon be posting more details for customers and partners with a valid "
+   "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001lqJsdCAE. We will provide an update within the next 60 minutes."
   },
   {
    "key": "sp:box:lj0jgbgc18tp",
@@ -215,10 +217,10 @@
    "sector": "comms",
    "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-15T21:58Z",
    "url": "https://stspg.io/jtf1q03fjf6t",
-   "text": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01M9XP3AVEKE64AMNNWTR9T4TC",
