@@ -1,5 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
-2026-12-17T18:41Z,,,Supabase,cloud,minor,identified,Intermittent 526 errors when connecting to projects,https://status.supabase.com,We have identified a fix for the 526 errors some users are seeing when connecting to their projects. The team is working on rolling this out. We will post another update once it is in place.,sp:supabase:01MA2MY02WW2GZ7M24PQFCYJSC,2026-12-17T18:51:21Z
+2026-12-17T18:41Z,,,Supabase,cloud,minor,identified,Intermittent 526 errors when connecting to projects,https://status.supabase.com,"The fix has been tested successfully, and we are beginning to roll it out across regions. We will post another update once the rollout is complete.",sp:supabase:01MA2MY02WW2GZ7M24PQFCYJSC,2026-12-17T18:51:21Z
 2026-12-17T17:15Z,,,Cloudflare,cloud,minor,investigating,Increased HTTP Response Times,https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5,"Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.
 
 Additionally, some R2 requests may fail with a 409 status code.

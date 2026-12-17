@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T20:51Z",
+ "checked": "2026-12-17T21:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,7 @@
    "status": "identified",
    "started": "2026-12-17T18:41Z",
    "url": "https://status.supabase.com",
-   "text": "We have identified a fix for the 526 errors some users are seeing when connecting to their projects. The team is working on rolling this out. We will post another update once it is in place."
+   "text": "The fix has been tested successfully, and we are beginning to roll it out across regions. We will post another update once the rollout is complete."
   },
   {
    "key": "sp:cloudflare:kd9clyqk8rp5",
