@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T09:19Z",
+ "checked": "2026-12-17T10:35Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,16 +77,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:31mqh59ts0ml",
+   "first_seen": "2026-12-17T10:20:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-17T10:15Z",
+   "url": "https://stspg.io/mtdgzr8xq0pj",
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:ph0qbp9vljr2",
    "first_seen": "2026-12-17T08:19:02Z",
    "source": "Twilio",
    "sector": "comms",
    "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-17T08:13Z",
    "url": "https://stspg.io/fb2xhkyzfhsx",
-   "text": "Twilio customers may be experiencing MMS delivery delays from Twilio Short Codes to AT&T network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "We have observed a recovery in MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:5xhlj51d974k",
@@ -194,7 +206,9 @@
    "status": "monitoring",
    "started": "2026-12-16T09:57Z",
    "url": "https://stspg.io/g8f7fd660g5k",
-   "text": "We have fixed the issue.\n\nA network partition between different nodes of our fr-par infrastructure was causing requests to be stuck. Our gateways couldn't connect to some containers, but only on some nodes, and this was leading mostly to HTTP 504.\n\nSome requests were still successful though, as there are many routes to go from the gateway to the users containers. Only 1 route (over 3) was affected"
+   "text": "We have fixed the issue.\n\nA network partition between different nodes of our fr-par infrastructure was causing requests to be stuck. Our gateways couldn't connect to some containers, but only on some nodes, and this was leading mostly to HTTP 504.\n\nSome requests were still successful though, as there are many routes to go from the gateway to the users containers. Only 1 route (over 3) was affected",
+   "ended": "2026-12-17T10:20Z",
+   "hours": 24.4
   },
   {
    "key": "sp:cloudflare:6owxhywx68cl",
@@ -683,7 +697,7 @@
    "status": "investigating",
    "started": "2026-12-14T10:19Z",
    "url": "https://stspg.io/5bq8cdyrypqs",
-   "text": "The incident is still ongoing. Multiple actions have been taken and delivery impact has been significantly reduced, though some delays may still occur. We are also observing slow-downs on ingestion (API and SMTP). The whole team is actively working on fully restoring normal service."
+   "text": "Significant improvements have been made on ingestion (API and SMTP), and we are seeing progressive improvement. However, performance is not yet back to optimal, and some delays may still occur. We keep working on fully restoring normal service."
   },
   {
    "key": "sp:zoom:19x7tlf7cnb8",
