@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T02:16Z",
+ "checked": "2026-12-17T03:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:5xhlj51d974k",
+   "first_seen": "2026-12-17T02:46:51Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Comms API Delivery Event Issues",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T02:40Z",
+   "url": "https://stspg.io/lc32fgrtj625",
+   "text": "We are investigating an issue with the dynamic alphasender traffic. Users may experience delivery events not being received. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:github:d3qyz0m9fr1n",
    "first_seen": "2026-12-16T21:16:04Z",
