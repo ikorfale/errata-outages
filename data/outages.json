@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T23:16Z",
+ "checked": "2026-12-17T00:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -97,10 +97,10 @@
    "sector": "cloud",
    "title": "CPS Issues for DV certificates",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-16T21:03Z",
    "url": "https://stspg.io/nfrntrxdb6ry",
-   "text": "We are continuing to investigate this issue. We will provide an update within the next 60 minutes."
+   "text": "We have identified the cause of the issue, and a fix is being implemented.  We will provide an update within the next 4 hours."
   },
   {
    "key": "sp:box:lj0jgbgc18tp",
@@ -220,7 +220,7 @@
    "status": "monitoring",
    "started": "2026-12-15T21:58Z",
    "url": "https://stspg.io/jtf1q03fjf6t",
-   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01M9XP3AVEKE64AMNNWTR9T4TC",
