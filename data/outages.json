@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T22:06Z",
+ "checked": "2026-12-17T23:07Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:8nd48zzlslsb",
+   "first_seen": "2026-12-17T23:07:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Tigo Bolivia",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T22:55Z",
+   "url": "https://stspg.io/qfhm4c6zjtyl",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:supabase:01MA32A38W24ZT8BXZY26A9QX0",
+   "first_seen": "2026-12-17T22:37:20Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Some users experiencing issues accessing the dashboard",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-17T22:35Z",
+   "url": "https://status.supabase.com",
+   "text": "Upon further investigation, we’ve determined that the deployment we initially suspected was not related to this incident. The issue originated with an external infrastructure provider and was not caused by a Supabase deployment. Dashboard access has recovered, and we are continuing to monitor for any further issues."
+  },
+  {
    "key": "sp:twilio:h27bfrc0pgmr",
    "first_seen": "2026-12-17T21:51:53Z",
    "source": "Twilio",
@@ -86,7 +110,7 @@
    "status": "identified",
    "started": "2026-12-17T21:49Z",
    "url": "https://stspg.io/9xfjnrc1y70d",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:supabase:01MA2MY02WW2GZ7M24PQFCYJSC",
