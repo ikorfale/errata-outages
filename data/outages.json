@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T15:20Z",
+ "checked": "2026-12-17T15:50Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:sentry:d0kxfhw02mm9",
+   "first_seen": "2026-12-17T15:50:43Z",
+   "source": "Sentry",
+   "sector": "dev",
+   "title": "Error event processing is delayed",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T15:37Z",
+   "url": "https://stspg.io/6f2l4hk7s56j",
+   "text": "We are currently investigating this issue"
+  },
   {
    "key": "sp:klarna:yl6658h7bysn",
    "first_seen": "2026-12-17T14:50:31Z",
@@ -204,7 +216,9 @@
    "status": "monitoring",
    "started": "2026-12-16T21:03Z",
    "url": "https://stspg.io/nfrntrxdb6ry",
-   "text": "We have implemented a fix for this issue as of 04:30 UTC on 17 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001lqJsdCAE. We will continue to monitor to ensure that the impact has been fully mitigated."
+   "text": "We have implemented a fix for this issue as of 04:30 UTC on 17 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001lqJsdCAE. We will continue to monitor to ensure that the impact has been fully mitigated.",
+   "ended": "2026-12-17T15:35Z",
+   "hours": 18.5
   },
   {
    "key": "sp:box:lj0jgbgc18tp",
