@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T10:35Z",
+ "checked": "2026-12-17T11:35Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:tjrhx6sj1y37",
+   "first_seen": "2026-12-17T11:35:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Dedibox RPN] - DC3 room 4 - Rack C14 - RPN switch reboot",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T11:21Z",
+   "url": "https://stspg.io/3fw55p476kf6",
+   "text": "RPN switch s45-c14.rpn.dc3 rebooted.\nAll servers located in rack DC3 - Room 4 - Zone 4-5 - Rack C14 lost RPN connectivity from 10:40 to 10:47 (UTC)."
+  },
+  {
    "key": "sp:twilio:31mqh59ts0ml",
    "first_seen": "2026-12-17T10:20:17Z",
    "source": "Twilio",
@@ -86,7 +98,7 @@
    "status": "identified",
    "started": "2026-12-17T10:15Z",
    "url": "https://stspg.io/mtdgzr8xq0pj",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ph0qbp9vljr2",
@@ -694,10 +706,10 @@
    "sector": "cloud",
    "title": "[Transactional Email] - Slow-down on email processing",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-14T10:19Z",
    "url": "https://stspg.io/5bq8cdyrypqs",
-   "text": "Significant improvements have been made on ingestion (API and SMTP), and we are seeing progressive improvement. However, performance is not yet back to optimal, and some delays may still occur. We keep working on fully restoring normal service."
+   "text": "New improvements have been implemented that should restore the service to its optimal performance level. We are monitoring their effect and will keep a close watch throughout the day. Next update as soon as results are confirmed."
   },
   {
    "key": "sp:zoom:19x7tlf7cnb8",
