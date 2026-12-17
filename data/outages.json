@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T15:50Z",
+ "checked": "2026-12-17T16:51Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:lbbbfggkxmjq",
+   "first_seen": "2026-12-17T16:36:17Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[REDIS] - [fr-par, nl-ams , pl-waw] - Instances stuck during creation",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T16:32Z",
+   "url": "https://stspg.io/127vgjn896m8",
+   "text": "Since 16 December, creation of Redis instances may get stuck in a transient state"
+  },
+  {
    "key": "sp:sentry:d0kxfhw02mm9",
    "first_seen": "2026-12-17T15:50:43Z",
    "source": "Sentry",
@@ -86,7 +98,21 @@
    "status": "investigating",
    "started": "2026-12-17T15:37Z",
    "url": "https://stspg.io/6f2l4hk7s56j",
-   "text": "We are currently investigating this issue"
+   "text": "We have identified a potential fix and are working to roll it out."
+  },
+  {
+   "key": "sp:scaleway:2sz45fppvt78",
+   "first_seen": "2026-12-17T16:05:44Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[VPC][FR-PAR-1] Network connectivity issue affecting GP1 instances",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-17T15:20Z",
+   "url": "https://stspg.io/v2yl995pyxkp",
+   "text": "A network configuration error may have made GP1 instances unreachable through the VPC for a small number of customers in specific scenarios between December 1 and December 17.",
+   "ended": "2026-12-17T15:32Z",
+   "hours": 0.2
   },
   {
    "key": "sp:klarna:yl6658h7bysn",
@@ -138,7 +164,7 @@
    "status": "monitoring",
    "started": "2026-12-17T11:27Z",
    "url": "https://status.supabase.com",
-   "text": "We have applied a mitigation, and project operations in our EU regions have been recovering since about 12:10 UTC. If an operation failed during this incident, such as restoring a paused project, please retry it. \n\nWe are monitoring and continuing to work on the underlying cause. Running projects, their databases, and APIs were not affected."
+   "text": "Project operations in our EU regions continue to work normally since our mitigation at about 12:10 UTC. Some operations may take a little longer than usual while we finish recovering the underlying system. \n\nIf an operation failed earlier during this incident, such as restoring a paused project, please retry it. Running projects, their databases, and APIs were not affected. \n\nWe will post another "
   },
   {
    "key": "sp:scaleway:tjrhx6sj1y37",
@@ -162,7 +188,9 @@
    "status": "monitoring",
    "started": "2026-12-17T10:15Z",
    "url": "https://stspg.io/mtdgzr8xq0pj",
-   "text": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-17T16:05Z",
+   "hours": 5.8
   },
   {
    "key": "sp:twilio:ph0qbp9vljr2",
