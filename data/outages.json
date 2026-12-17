@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T03:17Z",
+ "checked": "2026-12-17T03:32Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,9 @@
    "status": "investigating",
    "started": "2026-12-17T02:40Z",
    "url": "https://stspg.io/lc32fgrtj625",
-   "text": "We are investigating an issue with the dynamic alphasender traffic. Users may experience delivery events not being received. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "We are investigating an issue with the dynamic alphasender traffic. Users may experience delivery events not being received. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "ended": "2026-12-17T03:32Z",
+   "hours": 0.9
   },
   {
    "key": "sp:github:d3qyz0m9fr1n",
@@ -124,7 +126,7 @@
    "status": "identified",
    "started": "2026-12-16T18:19Z",
    "url": "https://stspg.io/tc4rmlwp1092",
-   "text": "We are continuing to work on a fix for this issue."
+   "text": "Remediation efforts are continuing for the issue with Microsoft Powerpoint Online. Some users may still encounter intermittent errors when opening PowerPoint files via Microsoft Online, though early signs of improvement are being observed. We will provide additional updates as they become available."
   },
   {
    "key": "sp:cloudflare:p99730j8ttvg",
