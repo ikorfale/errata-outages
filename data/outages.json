@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T12:35Z",
+ "checked": "2026-12-17T13:35Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,10 +83,10 @@
    "sector": "cloud",
    "title": "Network Performance Issues in Asia Pacific",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-17T12:29Z",
    "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
-   "text": "Cloudflare is investigating network performance degradation affecting parts of the Asia Pacific region. \nWe are working to identify the cause and mitigate the impact. \nWe will provide further updates as more information becomes available."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:kraken:k16r5rfykk3v",
@@ -95,10 +95,12 @@
    "sector": "crypto",
    "title": "Deposit and Withdrawal Delays",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-17T12:23Z",
    "url": "https://stspg.io/hqlfqb345s3s",
-   "text": "We have identified an issue affecting deposits and withdrawals. Deposits and withdrawals may be delayed at this time. We are working diligently to resolve the issue and will keep you updated."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-17T13:35Z",
+   "hours": 1.2
   },
   {
    "key": "sp:supabase:01MA1W338ZY39240D1MZ6A67RX",
@@ -134,7 +136,7 @@
    "status": "identified",
    "started": "2026-12-17T10:15Z",
    "url": "https://stspg.io/mtdgzr8xq0pj",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ph0qbp9vljr2",
