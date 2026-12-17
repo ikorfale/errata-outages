@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T21:21Z",
+ "checked": "2026-12-17T22:06Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:h27bfrc0pgmr",
+   "first_seen": "2026-12-17T21:51:53Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-17T21:49Z",
+   "url": "https://stspg.io/9xfjnrc1y70d",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:supabase:01MA2MY02WW2GZ7M24PQFCYJSC",
    "first_seen": "2026-12-17T18:51:21Z",
    "source": "Supabase",
@@ -87,6 +99,20 @@
    "started": "2026-12-17T18:41Z",
    "url": "https://status.supabase.com",
    "text": "The fix has been tested successfully, and we are beginning to roll it out across regions. We will post another update once the rollout is complete."
+  },
+  {
+   "key": "sp:supabase:01MA2ZK3KQ2T2N9DRQD9PF7P3T",
+   "first_seen": "2026-12-17T22:06:54Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-17T18:10Z",
+   "url": "https://status.supabase.com",
+   "text": "Due to transient degradation of the Supavisor cluster in the ap-south-1 region, some users may have experienced ECHECKOUTTIMEOUT errors when attempting to connect to their projects via the Shared Pooler. This issue has been resolved. ",
+   "ended": "2026-12-17T18:10Z",
+   "hours": 0.0
   },
   {
    "key": "sp:cloudflare:kd9clyqk8rp5",
