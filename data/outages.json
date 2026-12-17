@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T05:48Z",
+ "checked": "2026-12-17T06:18Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -126,7 +126,9 @@
    "status": "monitoring",
    "started": "2026-12-16T18:19Z",
    "url": "https://stspg.io/tc4rmlwp1092",
-   "text": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as needed."
+   "text": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as needed.",
+   "ended": "2026-12-17T06:18Z",
+   "hours": 12.0
   },
   {
    "key": "sp:cloudflare:p99730j8ttvg",
