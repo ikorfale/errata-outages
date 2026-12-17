@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T06:48Z",
+ "checked": "2026-12-17T08:19Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:ph0qbp9vljr2",
+   "first_seen": "2026-12-17T08:19:02Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T08:13Z",
+   "url": "https://stspg.io/fb2xhkyzfhsx",
+   "text": "Twilio customers may be experiencing MMS delivery delays from Twilio Short Codes to AT&T network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:5xhlj51d974k",
    "first_seen": "2026-12-17T02:46:51Z",
