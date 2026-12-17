@@ -12,7 +12,7 @@ We are working to resolve the issue and will provide further updates as more inf
 2026-12-17T14:39Z,2026-12-17T15:05Z,0.4,Klarna,payments,minor,identified,Klarna Card degradation,https://stspg.io/n37nj6pcds57,The issue has been identified and a fix is being implemented.,sp:klarna:yl6658h7bysn,2026-12-17T14:50:31Z
 2026-12-17T12:29Z,,,Cloudflare,cloud,minor,monitoring,Network Performance Issues in Asia Pacific,https://www.cloudflarestatus.com/incidents/yjleq6nkou95,A fix has been implemented and we are monitoring the results.,sp:cloudflare:yjleq6nkou95,2026-12-17T12:35:22Z
 2026-12-17T12:23Z,2026-12-17T13:35Z,1.2,Kraken,crypto,minor,monitoring,Deposit and Withdrawal Delays,https://stspg.io/hqlfqb345s3s,A fix has been implemented and we are monitoring the results.,sp:kraken:k16r5rfykk3v,2026-12-17T12:35:22Z
-2026-12-17T11:27Z,,,Supabase,cloud,major,monitoring,Delayed project operations in EU regions,https://status.supabase.com,"Project operations in our EU regions continue to work normally since our mitigation at about 12:10 UTC. Some operations may take a little longer than usual while we finish recovering the underlying system. 
+2026-12-17T11:27Z,2026-12-17T20:36Z,9.2,Supabase,cloud,major,monitoring,Delayed project operations in EU regions,https://status.supabase.com,"Project operations in our EU regions continue to work normally since our mitigation at about 12:10 UTC. Some operations may take a little longer than usual while we finish recovering the underlying system. 
 
 If an operation failed earlier during this incident, such as restoring a paused project, please retry it. Running projects, their databases, and APIs were not affected. 
 

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T19:51Z",
+ "checked": "2026-12-17T20:51Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -204,7 +204,9 @@
    "status": "monitoring",
    "started": "2026-12-17T11:27Z",
    "url": "https://status.supabase.com",
-   "text": "Project operations in our EU regions continue to work normally since our mitigation at about 12:10 UTC. Some operations may take a little longer than usual while we finish recovering the underlying system. \n\nIf an operation failed earlier during this incident, such as restoring a paused project, please retry it. Running projects, their databases, and APIs were not affected. \n\nWe will post another "
+   "text": "Project operations in our EU regions continue to work normally since our mitigation at about 12:10 UTC. Some operations may take a little longer than usual while we finish recovering the underlying system. \n\nIf an operation failed earlier during this incident, such as restoring a paused project, please retry it. Running projects, their databases, and APIs were not affected. \n\nWe will post another ",
+   "ended": "2026-12-17T20:36Z",
+   "hours": 9.2
   },
   {
    "key": "sp:scaleway:tjrhx6sj1y37",
