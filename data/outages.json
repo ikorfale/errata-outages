@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T13:35Z",
+ "checked": "2026-12-17T14:50Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:klarna:yl6658h7bysn",
+   "first_seen": "2026-12-17T14:50:31Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "Klarna Card degradation",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-17T14:39Z",
+   "url": "https://stspg.io/n37nj6pcds57",
+   "text": "The issue has been identified and a fix is being implemented."
+  },
+  {
    "key": "sp:cloudflare:yjleq6nkou95",
    "first_seen": "2026-12-17T12:35:22Z",
    "source": "Cloudflare",
@@ -133,10 +145,10 @@
    "sector": "comms",
    "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-17T10:15Z",
    "url": "https://stspg.io/mtdgzr8xq0pj",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ph0qbp9vljr2",
