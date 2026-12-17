@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T11:35Z",
+ "checked": "2026-12-17T12:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:supabase:01MA1W338ZY39240D1MZ6A67RX",
+   "first_seen": "2026-12-17T11:50:21Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Delayed project operations in EU regions",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-17T11:27Z",
+   "url": "https://status.supabase.com",
+   "text": "We are investigating delays and failures in some project operations for projects in our EU regions (Ireland, Frankfurt, London, Paris, Stockholm, and Zurich), starting at about 09:50 UTC. \n\nRestoring paused projects is currently failing. Other operations may also be delayed or fail, including restoring to a new project, Postgres version upgrades, backups, changes to database and connection pooler "
+  },
+  {
    "key": "sp:scaleway:tjrhx6sj1y37",
    "first_seen": "2026-12-17T11:35:21Z",
    "source": "Scaleway",
@@ -110,7 +122,7 @@
    "status": "monitoring",
    "started": "2026-12-17T08:13Z",
    "url": "https://stspg.io/fb2xhkyzfhsx",
-   "text": "We have observed a recovery in MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:5xhlj51d974k",
