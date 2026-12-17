@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T16:51Z",
+ "checked": "2026-12-17T17:51Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:kd9clyqk8rp5",
+   "first_seen": "2026-12-17T17:21:19Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased HTTP Response Times",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T17:15Z",
+   "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+   "text": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
+  },
+  {
+   "key": "sp:openai:01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "first_seen": "2026-12-17T17:21:19Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with ChatGPT conversations",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-17T17:08Z",
+   "url": "https://status.openai.com",
+   "text": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve."
+  },
+  {
    "key": "sp:scaleway:lbbbfggkxmjq",
    "first_seen": "2026-12-17T16:36:17Z",
    "source": "Scaleway",
@@ -95,10 +119,10 @@
    "sector": "dev",
    "title": "Error event processing is delayed",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-17T15:37Z",
    "url": "https://stspg.io/6f2l4hk7s56j",
-   "text": "We have identified a potential fix and are working to roll it out."
+   "text": "We have rolled out a mitigation and are seeing latency start to recover. We are monitoring now."
   },
   {
    "key": "sp:scaleway:2sz45fppvt78",
