@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T18:51Z",
+ "checked": "2026-12-17T19:51Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,10 +83,10 @@
    "sector": "cloud",
    "title": "Intermittent 526 errors when connecting to projects",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-17T18:41Z",
    "url": "https://status.supabase.com",
-   "text": "Some users are seeing 526 errors when connecting to their projects. The errors are transient and usually clear within a few minutes. We are aware of the issue and are working on a fix."
+   "text": "We have identified a fix for the 526 errors some users are seeing when connecting to their projects. The team is working on rolling this out. We will post another update once it is in place."
   },
   {
    "key": "sp:cloudflare:kd9clyqk8rp5",
@@ -136,7 +136,9 @@
    "status": "monitoring",
    "started": "2026-12-17T15:37Z",
    "url": "https://stspg.io/6f2l4hk7s56j",
-   "text": "We are still monitoring the recovery. Latency continues to go down."
+   "text": "We are still monitoring the recovery. Latency continues to go down.",
+   "ended": "2026-12-17T19:06Z",
+   "hours": 3.5
   },
   {
    "key": "sp:scaleway:2sz45fppvt78",
