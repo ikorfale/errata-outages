@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T18:21Z",
+ "checked": "2026-12-17T18:51Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:supabase:01MA2MY02WW2GZ7M24PQFCYJSC",
+   "first_seen": "2026-12-17T18:51:21Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Intermittent 526 errors when connecting to projects",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-17T18:41Z",
+   "url": "https://status.supabase.com",
+   "text": "Some users are seeing 526 errors when connecting to their projects. The errors are transient and usually clear within a few minutes. We are aware of the issue and are working on a fix."
+  },
+  {
    "key": "sp:cloudflare:kd9clyqk8rp5",
    "first_seen": "2026-12-17T17:21:19Z",
    "source": "Cloudflare",
@@ -98,7 +110,9 @@
    "status": "monitoring",
    "started": "2026-12-17T17:08Z",
    "url": "https://status.openai.com",
-   "text": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve."
+   "text": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve.",
+   "ended": "2026-12-17T18:36Z",
+   "hours": 1.5
   },
   {
    "key": "sp:scaleway:lbbbfggkxmjq",
@@ -107,10 +121,10 @@
    "sector": "cloud",
    "title": "[REDIS] - [fr-par, nl-ams , pl-waw] - Instances stuck during creation",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-17T16:32Z",
    "url": "https://stspg.io/127vgjn896m8",
-   "text": "Since 16 December, creation of Redis instances may get stuck in a transient state"
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:sentry:d0kxfhw02mm9",
