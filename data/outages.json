@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T04:32Z",
+ "checked": "2026-12-17T05:48Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -123,10 +123,10 @@
    "sector": "cloud",
    "title": "[Critical] Issue with Microsoft Online Powerpoint",
    "impact": "critical",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-16T18:19Z",
    "url": "https://stspg.io/tc4rmlwp1092",
-   "text": "Remediation efforts are continuing for the issue with Microsoft Powerpoint Online. Some users may still encounter intermittent errors when opening PowerPoint files via Microsoft Online, though early signs of improvement are being observed. We will provide additional updates as they become available."
+   "text": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as needed."
   },
   {
    "key": "sp:cloudflare:p99730j8ttvg",
