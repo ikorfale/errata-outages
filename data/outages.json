@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T01:16Z",
+ "checked": "2026-12-17T02:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -300,7 +300,7 @@
    "status": "monitoring",
    "started": "2026-12-15T17:03Z",
    "url": "https://stspg.io/p4l802tp50rk",
-   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:v7x1svm4k0n6",
