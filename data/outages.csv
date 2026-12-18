@@ -1,4 +1,9 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-18T10:34Z,,,Scaleway,cloud,minor,investigating,[SERVERLESS-JOBS] [FR-PAR] triggers/schedules execution can be delayed,https://stspg.io/4k88y4t51cdv,"We have identified an issue that may cause delays in the execution of some triggers and scheduled tasks.
+
+We are actively working on a fix to restore normal execution times. We will keep you informed and provide an update as soon as we have more information.
+
+We apologise for any inconvenience this may cause and appreciate your understanding.",sp:scaleway:8p828hs04hry,2026-12-18T10:40:21Z
 2026-12-18T08:54Z,2026-12-18T09:40Z,0.8,Klarna,payments,critical,investigating,One-Time Card degradation,https://stspg.io/npyxq7rxg1r9,We are currently experiencing a degradation to the one-time card in the Klarna App. We are working to restore the service as soon as possible. Thank you for your patience.,sp:klarna:7v6b1dbssm77,2026-12-18T09:09:50Z
 2026-12-18T06:34Z,2026-12-18T07:08Z,0.6,Cloudflare,cloud,minor,monitoring,Increased latency and packet loss in Mumbai and New Delhi.,https://www.cloudflarestatus.com/incidents/2m7q8p369qhi,A fix has been implemented and we are monitoring the results.,sp:cloudflare:2m7q8p369qhi,2026-12-18T06:38:20Z
 2026-12-18T02:52Z,2026-12-18T06:53Z,4.0,Twilio,comms,minor,monitoring,SMS Delivery Receipt Delays from Twilio to Digitel Venezuela,https://stspg.io/59xyznsg0shq,We have observed a recovery in SMS delivery receipts from Twilio to Digitel network subscribers in Venezuela and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.,sp:twilio:c8hybstqzwq3,2026-12-18T03:07:26Z
