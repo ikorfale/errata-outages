@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T03:07Z",
+ "checked": "2026-12-18T03:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -98,7 +98,9 @@
    "status": "monitoring",
    "started": "2026-12-18T01:36Z",
    "url": "https://stspg.io/7q3s6tbytb3j",
-   "text": "Our engineers have mitigated the issue and are monitoring system performance. Access to the Voice Log Archives page in Console is returning to normal, and the archive table is loading again for customers. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Access to the Voice Log Archives page in Console is returning to normal, and the archive table is loading again for customers. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-18T03:22Z",
+   "hours": 1.8
   },
   {
    "key": "sp:zoom:n6t0tqnx4cvd",
@@ -162,7 +164,9 @@
    "status": "monitoring",
    "started": "2026-12-17T18:41Z",
    "url": "https://status.supabase.com",
-   "text": "The fix has been rolled out to all regions, and we are monitoring the situation now."
+   "text": "The fix has been rolled out to all regions, and we are monitoring the situation now.",
+   "ended": "2026-12-18T03:22Z",
+   "hours": 8.7
   },
   {
    "key": "sp:supabase:01MA2ZK3KQ2T2N9DRQD9PF7P3T",
@@ -555,10 +559,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-15T17:48Z",
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "text": "We continue to work with our underlying vendor on an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159.) As a workaround, users can switch to the Chrome web client while we continue working toward a permanent fix.\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you fo"
+   "text": "The subset of Windows client users that were impacted by the recent Microsoft WebView2 Edge update (version 159). Our underlying vendor, Microsoft, has released the latest version, 159.0.4402.70, which fixes the ZCC white screen / accept call issue. The update will be rolled out gradually to all global users within 36 hours.\n\nCustomers who wish to receive the update sooner can manually download an"
   },
   {
    "key": "sp:vercel:k7gbhq72cbbr",
