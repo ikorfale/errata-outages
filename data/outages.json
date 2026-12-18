@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T00:07Z",
+ "checked": "2026-12-18T00:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -98,7 +98,9 @@
    "status": "monitoring",
    "started": "2026-12-17T22:35Z",
    "url": "https://status.supabase.com",
-   "text": "Upon further investigation, we’ve determined that the deployment we initially suspected was not related to this incident. The issue originated with an external infrastructure provider and was not caused by a Supabase deployment. Dashboard access has recovered, and we are continuing to monitor for any further issues."
+   "text": "Upon further investigation, we’ve determined that the deployment we initially suspected was not related to this incident. The issue originated with an external infrastructure provider and was not caused by a Supabase deployment. Dashboard access has recovered, and we are continuing to monitor for any further issues.",
+   "ended": "2026-12-18T00:22Z",
+   "hours": 1.8
   },
   {
    "key": "sp:twilio:h27bfrc0pgmr",
@@ -122,7 +124,7 @@
    "status": "identified",
    "started": "2026-12-17T18:41Z",
    "url": "https://status.supabase.com",
-   "text": "The fix has been tested successfully, and we are beginning to roll it out across regions. We will post another update once the rollout is complete."
+   "text": "The fix is rolling out successfully across regions, and we are continuing the deployment. We expect the rollout to take a few more hours to complete. We will provide another update once it has been fully deployed."
   },
   {
    "key": "sp:supabase:01MA2ZK3KQ2T2N9DRQD9PF7P3T",
@@ -518,7 +520,7 @@
    "status": "identified",
    "started": "2026-12-15T17:48Z",
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "text": "We are continuing to work on a fix for this issue."
+   "text": "We continue to work with our underlying vendor on an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159.) As a workaround, users can switch to the Chrome web client while we continue working toward a permanent fix.\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you fo"
   },
   {
    "key": "sp:vercel:k7gbhq72cbbr",
