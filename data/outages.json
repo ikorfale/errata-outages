@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T23:07Z",
+ "checked": "2026-12-18T00:07Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,7 @@
    "status": "investigating",
    "started": "2026-12-17T22:55Z",
    "url": "https://stspg.io/qfhm4c6zjtyl",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:supabase:01MA32A38W24ZT8BXZY26A9QX0",
