@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T13:41Z",
+ "checked": "2026-12-18T14:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:r9h42kcsrwn9",
+   "first_seen": "2026-12-18T14:11:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[WEBHOSTING] Some platforms webs are unreacheable",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-18T14:01Z",
+   "url": "https://stspg.io/zx02g2gy4v54",
+   "text": "At 14:30:  We detected that some web platforms are unreacheable and are investigating to fix."
+  },
+  {
    "key": "sp:coinbase:wqgxnggqfm38",
    "first_seen": "2026-12-18T13:11:19Z",
    "source": "Coinbase",
@@ -124,7 +136,9 @@
    "status": "monitoring",
    "started": "2026-12-18T11:20Z",
    "url": "https://stspg.io/076m5t1rlvnj",
-   "text": "Our engineers have mitigated the issue and are monitoring system performance. Delivery status updates for SMS messages sent between Twilio numbers in different regions are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Delivery status updates for SMS messages sent between Twilio numbers in different regions are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-18T14:11Z",
+   "hours": 2.9
   },
   {
    "key": "sp:coinbase:tj28vdjjnpky",
