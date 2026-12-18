@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T01:07Z",
+ "checked": "2026-12-18T02:07Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,16 +77,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:63cnwf7b411l",
+   "first_seen": "2026-12-18T01:37:24Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Log Archive Files in Console Unavailable",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-18T01:36Z",
+   "url": "https://stspg.io/7q3s6tbytb3j",
+   "text": "We have identified the issue of users being unable to load Voice Log Archive Files in Console. Customers may see an error message instead of the archive table while viewing the Voice Log Archives page. We are working toward a fix. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:zoom:n6t0tqnx4cvd",
    "first_seen": "2026-12-18T00:52:23Z",
    "source": "Zoom",
    "sector": "comms",
    "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-18T00:48Z",
    "url": "https://stspg.io/vj2qm6rfhj96",
-   "text": "We are currently investigating a Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+   "text": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team is actively working with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
   },
   {
    "key": "sp:twilio:8nd48zzlslsb",
@@ -98,7 +110,7 @@
    "status": "investigating",
    "started": "2026-12-17T22:55Z",
    "url": "https://stspg.io/qfhm4c6zjtyl",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:supabase:01MA32A38W24ZT8BXZY26A9QX0",
@@ -133,10 +145,10 @@
    "sector": "cloud",
    "title": "Intermittent 526 errors when connecting to projects",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-17T18:41Z",
    "url": "https://status.supabase.com",
-   "text": "The fix is rolling out successfully across regions, and we are continuing the deployment. We expect the rollout to take a few more hours to complete. We will provide another update once it has been fully deployed."
+   "text": "The fix has been rolled out to all regions, and we are monitoring the situation now."
   },
   {
    "key": "sp:supabase:01MA2ZK3KQ2T2N9DRQD9PF7P3T",
