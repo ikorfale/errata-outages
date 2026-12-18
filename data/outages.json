@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T15:11Z",
+ "checked": "2026-12-18T15:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:dropbox:7m184t13hrw5",
+   "first_seen": "2026-12-18T15:56:23Z",
+   "source": "Dropbox",
+   "sector": "cloud",
+   "title": "Dropbox Chat is not working as expected for some users",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-18T15:52Z",
+   "url": "https://stspg.io/cwqhlcdx6zyx",
+   "text": "We are currently investigating this issue."
+  },
+  {
+   "key": "sp:anthropic:2bh29nlrjdcv",
+   "first_seen": "2026-12-18T15:41:23Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-18T15:27Z",
+   "url": "https://stspg.io/k6r9sjm5jcsg",
+   "text": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery."
+  },
   {
    "key": "sp:scaleway:r9h42kcsrwn9",
    "first_seen": "2026-12-18T14:11:21Z",
@@ -1071,7 +1095,9 @@
    "status": "monitoring",
    "started": "2026-12-14T10:19Z",
    "url": "https://stspg.io/5bq8cdyrypqs",
-   "text": "New improvements have been implemented that should restore the service to its optimal performance level. We are monitoring their effect and will keep a close watch throughout the day. Next update as soon as results are confirmed."
+   "text": "New improvements have been implemented that should restore the service to its optimal performance level. We are monitoring their effect and will keep a close watch throughout the day. Next update as soon as results are confirmed.",
+   "ended": "2026-12-18T15:56Z",
+   "hours": 101.6
   },
   {
    "key": "sp:zoom:19x7tlf7cnb8",
