@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T10:40Z",
+ "checked": "2026-12-18T11:40Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,20 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:coinbase:tj28vdjjnpky",
+   "first_seen": "2026-12-18T11:10:40Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Delayed Sends and Receives - Solana",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-18T11:04Z",
+   "url": "https://stspg.io/cpbbmx0hc8zs",
+   "text": "We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Your funds are safe.",
+   "ended": "2026-12-18T11:25Z",
+   "hours": 0.4
+  },
   {
    "key": "sp:scaleway:8p828hs04hry",
    "first_seen": "2026-12-18T10:40:21Z",
