@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T16:56Z",
+ "checked": "2026-12-18T18:12Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -64,6 +64,7 @@
   "Netlify",
   "OpenAI",
   "Plaid",
+  "Render",
   "Scaleway",
   "Selectel",
   "Sentry",
@@ -76,6 +77,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:cc6v5zjh8c3l",
+   "first_seen": "2026-12-18T17:57:20Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[PL-WAW][Container Registry namespaces] erroneously marked as deleted in pl-waw",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-18T17:51Z",
+   "url": "https://stspg.io/cb26x427w6zh",
+   "text": "We are investigating an issue affecting Container Registry namespaces in the pl-waw region, which are erroneously marked as deleted due to an API issue. No data loss has been identified and only the displayed status of namespaces and images is affected. Our teams are currently restoring the correct status of the affected namespaces and images, and we will provide another update as soon as the rest"
+  },
+  {
+   "key": "sp:render:lylmjyylqr15",
+   "first_seen": "2026-12-18T17:42:20Z",
+   "source": "Render",
+   "sector": "cloud",
+   "title": "Free services not spinning up and delayed deploys for new free services",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-18T17:31Z",
+   "url": "https://stspg.io/74bkrv53bphc",
+   "text": "We are continuing to investigate this issue."
+  },
   {
    "key": "sp:openai:01MA4ZBEKATQ731FN6HPE08YQ9",
    "first_seen": "2026-12-18T16:26:24Z",
@@ -135,10 +160,10 @@
    "sector": "cloud",
    "title": "[WEBHOSTING] Some platforms webs are unreacheable",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-18T14:01Z",
    "url": "https://stspg.io/zx02g2gy4v54",
-   "text": "At 14:30:  We detected that some web platforms are unreacheable and are investigating to fix."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:coinbase:wqgxnggqfm38",
@@ -178,7 +203,7 @@
    "status": "identified",
    "started": "2026-12-18T11:50Z",
    "url": "https://stspg.io/zbrxcnzrgn0k",
-   "text": "We have successfully identified the root cause affecting service degradation affecting Zoom Simulive Webinar. \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "Our team continue to actively work on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
   },
   {
    "key": "sp:twilio:z7fbx3jvcxhs",
@@ -370,7 +395,9 @@
    "status": "identified",
    "started": "2026-12-17T17:15Z",
    "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-   "text": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2–10 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed."
+   "text": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2–10 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed.",
+   "ended": "2026-12-18T17:27Z",
+   "hours": 24.2
   },
   {
    "key": "sp:openai:01MA2FKGW2GF5JCKBP5WPB5PNC",
