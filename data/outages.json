@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T05:22Z",
+ "checked": "2026-12-18T06:23Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -109,10 +109,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-18T00:48Z",
    "url": "https://stspg.io/vj2qm6rfhj96",
-   "text": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team continues to work with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "The issue affecting subset of users in Argentina with outbound calling has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
   },
   {
    "key": "sp:twilio:8nd48zzlslsb",
@@ -272,7 +272,9 @@
    "status": "monitoring",
    "started": "2026-12-17T12:29Z",
    "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-18T05:37Z",
+   "hours": 17.1
   },
   {
    "key": "sp:kraken:k16r5rfykk3v",
