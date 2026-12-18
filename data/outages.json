@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T12:41Z",
+ "checked": "2026-12-18T13:41Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,32 @@
  ],
  "incidents": [
   {
+   "key": "sp:coinbase:wqgxnggqfm38",
+   "first_seen": "2026-12-18T13:11:19Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-18T12:58Z",
+   "url": "https://stspg.io/0cdhvbxs0c8k",
+   "text": "We are aware that customers may be unable to complete Base DEX trades, borrow actions, lending actions, and Collectibles actions at this time. Customers may see a transaction error. Our team is investigating this issue and will provide an update. Your funds are safe.",
+   "ended": "2026-12-18T13:41Z",
+   "hours": 0.7
+  },
+  {
+   "key": "sp:scaleway:gr819fhl2148",
+   "first_seen": "2026-12-18T12:56:19Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[FR-PAR] [DC2] Issues in room s202a + s202b",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-18T12:55Z",
+   "url": "https://stspg.io/vzqxp5x1tkn2",
+   "text": "The incident was caused by a very short power loss, which triggered the power breaker in some racks.\n\nDedibox servers were also affected."
+  },
+  {
    "key": "sp:zoom:83qcp5krjj71",
    "first_seen": "2026-12-18T11:56:17Z",
    "source": "Zoom",
@@ -93,12 +119,12 @@
    "first_seen": "2026-12-18T11:56:17Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Messaging Delivery Status Issues",
+   "title": "Messaging Delivery Status Information Issues",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-18T11:20Z",
    "url": "https://stspg.io/076m5t1rlvnj",
-   "text": "We have identified the issue of missing delivery status information for some SMS messages in Messaging. We are working toward a fix. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Delivery status updates for SMS messages sent between Twilio numbers in different regions are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:coinbase:tj28vdjjnpky",
