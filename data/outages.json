@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T03:22Z",
+ "checked": "2026-12-18T04:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,7 @@
    "status": "identified",
    "started": "2026-12-18T02:52Z",
    "url": "https://stspg.io/59xyznsg0shq",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Digitel network subscribers in Venezuela. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Digitel network subscribers in Venezuela. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:63cnwf7b411l",
@@ -562,7 +562,7 @@
    "status": "monitoring",
    "started": "2026-12-15T17:48Z",
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "text": "The subset of Windows client users that were impacted by the recent Microsoft WebView2 Edge update (version 159). Our underlying vendor, Microsoft, has released the latest version, 159.0.4402.70, which fixes the ZCC white screen / accept call issue. The update will be rolled out gradually to all global users within 36 hours.\n\nCustomers who wish to receive the update sooner can manually download an"
+   "text": "A subset of Windows client users were affected by a recent Microsoft Edge WebView2 update (version 159). Microsoft has since released version 159.0.4402.70, which resolves the Zoom Contact Center white screen and call acceptance issue. This updated version will be gradually rolled out to all Windows users worldwide within 36 hours.\n\nCustomers who want to receive the update sooner can manually down"
   },
   {
    "key": "sp:vercel:k7gbhq72cbbr",
