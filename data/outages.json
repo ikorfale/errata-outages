@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T06:23Z",
+ "checked": "2026-12-18T07:24Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,20 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:2m7q8p369qhi",
+   "first_seen": "2026-12-18T06:38:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased latency and packet loss in Mumbai and New Delhi.",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-18T06:34Z",
+   "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-18T07:08Z",
+   "hours": 0.6
+  },
+  {
    "key": "sp:twilio:c8hybstqzwq3",
    "first_seen": "2026-12-18T03:07:26Z",
    "source": "Twilio",
@@ -86,7 +100,9 @@
    "status": "monitoring",
    "started": "2026-12-18T02:52Z",
    "url": "https://stspg.io/59xyznsg0shq",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Digitel network subscribers in Venezuela and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Digitel network subscribers in Venezuela and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-18T06:53Z",
+   "hours": 4.0
   },
   {
    "key": "sp:twilio:63cnwf7b411l",
@@ -112,7 +128,9 @@
    "status": "monitoring",
    "started": "2026-12-18T00:48Z",
    "url": "https://stspg.io/vj2qm6rfhj96",
-   "text": "The issue affecting subset of users in Argentina with outbound calling has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+   "text": "The issue affecting subset of users in Argentina with outbound calling has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-18T06:38Z",
+   "hours": 5.8
   },
   {
    "key": "sp:twilio:8nd48zzlslsb",
@@ -124,7 +142,9 @@
    "status": "monitoring",
    "started": "2026-12-17T22:55Z",
    "url": "https://stspg.io/qfhm4c6zjtyl",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Bolivia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Bolivia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-18T06:38Z",
+   "hours": 7.7
   },
   {
    "key": "sp:supabase:01MA32A38W24ZT8BXZY26A9QX0",
