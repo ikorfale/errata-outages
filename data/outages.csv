@@ -1,4 +1,10 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-18T11:50Z,,,Zoom,comms,minor,identified,Service Degradation Affecting Zoom Simulive Webinar,https://stspg.io/zbrxcnzrgn0k,"We have successfully identified the root cause affecting service degradation affecting Zoom Simulive Webinar. 
+
+Our team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. 
+
+Thank you for your patience.",sp:zoom:83qcp5krjj71,2026-12-18T11:56:17Z
+2026-12-18T11:20Z,,,Twilio,comms,minor,identified,Messaging Delivery Status Issues,https://stspg.io/076m5t1rlvnj,We have identified the issue of missing delivery status information for some SMS messages in Messaging. We are working toward a fix. We will provide another update in 1 hour or as soon as more information becomes available.,sp:twilio:z7fbx3jvcxhs,2026-12-18T11:56:17Z
 2026-12-18T11:04Z,2026-12-18T11:25Z,0.4,Coinbase,crypto,minor,investigating,Delayed Sends and Receives - Solana,https://stspg.io/cpbbmx0hc8zs,"We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Your funds are safe.",sp:coinbase:tj28vdjjnpky,2026-12-18T11:10:40Z
 2026-12-18T10:34Z,,,Scaleway,cloud,minor,investigating,[SERVERLESS-JOBS] [FR-PAR] triggers/schedules execution can be delayed,https://stspg.io/4k88y4t51cdv,"We have identified an issue that may cause delays in the execution of some triggers and scheduled tasks.
 
