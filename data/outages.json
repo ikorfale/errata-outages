@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T09:09Z",
+ "checked": "2026-12-18T09:40Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -86,7 +86,9 @@
    "status": "investigating",
    "started": "2026-12-18T08:54Z",
    "url": "https://stspg.io/npyxq7rxg1r9",
-   "text": "We are currently experiencing a degradation to the one-time card in the Klarna App. We are working to restore the service as soon as possible. Thank you for your patience."
+   "text": "We are currently experiencing a degradation to the one-time card in the Klarna App. We are working to restore the service as soon as possible. Thank you for your patience.",
+   "ended": "2026-12-18T09:40Z",
+   "hours": 0.8
   },
   {
    "key": "sp:cloudflare:2m7q8p369qhi",
@@ -250,7 +252,9 @@
    "status": "monitoring",
    "started": "2026-12-17T16:32Z",
    "url": "https://stspg.io/127vgjn896m8",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-18T09:25Z",
+   "hours": 16.9
   },
   {
    "key": "sp:sentry:d0kxfhw02mm9",
