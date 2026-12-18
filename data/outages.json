@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T15:56Z",
+ "checked": "2026-12-18T16:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:openai:01MA4ZBEKATQ731FN6HPE08YQ9",
+   "first_seen": "2026-12-18T16:26:24Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-18T16:21Z",
+   "url": "https://status.openai.com",
+   "text": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more."
+  },
+  {
+   "key": "sp:kraken:fkjkkrz49fnl",
+   "first_seen": "2026-12-18T16:11:23Z",
+   "source": "Kraken",
+   "sector": "crypto",
+   "title": "Intermittent Trading Issues for Some US Equities and xStocks",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-18T16:06Z",
+   "url": "https://stspg.io/9hp352djzq33",
+   "text": "We’re investigating an issue that may prevent customers from buying or selling some US equities and xStocks. We’ll share an update as more information becomes available."
+  },
+  {
    "key": "sp:dropbox:7m184t13hrw5",
    "first_seen": "2026-12-18T15:56:23Z",
    "source": "Dropbox",
@@ -86,7 +110,9 @@
    "status": "investigating",
    "started": "2026-12-18T15:52Z",
    "url": "https://stspg.io/cwqhlcdx6zyx",
-   "text": "We are currently investigating this issue."
+   "text": "We are currently investigating this issue.",
+   "ended": "2026-12-18T16:56Z",
+   "hours": 1.1
   },
   {
    "key": "sp:anthropic:2bh29nlrjdcv",
@@ -98,7 +124,9 @@
    "status": "monitoring",
    "started": "2026-12-18T15:27Z",
    "url": "https://stspg.io/k6r9sjm5jcsg",
-   "text": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery."
+   "text": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery.",
+   "ended": "2026-12-18T16:11Z",
+   "hours": 0.7
   },
   {
    "key": "sp:scaleway:r9h42kcsrwn9",
@@ -136,7 +164,9 @@
    "status": "monitoring",
    "started": "2026-12-18T12:55Z",
    "url": "https://stspg.io/vzqxp5x1tkn2",
-   "text": "The incident was caused by a very short power loss, which triggered the power breaker in some racks.\n\nDedibox servers were also affected."
+   "text": "The incident was caused by a very short power loss, which triggered the power breaker in some racks.\n\nDedibox servers were also affected.",
+   "ended": "2026-12-18T16:41Z",
+   "hours": 3.8
   },
   {
    "key": "sp:zoom:83qcp5krjj71",
