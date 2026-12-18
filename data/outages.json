@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T20:13Z",
+ "checked": "2026-12-18T21:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,12 @@
    "sector": "ai",
    "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-18T19:57Z",
    "url": "https://status.openai.com",
-   "text": "We’re continuing to investigate issues affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Calls to Dots may fail to connect, and incoming email to Dots and some notifications may be delayed.\n\nMobile subscription changes, including plan changes and cancellations, may take longer to appear in ChatGPT. Enterp"
+   "text": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.",
+   "ended": "2026-12-18T20:58Z",
+   "hours": 1.0
   },
   {
    "key": "sp:wise:wky4mrdj14kg",
@@ -107,11 +109,11 @@
    "source": "Scaleway",
    "sector": "cloud",
    "title": "[PL-WAW][Container Registry namespaces] erroneously marked as deleted in pl-waw",
-   "impact": "minor",
+   "impact": "critical",
    "status": "identified",
    "started": "2026-12-18T17:51Z",
    "url": "https://stspg.io/cb26x427w6zh",
-   "text": "We are continuing to work on a fix for this issue."
+   "text": "We are investigating an issue affecting Container Registry. Images are not accessible anymore, investigation in progress."
   },
   {
    "key": "sp:render:lylmjyylqr15",
@@ -119,7 +121,7 @@
    "source": "Render",
    "sector": "cloud",
    "title": "Free services not spinning up and delayed deploys for new free services",
-   "impact": "major",
+   "impact": "minor",
    "status": "investigating",
    "started": "2026-12-18T17:31Z",
    "url": "https://stspg.io/74bkrv53bphc",
@@ -130,14 +132,14 @@
    "first_seen": "2026-12-18T16:26:24Z",
    "source": "OpenAI",
    "sector": "ai",
-   "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+   "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
    "impact": "minor",
    "status": "investigating",
    "started": "2026-12-18T16:21Z",
    "url": "https://status.openai.com",
    "text": "We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more.",
-   "ended": "2026-12-18T18:43Z",
-   "hours": 2.4
+   "ended": "2026-12-18T20:43Z",
+   "hours": 4.4
   },
   {
    "key": "sp:kraken:fkjkkrz49fnl",
@@ -149,7 +151,9 @@
    "status": "investigating",
    "started": "2026-12-18T16:06Z",
    "url": "https://stspg.io/9hp352djzq33",
-   "text": "We’re investigating an issue that may prevent customers from buying or selling some US equities and xStocks. We’ll share an update as more information becomes available."
+   "text": "We’re investigating an issue that may prevent customers from buying or selling some US equities and xStocks. We’ll share an update as more information becomes available.",
+   "ended": "2026-12-18T20:28Z",
+   "hours": 4.4
   },
   {
    "key": "sp:dropbox:7m184t13hrw5",
@@ -229,7 +233,9 @@
    "status": "identified",
    "started": "2026-12-18T11:50Z",
    "url": "https://stspg.io/zbrxcnzrgn0k",
-   "text": "Our team continue to actively work on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "Our team continue to actively work on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
+   "ended": "2026-12-18T20:43Z",
+   "hours": 8.9
   },
   {
    "key": "sp:twilio:z7fbx3jvcxhs",
