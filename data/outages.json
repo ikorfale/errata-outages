@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T08:24Z",
+ "checked": "2026-12-18T09:09Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -76,6 +76,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:klarna:7v6b1dbssm77",
+   "first_seen": "2026-12-18T09:09:50Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "One-Time Card degradation",
+   "impact": "critical",
+   "status": "investigating",
+   "started": "2026-12-18T08:54Z",
+   "url": "https://stspg.io/npyxq7rxg1r9",
+   "text": "We are currently experiencing a degradation to the one-time card in the Klarna App. We are working to restore the service as soon as possible. Thank you for your patience."
+  },
   {
    "key": "sp:cloudflare:2m7q8p369qhi",
    "first_seen": "2026-12-18T06:38:20Z",
@@ -1396,7 +1408,9 @@
    "status": "investigating",
    "started": "2026-12-11T08:16Z",
    "url": "https://stspg.io/9bhx8bb7kdnz",
-   "text": "Network Device holding RPN connectivity in DC3 Room 4-4 Rack D14 is faulty since 07:35 UTC. \nTeam are currently investigating the root cause and will proceed to resolve the issue ASAP"
+   "text": "Network Device holding RPN connectivity in DC3 Room 4-4 Rack D14 is faulty since 07:35 UTC. \nTeam are currently investigating the root cause and will proceed to resolve the issue ASAP",
+   "ended": "2026-12-18T08:54Z",
+   "hours": 168.6
   },
   {
    "key": "sp:twilio:2wqtj4gw1tkx",
@@ -1503,10 +1517,10 @@
    "sector": "cloud",
    "title": "[Dedibox VPS] - La Paz - Location down due to hardware issues",
    "impact": "major",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-10T15:12Z",
    "url": "https://stspg.io/4l770f7c43d8",
-   "text": "Following a maintenance in La Paz, Bolivia, faulty hardware was found, the team is doing its best to source the required pieces to restore service to that location"
+   "text": "We have received additional details from our infrastructure provider regarding the outage in La Paz, Bolivia. The facility remains powered off with no ETA for restoration, it could take several days. This is an extremely rare incident, and we will share further updates as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:fcxza02y1yhq",
@@ -1924,7 +1938,9 @@
    "status": "monitoring",
    "started": "2026-12-09T08:40Z",
    "url": "https://stspg.io/3fxwxmd3kdyy",
-   "text": "A fix was made at 9:32 a.m.\nWe are monitoring the situation."
+   "text": "A fix was made at 9:32 a.m.\nWe are monitoring the situation.",
+   "ended": "2026-12-18T08:54Z",
+   "hours": 216.2
   },
   {
    "key": "sp:twilio:4b8xxyq2j3p5",
@@ -2748,7 +2764,9 @@
    "status": "investigating",
    "started": "2026-12-04T10:35Z",
    "url": "https://stspg.io/pdhjk44w6rkv",
-   "text": "A problem has been detected with a public network switch in room S101, rack K31 in DC2, causing public connectivity loss. Our technical teams are actively troubleshooting to restore service."
+   "text": "A problem has been detected with a public network switch in room S101, rack K31 in DC2, causing public connectivity loss. Our technical teams are actively troubleshooting to restore service.",
+   "ended": "2026-12-18T08:54Z",
+   "hours": 334.3
   },
   {
    "key": "sp:cloudflare:7a387ufsxmo3",
@@ -3986,7 +4004,9 @@
    "status": "investigating",
    "started": "2026-11-29T18:26Z",
    "url": "https://stspg.io/b8gt4p45tw18",
-   "text": "Switchs has been replaced, all servers have been reconnected properly."
+   "text": "Switchs has been replaced, all servers have been reconnected properly.",
+   "ended": "2026-12-18T08:54Z",
+   "hours": 446.5
   },
   {
    "key": "sp:scaleway:zjql86lpd74l",
