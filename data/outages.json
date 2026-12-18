@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T02:07Z",
+ "checked": "2026-12-18T03:07Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,16 +77,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:c8hybstqzwq3",
+   "first_seen": "2026-12-18T03:07:26Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Receipt Delays from Twilio to Digitel Venezuela",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-18T02:52Z",
+   "url": "https://stspg.io/59xyznsg0shq",
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Digitel network subscribers in Venezuela. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:63cnwf7b411l",
    "first_seen": "2026-12-18T01:37:24Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Log Archive Files in Console Unavailable",
+   "title": "Voice Log Archive Errors in Console",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-18T01:36Z",
    "url": "https://stspg.io/7q3s6tbytb3j",
-   "text": "We have identified the issue of users being unable to load Voice Log Archive Files in Console. Customers may see an error message instead of the archive table while viewing the Voice Log Archives page. We are working toward a fix. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Our engineers have mitigated the issue and are monitoring system performance. Access to the Voice Log Archives page in Console is returning to normal, and the archive table is loading again for customers. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:zoom:n6t0tqnx4cvd",
@@ -98,7 +110,7 @@
    "status": "identified",
    "started": "2026-12-18T00:48Z",
    "url": "https://stspg.io/vj2qm6rfhj96",
-   "text": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team is actively working with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team continues to work with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
   },
   {
    "key": "sp:twilio:8nd48zzlslsb",
@@ -136,7 +148,9 @@
    "status": "monitoring",
    "started": "2026-12-17T21:49Z",
    "url": "https://stspg.io/9xfjnrc1y70d",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-18T02:37Z",
+   "hours": 4.8
   },
   {
    "key": "sp:supabase:01MA2MY02WW2GZ7M24PQFCYJSC",
@@ -171,10 +185,10 @@
    "sector": "cloud",
    "title": "Increased HTTP Response Times",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-17T17:15Z",
    "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-   "text": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
+   "text": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2–10 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed."
   },
   {
    "key": "sp:openai:01MA2FKGW2GF5JCKBP5WPB5PNC",
