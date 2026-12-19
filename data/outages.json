@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T03:14Z",
+ "checked": "2026-12-19T04:14Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:zoom:my0j4p2w7cvb",
+   "first_seen": "2026-12-19T03:44:21Z",
+   "source": "Zoom",
+   "sector": "comms",
+   "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-19T03:43Z",
+   "url": "https://stspg.io/q1tnngyfdf50",
+   "text": "We have successfully identified the root cause affecting Zoom Contact Center Chat messages \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+  },
   {
    "key": "sp:gemini:x5ks6xgbbfqb",
    "first_seen": "2026-12-18T23:13:24Z",
