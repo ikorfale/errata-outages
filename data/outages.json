@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T00:43Z",
+ "checked": "2026-12-19T01:43Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -82,12 +82,12 @@
    "first_seen": "2026-12-18T23:13:24Z",
    "source": "Gemini (exchange)",
    "sector": "crypto",
-   "title": "Credit Card - Features and Purchases Degraded Performance",
+   "title": "Credit Card - Features and Purchases - Monitoring Fix",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-18T23:01Z",
    "url": "https://stspg.io/33j4072y6d5r",
-   "text": "We are aware some features of the credit card, including purchases, are not working as expected at this time. We are working to restore service as soon as possible. We will be sure to provide updates on this page as they become available."
+   "text": "We have implemented a fix, and Gemini Credit Card features and purchases should now be working normally. However, some customers may see pending charges from declined purchases between 4:50 and 6:10pm ET. We’re looking into these, and will update this page once more information is available."
   },
   {
    "key": "sp:openai:01MA5BNV2RZZF6BR4WXDGV5ECD",
