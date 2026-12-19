@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T10:45Z",
+ "checked": "2026-12-19T11:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:ljwq587vj32v",
+   "first_seen": "2026-12-19T11:30:25Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[WEBHOSTING] - FTP connection KO",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-19T11:21Z",
+   "url": "https://stspg.io/39fvf1nngmgn",
+   "text": "We are currently experiencing issues with FTP connections from the host.\n\nOur team is currently investigating the situation, we will provide further updates as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:6r6y9897tqhd",
    "first_seen": "2026-12-19T06:45:18Z",
