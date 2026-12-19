@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T05:14Z",
+ "checked": "2026-12-19T06:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:akamai:mm700sfvwmhv",
+   "first_seen": "2026-12-19T06:00:17Z",
+   "source": "Akamai",
+   "sector": "cloud",
+   "title": "Issues with Application Load Balancer (ALB) configuration activations",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-19T05:57Z",
+   "url": "https://stspg.io/zd7jrvxscrwq",
+   "text": "We are investigating an issue with Application Load Balancer (ALB) related to configuration activations in pending state. We are actively investigating the issue and will provide another update within the next 60 minutes. We will soon be posting more details for customers and partners with a valid Control Center login at https://community.akamai.com/customers/s/group/0F90f000000DFgx/service-incide"
+  },
+  {
+   "key": "sp:twilio:ctt3y4fd1702",
+   "first_seen": "2026-12-19T05:44:32Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-19T05:39Z",
+   "url": "https://stspg.io/5lmhy3mscgr3",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:x5ycyxnt2byq",
    "first_seen": "2026-12-19T04:59:31Z",
    "source": "Twilio",
@@ -87,7 +111,9 @@
    "status": "monitoring",
    "started": "2026-12-19T04:53Z",
    "url": "https://stspg.io/85xf77pxm995",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Freedom network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Freedom network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-19T06:00Z",
+   "hours": 1.1
   },
   {
    "key": "sp:zoom:my0j4p2w7cvb",
