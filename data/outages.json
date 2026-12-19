@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T16:00Z",
+ "checked": "2026-12-19T17:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
@@ -125,7 +125,9 @@
    "status": "monitoring",
    "started": "2026-12-19T06:42Z",
    "url": "https://stspg.io/ptnjcr3jkzml",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Celcom network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Celcom network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-19T16:45Z",
+   "hours": 10.1
   },
   {
    "key": "sp:akamai:mm700sfvwmhv",
@@ -193,7 +195,9 @@
    "status": "monitoring",
    "started": "2026-12-18T23:01Z",
    "url": "https://stspg.io/33j4072y6d5r",
-   "text": "We have implemented a fix, and Gemini Credit Card features and purchases should now be working normally. However, some customers may see pending charges from declined purchases between 4:50 and 6:10pm ET. We’re looking into these, and will update this page once more information is available."
+   "text": "We have implemented a fix, and Gemini Credit Card features and purchases should now be working normally. However, some customers may see pending charges from declined purchases between 4:50 and 6:10pm ET. We’re looking into these, and will update this page once more information is available.",
+   "ended": "2026-12-19T16:15Z",
+   "hours": 17.2
   },
   {
    "key": "sp:openai:01MA5BNV2RZZF6BR4WXDGV5ECD",
