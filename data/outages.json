@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T06:30Z",
+ "checked": "2026-12-19T07:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,16 +78,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:6r6y9897tqhd",
+   "first_seen": "2026-12-19T06:45:18Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-19T06:42Z",
+   "url": "https://stspg.io/ptnjcr3jkzml",
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:akamai:mm700sfvwmhv",
    "first_seen": "2026-12-19T06:00:17Z",
    "source": "Akamai",
    "sector": "cloud",
    "title": "Issues with Application Load Balancer (ALB) configuration activations",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-19T05:57Z",
    "url": "https://stspg.io/zd7jrvxscrwq",
-   "text": "We are investigating an issue with Application Load Balancer (ALB) related to configuration activations in pending state. We are actively investigating the issue and will provide another update within the next 60 minutes. We will soon be posting more details for customers and partners with a valid Control Center login at https://community.akamai.com/customers/s/group/0F90f000000DFgx/service-incide"
+   "text": "We have implemented a fix for this issue as of 06:15 UTC on 19 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001mN7XrCAK. We will continue to monitor to ensure that the impact has been fully mitigated."
   },
   {
    "key": "sp:twilio:ctt3y4fd1702",
@@ -99,7 +111,7 @@
    "status": "identified",
    "started": "2026-12-19T05:39Z",
    "url": "https://stspg.io/5lmhy3mscgr3",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:x5ycyxnt2byq",
