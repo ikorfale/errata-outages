@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T07:30Z",
+ "checked": "2026-12-19T08:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,7 @@
    "status": "identified",
    "started": "2026-12-19T06:42Z",
    "url": "https://stspg.io/ptnjcr3jkzml",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:akamai:mm700sfvwmhv",
@@ -99,7 +99,9 @@
    "status": "monitoring",
    "started": "2026-12-19T05:57Z",
    "url": "https://stspg.io/zd7jrvxscrwq",
-   "text": "We have implemented a fix for this issue as of 06:15 UTC on 19 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001mN7XrCAK. We will continue to monitor to ensure that the impact has been fully mitigated."
+   "text": "We have implemented a fix for this issue as of 06:15 UTC on 19 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001mN7XrCAK. We will continue to monitor to ensure that the impact has been fully mitigated.",
+   "ended": "2026-12-19T07:45Z",
+   "hours": 1.8
   },
   {
    "key": "sp:twilio:ctt3y4fd1702",
@@ -186,10 +188,10 @@
    "sector": "cloud",
    "title": "[PL-WAW][Container Registry namespaces] erroneously marked as deleted in pl-waw",
    "impact": "critical",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-18T17:51Z",
    "url": "https://stspg.io/cb26x427w6zh",
-   "text": "We are continuing to work on a fix for this issue."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:render:lylmjyylqr15",
