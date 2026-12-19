@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T17:00Z",
+ "checked": "2026-12-19T18:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:anthropic:km1ylh66ddcx",
+   "first_seen": "2026-12-19T18:00:33Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Some users unable to sign in with Apple on the Claude iOS app",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-19T17:55Z",
+   "url": "https://stspg.io/l42xrw8rf59h",
+   "text": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible."
+  },
+  {
    "key": "sp:twilio:0dqqkr2kcdk8",
    "first_seen": "2026-12-19T15:45:30Z",
    "source": "Twilio",
@@ -87,7 +99,7 @@
    "status": "identified",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
