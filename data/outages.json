@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T15:15Z",
+ "checked": "2026-12-19T16:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:0dqqkr2kcdk8",
+   "first_seen": "2026-12-19T15:45:30Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-19T15:39Z",
+   "url": "https://stspg.io/frbzwytst7vp",
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:cloudflare:t5adk43k0vij",
    "first_seen": "2026-12-19T15:00:29Z",
    "source": "Cloudflare",
@@ -87,7 +99,9 @@
    "status": "investigating",
    "started": "2026-12-19T14:46Z",
    "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
-   "text": "Cloudflare is investigating delays in PagerDuty alert delivery. Some alerts may arrive up to 30 minutes later than expected. Other alert delivery methods are not affected. Cloudflare is working to restore normal delivery and will provide updates as they become available."
+   "text": "Cloudflare is investigating delays in PagerDuty alert delivery. Some alerts may arrive up to 30 minutes later than expected. Other alert delivery methods are not affected. Cloudflare is working to restore normal delivery and will provide updates as they become available.",
+   "ended": "2026-12-19T16:00Z",
+   "hours": 1.2
   },
   {
    "key": "sp:scaleway:ljwq587vj32v",
