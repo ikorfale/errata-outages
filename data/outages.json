@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T18:15Z",
+ "checked": "2026-12-19T19:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -126,6 +126,20 @@
    "started": "2026-12-19T11:21Z",
    "url": "https://stspg.io/39fvf1nngmgn",
    "text": "A fix has been implemented and we are monitoring the results."
+  },
+  {
+   "key": "sp:render:9xjsgy4dns93",
+   "first_seen": "2026-12-19T19:00:34Z",
+   "source": "Render",
+   "sector": "cloud",
+   "title": "Issues affecting service availability in Oregon",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-12-19T10:30Z",
+   "url": "https://stspg.io/6g8tqzry44js",
+   "text": "On December 19, between 10:16 and 10:22 UTC, a subset of services in the Oregon region were unavailable to public traffic. Service was restored at 10:22 UTC.",
+   "ended": "2026-12-19T10:30Z",
+   "hours": 0.0
   },
   {
    "key": "sp:twilio:6r6y9897tqhd",
