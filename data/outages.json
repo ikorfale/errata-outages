@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T06:15Z",
+ "checked": "2026-12-20T07:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -110,10 +110,10 @@
    "sector": "cloud",
    "title": "Network Performance Issues in São Paulo, Brazil",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-19T19:35Z",
    "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
-   "text": "The issue has been identified and a fix is being implemented."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:anthropic:km1ylh66ddcx",
@@ -137,7 +137,7 @@
    "status": "identified",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
