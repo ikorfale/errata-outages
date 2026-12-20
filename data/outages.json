@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T20:31Z",
+ "checked": "2026-12-20T21:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -99,7 +99,9 @@
    "status": "monitoring",
    "started": "2026-12-20T12:56Z",
    "url": "https://stspg.io/dtjq2t9z2y02",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to WOM network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to WOM network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-20T21:16Z",
+   "hours": 8.3
   },
   {
    "key": "sp:openai:01MA8FJX2WRMQ34T4AB3ATABZZ",
