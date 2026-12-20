@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T03:30Z",
+ "checked": "2026-12-20T04:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "monitoring",
    "started": "2026-12-20T01:03Z",
    "url": "https://status.openai.com",
-   "text": "We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds."
+   "text": "We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds.",
+   "ended": "2026-12-20T04:00Z",
+   "hours": 3.0
   },
   {
    "key": "spl:selectel:418300",
@@ -123,7 +125,7 @@
    "status": "investigating",
    "started": "2026-12-19T17:55Z",
    "url": "https://stspg.io/l42xrw8rf59h",
-   "text": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible."
+   "text": "Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes."
   },
   {
    "key": "sp:twilio:0dqqkr2kcdk8",
