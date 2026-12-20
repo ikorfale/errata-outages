@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T17:01Z",
+ "checked": "2026-12-20T18:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,7 @@
    "status": "identified",
    "started": "2026-12-20T12:56Z",
    "url": "https://stspg.io/dtjq2t9z2y02",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to WOM network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to WOM network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:openai:01MA8FJX2WRMQ34T4AB3ATABZZ",
