@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T19:31Z",
+ "checked": "2026-12-20T20:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:vercel:lvsvjh9pl9wm",
+   "first_seen": "2026-12-20T20:31:07Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Elevated CDN request and function errors",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-20T20:19Z",
+   "url": "https://stspg.io/hpyv3rdptmv5",
+   "text": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available."
+  },
   {
    "key": "sp:twilio:x23b19jqz34g",
    "first_seen": "2026-12-20T13:00:58Z",
