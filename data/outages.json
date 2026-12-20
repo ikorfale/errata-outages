@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T21:31Z",
+ "checked": "2026-12-20T23:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "monitoring",
    "started": "2026-12-20T20:19Z",
    "url": "https://stspg.io/hpyv3rdptmv5",
-   "text": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available."
+   "text": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available.",
+   "ended": "2026-12-20T23:31Z",
+   "hours": 3.2
   },
   {
    "key": "sp:twilio:x23b19jqz34g",
