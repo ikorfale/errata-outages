@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T00:30Z",
+ "checked": "2026-12-20T01:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:openai:01MA8FJX2WRMQ34T4AB3ATABZZ",
+   "first_seen": "2026-12-20T01:15:42Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors and latency across several APIs",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-20T01:03Z",
+   "url": "https://status.openai.com",
+   "text": "We’ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We’re continuing to monitor to confirm that the improvement holds."
+  },
+  {
+   "key": "spl:selectel:418300",
+   "first_seen": "2026-12-20T01:00:42Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "Недоступность S3 в пуле ru-3",
+   "impact": "minor",
+   "status": "issue",
+   "started": "2026-12-20T00:51Z",
+   "url": "https://selectel.live/incidents/418300",
+   "text": "В работе S3 в пуле ru-3 наблюдается недоступность бакетов.\r\nПрофильные специалисты уже в курсе проблемы и занимаются её решением.\r\nПриносим свои извинения за неудобства."
+  },
   {
    "key": "sp:cloudflare:1se6byabmz0c",
    "first_seen": "2026-12-19T19:45:35Z",
