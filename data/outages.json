@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T09:16Z",
+ "checked": "2026-12-21T11:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:jcy8q2yk8vlm",
+   "first_seen": "2026-12-21T11:31:27Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-21T11:18Z",
+   "url": "https://stspg.io/d0yqhhtl965q",
+   "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:4949qdplgtrm",
    "first_seen": "2026-12-21T02:16:14Z",
