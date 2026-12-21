@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T22:04Z",
+ "checked": "2026-12-21T23:19Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:supabase:01MADDZVT7FS53SH76SJTJAW3G",
+   "first_seen": "2026-12-21T23:16:03Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "GitHub preview branches stuck at configure",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-21T23:11Z",
+   "url": "https://status.supabase.com",
+   "text": "We are investigating an issue affecting the creation of new GitHub preview branches. Some users may experience preview branches getting stuck during setup or failing to create successfully. We are working to identify the cause and will provide updates as more information becomes available."
+  },
   {
    "key": "sp:cloudflare:afbqfnpw4xve",
    "first_seen": "2026-12-21T14:31:31Z",
