@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T01:31Z",
+ "checked": "2026-12-21T02:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:4949qdplgtrm",
+   "first_seen": "2026-12-21T02:16:14Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-21T02:09Z",
+   "url": "https://stspg.io/jhtxcb45g1zs",
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:vercel:lvsvjh9pl9wm",
    "first_seen": "2026-12-20T20:31:07Z",
@@ -4867,7 +4879,9 @@
    "status": "monitoring",
    "started": "2026-11-27T04:26Z",
    "url": "https://stspg.io/38hb8kv3kqcy",
-   "text": "We have implemented a fix for this issue as of 13:00 UTC on 17 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001hiYTECA2. We will continue to monitor to ensure that the impact has been fully mitigated."
+   "text": "We have implemented a fix for this issue as of 13:00 UTC on 17 December 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001hiYTECA2. We will continue to monitor to ensure that the impact has been fully mitigated.",
+   "ended": "2026-12-21T01:46Z",
+   "hours": 573.3
   },
   {
    "key": "sp:twilio:kv5wqlt4n24z",
