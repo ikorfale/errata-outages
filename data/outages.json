@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T15:31Z",
+ "checked": "2026-12-21T16:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -127,7 +127,9 @@
    "status": "investigating",
    "started": "2026-12-21T12:53Z",
    "url": "https://stspg.io/zp606fm1q3fj",
-   "text": "Start time: 11:00\nDuring kapsule seed clusters upgrade, kapsule apiservers/controlplane struggle to schedule correctly."
+   "text": "Start time: 11:00\nDuring kapsule seed clusters upgrade, kapsule apiservers/controlplane struggle to schedule correctly.",
+   "ended": "2026-12-21T15:46Z",
+   "hours": 2.9
   },
   {
    "key": "sp:twilio:9mzdh6m4gnh4",
@@ -260,10 +262,10 @@
    "sector": "ai",
    "title": "Some users unable to sign in with Apple on the Claude iOS app",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-19T17:55Z",
    "url": "https://stspg.io/l42xrw8rf59h",
-   "text": "Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes."
+   "text": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor."
   },
   {
    "key": "sp:twilio:0dqqkr2kcdk8",
