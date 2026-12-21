@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T18:17Z",
+ "checked": "2026-12-21T18:47Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "monitoring",
    "started": "2026-12-21T14:27Z",
    "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
-   "text": "A fix has been implemented and we are monitoring the results.\nImpact was observed between 13:35 and 13:51 UTC."
+   "text": "A fix has been implemented and we are monitoring the results.\nImpact was observed between 13:35 and 13:51 UTC.",
+   "ended": "2026-12-21T18:32Z",
+   "hours": 4.1
   },
   {
    "key": "sp:vercel:zg1kbyd1497s",
