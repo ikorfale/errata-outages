@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T14:31Z",
+ "checked": "2026-12-21T15:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,10 @@
    "sector": "cloud",
    "title": "Increased HTTP Errors in Amsterdam",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-21T14:27Z",
    "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
-   "text": "Cloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this problem. \nMore updates to follow shortly."
+   "text": "A fix has been implemented and we are monitoring the results.\nImpact was observed between 13:35 and 13:51 UTC."
   },
   {
    "key": "sp:vercel:zg1kbyd1497s",
@@ -7098,6 +7098,6 @@
    "text": "We are continuing to monitor for any further issues."
   }
  ],
- "dropped_war_words": 9,
+ "dropped_war_words": 10,
  "dropped_noise": 13
 }
