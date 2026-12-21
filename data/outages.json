@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T13:31Z",
+ "checked": "2026-12-21T14:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,46 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:afbqfnpw4xve",
+   "first_seen": "2026-12-21T14:31:31Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased HTTP Errors in Amsterdam",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-21T14:27Z",
+   "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+   "text": "Cloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this problem. \nMore updates to follow shortly."
+  },
+  {
+   "key": "sp:vercel:zg1kbyd1497s",
+   "first_seen": "2026-12-21T13:46:30Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-21T13:38Z",
+   "url": "https://stspg.io/dgfx36qnw3x5",
+   "text": "On December 21, 2026, from 10:00 to 13:00 UTC, some customers experienced elevated latency and errors when using the Vercel Blob API in Washington (iad1). Error rates have recovered, and we are monitoring the situation.",
+   "ended": "2026-12-21T14:01Z",
+   "hours": 0.4
+  },
+  {
+   "key": "sp:klarna:4427v02yw4fl",
+   "first_seen": "2026-12-21T13:46:30Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "Sign-in degradation",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-21T13:35Z",
+   "url": "https://stspg.io/bhf4zzhjnlqh",
+   "text": "We are currently experiencing a degradation to sign-in in the Klarna App and login to place purchases in Sweden. We are working to restore the service as soon as possible. Thank you for your patience.",
+   "ended": "2026-12-21T14:16Z",
+   "hours": 0.7
+  },
+  {
    "key": "sp:scaleway:mzmwwc2wztmt",
    "first_seen": "2026-12-21T13:01:30Z",
    "source": "Scaleway",
@@ -99,7 +139,9 @@
    "status": "monitoring",
    "started": "2026-12-21T12:27Z",
    "url": "https://stspg.io/nly4c3cv5drk",
-   "text": "A fix has been applied for the issue affecting the Plugins tab under Flex Contact Center settings in the New Console, and access is being restored. We are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as the issue is fully resolved."
+   "text": "A fix has been applied for the issue affecting the Plugins tab under Flex Contact Center settings in the New Console, and access is being restored. We are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as the issue is fully resolved.",
+   "ended": "2026-12-21T13:46Z",
+   "hours": 1.3
   },
   {
    "key": "sp:twilio:0y1x3804xzk4",
@@ -108,10 +150,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-21T11:52Z",
    "url": "https://stspg.io/d35vcrpqdpgf",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in Brunei Darussalam. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to network subscribers on multiple networks in Brunei Darussalam and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:jcy8q2yk8vlm",
