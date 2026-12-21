@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T23:31Z",
+ "checked": "2026-12-21T00:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -167,7 +167,7 @@
    "status": "identified",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
