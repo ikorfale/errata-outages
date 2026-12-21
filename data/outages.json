@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T16:31Z",
+ "checked": "2026-12-21T17:32Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -265,7 +265,9 @@
    "status": "monitoring",
    "started": "2026-12-19T17:55Z",
    "url": "https://stspg.io/l42xrw8rf59h",
-   "text": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor."
+   "text": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor.",
+   "ended": "2026-12-21T16:46Z",
+   "hours": 46.8
   },
   {
    "key": "sp:twilio:0dqqkr2kcdk8",
