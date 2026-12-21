@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T12:31Z",
+ "checked": "2026-12-21T13:31Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,30 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:mzmwwc2wztmt",
+   "first_seen": "2026-12-21T13:01:30Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[KUBE] - [fr-par] - apiservers unavailable during seeds upgrade",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-21T12:53Z",
+   "url": "https://stspg.io/zp606fm1q3fj",
+   "text": "Start time: 11:00\nDuring kapsule seed clusters upgrade, kapsule apiservers/controlplane struggle to schedule correctly."
+  },
+  {
+   "key": "sp:twilio:9mzdh6m4gnh4",
+   "first_seen": "2026-12-21T12:46:29Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Issues Accessing the Plugins Tab in Flex Contact Center Settings",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-21T12:27Z",
+   "url": "https://stspg.io/nly4c3cv5drk",
+   "text": "A fix has been applied for the issue affecting the Plugins tab under Flex Contact Center settings in the New Console, and access is being restored. We are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as the issue is fully resolved."
+  },
+  {
    "key": "sp:twilio:0y1x3804xzk4",
    "first_seen": "2026-12-21T12:01:28Z",
    "source": "Twilio",
@@ -87,7 +111,7 @@
    "status": "identified",
    "started": "2026-12-21T11:52Z",
    "url": "https://stspg.io/d35vcrpqdpgf",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in Brunei Darussalam. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in Brunei Darussalam. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:jcy8q2yk8vlm",
@@ -99,7 +123,7 @@
    "status": "monitoring",
    "started": "2026-12-21T11:18Z",
    "url": "https://stspg.io/d0yqhhtl965q",
-   "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:4949qdplgtrm",
