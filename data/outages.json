@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T22:26Z",
+ "checked": "2026-12-22T23:41Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,12 @@
    "sector": "cloud",
    "title": "We are currently experiencing issues with OneDrive connections",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-22T22:25Z",
    "url": "https://stspg.io/dvpc61stlzpd",
-   "text": "We are currently experiencing issues with OneDrive connections. We are working to resolve the issue. Thank you for your patience."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-22T23:17Z",
+   "hours": 0.9
   },
   {
    "key": "sp:cloudflare:ajr2y78eq34b",
@@ -254,6 +256,20 @@
    "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-21T15:31Z",
    "hours": 4.2
+  },
+  {
+   "key": "sp:supabase:01MAFX82HQ07TBWW25NMMNW6B4",
+   "first_seen": "2026-12-22T23:11:21Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Errors while connecting to projects in eu-west-1 on 21 December",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-21T04:30Z",
+   "url": "https://status.supabase.com",
+   "text": "> From 04:30 to 14:40 UTC on 21 December, some users with projects in the eu-west-1 region may have seen errors when attempting to connect to their projects. These errors were due to a transient issue in a component of our infrastructure in that region. This issue has since been resolved, and have taken steps to ensure that the issue does not recur. We apologize for any inconvenience.",
+   "ended": "2026-12-21T04:30Z",
+   "hours": 0.0
   },
   {
    "key": "sp:twilio:4949qdplgtrm",
