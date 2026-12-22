@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T16:53Z",
+ "checked": "2026-12-22T18:09Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:l4cm5cjcv6tl",
+   "first_seen": "2026-12-22T17:08:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[DEDIBOX RPN-SAN] RPN-SAN Storage san-hdd-9 is down",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-22T17:05Z",
+   "url": "https://stspg.io/fj13h1nfrv9b",
+   "text": "RPN-SAN Storage san-hdd-9 is down, we are investigating"
+  },
   {
    "key": "sp:github:m2td10j57zfm",
    "first_seen": "2026-12-22T16:38:20Z",
@@ -336,10 +348,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
