@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T18:24Z",
+ "checked": "2026-12-22T19:09Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -351,7 +351,7 @@
    "status": "monitoring",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
