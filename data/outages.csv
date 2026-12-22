@@ -1,4 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-22T16:30Z,2026-12-22T16:53Z,0.4,GitHub,dev,critical,monitoring,Missing Code Scanning/Quality runs on some PRs,https://stspg.io/zcn5640kpqlf,The degradation has been mitigated. We are monitoring to ensure stability.,sp:github:m2td10j57zfm,2026-12-22T16:38:20Z
 2026-12-22T04:35Z,2026-12-22T04:35Z,,Supabase,cloud,unknown,resolved,Project restarts due to backend disk updates,https://status.supabase.com,"Between 04:35 and 05:35 UTC Dec 22nd 2026, we rolled out a routine update to the software that manages our customer databases. 
 
 As the update reached each region, it restarted a large number of projects. This change was rolled out to 'Supabase for Platform' projects only, Free, Pro and Team Customer Projects were not affected. 
