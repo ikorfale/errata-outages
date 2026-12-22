@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T00:19Z",
+ "checked": "2026-12-22T01:19Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,10 @@
    "sector": "cloud",
    "title": "GitHub preview branches stuck at configure",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-21T23:11Z",
    "url": "https://status.supabase.com",
-   "text": "We are investigating an issue affecting the creation of new GitHub preview branches. Some users may experience preview branches getting stuck during setup or failing to create successfully. We are working to identify the cause and will provide updates as more information becomes available."
+   "text": "The fix has been successfully deployed across all regions, and GitHub preview branch creation has returned to normal. We are continuing to monitor to ensure the service remains stable before marking this as resolved."
   },
   {
    "key": "sp:cloudflare:afbqfnpw4xve",
@@ -1475,12 +1475,12 @@
    "first_seen": "2026-12-14T15:39:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
