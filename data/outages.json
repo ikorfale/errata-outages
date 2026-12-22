@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T07:05Z",
+ "checked": "2026-12-22T08:05Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -461,7 +461,7 @@
    "status": "identified",
    "started": "2026-12-18T18:50Z",
    "url": "https://stspg.io/6k0tlljp9s3m",
-   "text": "Transfers to Malaysian ringgit (MYR) over MYR 10,000 are temporarily paused. We’ll update this page as soon as transfers are back to normal."
+   "text": "Transfers to Malaysian ringgit (MYR) over MYR 10,000 continue to be temporarily paused, in line with the industry-wide temporary limit introduced by Malaysia’s payments network operator PayNet. We’ll update this page as soon as transfers resume."
   },
   {
    "key": "sp:scaleway:cc6v5zjh8c3l",
@@ -473,7 +473,9 @@
    "status": "monitoring",
    "started": "2026-12-18T17:51Z",
    "url": "https://stspg.io/cb26x427w6zh",
-   "text": "All issues affecting Container Registry have been resolved. Customers who identify missing container images can now safely re-upload them.\n\nKapsule, Managed Relational Databases and Serverless services are fully operational and operating within normal parameters."
+   "text": "All issues affecting Container Registry have been resolved. Customers who identify missing container images can now safely re-upload them.\n\nKapsule, Managed Relational Databases and Serverless services are fully operational and operating within normal parameters.",
+   "ended": "2026-12-22T07:50Z",
+   "hours": 86.0
   },
   {
    "key": "sp:render:lylmjyylqr15",
@@ -634,10 +636,10 @@
    "sector": "cloud",
    "title": "[SERVERLESS-JOBS] [FR-PAR] triggers/schedules execution can be delayed",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-18T10:34Z",
    "url": "https://stspg.io/4k88y4t51cdv",
-   "text": "We have identified an issue that may cause delays in the execution of some triggers and scheduled tasks.\n\nWe are actively working on a fix to restore normal execution times. We will keep you informed and provide an update as soon as we have more information.\n\nWe apologise for any inconvenience this may cause and appreciate your understanding."
+   "text": "We have identified an issue affecting the Serverless Jobs platform due to high system load. As a result, some job runs may remain stuck in the validated or initialized state and fail to progress to execution.\n\nWe are actively investigating the issue and working on a fix. We apologize for the inconvenience and will provide further updates as soon as more information becomes available."
   },
   {
    "key": "sp:klarna:7v6b1dbssm77",
