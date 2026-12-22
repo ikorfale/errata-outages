@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T20:25Z",
+ "checked": "2026-12-22T21:10Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:ajr2y78eq34b",
+   "first_seen": "2026-12-22T21:10:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Cloudflare Email Sending Setup Issues",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-22T21:01Z",
+   "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+   "text": "Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have already completed setup are not affected by this issue. We are working to mitigate this problem. More updates to follow shortly."
+  },
   {
    "key": "sp:scaleway:l4cm5cjcv6tl",
    "first_seen": "2026-12-22T17:08:21Z",
@@ -351,7 +363,9 @@
    "status": "monitoring",
    "started": "2026-12-19T15:39Z",
    "url": "https://stspg.io/frbzwytst7vp",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-22T20:40Z",
+   "hours": 77.0
   },
   {
    "key": "sp:cloudflare:t5adk43k0vij",
