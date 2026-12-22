@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T21:25Z",
+ "checked": "2026-12-22T22:26Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:dropbox:vrz38cvccyw2",
+   "first_seen": "2026-12-22T22:26:20Z",
+   "source": "Dropbox",
+   "sector": "cloud",
+   "title": "We are currently experiencing issues with OneDrive connections",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-22T22:25Z",
+   "url": "https://stspg.io/dvpc61stlzpd",
+   "text": "We are currently experiencing issues with OneDrive connections. We are working to resolve the issue. Thank you for your patience."
+  },
+  {
    "key": "sp:cloudflare:ajr2y78eq34b",
    "first_seen": "2026-12-22T21:10:20Z",
    "source": "Cloudflare",
@@ -87,7 +99,9 @@
    "status": "investigating",
    "started": "2026-12-22T21:01Z",
    "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
-   "text": "Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have already completed setup are not affected by this issue. We are working to mitigate this problem. More updates to follow shortly."
+   "text": "Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have already completed setup are not affected by this issue. We are working to mitigate this problem. More updates to follow shortly.",
+   "ended": "2026-12-22T22:11Z",
+   "hours": 1.2
   },
   {
    "key": "sp:scaleway:l4cm5cjcv6tl",
