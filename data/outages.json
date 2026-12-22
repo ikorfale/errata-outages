@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T11:21Z",
+ "checked": "2026-12-22T12:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,20 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:supabase:01MAE65WTDXSWXZQQA46GAQ68N",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Project restarts due to backend disk updates",
+   "status": "resolved",
+   "started": "2026-12-22T04:35Z",
+   "url": "https://status.supabase.com",
+   "text": "Between 04:35 and 05:35 UTC Dec 22nd 2026, we rolled out a routine update to the software that manages our customer databases. \n\nAs the update reached each region, it restarted a large number of projects. This change was rolled out to 'Supabase for Platform' projects only, Free, Pro and Team Customer Projects were not affected. \n\nImpacted projects on apse-1, apne-1, euc-1, euw-1, use-1 and use-2 w",
+   "posted_after": true,
+   "ended": "2026-12-22T04:35Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
   {
    "key": "sp:supabase:01MADDZVT7FS53SH76SJTJAW3G",
    "first_seen": "2026-12-21T23:16:03Z",
@@ -216,6 +230,20 @@
    "text": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available.",
    "ended": "2026-12-20T23:31Z",
    "hours": 3.2
+  },
+  {
+   "key": "sp:wise:m69z44c7k0gj",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Wise",
+   "sector": "payments",
+   "title": "Resolved Brief Service Disruption",
+   "status": "resolved",
+   "started": "2026-12-20T13:59Z",
+   "url": "https://stspg.io/jvdhwlph2wkq",
+   "text": "Between 13:27 and 13:38 (UTC), we experienced a brief global service disruption affecting Wise customers and Wise Platform partners. Spend capabilities remained operational throughout.\n\nWe’ve identified the issue and all services are back to operating as normal.",
+   "posted_after": true,
+   "ended": "2026-12-20T13:59Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:twilio:x23b19jqz34g",
@@ -438,6 +466,20 @@
    "hours": 17.2
   },
   {
+   "key": "sp:github:clgx3d626whl",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with GitHub services",
+   "status": "resolved",
+   "started": "2026-12-18T20:30Z",
+   "url": "https://stspg.io/jt93n27lr5hb",
+   "text": "On December 18, starting around 19:55 UTC, some users may have encountered errors when pushing commits or using Git Large File Storage (LFS). The errors followed a network infrastructure change we made to curb abusive traffic. Error rates fell as we rolled back the change, and the rollback was complete at approximately 20:13 UTC.",
+   "posted_after": true,
+   "ended": "2026-12-18T20:30Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
    "key": "sp:openai:01MA5BNV2RZZF6BR4WXDGV5ECD",
    "first_seen": "2026-12-18T19:58:18Z",
    "source": "OpenAI",
@@ -490,6 +532,34 @@
    "text": "The issue has been identified and a fix is being implemented.",
    "ended": "2026-12-18T21:58Z",
    "hours": 4.4
+  },
+  {
+   "key": "sp:scaleway:wwfdyzjcz54q",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Serverless Containers] - [fr-par] - HTTP 503 and connection failures",
+   "status": "resolved",
+   "started": "2026-12-18T17:08Z",
+   "url": "https://stspg.io/50l1lvhdp3tb",
+   "text": "On 2026-12-17, between 14:55 and 15:15 UTC, users might have received HTTP 503 or connection failures while trying to call their containers.\n\nOn this time range, we indeed performed a routine operation, supposed to be transparent. But, an oversight has caused components to restart too aggressively, leading to errors.\n\nOver the period, we estimate ~7.5% of 5xx errors, and ~12% of requests that coul",
+   "posted_after": true,
+   "ended": "2026-12-18T17:08Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
+   "key": "sp:scaleway:51yd1lgghd51",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017",
+   "status": "resolved",
+   "started": "2026-12-18T16:28Z",
+   "url": "https://stspg.io/l4btfm839q8q",
+   "text": "DeepSeek v4.1 Flash 1017 temporarily presented elevated error rates. The problem has since been fixed.",
+   "posted_after": true,
+   "ended": "2026-12-18T16:28Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:openai:01MA4ZBEKATQ731FN6HPE08YQ9",
@@ -824,6 +894,20 @@
    "hours": 16.9
   },
   {
+   "key": "sp:github:0vblkkm11jp4",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with GitHub Services",
+   "status": "resolved",
+   "started": "2026-12-17T16:00Z",
+   "url": "https://stspg.io/bnq8nqh1cvg9",
+   "text": "On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com.\n\nThe affected databases have been restored to a healthy state, and all services have recovered.",
+   "posted_after": true,
+   "ended": "2026-12-17T16:00Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
    "key": "sp:sentry:d0kxfhw02mm9",
    "first_seen": "2026-12-17T15:50:43Z",
    "source": "Sentry",
@@ -1100,6 +1184,20 @@
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-16T14:15Z",
    "hours": 14.6
+  },
+  {
+   "key": "sp:twilio:hrq93mdwsb9c",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Degraded Voice and SMS Services to Colombia",
+   "status": "resolved",
+   "started": "2026-12-15T22:49Z",
+   "url": "https://stspg.io/9rwt6wrncz7z",
+   "text": "Twilio Voice and Messaging (SMS) Services were degraded for 191 minutes between 11:30 AM and 2:41 PM Pacific Time on 12/15/2026. During this period of time customers may have experienced voice call failures and SMS delivery delays on a subset of landline, mobile, and short code numbers routed to Telefonica in Colombia. The issue has now been resolved.",
+   "posted_after": true,
+   "ended": "2026-12-15T22:49Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:twilio:4zqhgc4qwx9q",
@@ -1410,6 +1508,20 @@
    "hours": 23.1
   },
   {
+   "key": "sp:akamai:fzcprtq2cd90",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Akamai",
+   "sector": "cloud",
+   "title": "CPS unable to send email notifications",
+   "status": "resolved",
+   "started": "2026-12-14T18:46Z",
+   "url": "https://stspg.io/zhtgbt19zb6q",
+   "text": "We are aware of an issue with Certificate Provisioning System (CPS) where was unable to send business case email notifications. The issue appears to have started around December 8th, 2026 and can confirm the issue has been mitigated as of 18:31 UTC on December 14th, 2026. We can confirm that the issue is now resolved, and the service has resumed normal operation customers should be aware of such t",
+   "posted_after": true,
+   "ended": "2026-12-14T18:46Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
    "key": "sp:akamai:vmj2bszgktcj",
    "first_seen": "2026-12-14T17:10:17Z",
    "source": "Akamai",
@@ -1477,6 +1589,20 @@
    "hours": 1.9
   },
   {
+   "key": "sp:scaleway:dkxmb2jh7fv3",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Network infrastructure] - [fr-par-1] - Loss of network in rack 200/A3/PARDC2",
+   "status": "resolved",
+   "started": "2026-12-14T15:39Z",
+   "url": "https://stspg.io/mmh6fwbqbgb2",
+   "text": "Loss of network in servers located in rack 200/A3/PARDC2.\nAround 3 minutes of unreachability.\n- Start time : 15:10 UTC\n- End time : 15:13 UTC",
+   "posted_after": true,
+   "ended": "2026-12-14T15:39Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
    "key": "sp:twilio:g546y8dlg4rl",
    "first_seen": "2026-12-14T15:39:21Z",
    "source": "Twilio",
@@ -1487,6 +1613,20 @@
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
    "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+  },
+  {
+   "key": "sp:circleci:dj9zlvg7bp2t",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Error creating pipelines due to bad deployment",
+   "status": "resolved",
+   "started": "2026-12-14T14:08Z",
+   "url": "https://stspg.io/x8vsfg507467",
+   "text": "For 26 minutes (between 12:54 UTC and 13:20 UTC) about 6.5% of pipelines failed to create due to a bad deploy.\n\nThis caused pipelines trigger via Webhook to create an error pipeline instead of the expected pipeline, with the error message “Error creating a pipeline”. Pipelines triggered via a Schedule or API trigger would have resulted in no pipeline.\n\nThis was caused by a bad deploy, which has si",
+   "posted_after": true,
+   "ended": "2026-12-14T14:08Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
@@ -2070,6 +2210,20 @@
    "text": "Issues is experiencing degraded availability. We are continuing to investigate.",
    "ended": "2026-12-10T17:38Z",
    "hours": 0.4
+  },
+  {
+   "key": "sp:github:b88q5hs9vljn",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Incident with Multiple GitHub Services",
+   "status": "resolved",
+   "started": "2026-12-10T16:00Z",
+   "url": "https://stspg.io/hq5y3z9g58bs",
+   "text": "On December 10, 2026, between 15:47 and 15:51 UTC, users experienced errors across GitHub.com, the REST and GraphQL APIs, Git operations over HTTPS, GitHub Actions, GitHub Pages, and package registries. On average, 18% of API requests and 25% of web requests failed, peaking at 60% and 65% respectively at 15:48 UTC. About 0.16% of Actions workflow runs failed to start or complete.\n\nA brief network ",
+   "posted_after": true,
+   "ended": "2026-12-10T16:00Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:twilio:71b9qjs66nfj",
@@ -3540,6 +3694,20 @@
    "hours": 9.7
   },
   {
+   "key": "sp:cloudflare:pjdo8v7olx8x",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated R2 and Stream Error Rates in Tel Aviv",
+   "status": "resolved",
+   "started": "2026-12-03T17:45Z",
+   "url": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x",
+   "text": "Cloudflare identified an issue that affected R2 and Stream in the Tel Aviv region between 17:45 and 19:05 UTC on December 3, 2026. During this time, customers may have experienced elevated error rates. \n\nThis incident has been resolved.",
+   "posted_after": true,
+   "ended": "2026-12-03T19:05Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
    "key": "sp:twilio:fgdrpf1bnjh1",
    "first_seen": "2026-12-03T17:01:17Z",
    "source": "Twilio",
@@ -3552,6 +3720,20 @@
    "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T13:42Z",
    "hours": 20.8
+  },
+  {
+   "key": "sp:scaleway:nyyb3gm75qy3",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[COCKPIT] - [PL-WAW] - Scaleway logs ingestion errors",
+   "status": "resolved",
+   "started": "2026-12-03T16:14Z",
+   "url": "https://stspg.io/1jg7v3m0twl6",
+   "text": "From 2.30 PM to 4.30 PM (CEST), Scaleway logs' ingestion has experienced partial unavailability in the PL-WAW region. \nSome logs may have appeared with a delay and other may have been dropped during the incident as our servers were returning to nominal state. \nIngestion of custom data or Scaleway metrics were not affected. \n\nThe incident is now over.",
+   "posted_after": true,
+   "ended": "2026-12-03T16:15Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
@@ -4122,6 +4304,20 @@
    "text": "The service degradation affecting Zoom Phone has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-01T20:11Z",
    "hours": 0.6
+  },
+  {
+   "key": "sp:vercel:qmwv4z7cdkq8",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Elevated errors purchasing .app, .dev and .com domains",
+   "status": "resolved",
+   "started": "2026-12-01T19:00Z",
+   "url": "https://stspg.io/0ml4wy8vyppr",
+   "text": "Between December 1st, 19:00 UTC and December 2nd, 05:00 UTC, customers may have experienced failed purchases of .app, .dev and .com domains. This issue has been resolved. Customers can retry any domain purchases that failed during this time.",
+   "posted_after": true,
+   "ended": "2026-12-01T19:00Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:github:6j7gctcffjyj",
@@ -5270,6 +5466,20 @@
    "hours": 4.3
   },
   {
+   "key": "sp:box:39p89slnlhcz",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Box",
+   "sector": "cloud",
+   "title": "[Medium] Issue with Events API",
+   "impact": "major",
+   "status": "postmortem",
+   "started": "2026-11-25T18:00Z",
+   "url": "https://stspg.io/vfrp5rxrdfn8",
+   "text": "From approximately 10:15 AM to 12:00 PM US Pacific time, we observed a delay impacting the Box Events API. Our systems automatically detected and our teams took action to correct the underlying issue. There is no current impact. If you are experiencing any issues, please contact Box Support at https://support.box.com.",
+   "ended": "2026-11-25T18:00Z",
+   "hours": 0.0
+  },
+  {
    "key": "sp:cloudflare:2quqh864hxdi",
    "first_seen": "2026-11-25T16:58:20Z",
    "source": "Cloudflare",
@@ -5450,6 +5660,20 @@
    "text": "We're investigating an issue with the Interac e-Transfer (CAD) funding gateway. Withdrawals may be delayed at this time. All other funding methods are operating normally. We are working diligently to resolve the issue and will keep you updated.",
    "ended": "2026-11-26T04:44Z",
    "hours": 22.2
+  },
+  {
+   "key": "sp:anthropic:yl30wkjblcm6",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Elevated errors for multiple models",
+   "status": "resolved",
+   "started": "2026-11-25T05:32Z",
+   "url": "https://stspg.io/z0c74vfltddb",
+   "text": "We have identified an issue which affected Claude Fable 5.2, Claude Mythos 5.2, Claude Opus 5.5, Claude Sonnet 5.5 and Claude Haiku 5.5 from 20:52 PT on November 24 / 04:52 UTC on November 25 to 21:16 PT on November 24 / 05:16 UTC on November 25, resulting in elevated errors. This issue has been resolved.",
+   "posted_after": true,
+   "ended": "2026-11-25T05:32Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
    "key": "sp:linode:qmwj3pny6r6t",
@@ -6164,6 +6388,20 @@
    "hours": 1.6
   },
   {
+   "key": "sp:circleci:vlz24tmd3tpd",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Jobs using IP ranges failing with infrastructure errors",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-20T21:22Z",
+   "url": "https://stspg.io/m8bpg1brfjcw",
+   "text": "Customers running Docker executor jobs with the IP ranges feature enabled are experiencing a higher rate of infrastructure failures. A fix is being rolled out. Customers who see an infrastructure failure on one of these jobs can rerun the failed job.  We will provide another update as we have more information to share.",
+   "ended": "2026-11-20T23:48Z",
+   "hours": 2.4
+  },
+  {
    "key": "sp:cloudflare:oz6to8yacrxe",
    "first_seen": "2026-11-20T20:40:17Z",
    "source": "Cloudflare",
@@ -6246,6 +6484,20 @@
    "text": "Cloudflare single-file cache purging (purge by URL) called via the Dashboard/API is delayed in Amsterdam.  We are working to resolve this issue as soon as possible. Until then you may use the Purge Everything feature but do be aware it may cause a surge in traffic to your origin server(s). More updates to follow.",
    "ended": "2026-11-20T19:54Z",
    "hours": 1.9
+  },
+  {
+   "key": "sp:supabase:01M7XA6SG5X8V4AH2PW2SKZ9VB",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Gateway availability disruption ",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-20T18:00Z",
+   "url": "https://status.supabase.com",
+   "text": "Between 18:00 and 18:20 UTC, an upstream provider experienced an issue that affected gateway availability for some customers. This issue may have manifested as dropped requests and/or 555 errors. The issue has since been resolved.",
+   "ended": "2026-11-20T18:00Z",
+   "hours": 0.0
   },
   {
    "key": "sp:twilio:gvcb0dssh6mg",
@@ -6360,6 +6612,20 @@
    "hours": 1.9
   },
   {
+   "key": "sp:sentry:bl8xbtknygk9",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Sentry",
+   "sector": "dev",
+   "title": "Event latency in our EU region",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-19T22:00Z",
+   "url": "https://stspg.io/kzd0jnw40w9s",
+   "text": "We are investigating an issue causing latency on error, transaction, and span events in our EU region.",
+   "ended": "2026-11-19T22:35Z",
+   "hours": 0.6
+  },
+  {
    "key": "sp:kraken:m44tdl2fvbf2",
    "first_seen": "2026-11-19T20:10:17Z",
    "source": "Kraken",
@@ -6400,6 +6666,34 @@
    "text": "Starting around 18:02 UTC on November 5, GitHub web sessions stopped being renewed based on recent activity, so users were signed out when their sessions expired due to inactivity. These sign-outs were caused by a bug in session renewal, not due to a security incident.<br /><br />We believe we fixed the bug at 05:23 UTC on November 19, and sessions created since then should renew as usual. We’re c",
    "ended": "2026-11-19T18:20Z",
    "hours": 1.2
+  },
+  {
+   "key": "sp:scaleway:cqb16vbsmw7b",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Network] [nl-ams] Backbone connectivity issue from Amazon to Scaleway nl-ams",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-19T16:38Z",
+   "url": "https://stspg.io/x6nl2spz9hp3",
+   "text": "Since Novembre 10th, users may experience connectivity issue between AMS zone from Scaleway and Amazon during peak traffic between 6:00 p.m. and 9:00 p.m..\nOur team is aware of the issue and is currently investigating it with Amazon to resolve the situation.",
+   "ended": "2026-11-26T17:27Z",
+   "hours": 168.8
+  },
+  {
+   "key": "sp:circleci:s501b363k4hs",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "CircleCI",
+   "sector": "dev",
+   "title": "Delays and intermittent failures running Smarter Testing",
+   "impact": "minor",
+   "status": "postmortem",
+   "started": "2026-11-19T16:34Z",
+   "url": "https://stspg.io/g20zht6r8c4w",
+   "text": "Some Smarter Testing customers may not be able to run tests.\n\nWe are also seeing delays updating the impact analysis data map, which may cause more tests to be selected by Smarter Testing.",
+   "ended": "2026-11-19T19:22Z",
+   "hours": 2.8
   },
   {
    "key": "sp:cloudflare:ljrvdciu7syf",
@@ -6540,6 +6834,20 @@
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-11-19T03:33Z",
    "hours": 5.1
+  },
+  {
+   "key": "sp:vercel:c83fx5n8008f",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Delays in observability data",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-11-18T20:44Z",
+   "url": "https://stspg.io/mskmcg5p67tp",
+   "text": "We are investigating an issue where observability and billing data is delayed. Run status on the Workflows dashboard on Vercel may be reported as “pending” even though the run may have already started or finished. Observability data on the AI Gateway dashboard is delayed and users may see low traffic. We will provide additional updates as we have them.",
+   "ended": "2026-11-18T23:53Z",
+   "hours": 3.2
   },
   {
    "key": "sp:cloudflare:9zpa7own49hb",
@@ -6864,6 +7172,20 @@
    "hours": 2.6
   },
   {
+   "key": "sp:supabase:01M7NKK4DEZ9Q8WBV1XBGD92NN",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Edge Function Issues in ap-northeast-1",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-17T20:36Z",
+   "url": "https://status.supabase.com",
+   "text": "We experienced an issue with edge functions in ap-northeast-1 between 20:00 and 20:10 UTC, we are investigating.",
+   "ended": "2026-11-17T23:43Z",
+   "hours": 3.1
+  },
+  {
    "key": "sp:cloudflare:gcn9xop0f7zm",
    "first_seen": "2026-11-17T20:10:17Z",
    "source": "Cloudflare",
@@ -7016,6 +7338,20 @@
    "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-11-18T15:50Z",
    "hours": 28.1
+  },
+  {
+   "key": "sp:supabase:01M7M28VB7RPQ89T93T9T1SBZ2",
+   "first_seen": "2026-12-22T12:16:44Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "‘Project not specified’ errors reported for users in ap-northeast-2",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-11-17T06:14Z",
+   "url": "https://status.supabase.com",
+   "text": "We are investigating reports of users receiving ‘Project not specified’ errors in ap-northeast-2.",
+   "ended": "2026-11-17T09:26Z",
+   "hours": 3.2
   },
   {
    "key": "sp:twilio:qfc5kd8grldv",
