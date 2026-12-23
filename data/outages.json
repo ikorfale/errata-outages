@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T14:45Z",
+ "checked": "2026-12-23T15:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:v6q6kqhvm6rx",
+   "first_seen": "2026-12-23T15:00:22Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Failures from Twilio to SoftBank Japan",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-23T14:49Z",
+   "url": "https://stspg.io/72482bys4gf1",
+   "text": "We have observed a recovery in SMS delivery from Twilio to SoftBank network subscribers in Japan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+  },
+  {
    "key": "sp:scaleway:24q6b3yq94nz",
    "first_seen": "2026-12-23T14:45:21Z",
    "source": "Scaleway",
@@ -87,7 +99,7 @@
    "status": "investigating",
    "started": "2026-12-23T14:42Z",
    "url": "https://stspg.io/s0bxd497p9rr",
-   "text": "Intermittent saturations can cause timeouts between Scaleway and AWS infrastructure for nl-ams region. \n\nInvestigations are ongoing."
+   "text": "Timeouts between Scaleway and AWS infrastructure in the nl-ams region are caused by intermittent saturation on the AWS side.\n\nInvestigations are ongoing."
   },
   {
    "key": "sp:twilio:x3qntjh7gby4",
