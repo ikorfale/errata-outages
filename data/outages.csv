@@ -3,7 +3,7 @@ started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
 2026-12-23T14:42Z,,,Scaleway,cloud,minor,investigating,[NETWORK] - nl-ams - Saturations between us and AWS infrastructure,https://stspg.io/s0bxd497p9rr,"Timeouts between Scaleway and AWS infrastructure in the nl-ams region are caused by intermittent saturation on the AWS side.
 
 Investigations are ongoing.",sp:scaleway:24q6b3yq94nz,2026-12-23T14:45:21Z
-2026-12-23T14:01Z,,,Twilio,comms,minor,identified,SMS Delivery Delays from Twilio to CTBC Brazil,https://stspg.io/yb9sgm28kwqs,"Twilio customers may be experiencing SMS delivery delays from Twilio to CTBC network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",sp:twilio:x3qntjh7gby4,2026-12-23T14:15:20Z
+2026-12-23T14:01Z,,,Twilio,comms,minor,monitoring,SMS Delivery Delays from Twilio to CTBC Brazil,https://stspg.io/yb9sgm28kwqs,We have observed a recovery in SMS delivery from Twilio to CTBC network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.,sp:twilio:x3qntjh7gby4,2026-12-23T14:15:20Z
 2026-12-23T08:38Z,2026-12-23T11:14Z,2.6,Selectel,cloud,major,issue,"Cloud load balancers are not working in ru-1, ru-2, ru-3, ru-6, ru-7, and gis-1",https://selectel.live/incidents/418788,We are experiencing issues with the operation of load balancers within the cloud platform's pools. We are working on a fix.,spl:selectel:418788,2026-12-23T08:43:23Z
 2026-12-23T08:36Z,,,Selectel,cloud,minor,issue,"Problems with the Ready Cloud 1C, ru-8",https://selectel.live/incidents/418789,"Dear customers.
 
