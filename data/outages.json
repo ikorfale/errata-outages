@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T18:45Z",
+ "checked": "2026-12-23T19:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -89,6 +89,34 @@
    "text": "We are posting a retrospective update for an incident that occurred on 14:30 UTC. Customers may have experienced voice call failures to Bulgaria. This incident has been resolved as of 17:00 UTC. We apologize for the delay in this communication.",
    "posted_after": true,
    "ended": "2026-12-23T17:57Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
+   "key": "sp:cloudflare:k05f87xs977v",
+   "first_seen": "2026-12-23T19:00:27Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "AI Gateway TypeSafe Jev models returning 503 errors",
+   "status": "resolved",
+   "started": "2026-12-23T17:38Z",
+   "url": "https://www.cloudflarestatus.com/incidents/k05f87xs977v",
+   "text": "Between 17:38 and 18:08 UTC on December 23, 2026, requests to TypeSafe Jev models through AI Gateway unified billing returned 503 errors. Requests using a customer's own TypeSafe API key (BYOK) and requests to other providers were not affected by this issue. The issue was on Cloudflare's side and has been resolved.\nImpacted services: AI Gateway\nImpacted regions: Global",
+   "posted_after": true,
+   "ended": "2026-12-23T18:08Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
+   "key": "sp:klarna:858z6b72tnxd",
+   "first_seen": "2026-12-23T19:00:27Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "itsme authentication degradation",
+   "status": "resolved",
+   "started": "2026-12-23T16:50Z",
+   "url": "https://stspg.io/cgm509jnljdy",
+   "text": "itsme authentication in Belgium and the Netherlands has recovered following an issue between 17:50 CET and 19:00 CET. We are monitoring the service to confirm continued stability.",
+   "posted_after": true,
+   "ended": "2026-12-23T16:50Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
