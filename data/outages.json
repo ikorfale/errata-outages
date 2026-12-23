@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T00:11Z",
+ "checked": "2026-12-23T00:41Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:klarna:608zx38mwfsd",
+   "first_seen": "2026-12-23T00:26:22Z",
+   "source": "Klarna",
+   "sector": "payments",
+   "title": "Klarna Payments degradation",
+   "impact": "major",
+   "status": "investigating",
+   "started": "2026-12-23T00:18Z",
+   "url": "https://stspg.io/wzhd5qkkgxl8",
+   "text": "We are currently experiencing issues with payments via Swish in Sweden. We are working to restore the service as soon as possible. Thank you for your patience."
+  },
   {
    "key": "sp:dropbox:vrz38cvccyw2",
    "first_seen": "2026-12-22T22:26:20Z",
@@ -1677,12 +1689,12 @@
    "first_seen": "2026-12-14T15:39:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:circleci:dj9zlvg7bp2t",
