@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T07:13Z",
+ "checked": "2026-12-23T08:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "monitoring",
    "started": "2026-12-23T03:12Z",
    "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
-   "text": "Between 02:22 and 03:04 UTC, some customers experienced increased latency and delayed cache purges in London, UK. A fix is in place and we are monitoring the results."
+   "text": "Between 02:22 and 03:04 UTC, some customers experienced increased latency and delayed cache purges in London, UK. A fix is in place and we are monitoring the results.",
+   "ended": "2026-12-23T07:43Z",
+   "hours": 4.5
   },
   {
    "key": "sp:cloudflare:h3h17rt2ph5g",
@@ -816,10 +818,10 @@
    "sector": "cloud",
    "title": "[SERVERLESS-JOBS] [FR-PAR] triggers/schedules execution can be delayed",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-18T10:34Z",
    "url": "https://stspg.io/4k88y4t51cdv",
-   "text": "We have identified an issue affecting the Serverless Jobs platform due to high system load. As a result, some job runs may remain stuck in the validated or initialized state and fail to progress to execution.\n\nWe are actively investigating the issue and working on a fix. We apologize for the inconvenience and will provide further updates as soon as more information becomes available."
+   "text": "The situation has returned to a nominal state.\n\nJob runs created before 23/12 may still be stuck in transient states. These will be cleaned up today.\n\nWe are still investigating the root cause."
   },
   {
    "key": "sp:klarna:7v6b1dbssm77",
