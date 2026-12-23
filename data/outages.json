@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T13:45Z",
+ "checked": "2026-12-23T14:45Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:24q6b3yq94nz",
+   "first_seen": "2026-12-23T14:45:21Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[NETWORK] - nl-ams - Saturations between us and AWS infrastructure",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-23T14:42Z",
+   "url": "https://stspg.io/s0bxd497p9rr",
+   "text": "Intermittent saturations can cause timeouts between Scaleway and AWS infrastructure for nl-ams region. \n\nInvestigations are ongoing."
+  },
+  {
+   "key": "sp:twilio:x3qntjh7gby4",
+   "first_seen": "2026-12-23T14:15:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to CTBC Brazil",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-23T14:01Z",
+   "url": "https://stspg.io/yb9sgm28kwqs",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to CTBC network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "spl:selectel:418788",
    "first_seen": "2026-12-23T08:43:23Z",
