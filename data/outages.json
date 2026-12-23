@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T09:28Z",
+ "checked": "2026-12-23T10:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -636,10 +636,10 @@
    "sector": "payments",
    "title": "Temporary suspension of some MYR transfers",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-18T18:50Z",
    "url": "https://stspg.io/6k0tlljp9s3m",
-   "text": "Transfers to Malaysian ringgit (MYR) over MYR 10,000 continue to be temporarily paused, in line with the industry-wide temporary limit introduced by Malaysia’s payments network operator PayNet. We’ll update this page as soon as transfers resume."
+   "text": "Transfers above MYR 10,000 to supported Malaysian bank accounts are now available again. PayNet’s temporary industry-wide limit on DuitNow remains in place. Transfers above MYR 10,000 and up to MYR 975,000 will be processed via Interbank GIRO (IBG) and are expected to arrive within 1 working day. Transfers to DuitNow ID are still limited to MYR 10,000. We’ll update this page as soon as the usual D"
   },
   {
    "key": "sp:scaleway:cc6v5zjh8c3l",
