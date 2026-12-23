@@ -1,5 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
-2026-12-23T14:49Z,,,Twilio,comms,minor,monitoring,SMS Delivery Failures from Twilio to SoftBank Japan,https://stspg.io/72482bys4gf1,We have observed a recovery in SMS delivery from Twilio to SoftBank network subscribers in Japan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.,sp:twilio:v6q6kqhvm6rx,2026-12-23T15:00:22Z
+2026-12-23T14:49Z,2026-12-23T17:15Z,2.4,Twilio,comms,minor,monitoring,SMS Delivery Failures from Twilio to SoftBank Japan,https://stspg.io/72482bys4gf1,We have observed a recovery in SMS delivery from Twilio to SoftBank network subscribers in Japan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.,sp:twilio:v6q6kqhvm6rx,2026-12-23T15:00:22Z
 2026-12-23T14:42Z,,,Scaleway,cloud,minor,investigating,[NETWORK] - nl-ams - Saturations between us and AWS infrastructure,https://stspg.io/s0bxd497p9rr,"Timeouts between Scaleway and AWS infrastructure in the nl-ams region are caused by intermittent saturation on the AWS side.
 
 Investigations are ongoing.",sp:scaleway:24q6b3yq94nz,2026-12-23T14:45:21Z
