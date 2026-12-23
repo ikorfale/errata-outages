@@ -1,4 +1,12 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-23T08:38Z,,,Selectel,cloud,major,issue,"Cloud load balancers are not working in ru-1, ru-2, ru-3, ru-6, ru-7, and gis-1",https://selectel.live/incidents/418788,We are experiencing issues with the operation of load balancers within the cloud platform's pools. We are working on a fix.,spl:selectel:418788,2026-12-23T08:43:23Z
+2026-12-23T08:36Z,,,Selectel,cloud,minor,issue,"Problems with the Ready Cloud 1C, ru-8",https://selectel.live/incidents/418789,"Dear customers.
+
+At the moment, we are experiencing issues with creating and modifying databases in the Ready Cloud 1C in the ru-8 region.
+
+The relevant department is already aware of the problem and is working to resolve it.
+
+We apologize for the inconvenience caused.",spl:selectel:418789,2026-12-23T08:58:23Z
 2026-12-23T03:12Z,2026-12-23T07:43Z,4.5,Cloudflare,cloud,minor,monitoring,"Increased latency and cache purge delays in London, UK",https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw,"Between 02:22 and 03:04 UTC, some customers experienced increased latency and delayed cache purges in London, UK. A fix is in place and we are monitoring the results.",sp:cloudflare:hbkppuwxmyjw,2026-12-23T03:27:21Z
 2026-12-23T02:02Z,2026-12-23T02:57Z,0.9,Cloudflare,cloud,minor,monitoring,Durable Objects and Downstream Service Errors in Western North America,https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g,A fix has been implemented and we are monitoring the results.,sp:cloudflare:h3h17rt2ph5g,2026-12-23T02:12:00Z
 2026-12-23T00:18Z,2026-12-23T01:26Z,1.1,Klarna,payments,major,identified,Klarna Payments degradation,https://stspg.io/wzhd5qkkgxl8,The issue has been identified and a fix is being implemented.,sp:klarna:608zx38mwfsd,2026-12-23T00:26:22Z

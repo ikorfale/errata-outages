@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T08:13Z",
+ "checked": "2026-12-23T09:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "spl:selectel:418788",
+   "first_seen": "2026-12-23T08:43:23Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "Cloud load balancers are not working in ru-1, ru-2, ru-3, ru-6, ru-7, and gis-1",
+   "impact": "major",
+   "status": "issue",
+   "started": "2026-12-23T08:38Z",
+   "url": "https://selectel.live/incidents/418788",
+   "text": "We are experiencing issues with the operation of load balancers within the cloud platform's pools. We are working on a fix."
+  },
+  {
+   "key": "spl:selectel:418789",
+   "first_seen": "2026-12-23T08:58:23Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "Problems with the Ready Cloud 1C, ru-8",
+   "impact": "minor",
+   "status": "issue",
+   "started": "2026-12-23T08:36Z",
+   "url": "https://selectel.live/incidents/418789",
+   "text": "Dear customers.\r\n\r\nAt the moment, we are experiencing issues with creating and modifying databases in the Ready Cloud 1C in the ru-8 region.\r\n\r\nThe relevant department is already aware of the problem and is working to resolve it.\r\n\r\nWe apologize for the inconvenience caused."
+  },
   {
    "key": "sp:cloudflare:hbkppuwxmyjw",
    "first_seen": "2026-12-23T03:27:21Z",
