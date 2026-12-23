@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T03:12Z",
+ "checked": "2026-12-23T03:42Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:hbkppuwxmyjw",
+   "first_seen": "2026-12-23T03:27:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased latency and cache purge delays in London, UK",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-23T03:12Z",
+   "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+   "text": "Between 02:22 and 03:04 UTC, some customers experienced increased latency and delayed cache purges in London, UK. A fix is in place and we are monitoring the results."
+  },
   {
    "key": "sp:cloudflare:h3h17rt2ph5g",
    "first_seen": "2026-12-23T02:12:00Z",
