@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T00:41Z",
+ "checked": "2026-12-23T01:41Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,12 @@
    "sector": "payments",
    "title": "Klarna Payments degradation",
    "impact": "major",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-23T00:18Z",
    "url": "https://stspg.io/wzhd5qkkgxl8",
-   "text": "We are currently experiencing issues with payments via Swish in Sweden. We are working to restore the service as soon as possible. Thank you for your patience."
+   "text": "The issue has been identified and a fix is being implemented.",
+   "ended": "2026-12-23T01:26Z",
+   "hours": 1.1
   },
   {
    "key": "sp:dropbox:vrz38cvccyw2",
