@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T07:45Z",
+ "checked": "2026-12-24T09:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "investigating",
    "started": "2026-12-24T07:41Z",
    "url": "https://stspg.io/mt8n8vpcrwdk",
-   "text": "We are currently experiencing a degradation to sign-in in the Klarna App using BankID in Sweden. Alternative sign-in options have been enabled. We are working to restore the service as soon as possible. Thank you for your patience."
+   "text": "We are currently experiencing a degradation to sign-in in the Klarna App using BankID in Sweden. Alternative sign-in options have been enabled. We are working to restore the service as soon as possible. Thank you for your patience.",
+   "ended": "2026-12-24T08:15Z",
+   "hours": 0.6
   },
   {
    "key": "sp:twilio:xk8v737vqs6m",
