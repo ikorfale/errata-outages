@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T09:15Z",
+ "checked": "2026-12-24T10:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,30 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:wgq87xr4m86h",
+   "first_seen": "2026-12-24T09:45:50Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Network infrastructure] - DC3 - Room 46 - Rack B5 - Public switch unavailable",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-24T09:30Z",
+   "url": "https://stspg.io/r20kyz6xkyqs",
+   "text": "Since 2026-12-24 01:07:04 local time, public switch in DC3 Room 46 Rack B5 is unavailable, all dedibox servers attached to it in this rack have lost public connectivity."
+  },
+  {
+   "key": "sp:cloudflare:dhbos9v47xo3",
+   "first_seen": "2026-12-24T09:30:50Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-24T09:28Z",
+   "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+   "text": "A fix has been implemented and we are monitoring the results."
+  },
   {
    "key": "sp:klarna:h7lmp39rb2q8",
    "first_seen": "2026-12-24T07:45:48Z",
