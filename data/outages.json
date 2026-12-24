@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T10:00Z",
+ "checked": "2026-12-24T11:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:7kwz296k0vbm",
+   "first_seen": "2026-12-24T10:45:52Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[fr-par-1] Network event affected multiple products",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-24T10:45Z",
+   "url": "https://stspg.io/32qgyvx3fygy",
+   "text": "We are continuing to investigate this issue."
+  },
+  {
    "key": "sp:scaleway:wgq87xr4m86h",
    "first_seen": "2026-12-24T09:45:50Z",
    "source": "Scaleway",
@@ -87,7 +99,7 @@
    "status": "investigating",
    "started": "2026-12-24T09:30Z",
    "url": "https://stspg.io/r20kyz6xkyqs",
-   "text": "Since 2026-12-24 01:07:04 local time, public switch in DC3 Room 46 Rack B5 is unavailable, all dedibox servers attached to it in this rack have lost public connectivity."
+   "text": "Replacement of the switch is in progress"
   },
   {
    "key": "sp:cloudflare:dhbos9v47xo3",
@@ -99,7 +111,9 @@
    "status": "monitoring",
    "started": "2026-12-24T09:28Z",
    "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
-   "text": "A fix has been implemented and we are monitoring the results."
+   "text": "A fix has been implemented and we are monitoring the results.",
+   "ended": "2026-12-24T10:15Z",
+   "hours": 0.8
   },
   {
    "key": "sp:klarna:h7lmp39rb2q8",
