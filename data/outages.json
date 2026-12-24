@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T16:16Z",
+ "checked": "2026-12-24T17:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:qpv2jpwqt48z",
+   "first_seen": "2026-12-24T17:01:40Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[WHEBHOSTING] - Some websites temporarily unavailable [Maintenance]",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-24T16:54Z",
+   "url": "https://stspg.io/zz8jz4xgkq2y",
+   "text": "Since 5:00 PM (17:00 UTC), some hosted websites are unavailable due to critical maintenance on our webhosting infrastructure.\nOur teams are working on it and will keep you updated.\nSorry for the inconvenience."
+  },
+  {
    "key": "sp:twilio:9zt2bx1t3s43",
    "first_seen": "2026-12-24T15:15:59Z",
    "source": "Twilio",
@@ -87,7 +99,7 @@
    "status": "identified",
    "started": "2026-12-24T15:03Z",
    "url": "https://stspg.io/kqj5zqymg5q8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from network subscribers on multiple networks in Sweden to Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from network subscribers on multiple networks in Sweden to Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:xdm09gdz2xhz",
@@ -125,7 +137,9 @@
    "status": "investigating",
    "started": "2026-12-24T09:30Z",
    "url": "https://stspg.io/r20kyz6xkyqs",
-   "text": "Switch has been replaced, all downlink ports are up but the uplink won’t come up.\nTransceiver has been replaced on switch side with no effects, replacement is ongoing on router side."
+   "text": "Switch has been replaced, all downlink ports are up but the uplink won’t come up.\nTransceiver has been replaced on switch side with no effects, replacement is ongoing on router side.",
+   "ended": "2026-12-24T17:01Z",
+   "hours": 7.5
   },
   {
    "key": "sp:cloudflare:dhbos9v47xo3",
