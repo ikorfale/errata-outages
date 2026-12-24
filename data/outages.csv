@@ -186,7 +186,7 @@ We are already working on fixing the problem.",spl:selectel:417138,2026-12-14T19
 Around 3 minutes of unreachability.
 - Start time : 15:10 UTC
 - End time : 15:13 UTC",sp:scaleway:dkxmb2jh7fv3,2026-12-22T12:16:44Z
-2026-12-14T15:34Z,,,Twilio,comms,minor,identified,Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia,https://stspg.io/ggt5n7cdcnmz,"Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.",sp:twilio:g546y8dlg4rl,2026-12-14T15:39:21Z
+2026-12-14T15:34Z,,,Twilio,comms,minor,identified,Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia,https://stspg.io/ggt5n7cdcnmz,"Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.",sp:twilio:g546y8dlg4rl,2026-12-14T15:39:21Z
 2026-12-14T14:08Z,2026-12-14T14:08Z,,CircleCI,dev,unknown,resolved,Error creating pipelines due to bad deployment,https://stspg.io/x8vsfg507467,"For 26 minutes (between 12:54 UTC and 13:20 UTC) about 6.5% of pipelines failed to create due to a bad deploy.
 
 This caused pipelines trigger via Webhook to create an error pipeline instead of the expected pipeline, with the error message “Error creating a pipeline”. Pipelines triggered via a Schedule or API trigger would have resulted in no pipeline.
