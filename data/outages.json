@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T09:00Z",
+ "checked": "2026-12-24T09:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -321,7 +321,9 @@
    "status": "monitoring",
    "started": "2026-12-22T17:05Z",
    "url": "https://stspg.io/fj13h1nfrv9b",
-   "text": "a fix has been implemented we are monitoring the results"
+   "text": "a fix has been implemented we are monitoring the results",
+   "ended": "2026-12-24T09:15Z",
+   "hours": 40.2
   },
   {
    "key": "sp:github:m2td10j57zfm",
