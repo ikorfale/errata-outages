@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T01:30Z",
+ "checked": "2026-12-24T02:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:hv3mif375if3",
+   "first_seen": "2026-12-24T02:30:39Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Elevated errors when creating Workers with static assets",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-24T02:15Z",
+   "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+   "text": "The issue has been identified and a fix is being implemented."
+  },
   {
    "key": "sp:twilio:8mywmn52ky4n",
    "first_seen": "2026-12-23T18:00:25Z",
