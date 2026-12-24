@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T15:15Z",
+ "checked": "2026-12-24T16:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -82,12 +82,12 @@
    "first_seen": "2026-12-24T15:15:59Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Failures From Network Subscribers to Twilio Sweden Phone Numbers",
+   "title": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-24T15:03Z",
    "url": "https://stspg.io/kqj5zqymg5q8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from network subscribers to Twilio Sweden Phone Numbers. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from network subscribers on multiple networks in Sweden to Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:xdm09gdz2xhz",
@@ -99,7 +99,7 @@
    "status": "investigating",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
