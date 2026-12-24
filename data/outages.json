@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T18:32Z",
+ "checked": "2026-12-24T20:02Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -111,7 +111,7 @@
    "status": "investigating",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
