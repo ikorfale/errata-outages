@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T19:53Z",
+ "checked": "2026-12-25T20:53Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,10 @@
    "sector": "cloud",
    "title": "[NETWORK] - [DC3]  Public switch is down on Room 44 , Rack (B13, B14, B15), on DC 3",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-25T17:19Z",
    "url": "https://stspg.io/4s6zkrrg9tjf",
-   "text": "Start time: arround 09:55 am\nA problem has been detected with a network switch on Room 44,  Rack (B13, B14 , B15) on Datacenter [DC3] causing connectivity loss. \n\nOur technical teams are actively troubleshooting to restore service."
+   "text": "Replacement of the switch is in progress"
   },
   {
    "key": "sp:twilio:pcr1xbv1w34w",
@@ -146,12 +146,12 @@
    "first_seen": "2026-12-25T09:05:25Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-25T08:59Z",
    "url": "https://stspg.io/6bmcrlq5kzbk",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:qpv2jpwqt48z",
@@ -189,7 +189,7 @@
    "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
