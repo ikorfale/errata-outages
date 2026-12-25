@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T20:53Z",
+ "checked": "2026-12-25T21:24Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "identified",
    "started": "2026-12-25T17:19Z",
    "url": "https://stspg.io/4s6zkrrg9tjf",
-   "text": "Replacement of the switch is in progress"
+   "text": "Replacement of the switch is in progress",
+   "ended": "2026-12-25T21:24Z",
+   "hours": 4.1
   },
   {
    "key": "sp:twilio:pcr1xbv1w34w",
