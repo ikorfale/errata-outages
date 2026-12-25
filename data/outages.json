@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T14:52Z",
+ "checked": "2026-12-25T15:22Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:pcr1xbv1w34w",
+   "first_seen": "2026-12-25T15:07:23Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-25T14:56Z",
+   "url": "https://stspg.io/gnqxmdhmt2xb",
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:j3bvkkyg8h03",
    "first_seen": "2026-12-25T14:52:23Z",
