@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T22:09Z",
+ "checked": "2026-12-25T23:10Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -101,7 +101,7 @@
    "status": "monitoring",
    "started": "2026-12-25T14:56Z",
    "url": "https://stspg.io/gnqxmdhmt2xb",
-   "text": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:j3bvkkyg8h03",
