@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T21:24Z",
+ "checked": "2026-12-25T22:09Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -153,7 +153,7 @@
    "status": "identified",
    "started": "2026-12-25T08:59Z",
    "url": "https://stspg.io/6bmcrlq5kzbk",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:qpv2jpwqt48z",
@@ -7912,6 +7912,6 @@
    "text": "We are continuing to monitor for any further issues."
   }
  ],
- "dropped_war_words": 10,
+ "dropped_war_words": 11,
  "dropped_noise": 13
 }
