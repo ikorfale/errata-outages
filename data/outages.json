@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T08:05Z",
+ "checked": "2026-12-25T09:05Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:57w2dmt590k9",
+   "first_seen": "2026-12-25T09:05:25Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-25T08:59Z",
+   "url": "https://stspg.io/6bmcrlq5kzbk",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:scaleway:qpv2jpwqt48z",
    "first_seen": "2026-12-24T17:01:40Z",
    "source": "Scaleway",
@@ -99,7 +111,7 @@
    "status": "monitoring",
    "started": "2026-12-24T15:03Z",
    "url": "https://stspg.io/kqj5zqymg5q8",
-   "text": "We have observed a recovery in SMS delivery from network subscribers to Twilio Sweden Phone Numbers and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from network subscribers to Twilio Sweden Phone Numbers and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:xdm09gdz2xhz",
