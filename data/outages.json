@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T09:20Z",
+ "checked": "2026-12-25T10:05Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -106,7 +106,7 @@
    "first_seen": "2026-12-24T17:01:40Z",
    "source": "Scaleway",
    "sector": "cloud",
-   "title": "[WHEBHOSTING] - Some websites temporarily unavailable [Maintenance]",
+   "title": "[WEBHOSTING] - Some websites temporarily unavailable [Maintenance]",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-24T16:54Z",
