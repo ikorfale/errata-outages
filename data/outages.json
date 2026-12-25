@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T16:52Z",
+ "checked": "2026-12-25T17:52Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:w9ls3zc43djy",
+   "first_seen": "2026-12-25T17:22:26Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[NETWORK] - [DC3]  Public switch is down on Room 44 , Rack (B13, B14, B15), on DC 3",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-25T17:19Z",
+   "url": "https://stspg.io/4s6zkrrg9tjf",
+   "text": "Start time: arround 09:55 am\nA problem has been detected with a network switch on Room 44,  Rack (B13, B14 , B15) on Datacenter [DC3] causing connectivity loss. \n\nOur technical teams are actively troubleshooting to restore service."
+  },
   {
    "key": "sp:twilio:pcr1xbv1w34w",
    "first_seen": "2026-12-25T15:07:23Z",
@@ -172,10 +184,10 @@
    "sector": "comms",
    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
