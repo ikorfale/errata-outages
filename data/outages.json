@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T10:05Z",
+ "checked": "2026-12-25T11:06Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "spl:selectel:418911",
+   "first_seen": "2026-12-25T10:36:00Z",
+   "source": "Selectel",
+   "sector": "cloud",
+   "title": "Temporary restrictions when ordering 1C licenses",
+   "impact": "minor",
+   "status": "issue",
+   "started": "2026-12-25T10:17Z",
+   "url": "https://selectel.live/incidents/418911",
+   "text": "Currently, you may experience difficulties when placing an order for 1C licenses. Engineers are already working on a solution. \r\n\r\nWe apologize for any inconvenience caused."
+  },
+  {
    "key": "sp:coinbase:tzf8cpj42534",
    "first_seen": "2026-12-25T09:20:26Z",
    "source": "Coinbase",
@@ -87,7 +99,9 @@
    "status": "investigating",
    "started": "2026-12-25T09:14Z",
    "url": "https://stspg.io/t8mhqtyvxf7w",
-   "text": "Some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We’re working on this issue and will provide updates as soon as possible."
+   "text": "Some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We’re working on this issue and will provide updates as soon as possible.",
+   "ended": "2026-12-25T10:51Z",
+   "hours": 1.6
   },
   {
    "key": "sp:twilio:57w2dmt590k9",
@@ -99,7 +113,7 @@
    "status": "identified",
    "started": "2026-12-25T08:59Z",
    "url": "https://stspg.io/6bmcrlq5kzbk",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:qpv2jpwqt48z",
