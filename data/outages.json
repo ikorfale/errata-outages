@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T15:22Z",
+ "checked": "2026-12-25T15:52Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-25T14:56Z",
    "url": "https://stspg.io/gnqxmdhmt2xb",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:j3bvkkyg8h03",
@@ -96,10 +96,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-25T14:39Z",
    "url": "https://stspg.io/7xnv8f2rkzw0",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Orange network subscribers in Burkina Faso. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Orange network subscribers in Burkina Faso. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "spl:selectel:418911",
