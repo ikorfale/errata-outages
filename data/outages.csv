@@ -1,4 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-25T14:39Z,,,Twilio,comms,minor,investigating,SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso,https://stspg.io/7xnv8f2rkzw0,"Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Orange network subscribers in Burkina Faso. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available.",sp:twilio:j3bvkkyg8h03,2026-12-25T14:52:23Z
 2026-12-25T10:17Z,,,Selectel,cloud,minor,issue,Temporary restrictions when ordering 1C licenses,https://selectel.live/incidents/418911,"Currently, you may experience difficulties when placing an order for 1C licenses. Engineers are already working on a solution. 
 
 We apologize for any inconvenience caused.",spl:selectel:418911,2026-12-25T10:36:00Z

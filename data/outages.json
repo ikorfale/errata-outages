@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:22Z",
+ "checked": "2026-12-25T14:52Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:j3bvkkyg8h03",
+   "first_seen": "2026-12-25T14:52:23Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-25T14:39Z",
+   "url": "https://stspg.io/7xnv8f2rkzw0",
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Orange network subscribers in Burkina Faso. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "spl:selectel:418911",
    "first_seen": "2026-12-25T10:36:00Z",
