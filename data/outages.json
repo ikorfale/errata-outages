@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T22:00Z",
+ "checked": "2026-12-26T23:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "identified",
    "started": "2026-12-26T21:54Z",
    "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
-   "text": "Some users are unable to load the Cloudflare Dashboard. "
+   "text": "Some users are unable to load the Cloudflare Dashboard. The data plane traffic is not impacted.",
+   "ended": "2026-12-26T22:30Z",
+   "hours": 0.6
   },
   {
    "key": "sp:twilio:zsn23gqw4f5n",
@@ -110,10 +112,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-26T14:43Z",
    "url": "https://stspg.io/zzbcqqdrt4xz",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r89cwwzz750z",
@@ -125,7 +127,7 @@
    "status": "identified",
    "started": "2026-12-26T13:25Z",
    "url": "https://stspg.io/kl6yx17jc8v8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:w9ls3zc43djy",
