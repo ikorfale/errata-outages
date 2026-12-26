@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T16:42Z",
+ "checked": "2026-12-26T17:43Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -94,12 +94,12 @@
    "first_seen": "2026-12-26T13:26:28Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Failures from Twilio to Wind Tre Italy",
+   "title": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
    "impact": "minor",
    "status": "investigating",
    "started": "2026-12-26T13:25Z",
    "url": "https://stspg.io/kl6yx17jc8v8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Longcodes to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:w9ls3zc43djy",
