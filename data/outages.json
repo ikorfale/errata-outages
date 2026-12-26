@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T21:15Z",
+ "checked": "2026-12-26T22:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:cloudflare:51k7cxbjprwx",
+   "first_seen": "2026-12-26T22:00:21Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Dashboard unavailable for some users",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-26T21:54Z",
+   "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
+   "text": "Some users are unable to load the Cloudflare Dashboard. "
+  },
+  {
    "key": "sp:twilio:zsn23gqw4f5n",
    "first_seen": "2026-12-26T17:58:20Z",
    "source": "Twilio",
@@ -96,12 +108,12 @@
    "first_seen": "2026-12-26T14:56:30Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-26T14:43Z",
    "url": "https://stspg.io/zzbcqqdrt4xz",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r89cwwzz750z",
