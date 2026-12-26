@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T17:43Z",
+ "checked": "2026-12-26T18:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,16 +78,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:zsn23gqw4f5n",
+   "first_seen": "2026-12-26T17:58:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-26T17:46Z",
+   "url": "https://stspg.io/6xkf3m9r5y4z",
+   "text": "Twilio customers may be experiencing SMS delivery delays and MMS delivery delays and failures from Twilio to T-Mobile network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:2t9lbcs0s4mt",
    "first_seen": "2026-12-26T14:56:30Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-26T14:43Z",
    "url": "https://stspg.io/zzbcqqdrt4xz",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r89cwwzz750z",
