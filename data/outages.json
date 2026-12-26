@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T15:27Z",
+ "checked": "2026-12-26T16:42Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,7 @@
    "status": "identified",
    "started": "2026-12-26T14:43Z",
    "url": "https://stspg.io/zzbcqqdrt4xz",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r89cwwzz750z",
