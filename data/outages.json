@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T18:13Z",
+ "checked": "2026-12-26T18:43Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,10 @@
    "sector": "comms",
    "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-26T17:46Z",
    "url": "https://stspg.io/6xkf3m9r5y4z",
-   "text": "Twilio customers may be experiencing SMS delivery delays and MMS delivery delays and failures from Twilio to T-Mobile network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays and MMS delivery delays and failures from Twilio to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:2t9lbcs0s4mt",
