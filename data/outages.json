@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T14:26Z",
+ "checked": "2026-12-26T15:11Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:2t9lbcs0s4mt",
+   "first_seen": "2026-12-26T14:56:30Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-26T14:43Z",
+   "url": "https://stspg.io/zzbcqqdrt4xz",
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:r89cwwzz750z",
    "first_seen": "2026-12-26T13:26:28Z",
    "source": "Twilio",
@@ -87,7 +99,7 @@
    "status": "investigating",
    "started": "2026-12-26T13:25Z",
    "url": "https://stspg.io/kl6yx17jc8v8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:w9ls3zc43djy",
