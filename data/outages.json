@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T00:15Z",
+ "checked": "2026-12-27T01:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:coinbase:bk5f2jylk4ww",
+   "first_seen": "2026-12-27T00:30:24Z",
+   "source": "Coinbase",
+   "sector": "crypto",
+   "title": "Coinbase Developer Platform Payments - Degraded Performance",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-27T00:23Z",
+   "url": "https://stspg.io/h55d867gt82g",
+   "text": "We are aware that some customers may be experiencing degraded performance when buying or sending on the Solana network through Coinbase Onramp. Our team is investigating this issue and will provide an update shortly"
+  },
+  {
    "key": "sp:cloudflare:51k7cxbjprwx",
    "first_seen": "2026-12-26T22:00:21Z",
    "source": "Cloudflare",
@@ -115,7 +127,7 @@
    "status": "monitoring",
    "started": "2026-12-26T14:43Z",
    "url": "https://stspg.io/zzbcqqdrt4xz",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:r89cwwzz750z",
@@ -240,12 +252,12 @@
    "first_seen": "2026-12-24T13:00:56Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
@@ -2097,12 +2109,12 @@
    "first_seen": "2026-12-14T15:39:21Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
-   "text": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:circleci:dj9zlvg7bp2t",
