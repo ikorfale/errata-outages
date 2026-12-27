@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T18:23Z",
+ "checked": "2026-12-27T19:38Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,10 +84,12 @@
    "sector": "cloud",
    "title": "Customer Login Issues",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-27T17:09Z",
    "url": "https://status.supabase.com",
-   "text": "A fix has been developed and is being reviewed for deployment."
+   "text": "Login problems are now resolved. We will continue to monitor.",
+   "ended": "2026-12-27T19:08Z",
+   "hours": 2.0
   },
   {
    "key": "sp:sentry:lswk5vmqtn29",
