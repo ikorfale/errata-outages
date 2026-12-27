@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T12:15Z",
+ "checked": "2026-12-27T13:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -99,7 +99,9 @@
    "status": "monitoring",
    "started": "2026-12-27T11:21Z",
    "url": "https://stspg.io/228ghwd6fym2",
-   "text": "Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that were active between 10:54 and 11:30 UTC on December 27 may have missing or damaged files, including files written since. If you used a session then, we recommend checking your files and continuing in a new session. Keep the "
+   "text": "Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that were active between 10:54 and 11:30 UTC on December 27 may have missing or damaged files, including files written since. If you used a session then, we recommend checking your files and continuing in a new session. Please do",
+   "ended": "2026-12-27T13:15Z",
+   "hours": 1.9
   },
   {
    "key": "sp:supabase:01MAVFEPVR4XFCJBSM1VV12RW1",
@@ -181,7 +183,7 @@
    "status": "identified",
    "started": "2026-12-26T13:25Z",
    "url": "https://stspg.io/kl6yx17jc8v8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:w9ls3zc43djy",
