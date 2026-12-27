@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T01:15Z",
+ "checked": "2026-12-27T02:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,9 @@
    "status": "investigating",
    "started": "2026-12-27T00:23Z",
    "url": "https://stspg.io/h55d867gt82g",
-   "text": "We are aware that some customers may be experiencing degraded performance when buying or sending on the Solana network through Coinbase Onramp. Our team is investigating this issue and will provide an update shortly"
+   "text": "We are aware that some customers may be experiencing degraded performance when buying or sending on the Solana network through Coinbase Onramp. Our team is investigating this issue and will provide an update shortly",
+   "ended": "2026-12-27T01:30Z",
+   "hours": 1.1
   },
   {
    "key": "sp:cloudflare:51k7cxbjprwx",
