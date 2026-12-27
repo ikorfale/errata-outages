@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T17:23Z",
+ "checked": "2026-12-27T18:23Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,7 @@
    "status": "identified",
    "started": "2026-12-27T17:09Z",
    "url": "https://status.supabase.com",
-   "text": "We have identified the cause of the issues and are working on a fix."
+   "text": "A fix has been developed and is being reviewed for deployment."
   },
   {
    "key": "sp:sentry:lswk5vmqtn29",
