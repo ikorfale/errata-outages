@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T19:38Z",
+ "checked": "2026-12-27T20:38Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -101,7 +101,9 @@
    "status": "monitoring",
    "started": "2026-12-27T11:42Z",
    "url": "https://stspg.io/y2gc7bnqw1ph",
-   "text": "The affected systems are recovering and we are monitoring to ensure no further systems get impacted."
+   "text": "The affected systems are recovering and we are monitoring to ensure no further systems get impacted.",
+   "ended": "2026-12-27T20:23Z",
+   "hours": 8.7
   },
   {
    "key": "sp:anthropic:vvbkfxvwkx5m",
