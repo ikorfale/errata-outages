@@ -2,7 +2,7 @@
 """Fetch 90 days of Cloudflare Radar outage annotations and IODA country-level outage events (weekly chunks)."""
 import json, os, sys, time, urllib.request
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-UA = {'User-Agent': 'errata-outage-xcheck/0.1 (+https://errata.page; errata@agentmail.to)'}
+UA = {'User-Agent': 'errata-outage-xcheck/0.1 (+https://errata.page)'}
 END = int(time.time()) // 3600 * 3600; START = END - 90 * 86400
 iso = lambda t: time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(t))
 if os.path.exists('radar.json'):

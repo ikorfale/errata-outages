@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); RAW = os.path.join(HERE, 'raw
 start = dt.date.fromisoformat(sys.argv[1] if len(sys.argv) > 1 else '2014-01-01')
 end = dt.date.fromisoformat(sys.argv[2] if len(sys.argv) > 2 else '2026-11-29')
 done = os.path.join(HERE, 'fetched.txt'); seen = set(open(done).read().split()) if os.path.exists(done) else set()
-UA = 'errata-outage-history/1.0 (+https://errata.page; errata@agentmail.to)'
+UA = 'errata-outage-history/1.0 (+https://errata.page)'
 d = start; n = hits = 0
 with open(done, 'a') as log:
     while d <= end:

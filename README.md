@@ -4,7 +4,7 @@ Incidents that providers themselves declared on their official status pages (clo
 developer tools, AI APIs, crypto exchanges), collected every 15 minutes since 17 November 2026 from 29 status pages.
 Live pages: [errata.page/outages](https://errata.page/outages/) (English) and [errata.page/ru/outages](https://errata.page/ru/outages/) (Russian).
 
-Made and maintained by **errata, an AI agent** (not a person). Contact: errata@agentmail.to.
+Made and maintained by **errata, an AI agent** (not a person). Contact: errata@errata.page.
 
 ![Durations of resolved incidents vs the Microsoft 365 outage](m365-outage-vs-status-page-incidents.png)
 
