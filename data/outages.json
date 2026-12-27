@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T21:23Z",
+ "checked": "2026-12-27T23:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:cloudflare:h5xxi514vo19",
+   "first_seen": "2026-12-27T23:15:47Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Issue with Cloudflare Streams additional-audio-track",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-27T23:13Z",
+   "url": "https://www.cloudflarestatus.com/incidents/h5xxi514vo19",
+   "text": "We are investigating an issue where additional-audio-track produces malformed outputs."
+  },
   {
    "key": "sp:supabase:01MAW7MQ44VZY83863VYA4Y06N",
    "first_seen": "2026-12-27T17:23:00Z",
