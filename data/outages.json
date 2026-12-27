@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T15:22Z",
+ "checked": "2026-12-27T17:23Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:supabase:01MAW7MQ44VZY83863VYA4Y06N",
+   "first_seen": "2026-12-27T17:23:00Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Customer Login Issues",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-27T17:09Z",
+   "url": "https://status.supabase.com",
+   "text": "We have identified the cause of the issues and are working on a fix."
+  },
   {
    "key": "sp:sentry:lswk5vmqtn29",
    "first_seen": "2026-12-27T11:45:39Z",
