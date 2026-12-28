@@ -1,4 +1,14 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-28T20:15Z,,,Zoom,comms,minor,investigating,Service Degradation Affecting Zoom Android clients downloaded through Intune.,https://stspg.io/b8fpb3z71xrv,"We are currently investigating a service degradation affecting a subset of users with the Zoom Android client 7.2.5 downloaded through Intune.
+
+Our team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.
+
+We appreciate your patience as we work to resolve this issue.",sp:zoom:xz2dbg05ksc4,2026-12-28T20:29:00Z
+2026-12-28T19:47Z,,,Selectel,cloud,minor,issue,The problem with backups and disk statuses.,https://selectel.live/incidents/419027,"Dear customers! 
+
+In the ru-6 region, a problem has been recorded with the operation of backups and disk statuses. Due to the stuck status, disk expansion and snapshot creation were unavailable. Specialists are already working to resolve the issue. 
+
+ We apologize for the inconvenience.",spl:selectel:419027,2026-12-28T20:13:26Z
 2026-12-28T18:00Z,2026-12-28T18:00Z,0.0,MongoDB Cloud,cloud,major,resolved,Voyage rerank and AWS endpoint outage,https://stspg.io/kh7247s4h19h,"Between 10:00 and 10:10 AM PST, we saw increased failures for requests to the Rerank API. Error rates are back to normal, and we are monitoring.",sp:mongodb:5h65j8n6hzvq,2026-12-28T19:13:24Z
 2026-12-28T17:35Z,2026-12-28T18:10Z,0.6,Cloudflare,cloud,minor,resolved,Network Route Leak,https://www.cloudflarestatus.com/incidents/kxgowb1vekx6,"One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact.",sp:cloudflare:kxgowb1vekx6,2026-12-28T19:13:24Z
 2026-12-28T17:07Z,,,AWS,cloud,unknown,resolved,Service is operating normally: [Resolved] Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region,https://status.aws.amazon.com/,"We completed redriving the conversational analytics data at 9:00 AM PST, and reports for contacts handled during the impact window are now available. The issue has been resolved and the service is operating normally.",aws:https://status.aws.amazon.com/#connect-eu-central-1_1798477631,2026-12-28T17:13:22Z
