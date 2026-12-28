@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T15:13Z",
+ "checked": "2026-12-28T15:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,42 @@
  ],
  "incidents": [
   {
+   "key": "aws:https://status.aws.amazon.com/#connect-eu-central-1_1798472796",
+   "first_seen": "2026-12-28T15:58:20Z",
+   "source": "AWS",
+   "sector": "cloud",
+   "title": "Service is operating normally: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "status": "resolved",
+   "started": "2026-12-28T15:46Z",
+   "url": "https://status.aws.amazon.com/",
+   "text": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts differently than expected, and h"
+  },
+  {
+   "key": "sp:cloudflare:4m4ump8uy66q",
+   "first_seen": "2026-12-28T15:28:20Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "AI Search Billing",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-28T15:27Z",
+   "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
+   "text": "We are investigating reports of AI Search customers reporting overcharging in their statements.",
+   "ended": "2026-12-28T15:43Z",
+   "hours": 0.3
+  },
+  {
+   "key": "aws:https://status.aws.amazon.com/#connect-eu-central-1_1798471159",
+   "first_seen": "2026-12-28T15:28:20Z",
+   "source": "AWS",
+   "sector": "cloud",
+   "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "status": "reported",
+   "started": "2026-12-28T15:19Z",
+   "url": "https://status.aws.amazon.com/",
+   "text": "We are seeing early signs of recovery for the Real-Time Metrics issue in the EU-CENTRAL-1 Region. We will provide you with another update by 7:45 AM PST or sooner if we have additional information to share."
+  },
+  {
    "key": "aws:https://status.aws.amazon.com/#connect-eu-central-1_1798467283",
    "first_seen": "2026-12-28T14:28:18Z",
    "source": "AWS",
@@ -96,10 +132,10 @@
    "sector": "comms",
    "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-28T12:55Z",
    "url": "https://stspg.io/w7z6qx0ms0zy",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:81zylvfzydb5",
@@ -378,12 +414,12 @@
    "first_seen": "2026-12-24T13:00:56Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
