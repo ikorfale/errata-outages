@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T06:10Z",
+ "checked": "2026-12-28T06:55Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -84,22 +84,22 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to Maxis Malaysia",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-28T04:17Z",
    "url": "https://stspg.io/kc40bbtjpfgh",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Maxis network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Maxis network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:ljc870zvchps",
    "first_seen": "2026-12-27T23:54:10Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
+   "title": "Voice Call Failures From Network Subscribers to a Subset of Twilio Spain Phone Numbers",
    "impact": "minor",
    "status": "investigating",
    "started": "2026-12-27T23:43Z",
    "url": "https://stspg.io/ql02g25r0jr6",
-   "text": "Twilio customers may be experiencing voice call failures from network subscribers to a subset of Twilio Spain Phone Numbers. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from network subscribers to a subset of Twilio Spain Phone Numbers. Our team is actively investigating this issue. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:h5xxi514vo19",
