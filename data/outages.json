@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T01:24Z",
+ "checked": "2026-12-28T02:55Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -87,7 +87,7 @@
    "status": "investigating",
    "started": "2026-12-27T23:43Z",
    "url": "https://stspg.io/ql02g25r0jr6",
-   "text": "Twilio customers may be experiencing voice call failures from network subscribers to a subset of Twilio Spain Phone Numbers. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from network subscribers to a subset of Twilio Spain Phone Numbers. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:cloudflare:h5xxi514vo19",
