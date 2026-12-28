@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T15:58Z",
+ "checked": "2026-12-28T16:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -135,7 +135,7 @@
    "status": "identified",
    "started": "2026-12-28T12:55Z",
    "url": "https://stspg.io/w7z6qx0ms0zy",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:81zylvfzydb5",
@@ -298,10 +298,10 @@
    "sector": "comms",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-26T13:25Z",
    "url": "https://stspg.io/kl6yx17jc8v8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:w9ls3zc43djy",
@@ -419,7 +419,7 @@
    "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
