@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T03:55Z",
+ "checked": "2026-12-28T04:55Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -77,6 +77,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:81zylvfzydb5",
+   "first_seen": "2026-12-28T04:25:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Maxis Malaysia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-28T04:17Z",
+   "url": "https://stspg.io/kc40bbtjpfgh",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Maxis network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:ljc870zvchps",
    "first_seen": "2026-12-27T23:54:10Z",
@@ -225,7 +237,7 @@
    "status": "identified",
    "started": "2026-12-26T13:25Z",
    "url": "https://stspg.io/kl6yx17jc8v8",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:w9ls3zc43djy",
