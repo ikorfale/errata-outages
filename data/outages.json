@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T13:58Z",
+ "checked": "2026-12-28T14:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -43,6 +43,7 @@
   "npm"
  ],
  "with_incidents": [
+  "AWS",
   "Akamai",
   "Akamai Linode",
   "Anthropic",
@@ -78,6 +79,17 @@
  ],
  "incidents": [
   {
+   "key": "aws:https://status.aws.amazon.com/#connect-eu-central-1_1798467283",
+   "first_seen": "2026-12-28T14:28:18Z",
+   "source": "AWS",
+   "sector": "cloud",
+   "title": "Service impact: Amazon Connect Real-Time Metrics Issue in EU-CENTRAL-1 Region",
+   "status": "reported",
+   "started": "2026-12-28T14:14Z",
+   "url": "https://status.aws.amazon.com/",
+   "text": "We are investigating an issue with Real-Time Metrics in the EU-CENTRAL-1 Region. Starting at 5:05 AM PST, some customers may see agent and queue counts displayed as zero in Real-Time Metrics reports, and real-time metrics data retrieved via API may be inaccurate. Flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in queue, may route contacts dif"
+  },
+  {
    "key": "sp:twilio:cj0gzcqn86qh",
    "first_seen": "2026-12-28T12:57:20Z",
    "source": "Twilio",
@@ -87,7 +99,7 @@
    "status": "investigating",
    "started": "2026-12-28T12:55Z",
    "url": "https://stspg.io/w7z6qx0ms0zy",
-   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:81zylvfzydb5",
@@ -333,7 +345,7 @@
    "status": "monitoring",
    "started": "2026-12-25T08:59Z",
    "url": "https://stspg.io/6bmcrlq5kzbk",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:qpv2jpwqt48z",
@@ -366,12 +378,12 @@
    "first_seen": "2026-12-24T13:00:56Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
