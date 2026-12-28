@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T22:15Z",
+ "checked": "2026-12-28T23:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,10 +85,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-28T20:15Z",
    "url": "https://stspg.io/b8fpb3z71xrv",
-   "text": "We have successfully identified the root cause affecting a subset of users with the Zoom Android client 7.2.5 downloaded through Intune.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+   "text": "The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
   },
   {
    "key": "spl:selectel:419027",
@@ -198,7 +198,9 @@
    "status": "monitoring",
    "started": "2026-12-28T12:55Z",
    "url": "https://stspg.io/w7z6qx0ms0zy",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-28T22:45Z",
+   "hours": 9.8
   },
   {
    "key": "sp:twilio:81zylvfzydb5",
@@ -446,7 +448,9 @@
    "status": "monitoring",
    "started": "2026-12-25T08:59Z",
    "url": "https://stspg.io/6bmcrlq5kzbk",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "ended": "2026-12-28T22:45Z",
+   "hours": 85.8
   },
   {
    "key": "sp:scaleway:qpv2jpwqt48z",
