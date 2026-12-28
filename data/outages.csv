@@ -123,7 +123,7 @@ Dedibox servers were also affected.",sp:scaleway:gr819fhl2148,2026-12-18T12:56:1
 Thank you for your patience.",sp:zoom:83qcp5krjj71,2026-12-18T11:56:17Z
 2026-12-18T11:20Z,2026-12-18T14:11Z,2.9,Twilio,comms,minor,monitoring,Messaging Delivery Status Information Issues,https://stspg.io/076m5t1rlvnj,Our engineers have mitigated the issue and are monitoring system performance. Delivery status updates for SMS messages sent between Twilio numbers in different regions are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.,sp:twilio:z7fbx3jvcxhs,2026-12-18T11:56:17Z
 2026-12-18T11:04Z,2026-12-18T11:25Z,0.4,Coinbase,crypto,minor,investigating,Delayed Sends and Receives - Solana,https://stspg.io/cpbbmx0hc8zs,"We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Your funds are safe.",sp:coinbase:tj28vdjjnpky,2026-12-18T11:10:40Z
-2026-12-18T10:34Z,,,Scaleway,cloud,minor,monitoring,[SERVERLESS-JOBS] [FR-PAR] triggers/schedules execution can be delayed,https://stspg.io/4k88y4t51cdv,"The situation has returned to a nominal state.
+2026-12-18T10:34Z,2026-12-28T10:41Z,240.1,Scaleway,cloud,minor,monitoring,[SERVERLESS-JOBS] [FR-PAR] triggers/schedules execution can be delayed,https://stspg.io/4k88y4t51cdv,"The situation has returned to a nominal state.
 
 Job runs created before 23/12 may still be stuck in transient states. These will be cleaned up today.
 
