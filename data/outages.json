@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T18:58Z",
+ "checked": "2026-12-28T19:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,34 @@
  ],
  "incidents": [
   {
+   "key": "sp:mongodb:5h65j8n6hzvq",
+   "first_seen": "2026-12-28T19:13:24Z",
+   "source": "MongoDB Cloud",
+   "sector": "cloud",
+   "title": "Voyage rerank and AWS endpoint outage",
+   "impact": "major",
+   "status": "resolved",
+   "started": "2026-12-28T18:00Z",
+   "url": "https://stspg.io/kh7247s4h19h",
+   "text": "Between 10:00 and 10:10 AM PST, we saw increased failures for requests to the Rerank API. Error rates are back to normal, and we are monitoring.",
+   "ended": "2026-12-28T18:00Z",
+   "hours": 0.0
+  },
+  {
+   "key": "sp:cloudflare:kxgowb1vekx6",
+   "first_seen": "2026-12-28T19:13:24Z",
+   "source": "Cloudflare",
+   "sector": "cloud",
+   "title": "Network Route Leak",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-28T17:35Z",
+   "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+   "text": "One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact.",
+   "ended": "2026-12-28T18:10Z",
+   "hours": 0.6
+  },
+  {
    "key": "aws:https://status.aws.amazon.com/#connect-eu-central-1_1798477631",
    "first_seen": "2026-12-28T17:13:22Z",
    "source": "AWS",
@@ -146,7 +174,7 @@
    "status": "monitoring",
    "started": "2026-12-28T12:55Z",
    "url": "https://stspg.io/w7z6qx0ms0zy",
-   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:81zylvfzydb5",
@@ -429,10 +457,10 @@
    "sector": "comms",
    "title": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hour or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
