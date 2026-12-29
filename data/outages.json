@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T23:15Z",
+ "checked": "2026-12-29T00:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,9 @@
    "status": "monitoring",
    "started": "2026-12-28T20:15Z",
    "url": "https://stspg.io/b8fpb3z71xrv",
-   "text": "The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+   "text": "The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
+   "ended": "2026-12-28T23:45Z",
+   "hours": 3.5
   },
   {
    "key": "spl:selectel:419027",
