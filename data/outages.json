@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T03:30Z",
+ "checked": "2026-12-29T04:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -152,7 +152,9 @@
    "status": "resolved",
    "started": "2026-12-28T15:46Z",
    "url": "https://status.aws.amazon.com/",
-   "text": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts differently than expected, and h"
+   "text": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate in the EU-CENTRAL-1 Region. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts diffe",
+   "ended": "2026-12-29T04:00Z",
+   "hours": 12.2
   },
   {
    "key": "sp:cloudflare:4m4ump8uy66q",
