@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T14:17Z",
+ "checked": "2026-12-29T15:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:72sy69lvjx7y",
+   "first_seen": "2026-12-29T15:02:20Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-29T14:52Z",
+   "url": "https://stspg.io/hx8191g0n2nd",
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
+  {
    "key": "sp:twilio:8fw0l5x2x4lf",
    "first_seen": "2026-12-29T11:16:08Z",
    "source": "Twilio",
@@ -88,7 +100,9 @@
    "status": "monitoring",
    "started": "2026-12-29T11:01Z",
    "url": "https://stspg.io/8bzrxrkbh5l1",
-   "text": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "ended": "2026-12-29T14:32Z",
+   "hours": 3.5
   },
   {
    "key": "sp:akamai:5zflypv03v29",
@@ -690,7 +704,9 @@
    "status": "investigating",
    "started": "2026-12-23T14:42Z",
    "url": "https://stspg.io/s0bxd497p9rr",
-   "text": "Investigations are ongoing with AWS to determine the root cause of the packets loss some customers are observing.\nFor now, there is no clear evidence of a saturations or link degradations"
+   "text": "Investigations are ongoing with AWS to determine the root cause of the packets loss some customers are observing.\nFor now, there is no clear evidence of a saturations or link degradations",
+   "ended": "2026-12-29T15:02Z",
+   "hours": 144.3
   },
   {
    "key": "sp:twilio:x3qntjh7gby4",
