@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T09:15Z",
+ "checked": "2026-12-29T10:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,10 +85,10 @@
    "sector": "cloud",
    "title": "Issues with security configuration activations",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-29T06:50Z",
    "url": "https://stspg.io/7l51tcf7qcry",
-   "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001nuGv1CAE. We will provide the next update as we make progress."
+   "text": "We are continuing to monitor for any further issues."
   },
   {
    "key": "sp:zoom:xz2dbg05ksc4",
