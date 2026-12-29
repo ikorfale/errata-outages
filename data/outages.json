@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T21:19Z",
+ "checked": "2026-12-29T21:34Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -140,7 +140,9 @@
    "status": "monitoring",
    "started": "2026-12-29T16:29Z",
    "url": "https://stspg.io/5th323lh3k7d",
-   "text": "At this time we have been able to correct the issue affecting the Cloud Manager and API. We will be monitoring this to ensure that the service remains stable. If you are still experiencing issues and unable to <a href=\"https://cloud.linode.com/support/tickets\">open a Support ticket</a>, please call us at 855-454-6633 (+1-609-380-7100 Intl.), or send an email to support@linode.com."
+   "text": "At this time we have been able to correct the issue affecting the Cloud Manager and API. We will be monitoring this to ensure that the service remains stable. If you are still experiencing issues and unable to <a href=\"https://cloud.linode.com/support/tickets\">open a Support ticket</a>, please call us at 855-454-6633 (+1-609-380-7100 Intl.), or send an email to support@linode.com.",
+   "ended": "2026-12-29T21:34Z",
+   "hours": 5.1
   },
   {
    "key": "sp:twilio:72sy69lvjx7y",
