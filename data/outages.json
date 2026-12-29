@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T21:34Z",
+ "checked": "2026-12-29T22:35Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,22 +85,22 @@
    "sector": "comms",
    "title": "SMS Delivery Delays from Twilio to GTA United States",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-29T20:59Z",
    "url": "https://stspg.io/55thcwxnx562",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:9mcs9dqmbbg4",
    "first_seen": "2026-12-29T19:17:54Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-29T19:08Z",
    "url": "https://stspg.io/kb3w1nb7xqgs",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:pvggpzzpfy2b",
@@ -151,10 +151,10 @@
    "sector": "comms",
    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-29T14:52Z",
    "url": "https://stspg.io/hx8191g0n2nd",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:8fw0l5x2x4lf",
