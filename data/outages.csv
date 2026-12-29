@@ -1,4 +1,5 @@
 started,ended,hours,source,sector,impact,status,title,url,text,key,first_seen
+2026-12-29T11:01Z,,,Twilio,comms,minor,identified,SMS Delivery Delays from Twilio to Avea Turkey,https://stspg.io/8bzrxrkbh5l1,"Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",sp:twilio:8fw0l5x2x4lf,2026-12-29T11:16:08Z
 2026-12-29T06:50Z,,,Akamai,cloud,minor,monitoring,Issues with security configuration activations,https://stspg.io/7l51tcf7qcry,We are continuing to monitor for any further issues.,sp:akamai:5zflypv03v29,2026-12-29T07:00:30Z
 2026-12-28T20:15Z,2026-12-28T23:45Z,3.5,Zoom,comms,minor,monitoring,Service Degradation Affecting Zoom Android clients downloaded through Intune.,https://stspg.io/b8fpb3z71xrv,"The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. 
 
