@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T03:15Z",
+ "checked": "2026-12-29T03:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -177,7 +177,9 @@
    "status": "reported",
    "started": "2026-12-28T15:19Z",
    "url": "https://status.aws.amazon.com/",
-   "text": "We are seeing early signs of recovery for the Real-Time Metrics issue in the EU-CENTRAL-1 Region. We will provide you with another update by 7:45 AM PST or sooner if we have additional information to share."
+   "text": "We are seeing early signs of recovery for the Real-Time Metrics issue in the EU-CENTRAL-1 Region. We will provide you with another update by 7:45 AM PST or sooner if we have additional information to share.",
+   "ended": "2026-12-29T03:30Z",
+   "hours": 12.2
   },
   {
    "key": "aws:https://status.aws.amazon.com/#connect-eu-central-1_1798467283",
