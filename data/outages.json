@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T10:00Z",
+ "checked": "2026-12-29T11:01Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -114,7 +114,9 @@
    "status": "issue",
    "started": "2026-12-28T19:47Z",
    "url": "https://selectel.live/incidents/419027",
-   "text": "Dear customers! \r\n\r\nIn the ru-6 region, a problem has been recorded with the operation of backups and disk statuses. Due to the stuck status, disk expansion and snapshot creation were unavailable. Specialists are already working to resolve the issue. \r\n\r\n We apologize for the inconvenience."
+   "text": "Dear customers! \r\n\r\nIn the ru-6 region, a problem has been recorded with the operation of backups and disk statuses. Due to the stuck status, disk expansion and snapshot creation were unavailable. Specialists are already working to resolve the issue. \r\n\r\n We apologize for the inconvenience.",
+   "ended": "2026-12-29T10:45Z",
+   "hours": 15.0
   },
   {
    "key": "sp:mongodb:5h65j8n6hzvq",
@@ -484,7 +486,7 @@
    "status": "identified",
    "started": "2026-12-24T16:54Z",
    "url": "https://stspg.io/zz8jz4xgkq2y",
-   "text": "We strongly recommend to activate the notifications on the status to receive all the updates."
+   "text": "A fix is currently being deployed across our platforms.\nSome services are already back online.\nWe encourage you to regularly check the status of your hosting."
   },
   {
    "key": "sp:twilio:9zt2bx1t3s43",
@@ -510,7 +512,7 @@
    "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
@@ -676,7 +678,7 @@
    "status": "investigating",
    "started": "2026-12-23T14:42Z",
    "url": "https://stspg.io/s0bxd497p9rr",
-   "text": "Timeouts between Scaleway and AWS infrastructure in the nl-ams region are caused by intermittent saturation on the AWS side.\n\nInvestigations are ongoing."
+   "text": "Investigations are ongoing with AWS to determine the root cause of the packets loss some customers are observing.\nFor now, there is no clear evidence of a saturations or link degradations"
   },
   {
    "key": "sp:twilio:x3qntjh7gby4",
