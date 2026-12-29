@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T19:17Z",
+ "checked": "2026-12-29T20:33Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,12 +83,12 @@
    "first_seen": "2026-12-29T19:17:54Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-29T19:08Z",
    "url": "https://stspg.io/kb3w1nb7xqgs",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:pvggpzzpfy2b",
@@ -590,7 +590,7 @@
    "status": "monitoring",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
