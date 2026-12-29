@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T20:33Z",
+ "checked": "2026-12-29T21:19Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:nd5pd14rm62q",
+   "first_seen": "2026-12-29T21:03:21Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to GTA United States",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-29T20:59Z",
+   "url": "https://stspg.io/55thcwxnx562",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+  },
   {
    "key": "sp:twilio:9mcs9dqmbbg4",
    "first_seen": "2026-12-29T19:17:54Z",
