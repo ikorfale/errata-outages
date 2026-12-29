@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T22:35Z",
+ "checked": "2026-12-29T23:35Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "identified",
    "started": "2026-12-29T20:59Z",
    "url": "https://stspg.io/55thcwxnx562",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:9mcs9dqmbbg4",
