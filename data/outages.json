@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T17:17Z",
+ "checked": "2026-12-29T18:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,28 +79,56 @@
  ],
  "incidents": [
   {
+   "key": "sp:scaleway:pvggpzzpfy2b",
+   "first_seen": "2026-12-29T18:02:53Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[Serverless Containers] - [fr-par] - some private endpoints are unreachable",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-29T18:02Z",
+   "url": "https://stspg.io/hlm4jcrxcl1n",
+   "text": "On a restricted part of our fr-par infrastructure, between 2026-12-29 14:10 UTC and 2026-12-19 17:40 UTC, a few Serverless Containers Private Endpoints were unreachable. This has affected around 84 Serverless Containers, in 34 different namespaces, and 26 different organizations. During this time range, requests made to containers through these endpoints (<container_id>.<pn_id>.internal), from oth",
+   "ended": "2026-12-29T18:02Z",
+   "hours": 0.0
+  },
+  {
+   "key": "sp:vercel:h6hy3ccgzzr8",
+   "first_seen": "2026-12-29T18:02:53Z",
+   "source": "Vercel",
+   "sector": "cloud",
+   "title": "Partial delivery failures for external drains",
+   "status": "resolved",
+   "started": "2026-12-29T17:49Z",
+   "url": "https://stspg.io/9ks1lyfkjtk8",
+   "text": "On December 29, 2026, some Vercel Functions runtime logs from Washington (iad1) did not reach external drains between 12:27 and 14:26 UTC. Some AI Gateway events also did not reach external drains between 12:35 and 14:22 UTC.\n\nLive drain delivery returned to normal at 14:26 UTC. No action is required to restore delivery, but missing events will not be sent automatically. Vercel retained the affect",
+   "posted_after": true,
+   "ended": "2026-12-29T17:49Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
+  {
    "key": "sp:linode:qj2ql2rznjsk",
    "first_seen": "2026-12-29T16:32:51Z",
    "source": "Akamai Linode",
    "sector": "cloud",
    "title": "Emerging Service Issue - Cloud Manager and API",
    "impact": "major",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-29T16:29Z",
    "url": "https://stspg.io/5th323lh3k7d",
-   "text": "Our team is investigating an emerging service issue affecting the Cloud Manager (https://cloud.linode.com/) and API. We will share additional updates as we have more information."
+   "text": "At this time we have been able to correct the issue affecting the Cloud Manager and API. We will be monitoring this to ensure that the service remains stable. If you are still experiencing issues and unable to <a href=\"https://cloud.linode.com/support/tickets\">open a Support ticket</a>, please call us at 855-454-6633 (+1-609-380-7100 Intl.), or send an email to support@linode.com."
   },
   {
    "key": "sp:twilio:72sy69lvjx7y",
    "first_seen": "2026-12-29T15:02:20Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Brazil",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-29T14:52Z",
    "url": "https://stspg.io/hx8191g0n2nd",
-   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:8fw0l5x2x4lf",
