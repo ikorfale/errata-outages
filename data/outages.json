@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T01:15Z",
+ "checked": "2026-12-29T02:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -188,7 +188,9 @@
    "status": "reported",
    "started": "2026-12-28T14:14Z",
    "url": "https://status.aws.amazon.com/",
-   "text": "We are investigating an issue with Real-Time Metrics in the EU-CENTRAL-1 Region. Starting at 5:05 AM PST, some customers may see agent and queue counts displayed as zero in Real-Time Metrics reports, and real-time metrics data retrieved via API may be inaccurate. Flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in queue, may route contacts dif"
+   "text": "We are investigating an issue with Real-Time Metrics in the EU-CENTRAL-1 Region. Starting at 5:05 AM PST, some customers may see agent and queue counts displayed as zero in Real-Time Metrics reports, and real-time metrics data retrieved via API may be inaccurate. Flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in queue, may route contacts dif",
+   "ended": "2026-12-29T02:15Z",
+   "hours": 12.0
   },
   {
    "key": "sp:twilio:cj0gzcqn86qh",
@@ -490,7 +492,7 @@
    "status": "monitoring",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
