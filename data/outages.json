@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T07:00Z",
+ "checked": "2026-12-29T08:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "investigating",
    "started": "2026-12-29T06:50Z",
    "url": "https://stspg.io/7l51tcf7qcry",
-   "text": "We are investigating an issue with security configuration related to delayed activations or activations remain in a pending state. We are actively investigating the issue and will provide another update within the next 60 minutes. We will soon be posting more details for customers and partners with a valid Control Center login at https://community.akamai.com/customers/s/feed/0D5a700001nuGv1CAE. If"
+   "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001nuGv1CAE. We will provide the next update as we make progress."
   },
   {
    "key": "sp:zoom:xz2dbg05ksc4",
@@ -507,10 +507,10 @@
    "sector": "comms",
    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
