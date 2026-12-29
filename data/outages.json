@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T13:17Z",
+ "checked": "2026-12-29T14:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -521,10 +521,10 @@
    "sector": "comms",
    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
