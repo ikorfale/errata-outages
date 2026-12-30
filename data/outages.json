@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T19:58Z",
+ "checked": "2026-12-30T20:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,16 +79,28 @@
  ],
  "incidents": [
   {
+   "key": "sp:github:7tc25rmr251l",
+   "first_seen": "2026-12-30T20:13:20Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Run start delays for Actions runners",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-30T20:05Z",
+   "url": "https://stspg.io/8nth7qgx66br",
+   "text": "We are investigating similar impact to standard runners along with self-hosted and larger runners.<br /><br />Delayed runner assignments are caused by a backlog of runner update events awaiting processing. Part of the mitigation of the Actions incident earlier today increased volume of runner update events. The consumers of those events were unable to keep up with the increased event production ra"
+  },
+  {
    "key": "sp:akamai:flyzbt0hwzjd",
    "first_seen": "2026-12-30T15:11:20Z",
    "source": "Akamai",
    "sector": "cloud",
    "title": "Edge Delivery issues related to Edge Workers",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-30T15:10Z",
    "url": "https://stspg.io/ymb9sp7ymdnk",
-   "text": "The fix is currently being implemented, and our internal monitoring shows improvements. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001o8WXUCA2. We will provide an update as we make progress."
+   "text": "We have implemented a fix for this issue as of 19:54 UTC on 30 December, 2026; based on current observations, the service is resuming normal operations. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001o8WXUCA2. We will continue to monitor to ensure that the impact has been fully mitigated."
   },
   {
    "key": "sp:github:2cybvqg9d47d",
