@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T10:10Z",
+ "checked": "2026-12-30T11:11Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:gocardless:01MB39P6MCYAR94RH34J6472NF",
+   "first_seen": "2026-12-30T11:11:00Z",
+   "source": "GoCardless",
+   "sector": "banking",
+   "title": "Issues with SMS Two-Factor Authentication",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-30T10:59Z",
+   "url": "https://status.gocardless.com",
+   "text": "We have identified an issue preventing a small set of users from receiving SMS verification codes when logging in to the GoCardless dashboard, and our team is actively working on a fix.\n\n**Workaround:**\nIf you are affected, please log in using one of your recovery codes. If you do not have access to a recovery code, please contact our support team to have your two-factor authentication reset.\n\nWe "
+  },
+  {
    "key": "sp:cloudflare:0cff0oosv7m5",
    "first_seen": "2026-12-30T08:55:17Z",
    "source": "Cloudflare",
@@ -123,12 +135,12 @@
    "first_seen": "2026-12-29T19:17:54Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-29T19:08Z",
    "url": "https://stspg.io/kb3w1nb7xqgs",
-   "text": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:pvggpzzpfy2b",
@@ -610,7 +622,7 @@
    "status": "identified",
    "started": "2026-12-24T16:54Z",
    "url": "https://stspg.io/zz8jz4xgkq2y",
-   "text": "A fix is currently being deployed across our platforms.\nSome services are already back online.\nWe encourage you to regularly check the status of your hosting."
+   "text": "Most services should be back online today.\nThe status page will be updated once the fix is fully deployed."
   },
   {
    "key": "sp:twilio:9zt2bx1t3s43",
@@ -5335,12 +5347,12 @@
    "first_seen": "2026-12-01T10:19:17Z",
    "source": "Scaleway",
    "sector": "cloud",
-   "title": "[WebHosting] - Email deliverability degradation due to Spamhaus SBL listings",
+   "title": "[Dedibox] - Email deliverability degradation due to Spamhaus SBL listings",
    "impact": "critical",
    "status": "investigating",
    "started": "2026-12-01T10:09Z",
    "url": "https://stspg.io/qp46ywp5dbqr",
-   "text": "We are continuing to investigate this issue."
+   "text": "After further investigation, webhosting product is not impacted. Dedibox servers within listed IP ranges are."
   },
   {
    "key": "sp:zoom:2vw9yymhjrq3",
