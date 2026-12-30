@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T14:26Z",
+ "checked": "2026-12-30T15:11Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,18 @@
  ],
  "incidents": [
   {
+   "key": "sp:akamai:flyzbt0hwzjd",
+   "first_seen": "2026-12-30T15:11:20Z",
+   "source": "Akamai",
+   "sector": "cloud",
+   "title": "Edge Delivery issues related to Edge Workers",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-30T15:10Z",
+   "url": "https://stspg.io/ymb9sp7ymdnk",
+   "text": "We are investigating an emerging issue with Edge Delivery related to Edge Workers. We are actively investigating the issue and will provide another update within the next 60 minutes. We will soon be posting more details for customers and partners with a valid Control Center login at https://community.akamai.com/customers/s/group/0F90f000000DFgx/service-incident-notifications. If you have questions"
+  },
+  {
    "key": "sp:github:2cybvqg9d47d",
    "first_seen": "2026-12-30T12:26:03Z",
    "source": "GitHub",
@@ -88,7 +100,7 @@
    "status": "investigating",
    "started": "2026-12-30T12:13Z",
    "url": "https://stspg.io/hzv1n1cjyqfg",
-   "text": "Teams continue to investigate reports of delays in Actions runner group updates"
+   "text": "Mitigations have been rolled out and runner group updates going forward are working correctly for all customers. Teams are working to backfill missed actions runner group setting updates in the next hour for full mitigation. For immediate recovery, customers can make a change to one of their runner groups to trigger an update without waiting for the backfill."
   },
   {
    "key": "sp:gocardless:01MB39P6MCYAR94RH34J6472NF",
@@ -154,7 +166,9 @@
    "status": "monitoring",
    "started": "2026-12-29T19:08Z",
    "url": "https://stspg.io/kb3w1nb7xqgs",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-30T14:56Z",
+   "hours": 19.8
   },
   {
    "key": "sp:scaleway:pvggpzzpfy2b",
@@ -168,7 +182,7 @@
    "url": "https://stspg.io/hlm4jcrxcl1n",
    "text": "On a restricted part of our fr-par infrastructure, between 2026-12-29 14:10 UTC and 2026-12-19 17:40 UTC, a few Serverless Containers Private Endpoints were unreachable. This has affected around 84 Serverless Containers, in 34 different namespaces, and 26 different organizations. During this time range, requests made to containers through these endpoints (<container_id>.<pn_id>.internal), from oth",
    "ended": "2026-12-29T18:02Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
    "key": "sp:vercel:h6hy3ccgzzr8",
@@ -280,7 +294,7 @@
    "url": "https://stspg.io/kh7247s4h19h",
    "text": "Between 10:00 and 10:10 AM PST, we saw increased failures for requests to the Rerank API. Error rates are back to normal, and we are monitoring.",
    "ended": "2026-12-28T18:00Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
    "key": "sp:cloudflare:kxgowb1vekx6",
@@ -472,7 +486,8 @@
    "text": "From 06:59 UTC to 07:23 UTC on 27 December, some users with free projects in idle or paused state experienced an error for the project to wake on access. \n\nProject access would have been delayed and succeeded on re-try. This issue has since been resolved. ",
    "posted_after": true,
    "ended": "2026-12-27T06:59Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.4
   },
   {
    "key": "sp:coinbase:bk5f2jylk4ww",
@@ -762,7 +777,8 @@
    "text": "Between 18:52 and 21:18 UTC on December 23, 2026. Cloudflare experienced issues with network performance in Queretaro, Mexico. This resulted in elevated 5xx errors, latency and connection timeouts for traffic passing through this location. This incident has been resolved.",
    "posted_after": true,
    "ended": "2026-12-23T21:18Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 2.43
   },
   {
    "key": "sp:twilio:8mywmn52ky4n",
@@ -790,7 +806,8 @@
    "text": "Between 17:38 and 18:08 UTC on December 23, 2026, requests to TypeSafe Jev models through AI Gateway unified billing returned 503 errors. Requests using a customer's own TypeSafe API key (BYOK) and requests to other providers were not affected by this issue. The issue was on Cloudflare's side and has been resolved.\nImpacted services: AI Gateway\nImpacted regions: Global",
    "posted_after": true,
    "ended": "2026-12-23T18:08Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.5
   },
   {
    "key": "sp:klarna:858z6b72tnxd",
@@ -984,7 +1001,8 @@
    "text": "Between 04:35 and 05:35 UTC Dec 22nd 2026, we rolled out a routine update to the software that manages our customer databases. \n\nAs the update reached each region, it restarted a large number of projects. This change was rolled out to 'Supabase for Platform' projects only, Free, Pro and Team Customer Projects were not affected. \n\nImpacted projects on apse-1, apne-1, euc-1, euw-1, use-1 and use-2 w",
    "posted_after": true,
    "ended": "2026-12-22T04:35Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 1.0
   },
   {
    "key": "sp:supabase:01MADDZVT7FS53SH76SJTJAW3G",
@@ -1110,7 +1128,8 @@
    "url": "https://status.supabase.com",
    "text": "> From 04:30 to 14:40 UTC on 21 December, some users with projects in the eu-west-1 region may have seen errors when attempting to connect to their projects. These errors were due to a transient issue in a component of our infrastructure in that region. This issue has since been resolved, and have taken steps to ensure that the issue does not recur. We apologize for any inconvenience.",
    "ended": "2026-12-21T04:30Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 10.17
   },
   {
    "key": "sp:twilio:4949qdplgtrm",
@@ -1152,7 +1171,8 @@
    "text": "Between 13:27 and 13:38 (UTC), we experienced a brief global service disruption affecting Wise customers and Wise Platform partners. Spend capabilities remained operational throughout.\n\nWe’ve identified the issue and all services are back to operating as normal.",
    "posted_after": true,
    "ended": "2026-12-20T13:59Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.18
   },
   {
    "key": "sp:twilio:x23b19jqz34g",
@@ -1276,7 +1296,8 @@
    "url": "https://stspg.io/6g8tqzry44js",
    "text": "On December 19, between 10:16 and 10:22 UTC, a subset of services in the Oregon region were unavailable to public traffic. Service was restored at 10:22 UTC.",
    "ended": "2026-12-19T10:30Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 0.1
   },
   {
    "key": "sp:twilio:6r6y9897tqhd",
@@ -1456,7 +1477,8 @@
    "text": "On 2026-12-17, between 14:55 and 15:15 UTC, users might have received HTTP 503 or connection failures while trying to call their containers.\n\nOn this time range, we indeed performed a routine operation, supposed to be transparent. But, an oversight has caused components to restart too aggressively, leading to errors.\n\nOver the period, we estimate ~7.5% of 5xx errors, and ~12% of requests that coul",
    "posted_after": true,
    "ended": "2026-12-18T17:08Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.33
   },
   {
    "key": "sp:scaleway:51yd1lgghd51",
@@ -1762,7 +1784,8 @@
    "url": "https://status.supabase.com",
    "text": "Due to transient degradation of the Supavisor cluster in the ap-south-1 region, some users may have experienced ECHECKOUTTIMEOUT errors when attempting to connect to their projects via the Shared Pooler. This issue has been resolved. ",
    "ended": "2026-12-17T18:10Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 0.25
   },
   {
    "key": "sp:cloudflare:kd9clyqk8rp5",
@@ -1818,7 +1841,8 @@
    "text": "On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com.\n\nThe affected databases have been restored to a healthy state, and all services have recovered.",
    "posted_after": true,
    "ended": "2026-12-17T16:00Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.13
   },
   {
    "key": "sp:sentry:d0kxfhw02mm9",
@@ -2040,7 +2064,7 @@
    "url": "https://stspg.io/fzbx19kzqp5n",
    "text": "From 12/15 8:00 UTC to 9:00 UTC, a faulty node in our fr-par infrastructure caused containers (~20) to be either stuck in \"updating\" status or completely unresponsive.\n\nThis is now fixed (since 9:00 UTC), but during the period mentioned above, affected containers might have been unreachable.\n\nWe apologize for any inconvenience.",
    "ended": "2026-12-16T10:59Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
    "key": "sp:scaleway:hyq3ml4pvtkn",
@@ -2348,7 +2372,7 @@
    "url": "https://stspg.io/w7861qj15q86",
    "text": "From approximately 4:03 PM to 4:08 PM PST on December 14, 2026, we observed an issue impacting Uploads, Downloads, and the Box API. Users may have experienced errors or degraded performance when uploading, downloading, or making API requests. There is no current impact and no further updates will be provided here. If you continue to experience any issues, please contact Support at https://support.",
    "ended": "2026-12-15T00:03Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
    "key": "sp:openai:01M9VE1PE09RNXST33PT0ZTXPT",
@@ -2539,7 +2563,8 @@
    "text": "For 26 minutes (between 12:54 UTC and 13:20 UTC) about 6.5% of pipelines failed to create due to a bad deploy.\n\nThis caused pipelines trigger via Webhook to create an error pipeline instead of the expected pipeline, with the error message “Error creating a pipeline”. Pipelines triggered via a Schedule or API trigger would have resulted in no pipeline.\n\nThis was caused by a bad deploy, which has si",
    "posted_after": true,
    "ended": "2026-12-14T14:08Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.43
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
@@ -3136,7 +3161,8 @@
    "text": "On December 10, 2026, between 15:47 and 15:51 UTC, users experienced errors across GitHub.com, the REST and GraphQL APIs, Git operations over HTTPS, GitHub Actions, GitHub Pages, and package registries. On average, 18% of API requests and 25% of web requests failed, peaking at 60% and 65% respectively at 15:48 UTC. About 0.16% of Actions workflow runs failed to start or complete.\n\nA brief network ",
    "posted_after": true,
    "ended": "2026-12-10T16:00Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 0.07
   },
   {
    "key": "sp:twilio:71b9qjs66nfj",
@@ -4618,7 +4644,8 @@
    "text": "Cloudflare identified an issue that affected R2 and Stream in the Tel Aviv region between 17:45 and 19:05 UTC on December 3, 2026. During this time, customers may have experienced elevated error rates. \n\nThis incident has been resolved.",
    "posted_after": true,
    "ended": "2026-12-03T19:05Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 1.33
   },
   {
    "key": "sp:twilio:fgdrpf1bnjh1",
@@ -6390,7 +6417,7 @@
    "url": "https://stspg.io/vfrp5rxrdfn8",
    "text": "From approximately 10:15 AM to 12:00 PM US Pacific time, we observed a delay impacting the Box Events API. Our systems automatically detected and our teams took action to correct the underlying issue. There is no current impact. If you are experiencing any issues, please contact Box Support at https://support.box.com.",
    "ended": "2026-11-25T18:00Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
    "key": "sp:cloudflare:2quqh864hxdi",
@@ -6796,7 +6823,8 @@
    "url": "https://stspg.io/txm5qwd8t2p0",
    "text": "Sandbox creations or resumes using private VCR images returned a 404 error for teams that previously had access to those images, between 13:10 and 13:56 UTC. This issue has been resolved.",
    "ended": "2026-11-24T13:00Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 0.77
   },
   {
    "key": "sp:cloudflare:no721jcnlrbh",
@@ -7410,7 +7438,8 @@
    "url": "https://status.supabase.com",
    "text": "Between 18:00 and 18:20 UTC, an upstream provider experienced an issue that affected gateway availability for some customers. This issue may have manifested as dropped requests and/or 555 errors. The issue has since been resolved.",
    "ended": "2026-11-20T18:00Z",
-   "hours": 0.0
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 0.33
   },
   {
    "key": "sp:twilio:gvcb0dssh6mg",
