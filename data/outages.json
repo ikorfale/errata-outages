@@ -176,7 +176,7 @@
    "url": "https://stspg.io/55thcwxnx562",
    "text": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-30T04:24Z",
-   "posted": "2026-12-29T12:59Z",
+   "posted": "2026-12-29T20:59Z",
    "hours": 7.4
   },
   {
@@ -191,7 +191,7 @@
    "url": "https://stspg.io/kb3w1nb7xqgs",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-30T14:56Z",
-   "posted": "2026-12-29T11:08Z",
+   "posted": "2026-12-29T19:08Z",
    "hours": 19.8
   },
   {
@@ -206,8 +206,7 @@
    "url": "https://stspg.io/hlm4jcrxcl1n",
    "text": "On a restricted part of our fr-par infrastructure, between 2026-12-29 14:10 UTC and 2026-12-19 17:40 UTC, a few Serverless Containers Private Endpoints were unreachable. This has affected around 84 Serverless Containers, in 34 different namespaces, and 26 different organizations. During this time range, requests made to containers through these endpoints (<container_id>.<pn_id>.internal), from oth",
    "ended": "2026-12-29T18:02Z",
-   "posted": "2026-12-29T19:02Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-29T18:02Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
@@ -252,7 +251,7 @@
    "url": "https://stspg.io/hx8191g0n2nd",
    "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-30T00:35Z",
-   "posted": "2026-12-29T06:52Z",
+   "posted": "2026-12-29T14:52Z",
    "hours": 9.7
   },
   {
@@ -267,7 +266,7 @@
    "url": "https://stspg.io/8bzrxrkbh5l1",
    "text": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-29T14:32Z",
-   "posted": "2026-12-29T03:01Z",
+   "posted": "2026-12-29T11:01Z",
    "hours": 3.5
   },
   {
@@ -297,7 +296,7 @@
    "url": "https://stspg.io/b8fpb3z71xrv",
    "text": "The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-28T23:45Z",
-   "posted": "2026-12-28T12:15Z",
+   "posted": "2026-12-28T20:15Z",
    "hours": 3.5
   },
   {
@@ -424,7 +423,7 @@
    "url": "https://stspg.io/w7z6qx0ms0zy",
    "text": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-28T22:45Z",
-   "posted": "2026-12-28T04:55Z",
+   "posted": "2026-12-28T12:55Z",
    "hours": 9.8
   },
   {
@@ -439,7 +438,7 @@
    "url": "https://stspg.io/kc40bbtjpfgh",
    "text": "We have observed a recovery in SMS delivery from Twilio to Maxis network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-28T07:55Z",
-   "posted": "2026-12-27T20:17Z",
+   "posted": "2026-12-28T04:17Z",
    "hours": 3.6
   },
   {
@@ -454,7 +453,7 @@
    "url": "https://stspg.io/ql02g25r0jr6",
    "text": "We have observed a recovery in voice calls from network subscribers to a subset of Twilio Spain Phone Numbers and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-28T12:42Z",
-   "posted": "2026-12-27T15:43Z",
+   "posted": "2026-12-27T23:43Z",
    "hours": 13.0
   },
   {
@@ -545,7 +544,7 @@
    "url": "https://stspg.io/h55d867gt82g",
    "text": "We are aware that some customers may be experiencing degraded performance when buying or sending on the Solana network through Coinbase Onramp. Our team is investigating this issue and will provide an update shortly",
    "ended": "2026-12-27T01:30Z",
-   "posted": "2026-12-26T16:23Z",
+   "posted": "2026-12-27T00:23Z",
    "hours": 1.1
   },
   {
@@ -575,7 +574,7 @@
    "url": "https://stspg.io/6xkf3m9r5y4z",
    "text": "We have observed a recovery in SMS and MMS delivery from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-26T21:00Z",
-   "posted": "2026-12-26T09:46Z",
+   "posted": "2026-12-26T17:46Z",
    "hours": 3.2
   },
   {
@@ -590,7 +589,7 @@
    "url": "https://stspg.io/zzbcqqdrt4xz",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Mexico and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-27T10:00Z",
-   "posted": "2026-12-26T06:43Z",
+   "posted": "2026-12-26T14:43Z",
    "hours": 19.3
   },
   {
@@ -605,7 +604,7 @@
    "url": "https://stspg.io/kl6yx17jc8v8",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-28T18:58Z",
-   "posted": "2026-12-26T05:25Z",
+   "posted": "2026-12-26T13:25Z",
    "hours": 53.6
   },
   {
@@ -620,8 +619,7 @@
    "url": "https://stspg.io/4s6zkrrg9tjf",
    "text": "Replacement of the switch is in progress",
    "ended": "2026-12-25T21:24Z",
-   "posted": "2026-12-25T18:19Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-25T17:19Z",
    "hours": 4.1
   },
   {
@@ -636,7 +634,7 @@
    "url": "https://stspg.io/gnqxmdhmt2xb",
    "text": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-26T03:25Z",
-   "posted": "2026-12-25T06:56Z",
+   "posted": "2026-12-25T14:56Z",
    "hours": 12.5
   },
   {
@@ -651,7 +649,7 @@
    "url": "https://stspg.io/7xnv8f2rkzw0",
    "text": "We have observed a recovery in SMS delivery receipts from Twilio to Orange network subscribers in Burkina Faso and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-25T19:23Z",
-   "posted": "2026-12-25T06:39Z",
+   "posted": "2026-12-25T14:39Z",
    "hours": 4.7
   },
   {
@@ -678,7 +676,7 @@
    "url": "https://stspg.io/t8mhqtyvxf7w",
    "text": "Some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We’re working on this issue and will provide updates as soon as possible.",
    "ended": "2026-12-25T10:51Z",
-   "posted": "2026-12-25T01:14Z",
+   "posted": "2026-12-25T09:14Z",
    "hours": 1.6
   },
   {
@@ -693,7 +691,7 @@
    "url": "https://stspg.io/6bmcrlq5kzbk",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-28T22:45Z",
-   "posted": "2026-12-25T00:59Z",
+   "posted": "2026-12-25T08:59Z",
    "hours": 85.8
   },
   {
@@ -707,8 +705,7 @@
    "started": "2026-12-24T16:54Z",
    "url": "https://stspg.io/zz8jz4xgkq2y",
    "text": "All hosting platforms are back online. \nWe are still monitoring the situation.",
-   "posted": "2026-12-24T17:54Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-24T16:54Z"
   },
   {
    "key": "sp:twilio:9zt2bx1t3s43",
@@ -722,7 +719,7 @@
    "url": "https://stspg.io/kqj5zqymg5q8",
    "text": "We have observed a recovery in SMS delivery from network subscribers to Twilio Sweden Phone Numbers and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-25T12:07Z",
-   "posted": "2026-12-24T07:03Z",
+   "posted": "2026-12-24T15:03Z",
    "hours": 21.1
   },
   {
@@ -737,7 +734,7 @@
    "url": "https://stspg.io/qjfn95slsc02",
    "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-30T14:11Z",
-   "posted": "2026-12-24T04:48Z",
+   "posted": "2026-12-24T12:48Z",
    "hours": 145.4
   },
   {
@@ -752,8 +749,7 @@
    "url": "https://stspg.io/32qgyvx3fygy",
    "text": "We are continuing to investigate this issue.",
    "ended": "2026-12-24T14:00Z",
-   "posted": "2026-12-24T11:45Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-24T10:45Z",
    "hours": 3.3
   },
   {
@@ -768,8 +764,7 @@
    "url": "https://stspg.io/r20kyz6xkyqs",
    "text": "Switch has been replaced, all downlink ports are up but the uplink won’t come up.\nTransceiver has been replaced on switch side with no effects, replacement is ongoing on router side.",
    "ended": "2026-12-24T17:01Z",
-   "posted": "2026-12-24T10:30Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-24T09:30Z",
    "hours": 7.5
   },
   {
@@ -799,8 +794,7 @@
    "url": "https://stspg.io/mt8n8vpcrwdk",
    "text": "We are currently experiencing a degradation to sign-in in the Klarna App using BankID in Sweden. Alternative sign-in options have been enabled. We are working to restore the service as soon as possible. Thank you for your patience.",
    "ended": "2026-12-24T08:15Z",
-   "posted": "2026-12-24T08:41Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-24T07:41Z",
    "hours": 0.6
   },
   {
@@ -815,7 +809,7 @@
    "url": "https://stspg.io/30sm831pykhf",
    "text": "We have observed a recovery in SMS delivery from Twilio to Zain network subscribers in Saudi Arabia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-24T06:30Z",
-   "posted": "2026-12-23T19:11Z",
+   "posted": "2026-12-24T03:11Z",
    "hours": 3.3
   },
   {
@@ -862,7 +856,7 @@
    "text": "We are posting a retrospective update for an incident that occurred on 14:30 UTC. Customers may have experienced voice call failures to Bulgaria. This incident has been resolved as of 17:00 UTC. We apologize for the delay in this communication.",
    "posted_after": true,
    "ended": "2026-12-23T17:57Z",
-   "posted": "2026-12-23T09:57Z",
+   "posted": "2026-12-23T17:57Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
@@ -894,8 +888,7 @@
    "text": "itsme authentication in Belgium and the Netherlands has recovered following an issue between 17:50 CET and 19:00 CET. We are monitoring the service to confirm continued stability.",
    "posted_after": true,
    "ended": "2026-12-23T16:50Z",
-   "posted": "2026-12-23T17:50Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-23T16:50Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
@@ -910,7 +903,7 @@
    "url": "https://stspg.io/72482bys4gf1",
    "text": "We have observed a recovery in SMS delivery from Twilio to SoftBank network subscribers in Japan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-23T17:15Z",
-   "posted": "2026-12-23T06:49Z",
+   "posted": "2026-12-23T14:49Z",
    "hours": 2.4
   },
   {
@@ -925,8 +918,7 @@
    "url": "https://stspg.io/s0bxd497p9rr",
    "text": "Investigations are ongoing with AWS to determine the root cause of the packets loss some customers are observing.\nFor now, there is no clear evidence of a saturations or link degradations",
    "ended": "2026-12-29T15:02Z",
-   "posted": "2026-12-23T15:42Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-23T14:42Z",
    "hours": 144.3
   },
   {
@@ -941,7 +933,7 @@
    "url": "https://stspg.io/yb9sgm28kwqs",
    "text": "We have observed a recovery in SMS delivery from Twilio to CTBC network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-23T18:45Z",
-   "posted": "2026-12-23T06:01Z",
+   "posted": "2026-12-23T14:01Z",
    "hours": 4.7
   },
   {
@@ -1012,8 +1004,7 @@
    "url": "https://stspg.io/wzhd5qkkgxl8",
    "text": "The issue has been identified and a fix is being implemented.",
    "ended": "2026-12-23T01:26Z",
-   "posted": "2026-12-23T01:18Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-23T00:18Z",
    "hours": 1.1
   },
   {
@@ -1058,8 +1049,7 @@
    "url": "https://stspg.io/fj13h1nfrv9b",
    "text": "a fix has been implemented we are monitoring the results",
    "ended": "2026-12-24T09:15Z",
-   "posted": "2026-12-22T18:05Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-22T17:05Z",
    "hours": 40.2
   },
   {
@@ -1151,8 +1141,7 @@
    "url": "https://stspg.io/bhf4zzhjnlqh",
    "text": "We are currently experiencing a degradation to sign-in in the Klarna App and login to place purchases in Sweden. We are working to restore the service as soon as possible. Thank you for your patience.",
    "ended": "2026-12-21T14:16Z",
-   "posted": "2026-12-21T14:35Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-21T13:35Z",
    "hours": 0.7
   },
   {
@@ -1167,8 +1156,7 @@
    "url": "https://stspg.io/zp606fm1q3fj",
    "text": "Start time: 11:00\nDuring kapsule seed clusters upgrade, kapsule apiservers/controlplane struggle to schedule correctly.",
    "ended": "2026-12-21T15:46Z",
-   "posted": "2026-12-21T13:53Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-21T12:53Z",
    "hours": 2.9
   },
   {
@@ -1183,7 +1171,7 @@
    "url": "https://stspg.io/nly4c3cv5drk",
    "text": "A fix has been applied for the issue affecting the Plugins tab under Flex Contact Center settings in the New Console, and access is being restored. We are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as the issue is fully resolved.",
    "ended": "2026-12-21T13:46Z",
-   "posted": "2026-12-21T04:27Z",
+   "posted": "2026-12-21T12:27Z",
    "hours": 1.3
   },
   {
@@ -1198,7 +1186,7 @@
    "url": "https://stspg.io/d35vcrpqdpgf",
    "text": "We have observed a recovery in SMS delivery from Twilio to network subscribers on multiple networks in Brunei Darussalam and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-21T15:31Z",
-   "posted": "2026-12-21T03:52Z",
+   "posted": "2026-12-21T11:52Z",
    "hours": 3.7
   },
   {
@@ -1213,7 +1201,7 @@
    "url": "https://stspg.io/d0yqhhtl965q",
    "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-21T15:31Z",
-   "posted": "2026-12-21T03:18Z",
+   "posted": "2026-12-21T11:18Z",
    "hours": 4.2
   },
   {
@@ -1245,7 +1233,7 @@
    "url": "https://stspg.io/jhtxcb45g1zs",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-21T12:16Z",
-   "posted": "2026-12-20T18:09Z",
+   "posted": "2026-12-21T02:09Z",
    "hours": 10.1
   },
   {
@@ -1291,7 +1279,7 @@
    "url": "https://stspg.io/dtjq2t9z2y02",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to WOM network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-20T21:16Z",
-   "posted": "2026-12-20T04:56Z",
+   "posted": "2026-12-20T12:56Z",
    "hours": 8.3
   },
   {
@@ -1365,7 +1353,7 @@
    "url": "https://stspg.io/frbzwytst7vp",
    "text": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-22T20:40Z",
-   "posted": "2026-12-19T07:39Z",
+   "posted": "2026-12-19T15:39Z",
    "hours": 77.0
   },
   {
@@ -1394,8 +1382,7 @@
    "started": "2026-12-19T11:21Z",
    "url": "https://stspg.io/39fvf1nngmgn",
    "text": "A fix has been implemented and we are monitoring the results.",
-   "posted": "2026-12-19T12:21Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-19T11:21Z"
   },
   {
    "key": "sp:render:9xjsgy4dns93",
@@ -1425,7 +1412,7 @@
    "url": "https://stspg.io/ptnjcr3jkzml",
    "text": "We have observed a recovery in SMS delivery from Twilio to Celcom network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-19T16:45Z",
-   "posted": "2026-12-18T22:42Z",
+   "posted": "2026-12-19T06:42Z",
    "hours": 10.1
   },
   {
@@ -1455,7 +1442,7 @@
    "url": "https://stspg.io/5lmhy3mscgr3",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tune Talk and XOX network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-19T14:00Z",
-   "posted": "2026-12-18T21:39Z",
+   "posted": "2026-12-19T05:39Z",
    "hours": 8.3
   },
   {
@@ -1470,7 +1457,7 @@
    "url": "https://stspg.io/85xf77pxm995",
    "text": "We have observed a recovery in SMS delivery from Twilio to Freedom network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-19T06:00Z",
-   "posted": "2026-12-18T20:53Z",
+   "posted": "2026-12-19T04:53Z",
    "hours": 1.1
   },
   {
@@ -1485,7 +1472,7 @@
    "url": "https://stspg.io/q1tnngyfdf50",
    "text": "The issue affecting Zoom Contact Center Chat messages has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-19T04:59Z",
-   "posted": "2026-12-18T19:43Z",
+   "posted": "2026-12-19T03:43Z",
    "hours": 1.3
   },
   {
@@ -1517,7 +1504,7 @@
    "url": "https://stspg.io/33j4072y6d5r",
    "text": "We have implemented a fix, and Gemini Credit Card features and purchases should now be working normally. However, some customers may see pending charges from declined purchases between 4:50 and 6:10pm ET. We’re looking into these, and will update this page once more information is available.",
    "ended": "2026-12-19T16:15Z",
-   "posted": "2026-12-18T18:01Z",
+   "posted": "2026-12-18T23:01Z",
    "hours": 17.2
   },
   {
@@ -1575,8 +1562,7 @@
    "url": "https://stspg.io/cb26x427w6zh",
    "text": "All issues affecting Container Registry have been resolved. Customers who identify missing container images can now safely re-upload them.\n\nKapsule, Managed Relational Databases and Serverless services are fully operational and operating within normal parameters.",
    "ended": "2026-12-22T07:50Z",
-   "posted": "2026-12-18T18:51Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-18T17:51Z",
    "hours": 86.0
   },
   {
@@ -1606,8 +1592,7 @@
    "text": "On 2026-12-17, between 14:55 and 15:15 UTC, users might have received HTTP 503 or connection failures while trying to call their containers.\n\nOn this time range, we indeed performed a routine operation, supposed to be transparent. But, an oversight has caused components to restart too aggressively, leading to errors.\n\nOver the period, we estimate ~7.5% of 5xx errors, and ~12% of requests that coul",
    "posted_after": true,
    "ended": "2026-12-18T17:08Z",
-   "posted": "2026-12-18T18:08Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-18T17:08Z",
    "time_conflict": "posted after the fact: the real times are in the provider text",
    "stated_hours": 0.33
   },
@@ -1623,8 +1608,7 @@
    "text": "DeepSeek v4.1 Flash 1017 temporarily presented elevated error rates. The problem has since been fixed.",
    "posted_after": true,
    "ended": "2026-12-18T16:28Z",
-   "posted": "2026-12-18T17:28Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-18T16:28Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
@@ -1698,8 +1682,7 @@
    "started": "2026-12-18T14:01Z",
    "url": "https://stspg.io/zx02g2gy4v54",
    "text": "A fix has been implemented and we are monitoring the results.",
-   "posted": "2026-12-18T15:01Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-18T14:01Z"
   },
   {
    "key": "sp:coinbase:wqgxnggqfm38",
@@ -1713,7 +1696,7 @@
    "url": "https://stspg.io/0cdhvbxs0c8k",
    "text": "We are aware that customers may be unable to complete Base DEX trades, borrow actions, lending actions, and Collectibles actions at this time. Customers may see a transaction error. Our team is investigating this issue and will provide an update. Your funds are safe.",
    "ended": "2026-12-18T13:41Z",
-   "posted": "2026-12-18T04:58Z",
+   "posted": "2026-12-18T12:58Z",
    "hours": 0.7
   },
   {
@@ -1728,8 +1711,7 @@
    "url": "https://stspg.io/vzqxp5x1tkn2",
    "text": "The incident was caused by a very short power loss, which triggered the power breaker in some racks.\n\nDedibox servers were also affected.",
    "ended": "2026-12-18T16:41Z",
-   "posted": "2026-12-18T13:55Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-18T12:55Z",
    "hours": 3.8
   },
   {
@@ -1744,7 +1726,7 @@
    "url": "https://stspg.io/zbrxcnzrgn0k",
    "text": "Our team continue to actively work on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
    "ended": "2026-12-18T20:43Z",
-   "posted": "2026-12-18T03:50Z",
+   "posted": "2026-12-18T11:50Z",
    "hours": 8.9
   },
   {
@@ -1759,7 +1741,7 @@
    "url": "https://stspg.io/076m5t1rlvnj",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Delivery status updates for SMS messages sent between Twilio numbers in different regions are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-18T14:11Z",
-   "posted": "2026-12-18T03:20Z",
+   "posted": "2026-12-18T11:20Z",
    "hours": 2.9
   },
   {
@@ -1774,7 +1756,7 @@
    "url": "https://stspg.io/cpbbmx0hc8zs",
    "text": "We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Your funds are safe.",
    "ended": "2026-12-18T11:25Z",
-   "posted": "2026-12-18T03:04Z",
+   "posted": "2026-12-18T11:04Z",
    "hours": 0.4
   },
   {
@@ -1789,8 +1771,7 @@
    "url": "https://stspg.io/4k88y4t51cdv",
    "text": "The situation has returned to a nominal state.\n\nJob runs created before 23/12 may still be stuck in transient states. These will be cleaned up today.\n\nWe are still investigating the root cause.",
    "ended": "2026-12-28T10:41Z",
-   "posted": "2026-12-18T11:34Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-18T10:34Z",
    "hours": 240.1
   },
   {
@@ -1805,8 +1786,7 @@
    "url": "https://stspg.io/npyxq7rxg1r9",
    "text": "We are currently experiencing a degradation to the one-time card in the Klarna App. We are working to restore the service as soon as possible. Thank you for your patience.",
    "ended": "2026-12-18T09:40Z",
-   "posted": "2026-12-18T09:54Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-18T08:54Z",
    "hours": 0.8
   },
   {
@@ -1836,7 +1816,7 @@
    "url": "https://stspg.io/59xyznsg0shq",
    "text": "We have observed a recovery in SMS delivery receipts from Twilio to Digitel network subscribers in Venezuela and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-18T06:53Z",
-   "posted": "2026-12-17T18:52Z",
+   "posted": "2026-12-18T02:52Z",
    "hours": 4.0
   },
   {
@@ -1851,7 +1831,7 @@
    "url": "https://stspg.io/7q3s6tbytb3j",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Access to the Voice Log Archives page in Console is returning to normal, and the archive table is loading again for customers. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-18T03:22Z",
-   "posted": "2026-12-17T17:36Z",
+   "posted": "2026-12-18T01:36Z",
    "hours": 1.8
   },
   {
@@ -1866,7 +1846,7 @@
    "url": "https://stspg.io/vj2qm6rfhj96",
    "text": "The issue affecting subset of users in Argentina with outbound calling has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-18T06:38Z",
-   "posted": "2026-12-17T16:48Z",
+   "posted": "2026-12-18T00:48Z",
    "hours": 5.8
   },
   {
@@ -1881,7 +1861,7 @@
    "url": "https://stspg.io/qfhm4c6zjtyl",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Bolivia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-18T06:38Z",
-   "posted": "2026-12-17T14:55Z",
+   "posted": "2026-12-17T22:55Z",
    "hours": 7.7
   },
   {
@@ -1911,7 +1891,7 @@
    "url": "https://stspg.io/9xfjnrc1y70d",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-18T02:37Z",
-   "posted": "2026-12-17T13:49Z",
+   "posted": "2026-12-17T21:49Z",
    "hours": 4.8
   },
   {
@@ -1988,8 +1968,7 @@
    "url": "https://stspg.io/127vgjn896m8",
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-12-18T09:25Z",
-   "posted": "2026-12-17T17:32Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-17T16:32Z",
    "hours": 16.9
   },
   {
@@ -2035,8 +2014,7 @@
    "url": "https://stspg.io/v2yl995pyxkp",
    "text": "A network configuration error may have made GP1 instances unreachable through the VPC for a small number of customers in specific scenarios between December 1 and December 17.",
    "ended": "2026-12-17T15:32Z",
-   "posted": "2026-12-17T16:20Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-17T15:20Z",
    "hours": 0.2
   },
   {
@@ -2051,8 +2029,7 @@
    "url": "https://stspg.io/n37nj6pcds57",
    "text": "The issue has been identified and a fix is being implemented.",
    "ended": "2026-12-17T15:05Z",
-   "posted": "2026-12-17T15:39Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-17T14:39Z",
    "hours": 0.4
   },
   {
@@ -2111,8 +2088,7 @@
    "started": "2026-12-17T11:21Z",
    "url": "https://stspg.io/3fw55p476kf6",
    "text": "RPN switch s45-c14.rpn.dc3 rebooted.\nAll servers located in rack DC3 - Room 4 - Zone 4-5 - Rack C14 lost RPN connectivity from 10:40 to 10:47 (UTC).",
-   "posted": "2026-12-17T12:21Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-17T11:21Z"
   },
   {
    "key": "sp:twilio:31mqh59ts0ml",
@@ -2126,7 +2102,7 @@
    "url": "https://stspg.io/mtdgzr8xq0pj",
    "text": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-17T16:05Z",
-   "posted": "2026-12-17T02:15Z",
+   "posted": "2026-12-17T10:15Z",
    "hours": 5.8
   },
   {
@@ -2141,7 +2117,7 @@
    "url": "https://stspg.io/fb2xhkyzfhsx",
    "text": "We have observed a recovery in MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-17T12:35Z",
-   "posted": "2026-12-17T00:13Z",
+   "posted": "2026-12-17T08:13Z",
    "hours": 4.4
   },
   {
@@ -2156,7 +2132,7 @@
    "url": "https://stspg.io/lc32fgrtj625",
    "text": "We are investigating an issue with the dynamic alphasender traffic. Users may experience delivery events not being received. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-17T03:32Z",
-   "posted": "2026-12-16T18:40Z",
+   "posted": "2026-12-17T02:40Z",
    "hours": 0.9
   },
   {
@@ -2201,7 +2177,7 @@
    "url": "https://stspg.io/tc4rmlwp1092",
    "text": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as needed.",
    "ended": "2026-12-17T06:18Z",
-   "posted": "2026-12-16T10:19Z",
+   "posted": "2026-12-16T18:19Z",
    "hours": 12.0
   },
   {
@@ -2246,8 +2222,7 @@
    "url": "https://stspg.io/fzbx19kzqp5n",
    "text": "From 12/15 8:00 UTC to 9:00 UTC, a faulty node in our fr-par infrastructure caused containers (~20) to be either stuck in \"updating\" status or completely unresponsive.\n\nThis is now fixed (since 9:00 UTC), but during the period mentioned above, affected containers might have been unreachable.\n\nWe apologize for any inconvenience.",
    "ended": "2026-12-16T10:59Z",
-   "posted": "2026-12-16T11:59Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-16T10:59Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
@@ -2262,8 +2237,7 @@
    "url": "https://stspg.io/g8f7fd660g5k",
    "text": "We have fixed the issue.\n\nA network partition between different nodes of our fr-par infrastructure was causing requests to be stuck. Our gateways couldn't connect to some containers, but only on some nodes, and this was leading mostly to HTTP 504.\n\nSome requests were still successful though, as there are many routes to go from the gateway to the users containers. Only 1 route (over 3) was affected",
    "ended": "2026-12-17T10:20Z",
-   "posted": "2026-12-16T10:57Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-16T09:57Z",
    "hours": 24.4
   },
   {
@@ -2308,7 +2282,7 @@
    "url": "https://stspg.io/zcy1880828x3",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-16T14:15Z",
-   "posted": "2026-12-15T15:38Z",
+   "posted": "2026-12-15T23:38Z",
    "hours": 14.6
   },
   {
@@ -2323,7 +2297,7 @@
    "text": "Twilio Voice and Messaging (SMS) Services were degraded for 191 minutes between 11:30 AM and 2:41 PM Pacific Time on 12/15/2026. During this period of time customers may have experienced voice call failures and SMS delivery delays on a subset of landline, mobile, and short code numbers routed to Telefonica in Colombia. The issue has now been resolved.",
    "posted_after": true,
    "ended": "2026-12-15T22:49Z",
-   "posted": "2026-12-15T14:49Z",
+   "posted": "2026-12-15T22:49Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
@@ -2338,7 +2312,7 @@
    "url": "https://stspg.io/jtf1q03fjf6t",
    "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-17T06:48Z",
-   "posted": "2026-12-15T13:58Z",
+   "posted": "2026-12-15T21:58Z",
    "hours": 32.8
   },
   {
@@ -2398,7 +2372,7 @@
    "url": "https://stspg.io/4tpr1q19vhv8",
    "text": "A subset of Windows client users were affected by a recent Microsoft Edge WebView2 update (version 159). Microsoft has since released version 159.0.4402.70, which resolves the Zoom Contact Center white screen and call acceptance issue. This updated version will be gradually rolled out to all Windows users worldwide within 36 hours.\n\nCustomers who want to receive the update sooner can manually down",
    "ended": "2026-12-18T19:58Z",
-   "posted": "2026-12-15T09:48Z",
+   "posted": "2026-12-15T17:48Z",
    "hours": 74.2
   },
   {
@@ -2428,7 +2402,7 @@
    "url": "https://stspg.io/p4l802tp50rk",
    "text": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.",
    "ended": "2026-12-17T15:20Z",
-   "posted": "2026-12-15T09:03Z",
+   "posted": "2026-12-15T17:03Z",
    "hours": 46.3
   },
   {
@@ -2473,7 +2447,7 @@
    "url": "https://stspg.io/47mzgsdlh69j",
    "text": "Some users in Poland may experience latency or degraded performance when making direct buys with BLIK due to an issue with our payment provider. Our team is investigating this issue and will provide an update shortly. Your funds are safe.",
    "ended": "2026-12-15T09:13Z",
-   "posted": "2026-12-14T23:51Z",
+   "posted": "2026-12-15T07:51Z",
    "hours": 1.4
   },
   {
@@ -2488,7 +2462,7 @@
    "url": "https://stspg.io/ry7gwkjhgj47",
    "text": "Our team has taken steps to remediate this issue and is seeing improvement for ZIP downloads service. We are continuing to monitor for any additional impact.",
    "ended": "2026-12-15T07:58Z",
-   "posted": "2026-12-14T23:15Z",
+   "posted": "2026-12-15T07:15Z",
    "hours": 0.7
   },
   {
@@ -2503,7 +2477,7 @@
    "url": "https://stspg.io/p40kq14vw8hs",
    "text": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T11:13Z",
-   "posted": "2026-12-14T19:55Z",
+   "posted": "2026-12-15T03:55Z",
    "hours": 7.3
   },
   {
@@ -2518,7 +2492,7 @@
    "url": "https://stspg.io/jvyjk9zwnzrx",
    "text": "We have observed a recovery in SMS delivery receipts from a domestic Pre-Registered Subset of Twilio Numbers to SoftBank Mobile network subscribers in Japan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T07:13Z",
-   "posted": "2026-12-14T19:37Z",
+   "posted": "2026-12-15T03:37Z",
    "hours": 3.6
   },
   {
@@ -2533,7 +2507,7 @@
    "url": "https://stspg.io/nnrj218g51zj",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T21:45Z",
-   "posted": "2026-12-14T19:07Z",
+   "posted": "2026-12-15T03:07Z",
    "hours": 18.6
   },
   {
@@ -2548,7 +2522,7 @@
    "url": "https://stspg.io/8wvrcsj1jy09",
    "text": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T06:28Z",
-   "posted": "2026-12-14T16:52Z",
+   "posted": "2026-12-15T00:52Z",
    "hours": 5.6
   },
   {
@@ -2578,7 +2552,7 @@
    "url": "https://stspg.io/w7861qj15q86",
    "text": "From approximately 4:03 PM to 4:08 PM PST on December 14, 2026, we observed an issue impacting Uploads, Downloads, and the Box API. Users may have experienced errors or degraded performance when uploading, downloading, or making API requests. There is no current impact and no further updates will be provided here. If you continue to experience any issues, please contact Support at https://support.",
    "ended": "2026-12-15T00:03Z",
-   "posted": "2026-12-14T16:00Z",
+   "posted": "2026-12-15T00:00Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
@@ -2623,7 +2597,7 @@
    "url": "https://stspg.io/d000jmrv6mqf",
    "text": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-16T08:15Z",
-   "posted": "2026-12-14T14:26Z",
+   "posted": "2026-12-14T22:26Z",
    "hours": 33.8
   },
   {
@@ -2638,7 +2612,7 @@
    "url": "https://stspg.io/h98bx5mqnszz",
    "text": "We have observed a recovery in MMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T21:15Z",
-   "posted": "2026-12-14T11:55Z",
+   "posted": "2026-12-14T19:55Z",
    "hours": 25.3
   },
   {
@@ -2695,7 +2669,7 @@
    "url": "https://stspg.io/nl3ksxd3t7zn",
    "text": "We have observed a recovery in SMS delivery from Twilio to Orange network subscribers in Burkina Faso and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T00:42Z",
-   "posted": "2026-12-14T09:00Z",
+   "posted": "2026-12-14T17:00Z",
    "hours": 7.7
   },
   {
@@ -2725,7 +2699,7 @@
    "url": "https://stspg.io/3s1tp7g4vbjc",
    "text": "Twilio customers may be experiencing SMS delivery failures from Twilio to Crnogorski Telekom network subscribers in Montenegro. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-14T22:26Z",
-   "posted": "2026-12-14T07:55Z",
+   "posted": "2026-12-14T15:55Z",
    "hours": 6.5
   },
   {
@@ -2753,8 +2727,7 @@
    "text": "Loss of network in servers located in rack 200/A3/PARDC2.\nAround 3 minutes of unreachability.\n- Start time : 15:10 UTC\n- End time : 15:13 UTC",
    "posted_after": true,
    "ended": "2026-12-14T15:39Z",
-   "posted": "2026-12-14T16:39Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-14T15:39Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
@@ -2768,7 +2741,7 @@
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
    "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
-   "posted": "2026-12-14T07:34Z"
+   "posted": "2026-12-14T15:34Z"
   },
   {
    "key": "sp:circleci:dj9zlvg7bp2t",
@@ -2797,8 +2770,7 @@
    "started": "2026-12-14T13:24Z",
    "url": "https://stspg.io/shylm9bw66s7",
    "text": "We are currently experiencing outbound email delivery issues on our Classic Web Hosting service due to Microsoft blocking some of our SMTP IP addresses.\nOur teams are working closely with Microsoft to restore normal email delivery as soon as possible.\nWe apologize for the inconvenience and will keep you informed of any developments.",
-   "posted": "2026-12-14T14:24Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-14T13:24Z"
   },
   {
    "key": "spl:selectel:417092",
@@ -2824,7 +2796,7 @@
    "url": "https://stspg.io/zsvtzkmr1575",
    "text": "The issue affecting Zoom billing & payments pages has been resolved.\n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-15T01:58Z",
-   "posted": "2026-12-14T02:39Z",
+   "posted": "2026-12-14T10:39Z",
    "hours": 15.3
   },
   {
@@ -2839,8 +2811,7 @@
    "url": "https://stspg.io/419s4k8qfhtr",
    "text": "Starting 10h15 UTC, for instances on pl-waw-2, DNS queries to resolve VPC internal names “<resource-name>.<pvn-name>.internal” fail to resolve.",
    "ended": "2026-12-14T10:53Z",
-   "posted": "2026-12-14T11:36Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-14T10:36Z",
    "hours": 0.3
   },
   {
@@ -2855,8 +2826,7 @@
    "url": "https://stspg.io/5bq8cdyrypqs",
    "text": "New improvements have been implemented that should restore the service to its optimal performance level. We are monitoring their effect and will keep a close watch throughout the day. Next update as soon as results are confirmed.",
    "ended": "2026-12-18T15:56Z",
-   "posted": "2026-12-14T11:19Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-14T10:19Z",
    "hours": 101.6
   },
   {
@@ -2871,7 +2841,7 @@
    "url": "https://stspg.io/1r2s3401c8z8",
    "text": "We have successfully identified the root cause affecting Zoom Phone Outbound calls for users with phone numbers that have a specific prefix in Shanghai, China.\n\nOur team continues to work with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
    "ended": "2026-12-14T12:38Z",
-   "posted": "2026-12-14T02:14Z",
+   "posted": "2026-12-14T10:14Z",
    "hours": 2.4
   },
   {
@@ -2886,7 +2856,7 @@
    "url": "https://stspg.io/v15xmlmvsq2z",
    "text": "We have observed a recovery in SMS delivery from Twilio to GrameenPhone network subscribers in Bangladesh and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-14T19:56Z",
-   "posted": "2026-12-14T01:48Z",
+   "posted": "2026-12-14T09:48Z",
    "hours": 10.1
   },
   {
@@ -2901,8 +2871,7 @@
    "url": "https://stspg.io/26j61d9l3d4l",
    "text": "2x switches located in DC3/S44 are unreachable\n- S44/C17 s44-c17.rpn.dc3 - DC3 - Room 4 - Zone 4-4 - Rack C17\n- S44/D5  s44-d5.rpn.dc3 - DC3 - Room 4 - Zone 4-4 - Rack D5\n\nRPN services are unavailable in these racks, public is not impacted",
    "ended": "2026-12-14T10:08Z",
-   "posted": "2026-12-14T10:02Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-14T09:02Z",
    "hours": 1.1
   },
   {
@@ -2932,7 +2901,7 @@
    "url": "https://stspg.io/pwb8y3v54gsk",
    "text": "The service degradation affecting WhatsApp Integration has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-14T07:52Z",
-   "posted": "2026-12-13T22:10Z",
+   "posted": "2026-12-14T06:10Z",
    "hours": 1.7
   },
   {
@@ -2947,7 +2916,7 @@
    "url": "https://stspg.io/2kr4md2yn1vs",
    "text": "The issue is now mitigated and we are monitoring system. All backed up outbound message are now sent/delivered and inbound traffic has returned to normal.",
    "ended": "2026-12-14T07:21Z",
-   "posted": "2026-12-13T20:33Z",
+   "posted": "2026-12-14T04:33Z",
    "hours": 2.8
   },
   {
@@ -2962,7 +2931,7 @@
    "url": "https://stspg.io/pt27qlvdb5c5",
    "text": "We're aware of an issue with adding paper money to Cash App at stores. You may not be able to add paper money at 7-Eleven right now, and swiping your Cash App Card to add paper money isn't working at any retailer. As a workaround, you can still add paper money with a barcode at other participating retailers shown on the Paper Money map in the app. We're actively looking into this, thank you for yo",
    "ended": "2026-12-15T02:28Z",
-   "posted": "2026-12-13T20:16Z",
+   "posted": "2026-12-14T04:16Z",
    "hours": 22.2
   },
   {
@@ -2977,7 +2946,7 @@
    "url": "https://stspg.io/8tclvh3ky5rg",
    "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to CleverENABLE network subscribers in the Netherlands. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-14T00:50Z",
-   "posted": "2026-12-13T16:26Z",
+   "posted": "2026-12-14T00:26Z",
    "hours": 0.4
   },
   {
@@ -2992,7 +2961,7 @@
    "url": "https://stspg.io/yjzvvpy9fjfb",
    "text": "We have observed a recovery in SMS delivery from Twilio to network subscribers on multiple networks in the Netherlands and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-14T13:38Z",
-   "posted": "2026-12-13T15:57Z",
+   "posted": "2026-12-13T23:57Z",
    "hours": 13.7
   },
   {
@@ -3037,7 +3006,7 @@
    "url": "https://stspg.io/frgcyn6n9tww",
    "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-14T01:21Z",
-   "posted": "2026-12-13T11:31Z",
+   "posted": "2026-12-13T19:31Z",
    "hours": 5.8
   },
   {
@@ -3080,7 +3049,7 @@
    "url": "https://stspg.io/g5bs1jm2bwls",
    "text": "Remediation steps have been implemented for the Box for Microsoft Office desktop integration, and we are seeing improvement. We are continuing to monitor the service closely and will provide another update as soon as more information becomes available.",
    "ended": "2026-12-14T04:51Z",
-   "posted": "2026-12-13T09:49Z",
+   "posted": "2026-12-13T17:49Z",
    "hours": 11.0
   },
   {
@@ -3111,7 +3080,7 @@
    "url": "https://stspg.io/w3ydsc8pc73q",
    "text": "Some customers may be unable to place spot or spot margin trades from their Global Derivatives portfolio. Our team is investigating this issue and will provide an update as soon as possible.",
    "ended": "2026-12-12T20:13Z",
-   "posted": "2026-12-12T11:50Z",
+   "posted": "2026-12-12T19:50Z",
    "hours": 0.4
   },
   {
@@ -3126,7 +3095,7 @@
    "url": "https://stspg.io/2wycn328r2dw",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to network subscribers on multiple networks in India and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-12T21:13Z",
-   "posted": "2026-12-11T21:40Z",
+   "posted": "2026-12-12T05:40Z",
    "hours": 15.5
   },
   {
@@ -3141,7 +3110,7 @@
    "url": "https://stspg.io/94kcsk4ylxpj",
    "text": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-12T11:09Z",
-   "posted": "2026-12-11T18:05Z",
+   "posted": "2026-12-12T02:05Z",
    "hours": 9.1
   },
   {
@@ -3156,7 +3125,7 @@
    "url": "https://stspg.io/msv0jnr2p56g",
    "text": "We have successfully identified the root cause affecting Clinical Notes in United States.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience.",
    "ended": "2026-12-12T01:05Z",
-   "posted": "2026-12-11T16:01Z",
+   "posted": "2026-12-12T00:01Z",
    "hours": 1.1
   },
   {
@@ -3171,7 +3140,7 @@
    "url": "https://stspg.io/trstbj1ln1d7",
    "text": "We have observed spam reports for Yahoo recipients returning to normal levels since approximately 01:00 UTC today. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-14T16:09Z",
-   "posted": "2026-12-11T15:43Z",
+   "posted": "2026-12-11T23:43Z",
    "hours": 64.4
   },
   {
@@ -3186,7 +3155,7 @@
    "url": "https://stspg.io/ft960bmqwg8g",
    "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-13T16:47Z",
-   "posted": "2026-12-11T12:17Z",
+   "posted": "2026-12-11T20:17Z",
    "hours": 44.5
   },
   {
@@ -3261,8 +3230,7 @@
    "url": "https://stspg.io/0tw5qdf1d9fl",
    "text": "A fix has been deployed. Situation is going back to normal. We’ll monitor closely the situation during the weekend. \n\nJobs runs started between 8am UTC and 19pm UTC can be stuck in non-terminal states. These states will be reconciled on December 14th. \n\nJob runs created after 19pm UTC are now executed normally. \n\nCreating, updating, and deleting CRON triggers is behaving normally.\n\nSorry for the i",
    "ended": "2026-12-14T18:40Z",
-   "posted": "2026-12-11T14:52Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-11T13:52Z",
    "hours": 76.8
   },
   {
@@ -3322,8 +3290,7 @@
    "url": "https://stspg.io/9bhx8bb7kdnz",
    "text": "Network Device holding RPN connectivity in DC3 Room 4-4 Rack D14 is faulty since 07:35 UTC. \nTeam are currently investigating the root cause and will proceed to resolve the issue ASAP",
    "ended": "2026-12-18T08:54Z",
-   "posted": "2026-12-11T09:16Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-11T08:16Z",
    "hours": 168.6
   },
   {
@@ -3338,7 +3305,7 @@
    "url": "https://stspg.io/wk5fxtbx7503",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-11T06:43Z",
-   "posted": "2026-12-10T18:20Z",
+   "posted": "2026-12-11T02:20Z",
    "hours": 4.4
   },
   {
@@ -3383,7 +3350,7 @@
    "url": "https://stspg.io/4md3jz0ydz48",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to network subscribers on multiple networks in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T22:56Z",
-   "posted": "2026-12-10T11:28Z",
+   "posted": "2026-12-10T19:28Z",
    "hours": 3.5
   },
   {
@@ -3444,7 +3411,7 @@
    "url": "https://stspg.io/7swhy388dnhm",
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-12-10T17:08Z",
-   "posted": "2026-12-10T07:24Z",
+   "posted": "2026-12-10T15:24Z",
    "hours": 1.7
   },
   {
@@ -3458,8 +3425,7 @@
    "started": "2026-12-10T15:12Z",
    "url": "https://stspg.io/4l770f7c43d8",
    "text": "We have received additional details from our infrastructure provider regarding the outage in La Paz, Bolivia. The facility remains powered off with no ETA for restoration, it could take several days. This is an extremely rare incident, and we will share further updates as soon as more information becomes available.",
-   "posted": "2026-12-10T16:12Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-10T15:12Z"
   },
   {
    "key": "sp:cloudflare:fcxza02y1yhq",
@@ -3488,8 +3454,7 @@
    "url": "https://stspg.io/3ncfvrp12577",
    "text": "We are continuing to monitor for any further issues.",
    "ended": "2026-12-10T14:07Z",
-   "posted": "2026-12-10T13:50Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-10T12:50Z",
    "hours": 1.3
   },
   {
@@ -3534,8 +3499,7 @@
    "url": "https://stspg.io/mgl62j772g5l",
    "text": "Update: Actions have been taken. Email delivery now exceeds ingestion, and the spool is progressively clearing",
    "ended": "2026-12-10T15:53Z",
-   "posted": "2026-12-10T11:43Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-10T10:43Z",
    "hours": 5.2
   },
   {
@@ -3550,7 +3514,7 @@
    "url": "https://stspg.io/qt9645svhttv",
    "text": "The issue affecting users ability to share Google Drive Files in Zoom Client has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-10T15:38Z",
-   "posted": "2026-12-10T02:40Z",
+   "posted": "2026-12-10T10:40Z",
    "hours": 5.0
   },
   {
@@ -3609,7 +3573,7 @@
    "url": "https://stspg.io/m8c3k4bgw8wg",
    "text": "We have observed a recovery in SMS delivery from Twilio to Shelcomm network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T11:22Z",
-   "posted": "2026-12-10T00:03Z",
+   "posted": "2026-12-10T08:03Z",
    "hours": 3.3
   },
   {
@@ -3624,7 +3588,7 @@
    "url": "https://stspg.io/lt3cqspz53w4",
    "text": "We have observed a recovery in SMS delivery receipts from Twilio to Lycamobile network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T13:37Z",
-   "posted": "2026-12-09T23:24Z",
+   "posted": "2026-12-10T07:24Z",
    "hours": 6.2
   },
   {
@@ -3639,7 +3603,7 @@
    "url": "https://stspg.io/nfslph22y1b4",
    "text": "We have observed a recovery in SMS delivery from Twilio to Vodafone network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T14:37Z",
-   "posted": "2026-12-09T23:22Z",
+   "posted": "2026-12-10T07:22Z",
    "hours": 7.3
   },
   {
@@ -3654,7 +3618,7 @@
    "url": "https://stspg.io/2z6mq6d5s8g5",
    "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender Type to UCom network subscribers in Armenia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T13:37Z",
-   "posted": "2026-12-09T22:24Z",
+   "posted": "2026-12-10T06:24Z",
    "hours": 7.2
   },
   {
@@ -3684,7 +3648,7 @@
    "url": "https://stspg.io/dcdbh3ms7rfc",
    "text": "The service degradation affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-10T08:05Z",
-   "posted": "2026-12-09T13:31Z",
+   "posted": "2026-12-09T21:31Z",
    "hours": 10.6
   },
   {
@@ -3730,7 +3694,7 @@
    "url": "https://stspg.io/834smrz10bmd",
    "text": "Portability Check API for numbers routed through our US port-in provider is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-12-10T05:49Z",
-   "posted": "2026-12-09T12:09Z",
+   "posted": "2026-12-09T20:09Z",
    "hours": 9.7
   },
   {
@@ -3760,7 +3724,7 @@
    "url": "https://stspg.io/8dgjml24j9zj",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T22:56Z",
-   "posted": "2026-12-09T11:05Z",
+   "posted": "2026-12-09T19:05Z",
    "hours": 27.9
   },
   {
@@ -3775,7 +3739,7 @@
    "url": "https://stspg.io/ymqcqxzdnjgl",
    "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-09T23:15Z",
-   "posted": "2026-12-09T11:03Z",
+   "posted": "2026-12-09T19:03Z",
    "hours": 4.2
   },
   {
@@ -3790,7 +3754,7 @@
    "url": "https://stspg.io/9d72b8zl0lyg",
    "text": "The service degradation affecting a subset of users with ZoomMate has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-09T19:30Z",
-   "posted": "2026-12-09T10:34Z",
+   "posted": "2026-12-09T18:34Z",
    "hours": 0.9
   },
   {
@@ -3836,7 +3800,7 @@
    "url": "https://stspg.io/hzrdvb2pltwy",
    "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.",
    "ended": "2026-12-11T22:02Z",
-   "posted": "2026-12-09T07:49Z",
+   "posted": "2026-12-09T15:49Z",
    "hours": 54.2
   },
   {
@@ -3899,8 +3863,7 @@
    "url": "https://stspg.io/nw3r6tgpvwcn",
    "text": "GLM 5.3 is currently experiencing instabilities, leading to client's requests ending up in error.\nThe team is actively working on resolving the issue.",
    "ended": "2026-12-09T11:29Z",
-   "posted": "2026-12-09T12:21Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-09T11:21Z",
    "hours": 0.1
   },
   {
@@ -3915,8 +3878,7 @@
    "url": "https://stspg.io/3fxwxmd3kdyy",
    "text": "A fix was made at 9:32 a.m.\nWe are monitoring the situation.",
    "ended": "2026-12-18T08:54Z",
-   "posted": "2026-12-09T09:40Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-09T08:40Z",
    "hours": 216.2
   },
   {
@@ -3931,7 +3893,7 @@
    "url": "https://stspg.io/q6qh9b976x3y",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Contact lists restoration for affected Legacy Marketing Campaigns customers is in progress. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T03:02Z",
-   "posted": "2026-12-09T00:27Z",
+   "posted": "2026-12-09T08:27Z",
    "hours": 18.6
   },
   {
@@ -3946,7 +3908,7 @@
    "url": "https://stspg.io/tlp9qdv7zhyw",
    "text": "This incident has been resolved. Between approximately 03:53 and 05:05 UTC, some inbound SMS messages(MOs) sent through the SMS SMPP API were not delivered, and some delivery receipts (DLRs) for outbound messages were delayed. The issue has been fixed and the service is operating normally.",
    "ended": "2026-12-09T05:50Z",
-   "posted": "2026-12-08T20:50Z",
+   "posted": "2026-12-09T04:50Z",
    "hours": 1.0
   },
   {
@@ -3961,7 +3923,7 @@
    "url": "https://stspg.io/kfh3n4fz3qpx",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-09T15:15Z",
-   "posted": "2026-12-08T19:26Z",
+   "posted": "2026-12-09T03:26Z",
    "hours": 11.8
   },
   {
@@ -3976,7 +3938,7 @@
    "url": "https://stspg.io/kw0hrtyd87qz",
    "text": "Marketing Campaigns in the Console are now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-12-09T03:04Z",
-   "posted": "2026-12-08T18:25Z",
+   "posted": "2026-12-09T02:25Z",
    "hours": 0.7
   },
   {
@@ -4081,7 +4043,7 @@
    "url": "https://stspg.io/qzrgmlrfn8fr",
    "text": "We have observed a recovery in SMS delivery from Twilio to Airtel Tigo network subscribers in Ghana and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-10T04:03Z",
-   "posted": "2026-12-08T05:49Z",
+   "posted": "2026-12-08T13:49Z",
    "hours": 38.2
   },
   {
@@ -4096,7 +4058,7 @@
    "url": "https://stspg.io/h93jgm9hdr87",
    "text": "Users who previously experienced errors or failures when sending or managing invitations, or when viewing and loading organization domain listing pages, should now find these services operating normally. We are continuing to monitor system stability and will provide another update within one hour, or sooner if additional information becomes available.",
    "ended": "2026-12-08T16:45Z",
-   "posted": "2026-12-08T04:52Z",
+   "posted": "2026-12-08T12:52Z",
    "hours": 3.9
   },
   {
@@ -4157,7 +4119,7 @@
    "url": "https://stspg.io/7dl7qprc04zw",
    "text": "Our monitoring shows overall improvement in duplicate event sending and are we continuing to observe timely delivery of new lifecycle events. We will continue monitoring the issue to ensure a full recovery.",
    "ended": "2026-12-09T01:16Z",
-   "posted": "2026-12-07T16:05Z",
+   "posted": "2026-12-08T00:05Z",
    "hours": 25.2
   },
   {
@@ -4172,7 +4134,7 @@
    "url": "https://stspg.io/002c31kd7x44",
    "text": "We have observed a recovery in SMS delivery from Twilio to Natcom network subscribers in Haiti and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-08T12:28Z",
-   "posted": "2026-12-07T15:23Z",
+   "posted": "2026-12-07T23:23Z",
    "hours": 13.1
   },
   {
@@ -4262,8 +4224,7 @@
    "url": "https://stspg.io/zxwtnxpvpl1q",
    "text": "We are currently experiencing a degradation to Klarna Payments. We are working to restore the service as soon as possible. Thank you for your patience.",
    "ended": "2026-12-07T17:50Z",
-   "posted": "2026-12-07T18:17Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-07T17:17Z",
    "hours": 0.6
   },
   {
@@ -4307,7 +4268,7 @@
    "url": "https://stspg.io/5jy8z2wghdkn",
    "text": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-08T06:26Z",
-   "posted": "2026-12-07T06:41Z",
+   "posted": "2026-12-07T14:41Z",
    "hours": 15.8
   },
   {
@@ -4322,7 +4283,7 @@
    "url": "https://stspg.io/b0jtf2vjtzkn",
    "text": "We've detected that a fix has been implemented for the issue affecting the Exclusive Number Order submission workflow. New requests submitted through the form are now appearing in our support queues as expected, and we are monitoring to ensure continued stability. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-08T05:56Z",
-   "posted": "2026-12-07T05:28Z",
+   "posted": "2026-12-07T13:28Z",
    "hours": 15.5
   },
   {
@@ -4337,7 +4298,7 @@
    "url": "https://stspg.io/qdwkwhd02lw4",
    "text": "We have observed a recovery in SMS delivery from Twilio to BSNL network subscribers in India and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-07T16:19Z",
-   "posted": "2026-12-07T04:12Z",
+   "posted": "2026-12-07T12:12Z",
    "hours": 4.1
   },
   {
@@ -4352,7 +4313,7 @@
    "url": "https://stspg.io/nw3dgnssxp1j",
    "text": "We have observed a recovery in SMS delivery from Twilio to Airtel network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-07T17:50Z",
-   "posted": "2026-12-07T03:42Z",
+   "posted": "2026-12-07T11:42Z",
    "hours": 6.1
   },
   {
@@ -4367,8 +4328,7 @@
    "url": "https://stspg.io/wfqb8pkmn25b",
    "text": "Due to an issue on a network device located in DC5 Room 1 Rack C54, servers located in the same rack and connected to this switch have loss their RPN connectivity.\nPublic access is not affected",
    "ended": "2026-12-07T09:15Z",
-   "posted": "2026-12-07T09:20Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-07T08:20Z",
    "hours": 0.9
   },
   {
@@ -4398,7 +4358,7 @@
    "url": "https://stspg.io/9zcnpyrkjgdq",
    "text": "We have observed a recovery in voice calls from a Subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-07T16:19Z",
-   "posted": "2026-12-06T23:22Z",
+   "posted": "2026-12-07T07:22Z",
    "hours": 8.9
   },
   {
@@ -4443,7 +4403,7 @@
    "url": "https://stspg.io/2rvl09c3fs6r",
    "text": "Interac deposits and withdrawals in Canada have been restored and are operating normally. We are monitoring the situation to ensure full stability. We will provide a further update shortly.",
    "ended": "2026-12-06T14:06Z",
-   "posted": "2026-12-06T01:24Z",
+   "posted": "2026-12-06T09:24Z",
    "hours": 4.7
   },
   {
@@ -4458,7 +4418,7 @@
    "url": "https://stspg.io/wjy8zzlkhn04",
    "text": "We are currently experiencing an issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent. Our team is investigating and working to restore delivery.We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-06T08:02Z",
-   "posted": "2026-12-05T22:14Z",
+   "posted": "2026-12-06T06:14Z",
    "hours": 1.8
   },
   {
@@ -4563,7 +4523,7 @@
    "url": "https://stspg.io/yl0jw8bnkpqj",
    "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-05T16:56Z",
-   "posted": "2026-12-05T05:24Z",
+   "posted": "2026-12-05T13:24Z",
    "hours": 3.5
   },
   {
@@ -4578,7 +4538,7 @@
    "url": "https://stspg.io/w9hw7qv8zs8r",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-05T23:13Z",
-   "posted": "2026-12-04T19:51Z",
+   "posted": "2026-12-05T03:51Z",
    "hours": 19.4
   },
   {
@@ -4593,7 +4553,7 @@
    "url": "https://stspg.io/97xhbf0s3vyf",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-05T00:45Z",
-   "posted": "2026-12-04T15:10Z",
+   "posted": "2026-12-04T23:10Z",
    "hours": 1.6
   },
   {
@@ -4638,7 +4598,7 @@
    "url": "https://stspg.io/zc4pqvvgk91v",
    "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-05T02:16Z",
-   "posted": "2026-12-04T13:57Z",
+   "posted": "2026-12-04T21:57Z",
    "hours": 4.3
   },
   {
@@ -4668,7 +4628,7 @@
    "url": "https://stspg.io/0gqfwlwxl9bx",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T23:15Z",
-   "posted": "2026-12-04T07:57Z",
+   "posted": "2026-12-04T15:57Z",
    "hours": 7.3
   },
   {
@@ -4713,7 +4673,7 @@
    "url": "https://stspg.io/32l2pd73fvbx",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T22:15Z",
-   "posted": "2026-12-04T06:30Z",
+   "posted": "2026-12-04T14:30Z",
    "hours": 7.7
   },
   {
@@ -4728,8 +4688,7 @@
    "url": "https://stspg.io/pr0wfc4mk9cf",
    "text": "We have identified a regression in the interactions between the Instance v2alpha1 API and the terraform provider (>=2.80.0) where the terraform state of  max_availability Placement Groups created with the Instances APIv1 in the enforced mode cannot be reconciled, blocking some terraform workflows.\nWe are actively working on a fix",
    "ended": "2026-12-04T15:28Z",
-   "posted": "2026-12-04T15:18Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-04T14:18Z",
    "hours": 1.2
   },
   {
@@ -4744,7 +4703,7 @@
    "url": "https://stspg.io/jl4kw0ykdndh",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-07T15:33Z",
-   "posted": "2026-12-04T05:40Z",
+   "posted": "2026-12-04T13:40Z",
    "hours": 73.9
   },
   {
@@ -4774,7 +4733,7 @@
    "url": "https://stspg.io/dlt5sdzfkc4m",
    "text": "We are investigating an issue with the Programmable Messaging API due to a third-party provider. Users may experience elevated API latency when sending messages. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-04T12:11Z",
-   "posted": "2026-12-04T03:51Z",
+   "posted": "2026-12-04T11:51Z",
    "hours": 0.3
   },
   {
@@ -4789,7 +4748,7 @@
    "url": "https://stspg.io/3xfd1mpn58h1",
    "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-05T00:00Z",
-   "posted": "2026-12-04T02:42Z",
+   "posted": "2026-12-04T10:42Z",
    "hours": 13.3
   },
   {
@@ -4804,8 +4763,7 @@
    "url": "https://stspg.io/pdhjk44w6rkv",
    "text": "A problem has been detected with a public network switch in room S101, rack K31 in DC2, causing public connectivity loss. Our technical teams are actively troubleshooting to restore service.",
    "ended": "2026-12-18T08:54Z",
-   "posted": "2026-12-04T11:35Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-04T10:35Z",
    "hours": 334.3
   },
   {
@@ -4851,7 +4809,7 @@
    "url": "https://stspg.io/pq6c22ql2hxl",
    "text": "Flex Insights is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-12-04T10:26Z",
-   "posted": "2026-12-04T01:12Z",
+   "posted": "2026-12-04T09:12Z",
    "hours": 1.2
   },
   {
@@ -4866,7 +4824,7 @@
    "url": "https://stspg.io/9njbq9flk6d0",
    "text": "The issue affecting loading and entry of new credit card information on landing pages has been resolved.\n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-04T10:11Z",
-   "posted": "2026-12-04T01:00Z",
+   "posted": "2026-12-04T09:00Z",
    "hours": 1.2
   },
   {
@@ -4881,7 +4839,7 @@
    "url": "https://stspg.io/zk748tk2rjhs",
    "text": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to SingTel network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-05T06:05Z",
-   "posted": "2026-12-04T00:07Z",
+   "posted": "2026-12-04T08:07Z",
    "hours": 22.0
   },
   {
@@ -4896,8 +4854,7 @@
    "url": "https://stspg.io/tv7y7tmb1bg8",
    "text": "The incident occurred from 3:30 a.m. to 8:45 a.m. CET. We have deployed a mitigation and are continuing to monitor the situation.",
    "ended": "2026-12-04T11:26Z",
-   "posted": "2026-12-04T09:01Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-04T08:01Z",
    "hours": 3.4
   },
   {
@@ -4957,8 +4914,7 @@
    "url": "https://stspg.io/rpjn1xtbb457",
    "text": "Since: 3 December 2027 - 15:00 UTC\nServerless Container creation in the console is stuck. \nThis is only related to the console and affects only Serverless Containers.\nIt's still possible to create Serverless Containers via CLI or other methods (see dedicated doc: https://www.scaleway.com/en/docs/serverless-containers/deployment/deploy-container-methods/ ).",
    "ended": "2026-12-04T09:56Z",
-   "posted": "2026-12-03T20:08Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-03T19:08Z",
    "hours": 14.8
   },
   {
@@ -4988,7 +4944,7 @@
    "url": "https://stspg.io/q91gtmbf96rt",
    "text": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T00:20Z",
-   "posted": "2026-12-03T10:19Z",
+   "posted": "2026-12-03T18:19Z",
    "hours": 6.0
   },
   {
@@ -5003,7 +4959,7 @@
    "url": "https://stspg.io/8lzqflgz0vgm",
    "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T12:56Z",
-   "posted": "2026-12-03T10:14Z",
+   "posted": "2026-12-03T18:14Z",
    "hours": 18.7
   },
   {
@@ -5050,7 +5006,7 @@
    "url": "https://stspg.io/75v7w67ks461",
    "text": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T13:42Z",
-   "posted": "2026-12-03T08:55Z",
+   "posted": "2026-12-03T16:55Z",
    "hours": 20.8
   },
   {
@@ -5065,8 +5021,7 @@
    "text": "From 2.30 PM to 4.30 PM (CEST), Scaleway logs' ingestion has experienced partial unavailability in the PL-WAW region. \nSome logs may have appeared with a delay and other may have been dropped during the incident as our servers were returning to nominal state. \nIngestion of custom data or Scaleway metrics were not affected. \n\nThe incident is now over.",
    "posted_after": true,
    "ended": "2026-12-03T16:15Z",
-   "posted": "2026-12-03T17:14Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-03T16:14Z",
    "time_conflict": "posted after the fact: the real times are in the provider text"
   },
   {
@@ -5081,7 +5036,7 @@
    "url": "https://stspg.io/ygwpgqbh92sw",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T03:36Z",
-   "posted": "2026-12-03T08:01Z",
+   "posted": "2026-12-03T16:01Z",
    "hours": 11.6
   },
   {
@@ -5096,8 +5051,7 @@
    "url": "https://stspg.io/xsv60q621l9v",
    "text": "We did the necessary interventions to resolve the issue. latencies started stabilizing at 5:30 p.m. CEST.",
    "ended": "2026-12-04T10:26Z",
-   "posted": "2026-12-03T16:58Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-03T15:58Z",
    "hours": 18.5
   },
   {
@@ -5127,7 +5081,7 @@
    "url": "https://stspg.io/y4t028zdbpr4",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-03T17:46Z",
-   "posted": "2026-12-03T06:34Z",
+   "posted": "2026-12-03T14:34Z",
    "hours": 3.2
   },
   {
@@ -5142,7 +5096,7 @@
    "url": "https://stspg.io/1p78yn3v4n4q",
    "text": "The issue affecting Zoom Phone inbound and outbound calls in Colombia region has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-03T16:00Z",
-   "posted": "2026-12-03T06:06Z",
+   "posted": "2026-12-03T14:06Z",
    "hours": 1.9
   },
   {
@@ -5157,7 +5111,7 @@
    "url": "https://stspg.io/cxc79lxyrz0s",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T01:51Z",
-   "posted": "2026-12-03T05:41Z",
+   "posted": "2026-12-03T13:41Z",
    "hours": 12.2
   },
   {
@@ -5172,7 +5126,7 @@
    "url": "https://stspg.io/zr93qdpxsrng",
    "text": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T04:52Z",
-   "posted": "2026-12-03T05:26Z",
+   "posted": "2026-12-03T13:26Z",
    "hours": 15.4
   },
   {
@@ -5201,8 +5155,7 @@
    "started": "2026-12-03T11:56Z",
    "url": "https://stspg.io/m3f9hqjk9yzt",
    "text": "We are currently investigating an issue affecting email deliverability due to multiple IP address ranges and our Autonomous System (AS12876) being listed on UCEPROTECT.\nAs a result, email deliverability may be degraded for some customers using dedicated IP addresses. The Level 3 listing of our ASN may also affect a broader portion of our IP address space, depending on the filtering policies applie",
-   "posted": "2026-12-03T12:56Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-03T11:56Z"
   },
   {
    "key": "sp:github:1hp0szvgfvx1",
@@ -5261,8 +5214,7 @@
    "url": "https://stspg.io/6xc84r6d01f7",
    "text": "[Start time]: Tue 01 December\nFrequently, clients received 401 unauthorized when performing any operation on the Container Registry",
    "ended": "2026-12-10T10:51Z",
-   "posted": "2026-12-03T11:02Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-03T10:02Z",
    "hours": 168.8
   },
   {
@@ -5277,7 +5229,7 @@
    "url": "https://stspg.io/wryc5tyxm74r",
    "text": "We have observed a recovery in SMS delivery from Twilio to A1 network subscribers in Austria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-03T12:13Z",
-   "posted": "2026-12-03T00:09Z",
+   "posted": "2026-12-03T08:09Z",
    "hours": 4.1
   },
   {
@@ -5292,7 +5244,7 @@
    "url": "https://stspg.io/5w95ylfjfpys",
    "text": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-03T10:13Z",
-   "posted": "2026-12-02T23:41Z",
+   "posted": "2026-12-03T07:41Z",
    "hours": 2.5
   },
   {
@@ -5322,7 +5274,7 @@
    "url": "https://stspg.io/fp7gy6dmzbck",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric and Long Codes to Viettel network subscribers in Vietnam and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-02T22:06Z",
-   "posted": "2026-12-02T11:02Z",
+   "posted": "2026-12-02T19:02Z",
    "hours": 3.1
   },
   {
@@ -5367,8 +5319,7 @@
    "url": "https://stspg.io/q9t1cty8cg6m",
    "text": "The issue has been identified and we are working on a fix.",
    "ended": "2026-12-02T21:21Z",
-   "posted": "2026-12-02T19:15Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-02T18:15Z",
    "hours": 3.1
   },
   {
@@ -5413,8 +5364,7 @@
    "url": "https://stspg.io/q53pd7zv68gx",
    "text": "Pipeline configuration changes may not be propagated to the cache nodes since yesterday, resulting in some 503 errors",
    "ended": "2026-12-02T15:11Z",
-   "posted": "2026-12-02T16:02Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-02T15:02Z",
    "hours": 0.2
   },
   {
@@ -5457,7 +5407,7 @@
    "url": "https://stspg.io/55f9xwxswkt5",
    "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on T-Mobile in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-02T13:45Z",
-   "posted": "2026-12-02T01:06Z",
+   "posted": "2026-12-02T09:06Z",
    "hours": 4.7
   },
   {
@@ -5472,8 +5422,7 @@
    "url": "https://stspg.io/pmcd85nct8y1",
    "text": "Data ingestion on Cockpit in the NL-AMS region is now back to a nominal state.",
    "ended": "2026-12-02T13:45Z",
-   "posted": "2026-12-02T10:06Z",
-   "start_backdated_min": 60,
+   "posted": "2026-12-02T09:06Z",
    "hours": 4.7
   },
   {
@@ -5488,7 +5437,7 @@
    "url": "https://stspg.io/vhz6gx03xrbk",
    "text": "We have observed a recovery in SMS delivery from Twilio to Entel network subscribers in Peru and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-02T10:45Z",
-   "posted": "2026-12-01T23:51Z",
+   "posted": "2026-12-02T07:51Z",
    "hours": 2.9
   },
   {
@@ -5533,7 +5482,7 @@
    "url": "https://stspg.io/wy365lhqj8y3",
    "text": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-02T16:34Z",
-   "posted": "2026-12-01T22:47Z",
+   "posted": "2026-12-02T06:47Z",
    "hours": 9.8
   },
   {
@@ -5548,7 +5497,7 @@
    "url": "https://stspg.io/bssf3b591842",
    "text": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-02T07:15Z",
-   "posted": "2026-12-01T19:59Z",
+   "posted": "2026-12-02T03:59Z",
    "hours": 3.3
   },
   {
@@ -5624,7 +5573,7 @@
    "url": "https://stspg.io/rh86c2g8sy1b",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-02T14:00Z",
-   "posted": "2026-12-01T15:36Z",
+   "posted": "2026-12-01T23:36Z",
    "hours": 14.4
   },
   {
@@ -5684,7 +5633,7 @@
    "url": "https://stspg.io/g7qn54jqxkn2",
    "text": "The service degradation affecting Zoom Phone has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-01T20:11Z",
-   "posted": "2026-12-01T11:36Z",
+   "posted": "2026-12-01T19:36Z",
    "hours": 0.6
   },
   {
@@ -5834,7 +5783,7 @@
    "url": "https://stspg.io/bl75vnhj3bjz",
    "text": "The service degradation affecting Zoom Phone Outbound Calls for a Subset of Users in China has been successfully resolved.\n \nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-03T01:09Z",
-   "posted": "2026-12-01T04:45Z",
+   "posted": "2026-12-01T12:45Z",
    "hours": 36.4
   },
   {
@@ -5848,8 +5797,7 @@
    "started": "2026-12-01T10:09Z",
    "url": "https://stspg.io/qp46ywp5dbqr",
    "text": "After further investigation, webhosting product is not impacted. Dedibox servers within listed IP ranges are.",
-   "posted": "2026-12-01T11:09Z",
-   "start_backdated_min": 60
+   "posted": "2026-12-01T10:09Z"
   },
   {
    "key": "sp:zoom:2vw9yymhjrq3",
@@ -5863,7 +5811,7 @@
    "url": "https://stspg.io/98hq1m8jvmsy",
    "text": "The issue affecting Meeting AI Summary in EU region has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-01T08:17Z",
-   "posted": "2026-11-30T23:24Z",
+   "posted": "2026-12-01T07:24Z",
    "hours": 0.9
   },
   {
@@ -5878,7 +5826,7 @@
    "url": "https://stspg.io/q8hqxwbv81fk",
    "text": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-01T09:03Z",
-   "posted": "2026-11-30T21:55Z",
+   "posted": "2026-12-01T05:55Z",
    "hours": 3.1
   },
   {
@@ -5893,7 +5841,7 @@
    "url": "https://stspg.io/zy0rvr9y53bw",
    "text": "The issue preventing users from accessing the Marketplace through the Zoom app has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-12-01T04:30Z",
-   "posted": "2026-11-30T19:37Z",
+   "posted": "2026-12-01T03:37Z",
    "hours": 0.9
   },
   {
@@ -5908,7 +5856,7 @@
    "url": "https://stspg.io/r8txyjzhp5cf",
    "text": "The Cosmos team has paused transactions on the Cosmos blockchain. \n\nAs a result, we have paused sends and receives of ATOM and have moved our ATOM trading pairs to limit-only mode on Coinbase Exchange, Coinbase Advanced and Coinbase Prime. Limit orders can be placed and canceled, and matches may occur. Market orders cannot be submitted. Fiat deposits and withdrawals are not affected. \n\nWe will pro",
    "ended": "2026-12-01T19:56Z",
-   "posted": "2026-11-30T16:39Z",
+   "posted": "2026-12-01T00:39Z",
    "hours": 19.3
   },
   {
@@ -5969,7 +5917,7 @@
    "url": "https://stspg.io/18zktdl2d36m",
    "text": "Cosmos deposits and withdraws are down until patched upstream. All customer accounts and funds remain completely secure. Updates will be provided once they are available.",
    "ended": "2026-12-01T20:41Z",
-   "posted": "2026-11-30T18:23Z",
+   "posted": "2026-11-30T23:23Z",
    "hours": 21.3
   },
   {
@@ -5984,7 +5932,7 @@
    "url": "https://stspg.io/t4nrfy1m64ht",
    "text": "Identity and business verification steps are now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-11-30T22:06Z",
-   "posted": "2026-11-30T13:08Z",
+   "posted": "2026-11-30T21:08Z",
    "hours": 1.0
   },
   {
@@ -6013,7 +5961,7 @@
    "url": "https://stspg.io/9nd2fns7kj1h",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Long-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-01T09:18Z",
-   "posted": "2026-11-30T10:35Z",
+   "posted": "2026-11-30T18:35Z",
    "hours": 14.7
   },
   {
@@ -6028,7 +5976,7 @@
    "url": "https://stspg.io/v0xpv34hk838",
    "text": "Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-01T04:30Z",
-   "posted": "2026-11-30T10:12Z",
+   "posted": "2026-11-30T18:12Z",
    "hours": 10.3
   },
   {
@@ -6043,7 +5991,7 @@
    "url": "https://stspg.io/vdwr1j4yrd4n",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-12-01T09:33Z",
-   "posted": "2026-11-30T09:59Z",
+   "posted": "2026-11-30T17:59Z",
    "hours": 15.6
   },
   {
@@ -6058,7 +6006,7 @@
    "url": "https://stspg.io/ts4hlyv4yxbl",
    "text": "Adding funds through the Twilio Console is now operating normally. We will continue monitoring for system stability. We'll provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-12-01T18:10Z",
-   "posted": "2026-11-30T08:38Z",
+   "posted": "2026-11-30T16:38Z",
    "hours": 25.5
   },
   {
@@ -6073,7 +6021,7 @@
    "url": "https://stspg.io/kylzykk72g95",
    "text": "We have observed a recovery in SMS delivery from Twilio to 1&1 network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-30T22:38Z",
-   "posted": "2026-11-30T08:10Z",
+   "posted": "2026-11-30T16:10Z",
    "hours": 6.5
   },
   {
@@ -6102,7 +6050,7 @@
    "url": "https://stspg.io/mk7xr8wvfwgz",
    "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to Vodafone network subscribers in Egypt and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-12-15T21:45Z",
-   "posted": "2026-11-30T05:45Z",
+   "posted": "2026-11-30T13:45Z",
    "hours": 368.0
   },
   {
@@ -6148,7 +6096,7 @@
    "url": "https://stspg.io/9cjn5s26dn78",
    "text": "We are seeing recovery across Messaging Insights in US1 and are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-11-30T12:59Z",
-   "posted": "2026-11-30T00:24Z",
+   "posted": "2026-11-30T08:24Z",
    "hours": 4.6
   },
   {
@@ -6163,7 +6111,7 @@
    "url": "https://stspg.io/69m9jvf76ztm",
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-11-30T13:30Z",
-   "posted": "2026-11-30T00:09Z",
+   "posted": "2026-11-30T08:09Z",
    "hours": 5.3
   },
   {
@@ -6194,8 +6142,7 @@
    "url": "https://stspg.io/b8gt4p45tw18",
    "text": "Switchs has been replaced, all servers have been reconnected properly.",
    "ended": "2026-12-18T08:54Z",
-   "posted": "2026-11-29T19:26Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-29T18:26Z",
    "hours": 446.5
   },
   {
@@ -6210,8 +6157,7 @@
    "url": "https://stspg.io/3vvbl6bssjt8",
    "text": "A problem has been detected with a network public switch, Room 1 1 - Datacenter [DC5] causing connectivity loss. Our technical teams are actively troubleshooting to restore service.",
    "ended": "2026-11-29T15:06Z",
-   "posted": "2026-11-29T14:20Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-29T13:20Z",
    "hours": 1.8
   },
   {
@@ -6226,7 +6172,7 @@
    "url": "https://stspg.io/mbt8j419mlgl",
    "text": "We have observed a recovery in SMS delivery from Twilio to Lycamobile network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-29T10:30Z",
-   "posted": "2026-11-29T00:15Z",
+   "posted": "2026-11-29T08:15Z",
    "hours": 2.3
   },
   {
@@ -6315,7 +6261,7 @@
    "url": "https://stspg.io/t7ccw4n8px5w",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio  Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-29T01:18Z",
-   "posted": "2026-11-28T09:15Z",
+   "posted": "2026-11-28T17:15Z",
    "hours": 8.1
   },
   {
@@ -6330,7 +6276,7 @@
    "url": "https://stspg.io/8gnhykvbr6sg",
    "text": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-12-03T00:54Z",
-   "posted": "2026-11-28T07:30Z",
+   "posted": "2026-11-28T15:30Z",
    "hours": 105.4
   },
   {
@@ -6345,7 +6291,7 @@
    "url": "https://stspg.io/c31gg6w2lqzz",
    "text": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-11-29T06:06Z",
-   "posted": "2026-11-28T07:08Z",
+   "posted": "2026-11-28T15:08Z",
    "hours": 15.0
   },
   {
@@ -6360,7 +6306,7 @@
    "url": "https://stspg.io/ynhyryz1z671",
    "text": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ethiopia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T19:58Z",
-   "posted": "2026-11-28T06:40Z",
+   "posted": "2026-11-28T14:40Z",
    "hours": 5.3
   },
   {
@@ -6420,7 +6366,7 @@
    "url": "https://stspg.io/t6wqb6v4410n",
    "text": "We have identified an issue with Email due to a third-party provider. Users may experience delays in message delivery to Apple Private Relay addresses. Messages will continue to be retried for up to 72 hours.",
    "ended": "2026-11-28T17:11Z",
-   "posted": "2026-11-27T20:11Z",
+   "posted": "2026-11-28T04:11Z",
    "hours": 13.0
   },
   {
@@ -6435,7 +6381,7 @@
    "url": "https://stspg.io/lpls35w8mbw6",
    "text": "Please find the current SMS delivery status from Twilio Toll-Free for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational)\nAppalachian (status - Operational)\n\nCanada:\nBell Mobility - (status - Operational)\nVideotron in Canada  (status - Operational)\nCogeco - (status - Operational)\n\nWe are actively working with our ca",
    "ended": "2026-11-28T06:45Z",
-   "posted": "2026-11-27T19:53Z",
+   "posted": "2026-11-28T03:53Z",
    "hours": 2.9
   },
   {
@@ -6464,7 +6410,7 @@
    "url": "https://stspg.io/z6kc8xc5l037",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio Long-Code to US/CA Carriers at this time. We will continue monitoring the overall carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T02:11Z",
-   "posted": "2026-11-27T13:11Z",
+   "posted": "2026-11-27T21:11Z",
    "hours": 5.0
   },
   {
@@ -6479,7 +6425,7 @@
    "url": "https://stspg.io/vmh0kp4xg1kq",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Sort-Code to US/CA Carriers at this time. We will continue monitoring the overall carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T04:58Z",
-   "posted": "2026-11-27T10:05Z",
+   "posted": "2026-11-27T18:05Z",
    "hours": 9.8
   },
   {
@@ -6494,7 +6440,7 @@
    "url": "https://stspg.io/3wycnywz5m3h",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Long-Code to US/CA Carriers at this time. We will continue monitoring the overall carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T04:42Z",
-   "posted": "2026-11-27T10:30Z",
+   "posted": "2026-11-27T18:30Z",
    "hours": 10.2
   },
   {
@@ -6509,7 +6455,7 @@
    "url": "https://stspg.io/q3vwm7gqy658",
    "text": "We are observing recovery in the issue with a subset of endpoints impacting Bulk Messaging and Twilio Email functions. \n\nWe will provide another update in 30 minutes or as soon as additional information is available.",
    "ended": "2026-11-27T21:20Z",
-   "posted": "2026-11-27T10:23Z",
+   "posted": "2026-11-27T18:23Z",
    "hours": 2.9
   },
   {
@@ -6524,7 +6470,7 @@
    "url": "https://stspg.io/gyrgw2z3kzpz",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Toll-Free to US/CA Carriers at this time. We will continue monitoring the overall carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T01:55Z",
-   "posted": "2026-11-27T09:07Z",
+   "posted": "2026-11-27T17:07Z",
    "hours": 8.2
   },
   {
@@ -6539,7 +6485,7 @@
    "url": "https://stspg.io/fqzbq2wdh05w",
    "text": "We are investigating an issue with RCS Messaging. Users may experience messages not being timely  delivered and/or marked delivered on AT&T network. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-11-27T18:02Z",
-   "posted": "2026-11-27T09:18Z",
+   "posted": "2026-11-27T17:18Z",
    "hours": 0.7
   },
   {
@@ -6554,7 +6500,7 @@
    "url": "https://stspg.io/4ytn0nz8xcgp",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio Short-Code to US/CA Carriers at this time. We will continue monitoring the overall carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T01:40Z",
-   "posted": "2026-11-27T08:57Z",
+   "posted": "2026-11-27T16:57Z",
    "hours": 8.7
   },
   {
@@ -6569,7 +6515,7 @@
    "url": "https://stspg.io/jbf2vqmwn628",
    "text": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio Toll-Free to US/CA Carriers at this time. We will continue monitoring the overall carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-28T00:54Z",
-   "posted": "2026-11-27T08:53Z",
+   "posted": "2026-11-27T16:53Z",
    "hours": 8.0
   },
   {
@@ -6614,7 +6560,7 @@
    "url": "https://stspg.io/xkkw0lh2ttmb",
    "text": "We have observed a recovery in SMS delivery from Twilio to Izzi network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T19:34Z",
-   "posted": "2026-11-27T04:10Z",
+   "posted": "2026-11-27T12:10Z",
    "hours": 7.4
   },
   {
@@ -6629,7 +6575,7 @@
    "url": "https://stspg.io/9q03b85kpbc1",
    "text": "We have observed a recovery in SMS delivery from Twilio to Vodafone and Tismi network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T18:47Z",
-   "posted": "2026-11-27T03:23Z",
+   "posted": "2026-11-27T11:23Z",
    "hours": 7.4
   },
   {
@@ -6674,7 +6620,7 @@
    "url": "https://stspg.io/7hkn8yf0vc8x",
    "text": "We have observed a recovery in MMS delivery from a subset of Twilio Long Codes to GCI network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T14:59Z",
-   "posted": "2026-11-26T18:20Z",
+   "posted": "2026-11-27T02:20Z",
    "hours": 12.6
   },
   {
@@ -6689,7 +6635,7 @@
    "url": "https://stspg.io/bk5cbp5q1s8j",
    "text": "We have observed a recovery in SMS delivery from Twilio to OneNZ / Vodafone network subscribers in New Zealand and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T11:25Z",
-   "posted": "2026-11-26T17:15Z",
+   "posted": "2026-11-27T01:15Z",
    "hours": 10.2
   },
   {
@@ -6704,7 +6650,7 @@
    "url": "https://stspg.io/x6c34mr50tbd",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T03:30Z",
-   "posted": "2026-11-26T14:16Z",
+   "posted": "2026-11-26T22:16Z",
    "hours": 5.2
   },
   {
@@ -6734,7 +6680,7 @@
    "url": "https://stspg.io/krpzh4mqjsbl",
    "text": "We have observed a recovery in SMS delivery from Twilio to network subscribers on multiple networks in Bahrain and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-26T19:35Z",
-   "posted": "2026-11-26T07:46Z",
+   "posted": "2026-11-26T15:46Z",
    "hours": 3.8
   },
   {
@@ -6749,8 +6695,7 @@
    "url": "https://stspg.io/pcbtqkrr39s3",
    "text": "Since ~2PM UTC, we noticed that the default endpoint (functions.fnc.fr-par.scw.cloud) for newly created functions and containers could take a while to resolve.\n\nThis means that, despite the status being ready, users might have to take for a few minutes (15 minutes) for the default endpoint to be reachable.\n\nWe are investigating with the help of DNS team.\n\nSorry about any inconvenience.",
    "ended": "2026-11-26T17:52Z",
-   "posted": "2026-11-26T16:14Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-26T15:14Z",
    "hours": 2.6
   },
   {
@@ -6840,8 +6785,7 @@
    "url": "https://stspg.io/sfkf7c1zpglb",
    "text": "After investigation, we noticed the issue was sporadically happening for a few weeks (since 10/20).\nWe deployed a mitigation, and the situation should be better now.\nWe are still monitoring.",
    "ended": "2026-12-02T12:30Z",
-   "posted": "2026-11-26T10:23Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-26T09:23Z",
    "hours": 147.1
   },
   {
@@ -6856,7 +6800,7 @@
    "url": "https://stspg.io/rwdp0wm7mlfx",
    "text": "SMS delivery from Twilio to Bouygues Telecom network subscribers in France remains stable. We are extending our monitoring window by an additional 8 hours to confirm sustained stability before resolving this incident. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T15:29Z",
-   "posted": "2026-11-25T23:58Z",
+   "posted": "2026-11-26T07:58Z",
    "hours": 31.5
   },
   {
@@ -6871,7 +6815,7 @@
    "url": "https://stspg.io/0h9sgv6c925j",
    "text": "We have observed a recovery in voice calls between a subset of Twilio South Africa Phone Numbers and network subscribers in South Africa and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-26T18:50Z",
-   "posted": "2026-11-25T23:41Z",
+   "posted": "2026-11-26T07:41Z",
    "hours": 11.1
   },
   {
@@ -6886,7 +6830,7 @@
    "url": "https://stspg.io/61290pdd6tbv",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Outbound SMS traffic is returning to normal, and messages that were previously delayed are being processed. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-26T06:31Z",
-   "posted": "2026-11-25T20:01Z",
+   "posted": "2026-11-26T04:01Z",
    "hours": 2.5
   },
   {
@@ -6901,7 +6845,7 @@
    "url": "https://stspg.io/ymdrx1zttc6m",
    "text": "We have observed a recovery in SMS delivery from Twilio to Spusu network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-26T04:30Z",
-   "posted": "2026-11-25T16:49Z",
+   "posted": "2026-11-26T00:49Z",
    "hours": 3.7
   },
   {
@@ -6946,7 +6890,7 @@
    "url": "https://stspg.io/vfrp5rxrdfn8",
    "text": "From approximately 10:15 AM to 12:00 PM US Pacific time, we observed a delay impacting the Box Events API. Our systems automatically detected and our teams took action to correct the underlying issue. There is no current impact. If you are experiencing any issues, please contact Box Support at https://support.box.com.",
    "ended": "2026-11-25T18:00Z",
-   "posted": "2026-11-25T10:00Z",
+   "posted": "2026-11-25T18:00Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
   },
   {
@@ -7020,7 +6964,7 @@
    "url": "https://stspg.io/rp96f6745g5j",
    "text": "We have observed a recovery in SMS delivery from Twilio to network subscribers on multiple networks in Italy and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-25T21:50Z",
-   "posted": "2026-11-25T06:49Z",
+   "posted": "2026-11-25T14:49Z",
    "hours": 7.0
   },
   {
@@ -7064,8 +7008,7 @@
    "url": "https://stspg.io/yy47dd0j9yg1",
    "text": "Transient DNS resolution failures could happen when using 169.254.169.254 as resolver on fr-par-1 between 10h45 AM and 12h00 PM CET. \n\nThis impacted DNS resolution on Serverless Containers attached to a private network.",
    "ended": "2026-11-25T13:59Z",
-   "posted": "2026-11-25T12:17Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-25T11:17Z",
    "hours": 2.7
   },
   {
@@ -7080,7 +7023,7 @@
    "url": "https://stspg.io/6wckhw8p3c7q",
    "text": "We have observed a recovery in SMS delivery from Twilio to Bouygues Telecom network subscribers in France and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-11-25T23:06Z",
-   "posted": "2026-11-25T02:13Z",
+   "posted": "2026-11-25T10:13Z",
    "hours": 12.9
   },
   {
@@ -7095,7 +7038,7 @@
    "url": "https://stspg.io/0ksyj3jq48yb",
    "text": "The issue affecting Zoom Phone Inbound Calls for subset of Jio subscribers in India has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-11-25T08:45Z",
-   "posted": "2026-11-24T23:31Z",
+   "posted": "2026-11-25T07:31Z",
    "hours": 1.2
   },
   {
@@ -7125,7 +7068,7 @@
    "url": "https://stspg.io/72lmzlvqj3bm",
    "text": "We have observed a recovery in SMS delivery from Twilio to Econet Telecom network subscribers in Lesotho and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T15:44Z",
-   "posted": "2026-11-24T22:31Z",
+   "posted": "2026-11-25T06:31Z",
    "hours": 57.2
   },
   {
@@ -7216,7 +7159,7 @@
    "url": "https://stspg.io/0mpsyhld7zyj",
    "text": "We've identified the issue affecting Afterpay in Cash App. Some customers may be unable to open Afterpay, shop Afterpay Outlet, or set up a payment plan on a past purchase. Our teams are actively working on a fix, thank you for your patience in the meantime.",
    "ended": "2026-11-25T01:38Z",
-   "posted": "2026-11-24T14:16Z",
+   "posted": "2026-11-24T22:16Z",
    "hours": 3.4
   },
   {
@@ -7246,7 +7189,7 @@
    "url": "https://stspg.io/fpn8qm3pmhry",
    "text": "We have identified the cause and are implementing a fix for the data inconsistency issue affecting some phone numbers has caused some customers to have calls not branded or labeled as spam. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-24T23:50Z",
-   "posted": "2026-11-24T13:03Z",
+   "posted": "2026-11-24T21:03Z",
    "hours": 2.8
   },
   {
@@ -7261,7 +7204,7 @@
    "url": "https://stspg.io/pcr7x9y24trq",
    "text": "We have observed a recovery in voice calls from Twilio Mobile Numbers to network subscribers in Ireland and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-25T04:11Z",
-   "posted": "2026-11-24T10:41Z",
+   "posted": "2026-11-24T18:41Z",
    "hours": 9.5
   },
   {
@@ -7306,8 +7249,7 @@
    "url": "https://stspg.io/d979c449nrwd",
    "text": "All Load Balancers transitioning through “migrating” status since 14h30 are stuck in this state.\nThis issue has been identified and our team is currently deploying a fix.",
    "ended": "2026-11-24T14:38Z",
-   "posted": "2026-11-24T15:25Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-24T14:25Z",
    "hours": 0.2
   },
   {
@@ -7322,8 +7264,7 @@
    "url": "https://stspg.io/dh0tf395x63d",
    "text": "Since 2.30pm, ingestion and queries of all Cockpit datasources (Scaleway or custom, all data types) are unavailable in the FR-PAR region.\nThe issue has been identified and our teams are working on mitigating the issue.",
    "ended": "2026-11-24T15:10Z",
-   "posted": "2026-11-24T15:10Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-24T14:10Z",
    "hours": 1.0
   },
   {
@@ -7368,8 +7309,7 @@
    "url": "https://stspg.io/pjmfdgs571vh",
    "text": "Cockpit Grafana is not accessible, metrics & ingestion still run smoothly, an issue with IAM permission on this component is wrong.",
    "ended": "2026-11-24T15:29Z",
-   "posted": "2026-11-24T14:22Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-24T13:22Z",
    "hours": 2.1
   },
   {
@@ -7415,7 +7355,7 @@
    "url": "https://stspg.io/038c3lcnyw43",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-24T15:25Z",
-   "posted": "2026-11-24T02:24Z",
+   "posted": "2026-11-24T10:24Z",
    "hours": 5.0
   },
   {
@@ -7475,7 +7415,7 @@
    "url": "https://stspg.io/3b33tn8vdlk0",
    "text": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Phone Numbers to Telstra network subscribers in Australia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-24T03:40Z",
-   "posted": "2026-11-23T15:12Z",
+   "posted": "2026-11-23T23:12Z",
    "hours": 4.5
   },
   {
@@ -7520,7 +7460,7 @@
    "url": "https://stspg.io/zmn4n7p9kjtg",
    "text": "After a rollback of recent changes, the Messaging and Email blocking issues have been mitigated. Users should no longer experience failed API requests or 403 errors impacting the Messaging API and Mail Send API. We are now monitoring the system to ensure stability and will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-24T00:35Z",
-   "posted": "2026-11-23T14:17Z",
+   "posted": "2026-11-23T22:17Z",
    "hours": 2.3
   },
   {
@@ -7550,7 +7490,7 @@
    "url": "https://stspg.io/m0r4pj2z77m1",
    "text": "We have continue to see recovery in all systems. Engineers are monitoring the fixes. This does impact mail send. We will provide another update in an hour or as soon as more information becomes available.",
    "ended": "2026-11-23T21:00Z",
-   "posted": "2026-11-23T10:16Z",
+   "posted": "2026-11-23T18:16Z",
    "hours": 2.7
   },
   {
@@ -7607,7 +7547,7 @@
    "url": "https://stspg.io/91mvmds8qz4y",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Vodacom network subscribers in South Africa and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-24T14:38Z",
-   "posted": "2026-11-23T09:37Z",
+   "posted": "2026-11-23T17:37Z",
    "hours": 21.0
   },
   {
@@ -7622,8 +7562,7 @@
    "url": "https://stspg.io/r906yzw00sdb",
    "text": "Some merchants using our On-site Messaging integration, in the US region, experienced errors that prevented Klarna promotional messaging from displaying on their websites. This disruption occurred 16:20 CET. \n\nOn-site Messaging integration is operational and monitoring continues with recovery of this service.",
    "ended": "2026-11-23T17:20Z",
-   "posted": "2026-11-23T18:09Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-23T17:09Z",
    "hours": 0.2
   },
   {
@@ -7638,7 +7577,7 @@
    "url": "https://stspg.io/cvjkwmkmx7d3",
    "text": "Our engineers have resolved the issue. Newly configured phone numbers with emergency calling enabled are now appearing in the Emergency Caller ID dropdown for SIP Domains.",
    "ended": "2026-11-26T20:51Z",
-   "posted": "2026-11-23T08:28Z",
+   "posted": "2026-11-23T16:28Z",
    "hours": 76.4
   },
   {
@@ -7754,8 +7693,7 @@
    "url": "https://stspg.io/0zcmprvszvm7",
    "text": "We are currently experiencing an issue with one of our core routers in the AMS region and are taking the device out of production to resolve it.\n\nAll traffic has been rerouted to our secondary router, so we do not expect any service impact.\n\nPlease note that network redundancy is temporarily reduced during this maintenance, which carries a slight risk of packet loss or traffic blackholing if unexp",
    "ended": "2026-11-23T11:49Z",
-   "posted": "2026-11-23T12:03Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-23T11:03Z",
    "hours": 0.8
   },
   {
@@ -7785,7 +7723,7 @@
    "url": "https://stspg.io/zj30ygk0tt90",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Cell C network subscribers in South Africa and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-23T14:36Z",
-   "posted": "2026-11-22T23:04Z",
+   "posted": "2026-11-23T07:04Z",
    "hours": 7.5
   },
   {
@@ -7815,7 +7753,7 @@
    "url": "https://stspg.io/dqmw1j2fr2wy",
    "text": "The issue affecting the Zoom Phone Tab on Desktop Clients has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "ended": "2026-11-23T03:05Z",
-   "posted": "2026-11-22T16:22Z",
+   "posted": "2026-11-23T00:22Z",
    "hours": 2.7
   },
   {
@@ -7830,7 +7768,7 @@
    "url": "https://stspg.io/ftmn1nwjd3f9",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telekom Srbija network subscribers in Serbia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-23T02:35Z",
-   "posted": "2026-11-22T14:10Z",
+   "posted": "2026-11-22T22:10Z",
    "hours": 4.4
   },
   {
@@ -7860,7 +7798,7 @@
    "url": "https://stspg.io/n2v7hjb36sg2",
    "text": "We have observed a recovery in SMS delivery from Twilio to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-22T22:30Z",
-   "posted": "2026-11-22T07:55Z",
+   "posted": "2026-11-22T15:55Z",
    "hours": 6.6
   },
   {
@@ -7875,8 +7813,7 @@
    "url": "https://stspg.io/24y7q5b03jw8",
    "text": "Today from 10h05 CEST to 10h20 CEST, a network event triggered a HA failover. But despite this mecanism, latencies were still impacted\n\nSituation is back to normal.\nOur teams will investigate why the failover had such impact.",
    "ended": "2026-11-22T10:49Z",
-   "posted": "2026-11-22T11:27Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-22T10:27Z",
    "hours": 0.4
   },
   {
@@ -7891,7 +7828,7 @@
    "url": "https://stspg.io/tsp4vmj649hp",
    "text": "We have observed the recovery for Lookup API transactions involving Bell Mobility in Canada and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-27T03:45Z",
-   "posted": "2026-11-21T19:50Z",
+   "posted": "2026-11-22T03:50Z",
    "hours": 119.9
   },
   {
@@ -7921,7 +7858,7 @@
    "url": "https://stspg.io/spcg4b2l7fhg",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Chat creation and retrieval in the Twilio Help Center have returned to normal, and customers who still cannot continue an existing chat may start a new chat. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-20T23:59Z",
-   "posted": "2026-11-20T14:23Z",
+   "posted": "2026-11-20T22:23Z",
    "hours": 1.6
   },
   {
@@ -7966,7 +7903,7 @@
    "url": "https://stspg.io/5xn9c5l36hbq",
    "text": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Phone Numbers to CTBC network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-21T01:15Z",
-   "posted": "2026-11-20T11:53Z",
+   "posted": "2026-11-20T19:53Z",
    "hours": 5.4
   },
   {
@@ -7996,7 +7933,7 @@
    "url": "https://stspg.io/4m7nwt0yqdq9",
    "text": "A fix has been implemented and we are monitoring the results.",
    "ended": "2026-11-20T19:54Z",
-   "posted": "2026-11-20T10:48Z",
+   "posted": "2026-11-20T18:48Z",
    "hours": 1.1
   },
   {
@@ -8058,7 +7995,7 @@
    "url": "https://stspg.io/zhv1n1y942k1",
    "text": "We are observing a recovery in API requests blocked with 403 response. We will continue to monitor to ensure full service recovery. We expect to provide another update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-11-20T18:05Z",
-   "posted": "2026-11-20T09:06Z",
+   "posted": "2026-11-20T17:06Z",
    "hours": 1.0
   },
   {
@@ -8073,7 +8010,7 @@
    "url": "https://stspg.io/qbzn0syvk818",
    "text": "Trading on Global Derivatives has resumed. We are continuing to monitor and will update here if anything changes. Thank you for your patience.",
    "ended": "2026-11-20T22:42Z",
-   "posted": "2026-11-20T08:30Z",
+   "posted": "2026-11-20T16:30Z",
    "hours": 6.2
   },
   {
@@ -8088,7 +8025,7 @@
    "url": "https://stspg.io/7t0sbbb66526",
    "text": "We have observed a recovery in SMS delivery from Twilio to Proximus network subscribers in Belgium and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-20T19:54Z",
-   "posted": "2026-11-20T04:51Z",
+   "posted": "2026-11-20T12:51Z",
    "hours": 7.1
   },
   {
@@ -8238,8 +8175,7 @@
    "url": "https://stspg.io/x6nl2spz9hp3",
    "text": "Since Novembre 10th, users may experience connectivity issue between AMS zone from Scaleway and Amazon during peak traffic between 6:00 p.m. and 9:00 p.m..\nOur team is aware of the issue and is currently investigating it with Amazon to resolve the situation.",
    "ended": "2026-11-26T17:27Z",
-   "posted": "2026-11-19T17:38Z",
-   "start_backdated_min": 60,
+   "posted": "2026-11-19T16:38Z",
    "hours": 168.8
   },
   {
@@ -8313,7 +8249,7 @@
    "url": "https://stspg.io/xpzbcfrc7bmy",
    "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Argentina and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-19T22:58Z",
-   "posted": "2026-11-19T07:15Z",
+   "posted": "2026-11-19T15:15Z",
    "hours": 7.7
   },
   {
@@ -8388,7 +8324,7 @@
    "url": "https://stspg.io/3n02kzlgh2fw",
    "text": "We have observed a recovery in SMS delivery from Twilio to ISP Telecom network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-19T13:30Z",
-   "posted": "2026-11-18T19:46Z",
+   "posted": "2026-11-19T03:46Z",
    "hours": 9.7
   },
   {
@@ -8463,7 +8399,7 @@
    "url": "https://stspg.io/5ktxqvfm51pw",
    "text": "We've applied a fix for the issue affecting withdrawals. Some bank account withdrawals may still take longer than usual to process. We apologize for the delay and will provide another update once we confirm the issue is fully resolved.",
    "ended": "2026-11-20T19:54Z",
-   "posted": "2026-11-18T08:55Z",
+   "posted": "2026-11-18T16:55Z",
    "hours": 51.0
   },
   {
@@ -8478,7 +8414,7 @@
    "url": "https://stspg.io/ds65pdrjsl9s",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Zong network subscribers in Pakistan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-19T00:30Z",
-   "posted": "2026-11-18T08:18Z",
+   "posted": "2026-11-18T16:18Z",
    "hours": 8.2
   },
   {
@@ -8493,7 +8429,7 @@
    "url": "https://stspg.io/d1r9gpwlrh7f",
    "text": "We have started seeing recovery for intermittent timeouts with ElevenLabs TTS. We will continue to monitor to ensure a full recovery. We expect to provide another update in 30 minutes or as soon as more information becomes available.",
    "ended": "2026-11-18T20:55Z",
-   "posted": "2026-11-18T08:17Z",
+   "posted": "2026-11-18T16:17Z",
    "hours": 4.6
   },
   {
@@ -8508,7 +8444,7 @@
    "url": "https://stspg.io/kckjlns5dw48",
    "text": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available.",
    "ended": "2026-11-30T22:38Z",
-   "posted": "2026-11-18T07:56Z",
+   "posted": "2026-11-18T15:56Z",
    "hours": 294.7
   },
   {
@@ -8523,7 +8459,7 @@
    "url": "https://stspg.io/7qxlj4zfnw3x",
    "text": "Our engineers have investigated and resolved an issue with transactional email. From 5:41AM PST to 6:15AM PST on Wednesday, 11/18/26, customers may have experienced elevated latency when sending transactional email. The issue has been resolved and all impacted services are operating normally.",
    "ended": "2026-11-18T15:18Z",
-   "posted": "2026-11-18T06:05Z",
+   "posted": "2026-11-18T14:05Z",
    "hours": 1.2
   },
   {
@@ -8582,7 +8518,7 @@
    "url": "https://stspg.io/qzs4df6dd2y1",
    "text": "Our engineers have mitigated the issue and are monitoring system performance.",
    "ended": "2026-11-18T12:45Z",
-   "posted": "2026-11-18T03:44Z",
+   "posted": "2026-11-18T11:44Z",
    "hours": 1.0
   },
   {
@@ -8597,7 +8533,7 @@
    "url": "https://stspg.io/zx1wggcfj96c",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to Bell and Bell Aliant network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-18T15:02Z",
-   "posted": "2026-11-18T02:35Z",
+   "posted": "2026-11-18T10:35Z",
    "hours": 4.4
   },
   {
@@ -8627,7 +8563,7 @@
    "url": "https://stspg.io/251l66kh1mjb",
    "text": "Our engineers have mitigated the issue and are monitoring system performance. Speech recognition and real-time transcription services in US1 are returning to normal, and transcription processing for call recordings may continue to complete more slowly while systems stabilize. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-18T10:59Z",
-   "posted": "2026-11-18T00:07Z",
+   "posted": "2026-11-18T08:07Z",
    "hours": 2.9
   },
   {
@@ -8702,7 +8638,7 @@
    "url": "https://stspg.io/d54drmvvx9qs",
    "text": "Intermittent degraded performance. Team has found the root cause and is working on a fix.",
    "ended": "2026-11-18T01:45Z",
-   "posted": "2026-11-17T19:56Z",
+   "posted": "2026-11-18T00:56Z",
    "hours": 0.8
   },
   {
@@ -8717,7 +8653,7 @@
    "url": "https://stspg.io/99crblr7y0h8",
    "text": "We are monitoring an issue that occurred between 15:20 PST and 15:21 PST with the Programmable Messaging API due to a third-party provider. Users may have experienced elevated HTTP 5xx status codes when sending outbound messages. We will provide another update in 1 hour or as soon as more information becomes available.",
    "ended": "2026-11-18T00:45Z",
-   "posted": "2026-11-17T15:52Z",
+   "posted": "2026-11-17T23:52Z",
    "hours": 0.9
   },
   {
@@ -8747,7 +8683,7 @@
    "url": "https://stspg.io/2jx91mzrpkrl",
    "text": "Our engineers have investigated and resolved an issue with Voice call signing. From 8:30AM PST to 9:25AM PST on Tuesday, 11/17/26, customers may have experienced issues signing voice calls for STIR/SHAKEN. The issue has been resolved and all impacted services are operating normally.",
    "ended": "2026-11-17T22:28Z",
-   "posted": "2026-11-17T14:03Z",
+   "posted": "2026-11-17T22:03Z",
    "hours": 0.4
   },
   {
@@ -8807,7 +8743,7 @@
    "url": "https://stspg.io/y164pyz09qxp",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-17T22:59Z",
-   "posted": "2026-11-17T11:47Z",
+   "posted": "2026-11-17T19:47Z",
    "hours": 3.2
   },
   {
@@ -8896,7 +8832,7 @@
    "url": "https://stspg.io/ppx2xfxq36dh",
    "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-19T17:05Z",
-   "posted": "2026-11-17T08:06Z",
+   "posted": "2026-11-17T16:06Z",
    "hours": 49.0
   },
   {
@@ -8911,7 +8847,7 @@
    "url": "https://stspg.io/21g9xj3zy77c",
    "text": "We have observed a recovery in SMS delivery between a subset of Twilio Short Codes and Claro network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-17T21:42Z",
-   "posted": "2026-11-17T07:55Z",
+   "posted": "2026-11-17T15:55Z",
    "hours": 5.8
   },
   {
@@ -8941,7 +8877,7 @@
    "url": "https://stspg.io/l70mmb64y4m5",
    "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-11-18T15:50Z",
-   "posted": "2026-11-17T03:41Z",
+   "posted": "2026-11-17T11:41Z",
    "hours": 28.1
   },
   {
@@ -8971,7 +8907,7 @@
    "url": "https://stspg.io/gdzn0chlbhb2",
    "text": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to Liberty Mobile network subscribers in Puerto Rico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "ended": "2026-11-17T21:10Z",
-   "posted": "2026-11-16T17:12Z",
+   "posted": "2026-11-17T01:12Z",
    "hours": 20.0
   },
   {
@@ -9001,7 +8937,7 @@
    "url": "https://stspg.io/6chkzqnf684k",
    "text": "A fix has been implemented for the issue affecting ACH deposits, and ACH deposits can now be initiated again. Deposits that were cancelled did not move any funds, and customers can resubmit them. We are monitoring to confirm that deposits continue to complete successfully.",
    "ended": "2026-11-25T02:55Z",
-   "posted": "2026-11-15T01:54Z",
+   "posted": "2026-11-15T06:54Z",
    "hours": 236.0
   },
   {
@@ -9016,7 +8952,7 @@
    "url": "https://stspg.io/pk3sl22ss1pz",
    "text": "We have observed a recovery in SMS delivery from Twilio to Brisanet Servicos De Telecomunicacoes SA network subscribers in Brazil and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "ended": "2026-11-17T19:55Z",
-   "posted": "2026-11-13T14:36Z",
+   "posted": "2026-11-13T22:36Z",
    "hours": 93.3
   },
   {
@@ -9031,7 +8967,7 @@
    "url": "https://stspg.io/ppx46z753zjr",
    "text": "We have observed a recovery in voice calls from network subscribers in Colombia to a subset of Twilio Mobile Numbers and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "ended": "2026-11-17T22:28Z",
-   "posted": "2026-11-12T08:53Z",
+   "posted": "2026-11-12T16:53Z",
    "hours": 125.6
   },
   {
@@ -9061,7 +8997,7 @@
    "url": "https://stspg.io/92y684hgthhn",
    "text": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Long Codes to network subscribers on multiple networks in Chile and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
    "ended": "2026-11-19T22:42Z",
-   "posted": "2026-11-06T13:21Z",
+   "posted": "2026-11-06T21:21Z",
    "hours": 313.3
   },
   {
@@ -9076,7 +9012,7 @@
    "url": "https://stspg.io/tbsjgc4grpsw",
    "text": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available.",
    "ended": "2026-12-04T06:54Z",
-   "posted": "2026-11-01T21:41Z",
+   "posted": "2026-11-02T05:41Z",
    "hours": 769.2
   },
   {
