@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T15:26Z",
+ "checked": "2026-12-30T16:26Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "investigating",
    "started": "2026-12-30T15:10Z",
    "url": "https://stspg.io/ymb9sp7ymdnk",
-   "text": "We are investigating an emerging issue with Edge Delivery related to Edge Workers. We are actively investigating the issue and will provide another update within the next 60 minutes. We will soon be posting more details for customers and partners with a valid Control Center login at https://community.akamai.com/customers/s/group/0F90f000000DFgx/service-incident-notifications. If you have questions"
+   "text": "We are continuing to investigate this issue. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001o8WXUCA2. We will provide an update within the next 60 minutes."
   },
   {
    "key": "sp:github:2cybvqg9d47d",
@@ -97,10 +97,12 @@
    "sector": "dev",
    "title": "Delays in Actions runner group updates",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-30T12:13Z",
    "url": "https://stspg.io/hzv1n1cjyqfg",
-   "text": "Mitigations have been rolled out and runner group updates going forward are working correctly for all customers. Teams are working to backfill missed actions runner group setting updates in the next hour for full mitigation. For immediate recovery, customers can make a change to one of their runner groups to trigger an update without waiting for the backfill."
+   "text": "Backfill of runner group setting updates are complete.",
+   "ended": "2026-12-30T16:26Z",
+   "hours": 4.2
   },
   {
    "key": "sp:gocardless:01MB39P6MCYAR94RH34J6472NF",
@@ -5391,7 +5393,7 @@
    "source": "Scaleway",
    "sector": "cloud",
    "title": "[Dedibox] - Email deliverability degradation due to Spamhaus SBL listings",
-   "impact": "critical",
+   "impact": "major",
    "status": "investigating",
    "started": "2026-12-01T10:09Z",
    "url": "https://stspg.io/qp46ywp5dbqr",
@@ -8375,7 +8377,9 @@
    "status": "identified",
    "started": "2026-11-10T01:53Z",
    "url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
-   "text": "The issue has been identified and a fix is being implemented."
+   "text": "The issue has been identified and a fix is being implemented.",
+   "ended": "2026-12-30T16:26Z",
+   "hours": 1214.5
   },
   {
    "key": "sp:twilio:m5yrng0zkwr5",
