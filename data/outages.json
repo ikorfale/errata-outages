@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T18:13Z",
+ "checked": "2026-12-30T18:43Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "identified",
    "started": "2026-12-30T15:10Z",
    "url": "https://stspg.io/ymb9sp7ymdnk",
-   "text": "We continue working on implementing the fix. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001o8WXUCA2. We will provide an update within the next 60 minutes."
+   "text": "The fix is currently being implemented, and our internal monitoring shows improvements. Customers and partners can find more details on the Akamai Community: https://community.akamai.com/customers/s/feed/0D5a700001o8WXUCA2. We will provide an update as we make progress."
   },
   {
    "key": "sp:github:2cybvqg9d47d",
