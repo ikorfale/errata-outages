@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T12:11Z",
+ "checked": "2026-12-30T12:26Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,18 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:github:2cybvqg9d47d",
+   "first_seen": "2026-12-30T12:26:03Z",
+   "source": "GitHub",
+   "sector": "dev",
+   "title": "Delays in Actions runner group updates",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-30T12:13Z",
+   "url": "https://stspg.io/hzv1n1cjyqfg",
+   "text": "We are investigating reports of delays to Actions runner group updates."
+  },
   {
    "key": "sp:gocardless:01MB39P6MCYAR94RH34J6472NF",
    "first_seen": "2026-12-30T11:11:00Z",
@@ -619,10 +631,10 @@
    "sector": "cloud",
    "title": "[Dedibox - WEBHOSTING] - Webhosting platform temporarily unavailable",
    "impact": "critical",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-24T16:54Z",
    "url": "https://stspg.io/zz8jz4xgkq2y",
-   "text": "Most services should be back online today.\nThe status page will be updated once the fix is fully deployed."
+   "text": "All hosting platforms are back online. \nWe are still monitoring the situation."
   },
   {
    "key": "sp:twilio:9zt2bx1t3s43",
