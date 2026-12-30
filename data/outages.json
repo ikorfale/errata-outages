@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T22:13Z",
+ "checked": "2026-12-30T22:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "investigating",
    "started": "2026-12-30T20:05Z",
    "url": "https://stspg.io/8nth7qgx66br",
-   "text": "We have identified a cause for the delayed GitHub Actions runner assignments and we are rolling out a mitigation."
+   "text": "Some GitHub Actions jobs may still experience delays before runners are assigned. We’ve successfully tested a mitigation at small scale and are rolling it out more broadly. We’re monitoring its impact as the rollout progresses."
   },
   {
    "key": "sp:akamai:flyzbt0hwzjd",
