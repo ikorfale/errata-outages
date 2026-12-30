@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T09:10Z",
+ "checked": "2026-12-30T10:10Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,10 +85,10 @@
    "sector": "cloud",
    "title": "Network Interconnect issues in Phoenix",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-30T08:49Z",
    "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
-   "text": "We have identified a hardware failure affecting a small number of Cloudflare Network Interconnect (CNI) connections in Phoenix."
+   "text": "The issue has been identified and a fix is being implemented."
   },
   {
    "key": "sp:cloudflare:0f4y1p51axmn",
