@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T23:35Z",
+ "checked": "2026-12-30T00:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -180,7 +180,9 @@
    "status": "monitoring",
    "started": "2026-12-29T06:50Z",
    "url": "https://stspg.io/7l51tcf7qcry",
-   "text": "We are continuing to monitor for any further issues."
+   "text": "We are continuing to monitor for any further issues.",
+   "ended": "2026-12-30T00:20Z",
+   "hours": 17.5
   },
   {
    "key": "sp:zoom:xz2dbg05ksc4",
