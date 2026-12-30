@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T12:26Z",
+ "checked": "2026-12-30T13:26Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "investigating",
    "started": "2026-12-30T12:13Z",
    "url": "https://stspg.io/hzv1n1cjyqfg",
-   "text": "We are investigating reports of delays to Actions runner group updates."
+   "text": "Teams continue to investigate reports of delays in Actions runner group updates."
   },
   {
    "key": "sp:gocardless:01MB39P6MCYAR94RH34J6472NF",
@@ -109,10 +109,10 @@
    "sector": "cloud",
    "title": "Network Interconnect issues in Phoenix",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-30T08:49Z",
    "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
-   "text": "The issue has been identified and a fix is being implemented."
+   "text": "A fix has been implemented and we are monitoring the results."
   },
   {
    "key": "sp:cloudflare:0f4y1p51axmn",
@@ -147,12 +147,12 @@
    "first_seen": "2026-12-29T19:17:54Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
    "impact": "minor",
    "status": "monitoring",
    "started": "2026-12-29T19:08Z",
    "url": "https://stspg.io/kb3w1nb7xqgs",
-   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:pvggpzzpfy2b",
