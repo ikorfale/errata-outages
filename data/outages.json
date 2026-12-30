@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T03:53Z",
+ "checked": "2026-12-30T04:54Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -102,7 +102,9 @@
    "status": "monitoring",
    "started": "2026-12-29T20:59Z",
    "url": "https://stspg.io/55thcwxnx562",
-   "text": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "ended": "2026-12-30T04:24Z",
+   "hours": 7.4
   },
   {
    "key": "sp:twilio:9mcs9dqmbbg4",
@@ -622,7 +624,7 @@
    "status": "monitoring",
    "started": "2026-12-24T12:48Z",
    "url": "https://stspg.io/qjfn95slsc02",
-   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:scaleway:7kwz296k0vbm",
