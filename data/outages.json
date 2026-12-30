@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T02:52Z",
+ "checked": "2026-12-30T03:23Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,9 @@
    "status": "identified",
    "started": "2026-12-30T01:35Z",
    "url": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
-   "text": "Cloudflare has identified an issue affecting a subset of R2 custom domains. Since approximately 12:00 UTC on December 29, requests to R2 custom domains on zones where Cloudflare is paused (\"Pause Cloudflare on Site\") fail with HTTP 522 or 502 errors. R2 custom domains on zones that are not paused are not affected. Customers can restore access by un-pausing their zone. We are implementing a fix and"
+   "text": "Cloudflare has identified an issue affecting a subset of R2 custom domains. Since approximately 12:00 UTC on December 29, requests to R2 custom domains on zones where Cloudflare is paused (\"Pause Cloudflare on Site\") fail with HTTP 522 or 502 errors. R2 custom domains on zones that are not paused are not affected. Customers can restore access by un-pausing their zone. We are implementing a fix and",
+   "ended": "2026-12-30T03:07Z",
+   "hours": 1.5
   },
   {
    "key": "sp:twilio:nd5pd14rm62q",
@@ -100,7 +102,7 @@
    "status": "monitoring",
    "started": "2026-12-29T20:59Z",
    "url": "https://stspg.io/55thcwxnx562",
-   "text": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+   "text": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
   },
   {
    "key": "sp:twilio:9mcs9dqmbbg4",
