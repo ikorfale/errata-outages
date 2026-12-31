@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T16:00Z",
+ "checked": "2026-12-31T17:16Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,19 @@
  ],
  "incidents": [
   {
+   "key": "sp:supabase:01MB6FFN88X9SABZ0ED7ZQ1CXX",
+   "first_seen": "2026-12-31T16:45:37Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Intermittent Network Issues",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-31T16:38Z",
+   "url": "https://status.supabase.com",
+   "text": "We have addressed the outages. The issue’s impact was limited network connectivity, and the outages occurred between 15.00 - 15:08 and 15:37 - 15:57 UTC.",
+   "posted": "2026-12-31T16:38Z"
+  },
+  {
    "key": "sp:twilio:wnxvxnfg6m2t",
    "first_seen": "2026-12-31T14:00:34Z",
    "source": "Twilio",
@@ -89,7 +102,9 @@
    "started": "2026-12-31T13:52Z",
    "url": "https://stspg.io/2mj97xhcls6v",
    "text": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
-   "posted": "2026-12-31T13:52Z"
+   "ended": "2026-12-31T17:16Z",
+   "posted": "2026-12-31T13:52Z",
+   "hours": 3.4
   },
   {
    "key": "sp:scaleway:j6v6p7nqyw23",
@@ -116,7 +131,7 @@
    "status": "identified",
    "started": "2026-12-31T06:36Z",
    "url": "https://stspg.io/wf10qp6252fd",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T06:36Z"
   },
   {
