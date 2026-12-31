@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T10:30Z",
+ "checked": "2026-12-31T12:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,21 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:scaleway:j6v6p7nqyw23",
+   "first_seen": "2026-12-31T12:00:30Z",
+   "source": "Scaleway",
+   "sector": "cloud",
+   "title": "[RPN] - s301-c11.rpn.dc2 is down",
+   "status": "resolved",
+   "started": "2026-12-31T11:31Z",
+   "url": "https://stspg.io/hn0mgqn29gsp",
+   "text": "The web platform s301-c11.rpn.dc2 went down today at around 07:00 UTC+1/CET. \nThe issue was resolved 10:10 UTC+1/CET, this might have affected some of your RPN connections during that period.",
+   "posted_after": true,
+   "ended": "2026-12-31T11:31Z",
+   "posted": "2026-12-31T11:31Z",
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
   {
    "key": "sp:twilio:f5jm7zs90s6j",
    "first_seen": "2026-12-31T06:45:22Z",
