@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T06:00Z",
+ "checked": "2026-12-31T06:15Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "identified",
    "started": "2026-12-31T04:52Z",
    "url": "https://stspg.io/rd527dm2bkd5",
-   "text": "We have identified an incident impacting PITR (\"Point in Time Recovery\") for PostgreSQL databases in all regions. This does not impact running databases. Once PITR ability has been restored, there will likely be some gaps in PITR options.",
+   "text": "We are actively working on a fix.",
    "posted": "2026-12-31T04:52Z"
   },
   {
