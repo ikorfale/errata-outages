@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:16Z",
+ "checked": "2026-12-31T18:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,19 @@
  ],
  "incidents": [
   {
+   "key": "sp:anthropic:69zc2j27fhhf",
+   "first_seen": "2026-12-31T17:46:20Z",
+   "source": "Anthropic",
+   "sector": "ai",
+   "title": "Some purchases in the Claude iOS app failed or were delayed",
+   "impact": "minor",
+   "status": "monitoring",
+   "started": "2026-12-31T17:31Z",
+   "url": "https://stspg.io/zl2sv0ql20c3",
+   "text": "From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
+   "posted": "2026-12-31T17:31Z"
+  },
+  {
    "key": "sp:supabase:01MB6FFN88X9SABZ0ED7ZQ1CXX",
    "first_seen": "2026-12-31T16:45:37Z",
    "source": "Supabase",
@@ -144,7 +157,7 @@
    "status": "identified",
    "started": "2026-12-31T04:52Z",
    "url": "https://stspg.io/rd527dm2bkd5",
-   "text": "We are seeing a partial recovery. We are monitoring these results and will be re-enabling PITR across remaining databases over the coming days.",
+   "text": "We have started rolling out a fix across more PostgreSQL databases and are actively monitoring the progress.",
    "posted": "2026-12-31T04:52Z"
   },
   {
