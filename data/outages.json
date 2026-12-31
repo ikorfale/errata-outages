@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T18:17Z",
+ "checked": "2026-12-31T19:17Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,32 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:tmk95sl1hbpr",
+   "first_seen": "2026-12-31T19:02:17Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-31T18:52Z",
+   "url": "https://stspg.io/hbr483nsslt7",
+   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "posted": "2026-12-31T18:52Z"
+  },
+  {
+   "key": "sp:twilio:rkfc0fjw8glp",
+   "first_seen": "2026-12-31T18:32:04Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2026-12-31T18:30Z",
+   "url": "https://stspg.io/6rrjqjm4d9ty",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "posted": "2026-12-31T18:30Z"
+  },
+  {
    "key": "sp:anthropic:69zc2j27fhhf",
    "first_seen": "2026-12-31T17:46:20Z",
    "source": "Anthropic",
@@ -88,7 +114,7 @@
    "status": "monitoring",
    "started": "2026-12-31T17:31Z",
    "url": "https://stspg.io/zl2sv0ql20c3",
-   "text": "From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
+   "text": "Purchase failures in the Claude iOS app have stopped, but a small share of new purchases are still delayed, and some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
    "posted": "2026-12-31T17:31Z"
   },
   {
@@ -102,7 +128,9 @@
    "started": "2026-12-31T16:38Z",
    "url": "https://status.supabase.com",
    "text": "We have addressed the outages. The issue’s impact was limited network connectivity, and the outages occurred between 15.00 - 15:08 and 15:37 - 15:57 UTC.",
-   "posted": "2026-12-31T16:38Z"
+   "ended": "2026-12-31T18:47Z",
+   "posted": "2026-12-31T16:38Z",
+   "hours": 2.1
   },
   {
    "key": "sp:twilio:wnxvxnfg6m2t",
@@ -152,13 +180,27 @@
    "first_seen": "2026-12-31T05:00:19Z",
    "source": "Render",
    "sector": "cloud",
-   "title": "PostgreSQL PITR and logical backups temporarily disabled in all regions",
+   "title": "PostgreSQL PITR backups temporarily disabled in all regions",
+   "impact": "major",
+   "status": "monitoring",
+   "started": "2026-12-31T04:52Z",
+   "url": "https://stspg.io/rd527dm2bkd5",
+   "text": "A fix has been implemented to allow PITR backups to work again. We are actively monitoring the results.\n\nNote: Postgres databases with large disks may need to wait for several hours to see full recovery.",
+   "posted": "2026-12-31T04:52Z"
+  },
+  {
+   "key": "sp:render:g5v7fcd279td",
+   "first_seen": "2026-12-31T19:17:17Z",
+   "source": "Render",
+   "sector": "cloud",
+   "title": "Postgres PITR restores and logical backups not working in all regions",
    "impact": "major",
    "status": "identified",
    "started": "2026-12-31T04:52Z",
-   "url": "https://stspg.io/rd527dm2bkd5",
-   "text": "We have started rolling out a fix across more PostgreSQL databases and are actively monitoring the progress.",
-   "posted": "2026-12-31T04:52Z"
+   "url": "https://stspg.io/3wzv3kcmq5lr",
+   "text": "We are still working on a fix for restores and logical backups.\n\nNote: This incident is related to the other ongoing PITR (\"Point in time Recovery\") incident.",
+   "posted": "2026-12-31T19:06Z",
+   "start_backdated_min": 854
   },
   {
    "key": "sp:supabase:01MB50KK795DY6QXNAHZXAZDVP",
