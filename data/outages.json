@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T00:13Z",
+ "checked": "2026-12-31T01:13Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -89,7 +89,9 @@
    "started": "2026-12-30T20:05Z",
    "url": "https://stspg.io/8nth7qgx66br",
    "text": "Most users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears.",
-   "posted": "2026-12-30T20:05Z"
+   "ended": "2026-12-31T00:28Z",
+   "posted": "2026-12-30T20:05Z",
+   "hours": 4.4
   },
   {
    "key": "sp:akamai:flyzbt0hwzjd",
