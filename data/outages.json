@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T12:15Z",
+ "checked": "2026-12-31T13:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -187,10 +187,10 @@
    "sector": "banking",
    "title": "Issues with SMS Two-Factor Authentication",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2026-12-30T10:59Z",
    "url": "https://status.gocardless.com",
-   "text": "We have identified an issue preventing a small set of users from receiving SMS verification codes when logging in to the GoCardless dashboard, and our team is actively working on a fix.\n\n**Workaround:**\nIf you are affected, please log in using one of your recovery codes. If you do not have access to a recovery code, please contact our support team to have your two-factor authentication reset.\n\nWe ",
+   "text": "We have applied a temporary fix that resolved the issue preventing a small set of users from receiving SMS verification codes when logging in to the GoCardless dashboard.\n\nOur team is now working on a permanent fix to prevent the issue from recurring. If you still experience any issues logging in, please use a recovery code or contact our support team for assistance.\n\nThank you for your patience, ",
    "posted": "2026-12-30T10:59Z"
   },
   {
