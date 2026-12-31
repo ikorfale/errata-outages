@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T19:17Z",
+ "checked": "2026-12-31T20:32Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,12 +83,12 @@
    "first_seen": "2026-12-31T19:02:17Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+   "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-31T18:52Z",
    "url": "https://stspg.io/hbr483nsslt7",
-   "text": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS and MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T18:52Z"
   },
   {
@@ -101,7 +101,7 @@
    "status": "identified",
    "started": "2026-12-31T18:30Z",
    "url": "https://stspg.io/6rrjqjm4d9ty",
-   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T18:30Z"
   },
   {
@@ -114,7 +114,7 @@
    "status": "monitoring",
    "started": "2026-12-31T17:31Z",
    "url": "https://stspg.io/zl2sv0ql20c3",
-   "text": "Purchase failures in the Claude iOS app have stopped, but a small share of new purchases are still delayed, and some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases.",
+   "text": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doesn't work.",
    "posted": "2026-12-31T17:31Z"
   },
   {
@@ -186,7 +186,9 @@
    "started": "2026-12-31T04:52Z",
    "url": "https://stspg.io/rd527dm2bkd5",
    "text": "A fix has been implemented to allow PITR backups to work again. We are actively monitoring the results.\n\nNote: Postgres databases with large disks may need to wait for several hours to see full recovery.",
-   "posted": "2026-12-31T04:52Z"
+   "ended": "2026-12-31T19:32Z",
+   "posted": "2026-12-31T04:52Z",
+   "hours": 14.7
   },
   {
    "key": "sp:render:g5v7fcd279td",
@@ -198,7 +200,7 @@
    "status": "identified",
    "started": "2026-12-31T04:52Z",
    "url": "https://stspg.io/3wzv3kcmq5lr",
-   "text": "We are still working on a fix for restores and logical backups.\n\nNote: This incident is related to the other ongoing PITR (\"Point in time Recovery\") incident.",
+   "text": "We are still working on a fix for restores and logical backups.",
    "posted": "2026-12-31T19:06Z",
    "start_backdated_min": 854
   },
