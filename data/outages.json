@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T03:15Z",
+ "checked": "2026-12-31T04:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,22 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:supabase:01MB50KK795DY6QXNAHZXAZDVP",
+   "first_seen": "2026-12-31T04:00:17Z",
+   "source": "Supabase",
+   "sector": "cloud",
+   "title": "Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December",
+   "status": "resolved",
+   "started": "2026-12-30T23:46Z",
+   "url": "https://status.supabase.com",
+   "text": "A configuration change caused some API and Edge Function logs from this window to be lost. You may see gaps in your project’s logs for this period, and we do not expect to be able to recover them. This affected logging only: the missing entries do not by themselves mean that requests failed. Logging is working normally again, and you do not need to do anything.",
+   "posted_after": true,
+   "ended": "2026-12-30T23:46Z",
+   "posted": "2026-12-31T02:59Z",
+   "start_backdated_min": 193,
+   "time_conflict": "posted after the fact: the real times are in the provider text"
+  },
   {
    "key": "sp:github:7tc25rmr251l",
    "first_seen": "2026-12-30T20:13:20Z",
