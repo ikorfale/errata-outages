@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T06:15Z",
+ "checked": "2026-12-31T07:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,19 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:f5jm7zs90s6j",
+   "first_seen": "2026-12-31T06:45:22Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-31T06:36Z",
+   "url": "https://stspg.io/wf10qp6252fd",
+   "text": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "posted": "2026-12-31T06:36Z"
+  },
   {
    "key": "sp:render:207n1h5khjxw",
    "first_seen": "2026-12-31T05:00:19Z",
