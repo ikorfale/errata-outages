@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T21:17Z",
+ "checked": "2026-12-31T21:33Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,10 +85,10 @@
    "sector": "comms",
    "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-31T18:52Z",
    "url": "https://stspg.io/hbr483nsslt7",
-   "text": "Twilio customers may be experiencing SMS and MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "text": "We have observed a recovery in SMS and MMS delivery from a subset of Twilio Long Codes to C-Spire network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T18:52Z"
   },
   {
