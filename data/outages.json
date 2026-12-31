@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T09:30Z",
+ "checked": "2026-12-31T10:30Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,12 +83,12 @@
    "first_seen": "2026-12-31T06:45:22Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
    "impact": "minor",
    "status": "investigating",
    "started": "2026-12-31T06:36Z",
    "url": "https://stspg.io/wf10qp6252fd",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T06:36Z"
   },
   {
@@ -96,7 +96,7 @@
    "first_seen": "2026-12-31T05:00:19Z",
    "source": "Render",
    "sector": "cloud",
-   "title": "PITR temporarily disabled in all regions",
+   "title": "PostgreSQL PITR and logical backups temporarily disabled in all regions",
    "impact": "major",
    "status": "identified",
    "started": "2026-12-31T04:52Z",
