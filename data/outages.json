@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T22:49Z",
+ "checked": "2026-12-31T23:49Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -89,7 +89,9 @@
    "started": "2026-12-31T18:52Z",
    "url": "https://stspg.io/hbr483nsslt7",
    "text": "We have observed a recovery in SMS and MMS delivery from a subset of Twilio Long Codes to C-Spire network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
-   "posted": "2026-12-31T18:52Z"
+   "ended": "2026-12-31T23:34Z",
+   "posted": "2026-12-31T18:52Z",
+   "hours": 4.7
   },
   {
    "key": "sp:twilio:rkfc0fjw8glp",
@@ -2887,7 +2889,9 @@
    "started": "2026-12-14T15:34Z",
    "url": "https://stspg.io/ggt5n7cdcnmz",
    "text": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available.",
-   "posted": "2026-12-14T15:34Z"
+   "ended": "2026-12-31T23:34Z",
+   "posted": "2026-12-14T15:34Z",
+   "hours": 416.0
   },
   {
    "key": "sp:circleci:dj9zlvg7bp2t",
