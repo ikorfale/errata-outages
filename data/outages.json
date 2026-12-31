@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T13:00Z",
+ "checked": "2026-12-31T14:00Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -79,6 +79,19 @@
  ],
  "incidents": [
   {
+   "key": "sp:twilio:wnxvxnfg6m2t",
+   "first_seen": "2026-12-31T14:00:34Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2026-12-31T13:52Z",
+   "url": "https://stspg.io/2mj97xhcls6v",
+   "text": "Twilio customers may be experiencing voice call failures and post dial delay from a subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "posted": "2026-12-31T13:52Z"
+  },
+  {
    "key": "sp:scaleway:j6v6p7nqyw23",
    "first_seen": "2026-12-31T12:00:30Z",
    "source": "Scaleway",
@@ -98,12 +111,12 @@
    "first_seen": "2026-12-31T06:45:22Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2026-12-31T06:36Z",
    "url": "https://stspg.io/wf10qp6252fd",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
    "posted": "2026-12-31T06:36Z"
   },
   {
