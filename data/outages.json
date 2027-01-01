@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T21:12Z",
+ "checked": "2027-01-01T22:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -111,10 +111,10 @@
    "sector": "comms",
    "title": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2027-01-01T05:58Z",
    "url": "https://stspg.io/n74xxg3v0j91",
-   "text": "Twilio customers may be experiencing MMS delivery receipt delays from Twilio to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "text": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2027-01-01T05:58Z"
   },
   {
