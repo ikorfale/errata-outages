@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T05:50Z",
+ "checked": "2027-01-01T06:20Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,32 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:twilio:lvw3hcv9t918",
+   "first_seen": "2027-01-01T06:05:31Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "MMS Delivery Delays from Twilio to T-Mobile United States",
+   "impact": "minor",
+   "status": "identified",
+   "started": "2027-01-01T05:58Z",
+   "url": "https://stspg.io/n74xxg3v0j91",
+   "text": "Twilio customers may be experiencing MMS delivery delays from Twilio to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "posted": "2027-01-01T05:58Z"
+  },
+  {
+   "key": "sp:twilio:3qv9m8065gr0",
+   "first_seen": "2027-01-01T06:05:31Z",
+   "source": "Twilio",
+   "sector": "comms",
+   "title": "SendGrid Email Sending Issues for Accounts with Low Credit Balance",
+   "impact": "minor",
+   "status": "investigating",
+   "started": "2027-01-01T05:52Z",
+   "url": "https://stspg.io/ns11xc7tpw0c",
+   "text": "We’ve detected an issue preventing the monthly credit reset from completing for partner SendGrid accounts, which may impact email sending for accounts with little or no remaining credit. Our engineering team is actively investigating. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "posted": "2027-01-01T05:52Z"
+  },
   {
    "key": "sp:zoom:cmm3t5xk04ln",
    "first_seen": "2027-01-01T04:50:20Z",
