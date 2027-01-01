@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T07:52Z",
+ "checked": "2027-01-01T08:53Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -117,7 +117,9 @@
    "started": "2027-01-01T04:39Z",
    "url": "https://stspg.io/2gy7bfrhxx48",
    "text": "The service degradation affecting Zoom Phone and Zoom Contact Center Inbound calls in India has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
-   "posted": "2027-01-01T04:39Z"
+   "ended": "2027-01-01T08:07Z",
+   "posted": "2027-01-01T04:39Z",
+   "hours": 3.5
   },
   {
    "key": "sp:openai:01MB7AAGHASVXSPJ2ZP2PPWX8S",
