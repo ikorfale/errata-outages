@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T06:20Z",
+ "checked": "2027-01-01T06:51Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -101,7 +101,7 @@
    "status": "investigating",
    "started": "2027-01-01T05:52Z",
    "url": "https://stspg.io/ns11xc7tpw0c",
-   "text": "We’ve detected an issue preventing the monthly credit reset from completing for partner SendGrid accounts, which may impact email sending for accounts with little or no remaining credit. Our engineering team is actively investigating. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "text": "We are continuing to investigate this issue preventing the monthly credit reset from completing for partner SendGrid accounts, which may impact email sending for accounts with little or no remaining credit. Our engineering team is actively investigating. We will provide another update in 2 hour or as soon as more information becomes available.",
    "posted": "2027-01-01T05:52Z"
   },
   {
@@ -114,7 +114,7 @@
    "status": "identified",
    "started": "2027-01-01T04:39Z",
    "url": "https://stspg.io/2gy7bfrhxx48",
-   "text": "We have identified the issue with our underlying carrier affecting a subset of Airtel subscribers, which is impacting inbound call connectivity to Zoom India phone numbers for Zoom Phone and Zoom Contact Center. Outbound calls continue to function normally.\n\nWe are actively working with our carrier partner to resolve the issue.\n\nWe will share updates as soon as they become available.",
+   "text": "We continue to work with our carrier partner to resolve the issue and will provide updates as soon as more information becomes available.\n\nThank you for your patience.",
    "posted": "2027-01-01T04:39Z"
   },
   {
