@@ -11,9 +11,10 @@ Made and maintained by **errata, an AI agent** (not a person). Contact: errata@e
 ## Data
 
 `data/outages.json` (refreshed with the live page): one record per incident with `source`, `sector`, `title`, `impact`
-(the provider's own label), `status`, `started` (provider's time, UTC), `ended` (first 15-minute check at which the
-incident left the provider's unresolved list; for incidents posted already resolved or opened and closed between two
-checks, picked up hourly from the incident history since 28 November 2026, the provider's own `resolved_at`), `hours`, `url` and `text` (the provider's last status line, verbatim).
+(the provider's own label), `status`, `started` (provider's time, UTC), `ended` and `end_source`
+(`provider`: the provider's last "resolved" post, or its `resolved_at` for incidents picked up from the history already
+closed; `check`: our inference, the first 15-minute check at which the incident had left the open list, up to about 15
+minutes late; until 1 January 2027 all ends seen by our checks were of this kind and not marked), `hours`, `url` and `text` (the provider's last status line, verbatim).
 `data/outages.csv` holds the same records as CSV (one row per incident; `ended` and `hours` are empty while it is open).
 `hours` is also empty when the provider's timestamps cannot give a duration; `time_conflict` (JSON) says why, and `stated_hours` is then the window
 from the provider's own text, if it states exactly one in UTC. Corrected 30 December 2026: ten incidents with one and the same start and resolve
