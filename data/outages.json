@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T00:49Z",
+ "checked": "2027-01-01T01:49Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -78,6 +78,22 @@
   "npm"
  ],
  "incidents": [
+  {
+   "key": "sp:openai:01MB7AAGHASVXSPJ2ZP2PPWX8S",
+   "first_seen": "2027-01-01T01:04:09Z",
+   "source": "OpenAI",
+   "sector": "ai",
+   "title": "Elevated errors with ChatGPT Work and Projects",
+   "impact": "minor",
+   "status": "resolved",
+   "started": "2026-12-31T19:51Z",
+   "url": "https://status.openai.com",
+   "text": "Some users are experiencing errors when sending messages in ChatGPT Work on iOS, Android, and desktop web. Users on paid plans may also experience errors when sending messages in Projects.",
+   "ended": "2026-12-31T20:09Z",
+   "posted": "2027-01-01T00:27Z",
+   "start_backdated_min": 277,
+   "hours": 0.3
+  },
   {
    "key": "sp:twilio:tmk95sl1hbpr",
    "first_seen": "2026-12-31T19:02:17Z",
