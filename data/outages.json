@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T04:50Z",
+ "checked": "2027-01-01T05:50Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -85,10 +85,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
    "impact": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started": "2027-01-01T04:39Z",
    "url": "https://stspg.io/2gy7bfrhxx48",
-   "text": "We are currently investigating a service degradation affecting a subset of Airtel subscribers for inbound call connectivity to Zoom India phone numbers for Zoom Phone and Zoom Contact Center. Outbound calls continue to function normally. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your",
+   "text": "We have identified the issue with our underlying carrier affecting a subset of Airtel subscribers, which is impacting inbound call connectivity to Zoom India phone numbers for Zoom Phone and Zoom Contact Center. Outbound calls continue to function normally.\n\nWe are actively working with our carrier partner to resolve the issue.\n\nWe will share updates as soon as they become available.",
    "posted": "2027-01-01T04:39Z"
   },
   {
@@ -133,7 +133,9 @@
    "started": "2026-12-31T18:30Z",
    "url": "https://stspg.io/6rrjqjm4d9ty",
    "text": "We have observed a recovery in SMS delivery from Twilio to Lonestar network subscribers in Liberia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
-   "posted": "2026-12-31T18:30Z"
+   "ended": "2027-01-01T05:05Z",
+   "posted": "2026-12-31T18:30Z",
+   "hours": 10.6
   },
   {
    "key": "sp:anthropic:69zc2j27fhhf",
@@ -205,7 +207,7 @@
    "status": "identified",
    "started": "2026-12-31T06:36Z",
    "url": "https://stspg.io/wf10qp6252fd",
-   "text": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T06:36Z"
   },
   {
