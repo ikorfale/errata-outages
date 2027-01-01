@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T06:51Z",
+ "checked": "2027-01-01T07:52Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -88,7 +88,7 @@
    "status": "identified",
    "started": "2027-01-01T05:58Z",
    "url": "https://stspg.io/n74xxg3v0j91",
-   "text": "Twilio customers may be experiencing MMS delivery delays from Twilio to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing MMS delivery delays from Twilio to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2027-01-01T05:58Z"
   },
   {
@@ -102,7 +102,9 @@
    "started": "2027-01-01T05:52Z",
    "url": "https://stspg.io/ns11xc7tpw0c",
    "text": "We are continuing to investigate this issue preventing the monthly credit reset from completing for partner SendGrid accounts, which may impact email sending for accounts with little or no remaining credit. Our engineering team is actively investigating. We will provide another update in 2 hour or as soon as more information becomes available.",
-   "posted": "2027-01-01T05:52Z"
+   "ended": "2027-01-01T07:52Z",
+   "posted": "2027-01-01T05:52Z",
+   "hours": 2.0
   },
   {
    "key": "sp:zoom:cmm3t5xk04ln",
@@ -111,10 +113,10 @@
    "sector": "comms",
    "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2027-01-01T04:39Z",
    "url": "https://stspg.io/2gy7bfrhxx48",
-   "text": "We continue to work with our carrier partner to resolve the issue and will provide updates as soon as more information becomes available.\n\nThank you for your patience.",
+   "text": "The service degradation affecting Zoom Phone and Zoom Contact Center Inbound calls in India has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments.",
    "posted": "2027-01-01T04:39Z"
   },
   {
@@ -228,12 +230,12 @@
    "first_seen": "2026-12-31T06:45:22Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates",
    "impact": "minor",
    "status": "identified",
    "started": "2026-12-31T06:36Z",
    "url": "https://stspg.io/wf10qp6252fd",
-   "text": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available.",
+   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender IDs to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue.",
    "posted": "2026-12-31T06:36Z"
   },
   {
