@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T18:10Z",
+ "checked": "2027-01-01T18:56Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -269,10 +269,10 @@
    "sector": "comms",
    "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates",
    "impact": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started": "2026-12-31T06:36Z",
    "url": "https://stspg.io/wf10qp6252fd",
-   "text": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender IDs to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue.",
+   "text": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender IDs to network subscribers on multiple networks in the United Arab Emirates and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2026-12-31T06:36Z"
   },
   {
