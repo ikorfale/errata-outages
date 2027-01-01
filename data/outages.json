@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T03:19Z",
+ "checked": "2027-01-01T03:34Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -133,7 +133,9 @@
    "started": "2026-12-31T17:31Z",
    "url": "https://stspg.io/zl2sv0ql20c3",
    "text": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doesn't work.",
-   "posted": "2026-12-31T17:31Z"
+   "ended": "2027-01-01T03:34Z",
+   "posted": "2026-12-31T17:31Z",
+   "hours": 10.0
   },
   {
    "key": "sp:supabase:01MB6FFN88X9SABZ0ED7ZQ1CXX",
