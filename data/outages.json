@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T14:28Z",
+ "checked": "2027-01-02T14:59Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -5652,7 +5652,10 @@
    "ended": "2026-12-03T16:15Z",
    "end_source": "provider",
    "posted": "2026-12-03T16:14Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 2.0,
+   "stated_window": "2026-12-03T13:30Z/2026-12-03T15:30Z",
+   "stated_note": "the provider labels this window CEST; read as Paris local time, because its CET and CEST labels do not follow the season"
   },
   {
    "key": "sp:twilio:4dc3f6gcrsbt",
@@ -8632,7 +8635,10 @@
    "ended": "2026-11-22T10:49Z",
    "end_source": "provider",
    "posted": "2026-11-22T10:27Z",
-   "hours": 0.4
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.25,
+   "stated_window": "2026-11-22T09:05Z/2026-11-22T09:20Z",
+   "stated_note": "the provider labels this window CEST; read as Paris local time, because its CET and CEST labels do not follow the season"
   },
   {
    "key": "sp:twilio:ytyy9mbkhchr",

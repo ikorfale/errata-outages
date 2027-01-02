@@ -28,7 +28,7 @@ WINDOW = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK + r'\
 
 # 2.1.2027: providers also write local time (Twilio 17.11 'between 15:20 PST and 15:21 PST', AWS, Box, Klarna). CST, IST, BST mean two places each: left out.
 _CLOCK12 = r'(\d{1,2})[:.h](\d{2})\s*([ap]\.?m\b\.?)?'
-_ZONES = {**dict.fromkeys(('PST', 'PDT', 'PT'), 'America/Los_Angeles'), **dict.fromkeys(('EST', 'EDT', 'ET'), 'America/New_York'), **dict.fromkeys(('CET', 'CEST'), 'Europe/Paris')}
+_ZONES = {**dict.fromkeys(('PST', 'PDT', 'PT'), 'America/Los_Angeles'), **dict.fromkeys(('EST', 'EDT', 'ET'), 'America/New_York'), **dict.fromkeys(('CET', 'CEST', 'CE_T'), 'Europe/Paris')}
 _Z = '(' + '|'.join(sorted(_ZONES, key=len, reverse=True)) + r'|(?:US )?(?:Pacific|Eastern) Time)\b'
 LOCAL = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK12 + r'\s*\(?(?:' + _Z + r'\)?)?\s*(?:and|to|until|-|–)\s*' + _CLOCK12 + r'\s*\(?' + _Z, re.I)
 
@@ -57,12 +57,23 @@ def window(text):
     return w
 
 
+# Scaleway types CET and CEST without regard to the season; the clock is Paris local (its status page is set to Europe/Paris). Raised by Miyuki
+# Kazuya 2.1.2027. The literal reading is impossible in three incidents: 10.7.2026 'from 07:30 CET' posted 07:57 CEST; 25.5.2026 'to 11:00 CET'
+# posted 11:37 CEST; 3.12.2026 'stabilizing at 5:30 p.m. CEST', 28 min before the first post called it ongoing. Only this provider was checked.
+PARIS_CLOCK = ('Scaleway',)
+WRONG_SEASON = 'the provider labels this window %s; read as Paris local time, because its CET and CEST labels do not follow the season'
+
+
+def clock_text(source, text):
+    return re.sub(r'\bCES?T\b', 'CE_T', text) if source in PARIS_CLOCK else text
+
+
 def zone(label): return dt.timezone.utc if label == 'UTC' else ZoneInfo(_ZONES[label])
 
 
 def in_season(label, t):
     """A label of the other half of the year ('CEST' in December, Scaleway 3.12) leaves the hour unknown."""
-    return label in ('UTC', 'PT', 'ET') or t.tzname() == label
+    return label in ('UTC', 'PT', 'ET', 'CE_T') or t.tzname() == label
 
 
 def stated_hours(text):
@@ -186,6 +197,7 @@ def main():
             dropped += 1
             continue
         s = iso(h['started'])
+        said = clock_text(h['source'], h['title'] + ' . ' + (h.get('text') or ''))
         written = iso(u) if (u := h.pop('updated', None)) else None   # when the provider last edited the text
         h['started'] = s.strftime('%Y-%m-%dT%H:%MZ')
         if p := h.pop('posted', None) or old.get(h['key']):   # status-page record's own created_at; absent = unknown, not "live"
@@ -201,9 +213,9 @@ def main():
                 h['time_conflict'] = 'provider gives one timestamp for start and resolve: the real times are in the provider text'
             elif en < s:   # the provider's own start is after its own resolve time (OpenAI 30.11): no duration, say so
                 h['time_conflict'] = 'provider start time is after its resolve time'
-            elif start_clash(h['title'] + ' . ' + (h.get('text') or ''), s, en):
+            elif start_clash(said, s, en):
                 h['time_conflict'] = 'the start in the provider record contradicts the start in its text; the end is the same'
-            elif window_before(h['title'] + ' . ' + (h.get('text') or ''), s, written):   # 7 rows, 5 of them reported by Miyuki Kazuya 2.1.2027
+            elif window_before(said, s, written):   # 7 rows, 5 of them reported by Miyuki Kazuya 2.1.2027
                 h['time_conflict'] = 'the outage window in the provider text ends before the record starts: start and end here are the life of the status post'
             else:
                 h['hours'] = round((en - s).total_seconds() / 3600, 1)
@@ -211,11 +223,13 @@ def main():
         if 'time_conflict' in h and window_backwards(h.get('text')):   # Miyuki Kazuya 2.1.2027: the general note said 'the real times are in the text'
             h['time_conflict'] = 'provider gives one timestamp for start and resolve, and the window in its text ends before it starts: no usable times' \
                 if h.get('started') == h.get('ended') else 'the window in the provider text ends before it starts'
-        said = h['title'] + ' . ' + (h.get('text') or '')
         if 'time_conflict' in h and (w := window(said)):
             x = window_text(said, written, s, iso(h['ended']))
             if x or w[4] == 'UTC': h['stated_hours'] = stated_hours(said)   # the provider's own window; shown, never counted in medians
             if x: h['stated_window'] = x
+            if x and w[4] == 'CE_T':
+                label = re.search(r'\bCES?T\b', h['text'])
+                if label and label[0] != dated_window(said, written, s, iso(h['ended']))[0].astimezone(zone('CE_T')).tzname(): h['stated_note'] = WRONG_SEASON % label[0]
         h['text'] = (h.get('text') or '')[:400]
         rows.append(h)
     rows.sort(key=lambda r: r['started'], reverse=True)
