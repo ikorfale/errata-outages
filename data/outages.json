@@ -1285,6 +1285,7 @@
    "end_source": "provider",
    "posted": "2026-12-23T03:12Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-12-23T02:22Z/2026-12-23T03:04Z",
    "stated_hours": 0.7
   },
   {
@@ -1432,6 +1433,7 @@
    "end_source": "provider",
    "posted": "2026-12-21T14:27Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-12-21T13:35Z/2026-12-21T13:51Z",
    "stated_hours": 0.27
   },
   {
@@ -1449,6 +1451,7 @@
    "end_source": "provider",
    "posted": "2026-12-21T13:38Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-12-21T10:00Z/2026-12-21T13:00Z",
    "stated_hours": 3.0
   },
   {
@@ -1580,6 +1583,7 @@
    "end_source": "provider",
    "posted": "2026-12-20T20:19Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-12-20T19:40Z/2026-12-20T20:01Z",
    "stated_hours": 0.35
   },
   {
@@ -2475,6 +2479,7 @@
    "end_source": "provider",
    "posted": "2026-12-17T11:21Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-12-17T10:40Z/2026-12-17T10:47Z",
    "stated_hours": 0.12
   },
   {
@@ -4545,6 +4550,7 @@
    "end_source": "provider",
    "posted": "2026-12-08T15:00Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-12-08T14:18Z/2026-12-08T14:44Z",
    "stated_hours": 0.43
   },
   {
@@ -9540,6 +9546,7 @@
    "end_source": "provider",
    "posted": "2026-11-17T20:36Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_window": "2026-11-17T20:00Z/2026-11-17T20:10Z",
    "stated_hours": 0.17
   },
   {
