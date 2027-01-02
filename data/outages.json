@@ -610,7 +610,9 @@
    "ended": "2026-12-28T18:00Z",
    "end_source": "provider",
    "posted": "2026-12-28T18:00Z",
-   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 0.17,
+   "stated_window": "2026-12-28T18:00Z/2026-12-28T18:10Z"
   },
   {
    "key": "sp:cloudflare:kxgowb1vekx6",
@@ -655,7 +657,9 @@
    "text": "Between 12:30 AM and 6:56 AM PST, we experienced an issue that caused agent and queue counts to be displayed as zero in Real-Time Metrics reports and Real-Time Metrics data retrieved via API to be inaccurate in the EU-CENTRAL-1 Region. During this time, flows that use real-time queue metrics, such as checks for agent availability or the number of contacts in a queue, may have routed contacts diffe",
    "ended": "2026-12-29T04:00Z",
    "end_source": "check",
-   "hours": 12.2
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 6.43,
+   "stated_window": "2026-12-28T08:30Z/2026-12-28T14:56Z"
   },
   {
    "key": "sp:cloudflare:4m4ump8uy66q",
@@ -1212,7 +1216,9 @@
    "ended": "2026-12-23T16:50Z",
    "end_source": "provider",
    "posted": "2026-12-23T16:50Z",
-   "time_conflict": "posted after the fact: the real times are in the provider text"
+   "time_conflict": "posted after the fact: the real times are in the provider text",
+   "stated_hours": 1.17,
+   "stated_window": "2026-12-23T16:50Z/2026-12-23T18:00Z"
   },
   {
    "key": "sp:twilio:v6q6kqhvm6rx",
@@ -3003,7 +3009,9 @@
    "ended": "2026-12-15T00:03Z",
    "end_source": "provider",
    "posted": "2026-12-15T00:00Z",
-   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
+   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
+   "stated_hours": 0.08,
+   "stated_window": "2026-12-15T00:03Z/2026-12-15T00:08Z"
   },
   {
    "key": "sp:openai:01M9VE1PE09RNXST33PT0ZTXPT",
@@ -5461,7 +5469,9 @@
    "ended": "2026-12-04T11:18Z",
    "end_source": "provider",
    "posted": "2026-12-04T08:01Z",
-   "hours": 3.3
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 5.25,
+   "stated_window": "2026-12-04T02:30Z/2026-12-04T07:45Z"
   },
   {
    "key": "sp:akamai:zggvypzht0wm",
@@ -7757,7 +7767,9 @@
    "ended": "2026-11-25T13:59Z",
    "end_source": "provider",
    "posted": "2026-11-25T11:17Z",
-   "hours": 2.7
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 1.25,
+   "stated_window": "2026-11-25T09:45Z/2026-11-25T11:00Z"
   },
   {
    "key": "sp:twilio:kmqsql9zjkm3",
@@ -9513,7 +9525,9 @@
    "ended": "2026-11-18T00:44Z",
    "end_source": "provider",
    "posted": "2026-11-17T23:52Z",
-   "hours": 0.9
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.02,
+   "stated_window": "2026-11-17T23:20Z/2026-11-17T23:21Z"
   },
   {
    "key": "sp:linode:gwb9gmg6wb26",
@@ -9545,7 +9559,9 @@
    "ended": "2026-11-17T22:17Z",
    "end_source": "provider",
    "posted": "2026-11-17T22:03Z",
-   "hours": 0.2
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.92,
+   "stated_window": "2026-11-17T16:30Z/2026-11-17T17:25Z"
   },
   {
    "key": "sp:cloudflare:ylj5po752g6h",

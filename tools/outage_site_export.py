@@ -10,6 +10,7 @@ Writes data/outages.json. Rules:
 End time = the provider's last 'resolved' post (tools/outage_ends.py, end_source 'provider'); where its record cannot be read,
 the first 15-min check at which the incident had left the open list (end_source 'check': an inference, late by up to 15 min)."""
 import ast, json, os, re, datetime as dt
+from zoneinfo import ZoneInfo
 from outage_noise import is_noise
 
 W = os.environ.get('OUTAGES_DIR', 'outages')   # the collector's log: events.jsonl, open.json, posted.json, ends.json
@@ -25,13 +26,50 @@ _CLOCK = r'(\d{1,2}):(\d{2})'
 WINDOW = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK + r'\s*(?:UTC)?\s*(?:and|to|until|-|–)\s*' + _CLOCK + r'\s*\(?UTC\b', re.I)
 
 
+# 2.1.2027: providers also write local time (Twilio 17.11 'between 15:20 PST and 15:21 PST', AWS, Box, Klarna). CST, IST, BST mean two places each: left out.
+_CLOCK12 = r'(\d{1,2})[:.h](\d{2})\s*([ap]\.?m\b\.?)?'
+_ZONES = {**dict.fromkeys(('PST', 'PDT', 'PT'), 'America/Los_Angeles'), **dict.fromkeys(('EST', 'EDT', 'ET'), 'America/New_York'), **dict.fromkeys(('CET', 'CEST'), 'Europe/Paris')}
+_Z = '(' + '|'.join(sorted(_ZONES, key=len, reverse=True)) + r')\b'
+LOCAL = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK12 + r'\s*\(?(?:' + _Z + r'\)?)?\s*(?:and|to|until|-|–)\s*' + _CLOCK12 + r'\s*\(?' + _Z, re.I)
+
+
+def _h24(h, half):
+    """Hour on the 24 h clock; None if 'am/pm' and the hour do not go together."""
+    if not half: return h
+    return h % 12 + (12 if half[0].lower() == 'p' else 0) if 1 <= h <= 12 else None
+
+
+def window(text):
+    """(h, m, h, m, zone label) of the one quoted window, 'UTC' or a local zone; None if none, several, or not certain."""
+    found = {tuple(map(int, x)) + ('UTC',) for x in WINDOW.findall(text or '')}
+    for a, b, p, z1, c, d, q, z2 in LOCAL.findall(text or ''):
+        z = z2.upper(); a, b, c, d = int(a), int(b), int(c), int(d)
+        if z1 and z1.upper() != z: return None
+        if p and not q: return None
+        if q and not p:                                     # 'between 4:50 and 6:10pm': the half belongs to both, unless that runs backwards
+            p = q
+            if (a % 12, b) > (c % 12, d): return None
+        if not q and z[0] in 'PE' and not (a > 12 or c > 12 or 0 in (a, c)): return None   # '9:00 to 10:00 PST': morning or evening?
+        found.add((_h24(a, p), b, _h24(c, q), d, z))
+    if len(found) != 1: return None
+    a, b, c, d, z = w = found.pop()
+    if a is None or c is None or a > 23 or c > 23 or b > 59 or d > 59 or (a, b) == (c, d): return None
+    return w
+
+
+def zone(label): return dt.timezone.utc if label == 'UTC' else ZoneInfo(_ZONES[label])
+
+
+def in_season(label, t):
+    """A label of the other half of the year ('CEST' in December, Scaleway 3.12) leaves the hour unknown."""
+    return label in ('UTC', 'PT', 'ET') or t.tzname() == label
+
+
 def stated_hours(text):
-    """Length of the one 'from HH:MM to HH:MM UTC' window in the provider's text; None if there is none, more than one,
-    dates between the times (may span days), or impossible clock values."""
-    m = {tuple(map(int, x)) for x in WINDOW.findall(text or '')}
-    if len(m) != 1: return None
-    a, b, c, d = m.pop()
-    if a > 23 or c > 23 or b > 59 or d > 59 or (a, b) == (c, d): return None
+    """Length of the one 'from HH:MM to HH:MM UTC' (or PST, ET, CET...) window in the provider's text; None if there is none, more
+    than one, dates between the times (may span days), or impossible clock values."""
+    if not (w := window(text)): return None
+    a, b, c, d, _ = w
     return round(((c * 60 + d - a * 60 - b) % 1440) / 60, 2)
 
 
@@ -39,15 +77,18 @@ def start_clash(text, start, end):
     """The provider's text and its record agree on the end but not on the start (Cloudflare R2, 19.12: record 00:34, text
     'from 12:34 to 19:01'): one interval, two starts, so no duration is printed. A text window that ends elsewhere measures
     something else (when errors happened, not how long the incident stayed open) and is left alone."""
-    m = {tuple(map(int, x)) for x in WINDOW.findall(text or '')}
-    if stated_hours(text) is None: return False
-    a, b, c, d = m.pop()
+    if not (w := window(text)): return False
+    a, b, c, d, z = w
+    start, end = start.astimezone(zone(z)), end.astimezone(zone(z))
     off = lambda h, mi, t: abs((h * 60 + mi - t.hour * 60 - t.minute + 720) % 1440 - 720)
-    return off(c, d, end) <= 1 and off(a, b, start) > 15
+    return in_season(z, end) and off(c, d, end) <= 1 and off(a, b, start) > 15
 
 
 _MON = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
 DATE = re.compile(r'\b\d{4}-(\d{2})-(\d{2})\b|\b(' + '|'.join(_MON) + r')[a-z]*\.? (\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th)? (' + '|'.join(_MON) + r')', re.I)
+
+
+US_DATE = re.compile(r'\b(\d{1,2})/(\d{1,2})/(?:20)?\d\d\b')   # Twilio: 'on Tuesday, 11/17/26'
 
 
 def named_days(text):
@@ -59,18 +100,20 @@ def dated_window(text, written):
     """(start, end) of the one quoted window. First guess: the last time the clock read its end before the text was written. If the text
     names days and the guess is none of them, the text wins (Scaleway 18.12: 'On 2026-12-17, between 14:55 and 15:15', 26 h before its
     record; GitHub 10.12, edited on the 15th; Miyuki Kazuya 2.1.2027). Several other days, or one day and a window over midnight: None."""
-    if stated_hours(text) is None or written is None: return None
-    a, b, c, d = next(tuple(map(int, x)) for x in WINDOW.findall(text))
+    if not (w := window(text)) or written is None: return None
+    a, b, c, d, z = w
+    written = written.astimezone(zone(z))   # the days and hours in the text are the provider's own
     span = dt.timedelta(minutes=(c * 60 + d - a * 60 - b) % 1440)
     e = written.replace(hour=c, minute=d, second=0, microsecond=0)
     if e > written: e -= dt.timedelta(days=1)
-    named = named_days(text)
+    named = named_days(text) | ({(int(m), int(x)) for m, x in US_DATE.findall(text)} if z[0] in 'PE' else set())
     if named and not named & {(t.month, t.day) for t in (e - span, e)}:
         if len(named) > 1 or (a, b) > (c, d): return None
         try: e = e.replace(month=min(named)[0], day=min(named)[1])
         except ValueError: return None
         if e > written: e = e.replace(year=e.year - 1)   # text about December edited in January
-    return e - span, e
+    if not in_season(z, e): return None
+    return tuple(t.astimezone(dt.timezone.utc) for t in (e - span, e))
 
 
 DATED = re.compile(r'(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d)\s*(?:UTC)?\s*(?:and|to|until|-|–)\s*(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d)', re.I)
@@ -162,9 +205,11 @@ def main():
         if 'time_conflict' in h and window_backwards(h.get('text')):   # Miyuki Kazuya 2.1.2027: the general note said 'the real times are in the text'
             h['time_conflict'] = 'provider gives one timestamp for start and resolve, and the window in its text ends before it starts: no usable times' \
                 if h.get('started') == h.get('ended') else 'the window in the provider text ends before it starts'
-        if 'time_conflict' in h and (w := stated_hours(h['title'] + ' . ' + (h.get('text') or ''))):
-            h['stated_hours'] = w   # the provider's own window; shown, never counted in medians
-            if x := window_text(h['title'] + ' . ' + (h.get('text') or ''), written): h['stated_window'] = x
+        said = h['title'] + ' . ' + (h.get('text') or '')
+        if 'time_conflict' in h and (w := window(said)):
+            x = window_text(said, written)
+            if x or w[4] == 'UTC': h['stated_hours'] = stated_hours(said)   # the provider's own window; shown, never counted in medians
+            if x: h['stated_window'] = x
         h['text'] = (h.get('text') or '')[:400]
         rows.append(h)
     rows.sort(key=lambda r: r['started'], reverse=True)
