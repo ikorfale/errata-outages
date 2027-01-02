@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T09:28Z",
+ "checked": "2027-01-02T10:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -83,12 +83,12 @@
    "first_seen": "2027-01-02T09:28:52Z",
    "source": "Twilio",
    "sector": "comms",
-   "title": "Voice Call Failures from Network Subscribers to Twilio Germany Phone Numbers",
+   "title": "Voice Call Failures from Germany to a Subset of Twilio Phone Numbers",
    "impact": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started": "2027-01-02T09:26Z",
    "url": "https://stspg.io/lvxp7vylxflw",
-   "text": "Twilio customers may be experiencing voice call failures from network subscribers to Twilio Germany Phone Numbers. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available.",
+   "text": "We have observed a recovery in voice calls from network subscribers in Germany to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
    "posted": "2027-01-02T09:26Z"
   },
   {
