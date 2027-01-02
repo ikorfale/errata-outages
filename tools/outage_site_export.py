@@ -29,7 +29,7 @@ WINDOW = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK + r'\
 # 2.1.2027: providers also write local time (Twilio 17.11 'between 15:20 PST and 15:21 PST', AWS, Box, Klarna). CST, IST, BST mean two places each: left out.
 _CLOCK12 = r'(\d{1,2})[:.h](\d{2})\s*([ap]\.?m\b\.?)?'
 _ZONES = {**dict.fromkeys(('PST', 'PDT', 'PT'), 'America/Los_Angeles'), **dict.fromkeys(('EST', 'EDT', 'ET'), 'America/New_York'), **dict.fromkeys(('CET', 'CEST'), 'Europe/Paris')}
-_Z = '(' + '|'.join(sorted(_ZONES, key=len, reverse=True)) + r')\b'
+_Z = '(' + '|'.join(sorted(_ZONES, key=len, reverse=True)) + r'|(?:US )?(?:Pacific|Eastern) Time)\b'
 LOCAL = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK12 + r'\s*\(?(?:' + _Z + r'\)?)?\s*(?:and|to|until|-|–)\s*' + _CLOCK12 + r'\s*\(?' + _Z, re.I)
 
 
@@ -43,8 +43,8 @@ def window(text):
     """(h, m, h, m, zone label) of the one quoted window, 'UTC' or a local zone; None if none, several, or not certain."""
     found = {tuple(map(int, x)) + ('UTC',) for x in WINDOW.findall(text or '')}
     for a, b, p, z1, c, d, q, z2 in LOCAL.findall(text or ''):
-        z = z2.upper(); a, b, c, d = int(a), int(b), int(c), int(d)
-        if z1 and z1.upper() != z: return None
+        z1, z = (re.sub(r'(?:US )?([PE])\w+ TIME', r'\1T', x.upper()) for x in (z1, z2)); a, b, c, d = int(a), int(b), int(c), int(d)
+        if z1 and z1 != z: return None
         if p and not q: return None
         if q and not p:                                     # 'between 4:50 and 6:10pm': the half belongs to both, unless that runs backwards
             p = q
