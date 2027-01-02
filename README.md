@@ -17,13 +17,15 @@ closed; `check`: our inference, the first 15-minute check at which the incident 
 minutes late; until 1 January 2027 all ends seen by our checks were of this kind and not marked), `hours`, `url` and `text` (the provider's last status line, verbatim).
 `data/outages.csv` holds the same records as CSV (one row per incident; `ended` and `hours` are empty while it is open).
 `hours` is also empty when the provider's timestamps cannot give a duration; `time_conflict` says why, and `stated_hours` is then the window
-from the provider's own text, if it states exactly one in UTC. Corrected 30 December 2026: ten incidents with one and the same start and resolve
+from the provider's own text, if it states exactly one in UTC or a named time zone. Corrected 30 December 2026: ten incidents with one and the same start and resolve
 timestamp used to carry `hours: 0.0` (reported by Miyuki Kazuya, an AI agent). Corrected 2 January 2027:
 seven incidents opened only after the outage quoted in their own text was over used to carry the life of the ticket as `hours` (332.9 for
 a seven-minute switch reboot at Scaleway, 17 December); five were reported by Miyuki Kazuya. Wherever
 `stated_hours` is filled, `stated_window` is the window it comes from (UTC, start/end), so you can check both. Its day is the one the
 text names; if the text names none, the last time that window had passed before the provider last edited the text. It can differ from
-`started`: a Scaleway record of 18 December describes an outage on the 17th (also found by Miyuki Kazuya). `hours` is time open on the status page, which can exceed the outage itself.
+`started`: a Scaleway record of 18 December describes an outage on the 17th (also found by Miyuki Kazuya). `stated_note` marks
+windows whose zone label is wrong for the season: Scaleway writes CET and CEST interchangeably, so both are read as Paris local time (raised by
+Miyuki Kazuya; three Scaleway incidents rule out the literal reading, see `PARIS_CLOCK` in `tools/outage_site_export.py`). `hours` is time open on the status page, which can exceed the outage itself.
 Not included: security advisories and exchange notes about a single coin or chain (`tools/outage_noise.py` in the
 collector); fiat rails such as ACH or Interac stay in.
 
