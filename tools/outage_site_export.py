@@ -176,6 +176,7 @@ def main():
         e = json.loads(line)
         if e.get('kind') != 'official' or e['source'].startswith('IODA'):
             continue
+        if e['key'].startswith('aws:https://'): continue   # RSS era: one row per update, four rows for one incident (28.12); the same incident is in the log under its ARN
         if e['change'] == 'backfilled' and e['started'] < SINCE: continue   # a wide backfill reaches before the log began (22.12)
         h = inc.setdefault(e['key'], {'key': e['key'], 'first_seen': e['first_seen']})
         h.update({k: e[k] for k in KEEP if e.get(k) is not None})
