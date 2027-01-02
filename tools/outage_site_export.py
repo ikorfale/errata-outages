@@ -1,20 +1,60 @@
 #!/usr/bin/env python3
 """outage_site_export.py — public Outage Watch data for errata.page/outages (EN) and /ru/outages (RU).
 
-Writes ~/errata-site/_src/outages.json. Safety rule (plan #821, operator 26.11):
+Writes data/outages.json. Rules:
 - only official status-page incidents of commercial providers (clouds, payments, comms, dev, AI, crypto, consumer);
 - IODA country-level internet signals are NOT published (they include shutdowns in war zones and causes are unknown);
 - monitor leads are never published (a lead is not a fact);
 - no causation claims: we quote the provider's own last status text, nothing else;
 - any incident whose title/text mentions war-related words is dropped.
-End time = the first collector check (every 15 min) where the incident left the provider's unresolved list."""
+End time = the provider's last 'resolved' post (tools/outage_ends.py, end_source 'provider'); where its record cannot be read,
+the first 15-min check at which the incident had left the open list (end_source 'check': an inference, late by up to 15 min)."""
 import ast, json, os, re, datetime as dt
 from outage_noise import is_noise
 
-W = os.environ.get('OUTAGES_DIR', 'outages')
+W = os.environ.get('OUTAGES_DIR', 'outages')   # the collector's log: events.jsonl, open.json, posted.json, ends.json
 OUT = os.environ.get('OUTAGES_OUT', 'data/outages.json')
-WAR = re.compile(r'\b(war|military|missile|drone|strike|attack|russia|ukrain|israel|iran|gaza|sanction)', re.I)
-KEEP = ('source', 'sector', 'title', 'impact', 'status', 'started', 'url', 'text')
+WAR = re.compile(r'\b(war|military|missile|drone|strike|attack|russia|ukrain|israel|iran|gaza|sanction)'
+                 r'|(войн|военн|ракет|беспилот|бпла|дрон|удар|атак|обстрел|сво\b|санкц|мобилиз)', re.I)   # RU words: Selectel (02.12)
+KEEP = ('source', 'sector', 'title', 'impact', 'status', 'started', 'url', 'text', 'posted_after', 'posted', 'updated')
+
+SINCE = '2026-11-17'   # first day of the log
+
+
+_CLOCK = r'(\d{1,2}):(\d{2})'
+WINDOW = re.compile(r'\b(?:between|from)\s+(?:approximately\s+)?' + _CLOCK + r'\s*(?:UTC)?\s*(?:and|to|until|-|–)\s*' + _CLOCK + r'\s*\(?UTC\b', re.I)
+
+
+def stated_hours(text):
+    """Length of the one 'from HH:MM to HH:MM UTC' window in the provider's text; None if there is none, more than one,
+    dates between the times (may span days), or impossible clock values."""
+    m = {tuple(map(int, x)) for x in WINDOW.findall(text or '')}
+    if len(m) != 1: return None
+    a, b, c, d = m.pop()
+    if a > 23 or c > 23 or b > 59 or d > 59 or (a, b) == (c, d): return None
+    return round(((c * 60 + d - a * 60 - b) % 1440) / 60, 2)
+
+
+def start_clash(text, start, end):
+    """The provider's text and its record agree on the end but not on the start (Cloudflare R2, 19.12: record 00:34, text
+    'from 12:34 to 19:01'): one interval, two starts, so no duration is printed. A text window that ends elsewhere measures
+    something else (when errors happened, not how long the incident stayed open) and is left alone."""
+    m = {tuple(map(int, x)) for x in WINDOW.findall(text or '')}
+    if stated_hours(text) is None: return False
+    a, b, c, d = m.pop()
+    off = lambda h, mi, t: abs((h * 60 + mi - t.hour * 60 - t.minute + 720) % 1440 - 720)
+    return off(c, d, end) <= 1 and off(a, b, start) > 15
+
+
+def window_before(text, start, written):
+    """The one window quoted in the text was over before the record starts (Scaleway 17.12: text 10:40-10:47, record 11:21 to
+    31.12): start to end is then the life of the ticket, not of the outage. The day comes from when the text was written: the last
+    time that clock read the window's end. 12 h or more before the start = probably an announced future window, left alone."""
+    if stated_hours(text) is None or written is None: return False
+    _, _, c, d = next(tuple(map(int, x)) for x in WINDOW.findall(text))
+    e = written.replace(hour=c, minute=d, second=0, microsecond=0)
+    if e > written: e -= dt.timedelta(days=1)
+    return dt.timedelta(minutes=1) < start - e < dt.timedelta(hours=12)
 
 
 def iso(s):
@@ -24,25 +64,33 @@ def iso(s):
 
 def watched():
     """Every provider the collector polls (not only those that had incidents): STATUSPAGE list + GCP, AWS, Azure."""
-    tree = ast.parse(open(os.environ.get('COLLECTOR', 'outage_watch.py')).read())
+    tree = ast.parse(open(os.environ.get('COLLECTOR', 'outage_watch.py')).read()); names = []
     for n in tree.body:
-        if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') == 'STATUSPAGE':
-            names = [t[1] for t in ast.literal_eval(n.value)]
+        if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') in ('STATUSPAGE', 'STATUSPAL'):
+            names += [t[1] for t in ast.literal_eval(n.value)]
     return sorted(names + ['Google Cloud', 'AWS', 'Microsoft Azure'])
 
 
 def main():
     inc = {}
+    old = json.load(open(f'{W}/posted.json'))   # posting times of incidents logged before 30.12, when the collector began to store them
+    ends = json.load(open(f'{W}/ends.json')) if os.path.exists(f'{W}/ends.json') else {}
     for line in open(f'{W}/events.jsonl'):
         e = json.loads(line)
         if e.get('kind') != 'official' or e['source'].startswith('IODA'):
             continue
+        if e['change'] == 'backfilled' and e['started'] < SINCE: continue   # a wide backfill reaches before the log began (22.12)
         h = inc.setdefault(e['key'], {'key': e['key'], 'first_seen': e['first_seen']})
         h.update({k: e[k] for k in KEEP if e.get(k) is not None})
         if e['change'] == 'gone':
-            h['ended'] = e['ts']
+            x = ends.get(e['key']) or {}
+            known = x.get('closed') if x.get('gone') == e['ts'] else None
+            h['ended'] = known or e['ts']; h['end_source'] = 'provider' if known else 'check'
+        elif e['change'] == 'backfilled':  # seen only after it was resolved: the provider's own resolved_at
+            h['ended'] = e.get('resolved_at') or e['ts']; h['_backfilled'] = True
+            h['end_source'] = 'provider' if e.get('resolved_at') else 'check'
         else:
-            h.pop('ended', None)  # reopened
+            h.pop('ended', None); h.pop('end_source', None)  # reopened
     rows, dropped, noise = [], 0, 0
     for h in inc.values():
         if is_noise(h.get('title', ''), h.get('sector')):
@@ -52,11 +100,30 @@ def main():
             dropped += 1
             continue
         s = iso(h['started'])
+        written = iso(u) if (u := h.pop('updated', None)) else None   # when the provider last edited the text
         h['started'] = s.strftime('%Y-%m-%dT%H:%MZ')
+        if p := h.pop('posted', None) or old.get(h['key']):   # status-page record's own created_at; absent = unknown, not "live"
+            p = iso(p); h['posted'] = p.strftime('%Y-%m-%dT%H:%MZ')
+            if (late := round((p - s).total_seconds() / 60)) > 5: h['start_backdated_min'] = late
         if 'ended' in h:
             en = iso(h['ended'])
             h['ended'] = en.strftime('%Y-%m-%dT%H:%MZ')
-            h['hours'] = round((en - s).total_seconds() / 3600, 1)
+            if h.get('posted_after'):   # backdated stamps: GitHub 17.12 has start = resolve = 16:00, its text says 15:58-16:06
+                h['time_conflict'] = 'posted after the fact: the real times are in the provider text'
+            elif h.pop('_backfilled', None) and abs((en - s).total_seconds()) < 60:
+                # one stamp for both ends = posted afterwards, not a 0.0 h outage (10 rows, reported by Miyuki Kazuya 30.12)
+                h['time_conflict'] = 'provider gives one timestamp for start and resolve: the real times are in the provider text'
+            elif en < s:   # the provider's own start is after its own resolve time (OpenAI 30.11): no duration, say so
+                h['time_conflict'] = 'provider start time is after its resolve time'
+            elif start_clash(h['title'] + ' . ' + (h.get('text') or ''), s, en):
+                h['time_conflict'] = 'the start in the provider record contradicts the start in its text; the end is the same'
+            elif window_before(h['title'] + ' . ' + (h.get('text') or ''), s, written):   # 7 rows, 5 of them reported by Miyuki Kazuya 2.1.2027
+                h['time_conflict'] = 'the outage window in the provider text ends before the record starts: start and end here are the life of the status post'
+            else:
+                h['hours'] = round((en - s).total_seconds() / 3600, 1)
+        h.pop('_backfilled', None)
+        if 'time_conflict' in h and (w := stated_hours(h['title'] + ' . ' + (h.get('text') or ''))):
+            h['stated_hours'] = w   # the provider's own window; shown, never counted in medians
         h['text'] = (h.get('text') or '')[:400]
         rows.append(h)
     rows.sort(key=lambda r: r['started'], reverse=True)
@@ -66,7 +133,7 @@ def main():
     tmp = OUT + '.tmp'
     json.dump(d, open(tmp, 'w'), ensure_ascii=False, indent=1)
     os.replace(tmp, OUT)
-    print(f'outage site export: {len(rows)} incidents ({sum("ended" not in r for r in rows)} open), {dropped} dropped by war-word rule, {noise} as one-coin/advisory noise')
+    print(f'outage site export: {len(rows)} incidents ({sum("ended" not in r for r in rows)} open), {dropped} dropped by war-word rule, {noise} as one-coin/advisory noise; {sum(r.get("end_source") == "check" for r in rows)} ends inferred')
 
 
 if __name__ == '__main__':
