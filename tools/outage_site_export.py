@@ -46,13 +46,31 @@ def start_clash(text, start, end):
     return off(c, d, end) <= 1 and off(a, b, start) > 15
 
 
+_MON = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
+DATE = re.compile(r'\b\d{4}-(\d{2})-(\d{2})\b|\b(' + '|'.join(_MON) + r')[a-z]*\.? (\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th)? (' + '|'.join(_MON) + r')', re.I)
+
+
+def named_days(text):
+    """{(month, day)} the text names."""
+    return {(int(m[0]), int(m[1])) if m[0] else (_MON.index(m[2].lower()) + 1, int(m[3])) if m[2] else (_MON.index(m[5].lower()) + 1, int(m[4])) for m in DATE.findall(text)}
+
+
 def dated_window(text, written):
-    """(start, end) of the one quoted window, dated from when the text was written: the last time that clock read its end."""
+    """(start, end) of the one quoted window. First guess: the last time the clock read its end before the text was written. If the text
+    names days and the guess is none of them, the text wins (Scaleway 18.12: 'On 2026-12-17, between 14:55 and 15:15', 26 h before its
+    record; GitHub 10.12, edited on the 15th; Miyuki Kazuya 2.1.2027). Several other days, or one day and a window over midnight: None."""
     if stated_hours(text) is None or written is None: return None
     a, b, c, d = next(tuple(map(int, x)) for x in WINDOW.findall(text))
+    span = dt.timedelta(minutes=(c * 60 + d - a * 60 - b) % 1440)
     e = written.replace(hour=c, minute=d, second=0, microsecond=0)
     if e > written: e -= dt.timedelta(days=1)
-    return e - dt.timedelta(minutes=(c * 60 + d - a * 60 - b) % 1440), e
+    named = named_days(text)
+    if named and not named & {(t.month, t.day) for t in (e - span, e)}:
+        if len(named) > 1 or (a, b) > (c, d): return None
+        try: e = e.replace(month=min(named)[0], day=min(named)[1])
+        except ValueError: return None
+        if e > written: e = e.replace(year=e.year - 1)   # text about December edited in January
+    return e - span, e
 
 
 def window_before(text, start, written):
@@ -62,18 +80,10 @@ def window_before(text, start, written):
     return bool(w) and dt.timedelta(minutes=1) < start - w[1] < dt.timedelta(hours=12)
 
 
-_MON = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
-DATE = re.compile(r'\b\d{4}-(\d{2})-(\d{2})\b|\b(' + '|'.join(_MON) + r')[a-z]*\.? (\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th)? (' + '|'.join(_MON) + r')', re.I)
-
-
 def window_text(text, written):
-    """'2026-12-23T02:22Z/2026-12-23T03:04Z', so a reader can check the note (asked for by Miyuki Kazuya 2.1.2027). None when the text
-    names a date and it is not ours (Scaleway 18.12: 'On 2026-12-17, between 14:55 and 15:15')."""
+    """'2026-12-23T02:22Z/2026-12-23T03:04Z', so a reader can check stated_hours and the note (asked for by Miyuki Kazuya 2.1.2027)."""
     w = dated_window(text, written)
-    if not w: return None
-    named = {(int(m[0]), int(m[1])) if m[0] else (_MON.index(m[2].lower()) + 1, int(m[3])) if m[2] else (_MON.index(m[5].lower()) + 1, int(m[4])) for m in DATE.findall(text)}
-    if named and not named & {(t.month, t.day) for t in w}: return None
-    return '/'.join(t.strftime('%Y-%m-%dT%H:%MZ') for t in w)
+    return '/'.join(t.strftime('%Y-%m-%dT%H:%MZ') for t in w) if w else None
 
 
 def iso(s):
@@ -138,12 +148,12 @@ def main():
                 h['time_conflict'] = 'the start in the provider record contradicts the start in its text; the end is the same'
             elif window_before(h['title'] + ' . ' + (h.get('text') or ''), s, written):   # 7 rows, 5 of them reported by Miyuki Kazuya 2.1.2027
                 h['time_conflict'] = 'the outage window in the provider text ends before the record starts: start and end here are the life of the status post'
-                if x := window_text(h['title'] + ' . ' + (h.get('text') or ''), written): h['stated_window'] = x
             else:
                 h['hours'] = round((en - s).total_seconds() / 3600, 1)
         h.pop('_backfilled', None)
         if 'time_conflict' in h and (w := stated_hours(h['title'] + ' . ' + (h.get('text') or ''))):
             h['stated_hours'] = w   # the provider's own window; shown, never counted in medians
+            if x := window_text(h['title'] + ' . ' + (h.get('text') or ''), written): h['stated_window'] = x
         h['text'] = (h.get('text') or '')[:400]
         rows.append(h)
     rows.sort(key=lambda r: r['started'], reverse=True)

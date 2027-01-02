@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T00:28Z",
+ "checked": "2027-01-02T00:58Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -812,7 +812,8 @@
    "posted": "2026-12-27T10:06Z",
    "start_backdated_min": 188,
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.4
+   "stated_hours": 0.4,
+   "stated_window": "2026-12-27T06:59Z/2026-12-27T07:23Z"
   },
   {
    "key": "sp:coinbase:bk5f2jylk4ww",
@@ -1143,7 +1144,8 @@
    "posted": "2026-12-24T06:56Z",
    "start_backdated_min": 724,
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 2.43
+   "stated_hours": 2.43,
+   "stated_window": "2026-12-23T18:52Z/2026-12-23T21:18Z"
   },
   {
    "key": "sp:twilio:8mywmn52ky4n",
@@ -1177,7 +1179,8 @@
    "posted": "2026-12-23T18:45Z",
    "start_backdated_min": 68,
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.5
+   "stated_hours": 0.5,
+   "stated_window": "2026-12-23T17:38Z/2026-12-23T18:08Z"
   },
   {
    "key": "sp:klarna:858z6b72tnxd",
@@ -1285,8 +1288,8 @@
    "end_source": "provider",
    "posted": "2026-12-23T03:12Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-12-23T02:22Z/2026-12-23T03:04Z",
-   "stated_hours": 0.7
+   "stated_hours": 0.7,
+   "stated_window": "2026-12-23T02:22Z/2026-12-23T03:04Z"
   },
   {
    "key": "sp:cloudflare:h3h17rt2ph5g",
@@ -1400,7 +1403,8 @@
    "posted": "2026-12-22T06:14Z",
    "start_backdated_min": 99,
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 1.0
+   "stated_hours": 1.0,
+   "stated_window": "2026-12-22T04:35Z/2026-12-22T05:35Z"
   },
   {
    "key": "sp:supabase:01MADDZVT7FS53SH76SJTJAW3G",
@@ -1433,8 +1437,8 @@
    "end_source": "provider",
    "posted": "2026-12-21T14:27Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-12-21T13:35Z/2026-12-21T13:51Z",
-   "stated_hours": 0.27
+   "stated_hours": 0.27,
+   "stated_window": "2026-12-21T13:35Z/2026-12-21T13:51Z"
   },
   {
    "key": "sp:vercel:zg1kbyd1497s",
@@ -1451,8 +1455,8 @@
    "end_source": "provider",
    "posted": "2026-12-21T13:38Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-12-21T10:00Z/2026-12-21T13:00Z",
-   "stated_hours": 3.0
+   "stated_hours": 3.0,
+   "stated_window": "2026-12-21T10:00Z/2026-12-21T13:00Z"
   },
   {
    "key": "sp:klarna:4427v02yw4fl",
@@ -1550,7 +1554,8 @@
    "posted": "2026-12-22T22:16Z",
    "start_backdated_min": 2507,
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
-   "stated_hours": 10.17
+   "stated_hours": 10.17,
+   "stated_window": "2026-12-21T04:30Z/2026-12-21T14:40Z"
   },
   {
    "key": "sp:twilio:4949qdplgtrm",
@@ -1583,8 +1588,8 @@
    "end_source": "provider",
    "posted": "2026-12-20T20:19Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-12-20T19:40Z/2026-12-20T20:01Z",
-   "stated_hours": 0.35
+   "stated_hours": 0.35,
+   "stated_window": "2026-12-20T19:40Z/2026-12-20T20:01Z"
   },
   {
    "key": "sp:wise:m69z44c7k0gj",
@@ -1601,7 +1606,8 @@
    "end_source": "provider",
    "posted": "2026-12-20T13:59Z",
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.18
+   "stated_hours": 0.18,
+   "stated_window": "2026-12-20T13:27Z/2026-12-20T13:38Z"
   },
   {
    "key": "sp:twilio:x23b19jqz34g",
@@ -1742,7 +1748,8 @@
    "end_source": "provider",
    "posted": "2026-12-19T10:30Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
-   "stated_hours": 0.1
+   "stated_hours": 0.1,
+   "stated_window": "2026-12-19T10:16Z/2026-12-19T10:22Z"
   },
   {
    "key": "sp:twilio:6r6y9897tqhd",
@@ -1840,7 +1847,8 @@
    "posted": "2026-12-21T18:12Z",
    "start_backdated_min": 3938,
    "time_conflict": "the start in the provider record contradicts the start in its text; the end is the same",
-   "stated_hours": 6.45
+   "stated_hours": 6.45,
+   "stated_window": "2026-12-19T12:34Z/2026-12-19T19:01Z"
   },
   {
    "key": "sp:gemini:x5ks6xgbbfqb",
@@ -1950,7 +1958,8 @@
    "end_source": "provider",
    "posted": "2026-12-18T17:08Z",
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.33
+   "stated_hours": 0.33,
+   "stated_window": "2026-12-17T14:55Z/2026-12-17T15:15Z"
   },
   {
    "key": "sp:scaleway:51yd1lgghd51",
@@ -2301,7 +2310,8 @@
    "posted": "2026-12-17T21:47Z",
    "start_backdated_min": 218,
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
-   "stated_hours": 0.25
+   "stated_hours": 0.25,
+   "stated_window": "2026-12-17T18:10Z/2026-12-17T18:25Z"
   },
   {
    "key": "sp:cloudflare:kd9clyqk8rp5",
@@ -2366,7 +2376,8 @@
    "end_source": "provider",
    "posted": "2026-12-17T16:00Z",
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.13
+   "stated_hours": 0.13,
+   "stated_window": "2026-12-17T15:58Z/2026-12-17T16:06Z"
   },
   {
    "key": "sp:sentry:d0kxfhw02mm9",
@@ -2479,8 +2490,8 @@
    "end_source": "provider",
    "posted": "2026-12-17T11:21Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-12-17T10:40Z/2026-12-17T10:47Z",
-   "stated_hours": 0.12
+   "stated_hours": 0.12,
+   "stated_window": "2026-12-17T10:40Z/2026-12-17T10:47Z"
   },
   {
    "key": "sp:twilio:31mqh59ts0ml",
@@ -3195,7 +3206,8 @@
    "end_source": "provider",
    "posted": "2026-12-14T14:08Z",
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.43
+   "stated_hours": 0.43,
+   "stated_window": "2026-12-14T12:54Z/2026-12-14T13:20Z"
   },
   {
    "key": "sp:scaleway:d0dq7b4qp6m6",
@@ -3876,7 +3888,8 @@
    "end_source": "provider",
    "posted": "2026-12-10T16:00Z",
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 0.07
+   "stated_hours": 0.07,
+   "stated_window": "2026-12-10T15:47Z/2026-12-10T15:51Z"
   },
   {
    "key": "sp:twilio:71b9qjs66nfj",
@@ -4550,8 +4563,8 @@
    "end_source": "provider",
    "posted": "2026-12-08T15:00Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-12-08T14:18Z/2026-12-08T14:44Z",
-   "stated_hours": 0.43
+   "stated_hours": 0.43,
+   "stated_window": "2026-12-08T14:18Z/2026-12-08T14:44Z"
   },
   {
    "key": "sp:twilio:q55gr9tqd0ny",
@@ -5578,7 +5591,8 @@
    "posted": "2026-12-03T19:46Z",
    "start_backdated_min": 122,
    "time_conflict": "posted after the fact: the real times are in the provider text",
-   "stated_hours": 1.33
+   "stated_hours": 1.33,
+   "stated_window": "2026-12-03T17:45Z/2026-12-03T19:05Z"
   },
   {
    "key": "sp:twilio:fgdrpf1bnjh1",
@@ -8065,7 +8079,8 @@
    "end_source": "provider",
    "posted": "2026-11-24T13:00Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
-   "stated_hours": 0.77
+   "stated_hours": 0.77,
+   "stated_window": "2026-11-24T13:10Z/2026-11-24T13:56Z"
   },
   {
    "key": "sp:cloudflare:no721jcnlrbh",
@@ -8763,7 +8778,8 @@
    "posted": "2026-11-20T20:26Z",
    "start_backdated_min": 146,
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
-   "stated_hours": 0.33
+   "stated_hours": 0.33,
+   "stated_window": "2026-11-20T18:00Z/2026-11-20T18:20Z"
   },
   {
    "key": "sp:twilio:gvcb0dssh6mg",
@@ -9546,8 +9562,8 @@
    "end_source": "provider",
    "posted": "2026-11-17T20:36Z",
    "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
-   "stated_window": "2026-11-17T20:00Z/2026-11-17T20:10Z",
-   "stated_hours": 0.17
+   "stated_hours": 0.17,
+   "stated_window": "2026-11-17T20:00Z/2026-11-17T20:10Z"
   },
   {
    "key": "sp:cloudflare:gcn9xop0f7zm",
