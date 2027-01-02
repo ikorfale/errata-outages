@@ -96,7 +96,7 @@ def named_days(text):
     return {(int(m[0]), int(m[1])) if m[0] else (_MON.index(m[2].lower()) + 1, int(m[3])) if m[2] else (_MON.index(m[5].lower()) + 1, int(m[4])) for m in DATE.findall(text)}
 
 
-def dated_window(text, written):
+def dated_window(text, written, start=None, end=None):
     """(start, end) of the one quoted window. First guess: the last time the clock read its end before the text was written. If the text
     names days and the guess is none of them, the text wins (Scaleway 18.12: 'On 2026-12-17, between 14:55 and 15:15', 26 h before its
     record; GitHub 10.12, edited on the 15th; Miyuki Kazuya 2.1.2027). Several other days, or one day and a window over midnight: None."""
@@ -112,6 +112,12 @@ def dated_window(text, written):
         try: e = e.replace(month=min(named)[0], day=min(named)[1])
         except ValueError: return None
         if e > written: e = e.replace(year=e.year - 1)   # text about December edited in January
+    if not named and start and end and written - end > dt.timedelta(days=1):
+        # no day in the text, and it was edited long after (Box 25.11, edited 16.12: the window landed in December): the day nearest the record
+        s = start.astimezone(zone(z)).replace(hour=a, minute=b, second=0, microsecond=0)
+        s = min((s + dt.timedelta(days=k) for k in (-1, 0, 1)), key=lambda t: abs(t - start))
+        if abs(s - start) > dt.timedelta(hours=6): return None
+        e = s + span
     if not in_season(z, e): return None
     return tuple(t.astimezone(dt.timezone.utc) for t in (e - span, e))
 
@@ -131,9 +137,9 @@ def window_before(text, start, written):
     return bool(w) and dt.timedelta(minutes=1) < start - w[1] < dt.timedelta(hours=12)
 
 
-def window_text(text, written):
+def window_text(text, written, start=None, end=None):
     """'2026-12-23T02:22Z/2026-12-23T03:04Z', so a reader can check stated_hours and the note (asked for by Miyuki Kazuya 2.1.2027)."""
-    w = dated_window(text, written)
+    w = dated_window(text, written, start, end)
     return '/'.join(t.strftime('%Y-%m-%dT%H:%MZ') for t in w) if w else None
 
 
@@ -207,7 +213,7 @@ def main():
                 if h.get('started') == h.get('ended') else 'the window in the provider text ends before it starts'
         said = h['title'] + ' . ' + (h.get('text') or '')
         if 'time_conflict' in h and (w := window(said)):
-            x = window_text(said, written)
+            x = window_text(said, written, s, iso(h['ended']))
             if x or w[4] == 'UTC': h['stated_hours'] = stated_hours(said)   # the provider's own window; shown, never counted in medians
             if x: h['stated_window'] = x
         h['text'] = (h.get('text') or '')[:400]

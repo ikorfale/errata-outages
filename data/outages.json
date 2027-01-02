@@ -7645,7 +7645,7 @@
    "posted": "2026-11-25T18:00Z",
    "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text",
    "stated_hours": 1.75,
-   "stated_window": "2026-12-16T18:15Z/2026-12-16T20:00Z"
+   "stated_window": "2026-11-25T18:15Z/2026-11-25T20:00Z"
   },
   {
    "key": "sp:cloudflare:2quqh864hxdi",
