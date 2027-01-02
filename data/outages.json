@@ -467,7 +467,7 @@
    "ended": "2026-12-29T18:02Z",
    "end_source": "provider",
    "posted": "2026-12-29T18:02Z",
-   "time_conflict": "provider gives one timestamp for start and resolve: the real times are in the provider text"
+   "time_conflict": "provider gives one timestamp for start and resolve, and the window in its text ends before it starts: no usable times"
   },
   {
    "key": "sp:vercel:h6hy3ccgzzr8",

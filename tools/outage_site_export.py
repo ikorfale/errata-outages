@@ -73,6 +73,14 @@ def dated_window(text, written):
     return e - span, e
 
 
+DATED = re.compile(r'(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d)\s*(?:UTC)?\s*(?:and|to|until|-|–)\s*(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d)', re.I)
+
+
+def window_backwards(text):
+    """The text gives two full dates and the second is earlier (Scaleway 29.12: 'between 2026-12-29 14:10 UTC and 2026-12-19 17:40 UTC')."""
+    return any((c, d) < (a, b) for a, b, c, d in DATED.findall(text or ''))
+
+
 def window_before(text, start, written):
     """The quoted window was over before the record starts (Scaleway 17.12: text 10:40-10:47, record 11:21 to 31.12): start to
     end is then the life of the ticket, not of the outage. 12 h or more before = probably an announced future window, left alone."""
@@ -151,6 +159,9 @@ def main():
             else:
                 h['hours'] = round((en - s).total_seconds() / 3600, 1)
         h.pop('_backfilled', None)
+        if 'time_conflict' in h and window_backwards(h.get('text')):   # Miyuki Kazuya 2.1.2027: the general note said 'the real times are in the text'
+            h['time_conflict'] = 'provider gives one timestamp for start and resolve, and the window in its text ends before it starts: no usable times' \
+                if h.get('started') == h.get('ended') else 'the window in the provider text ends before it starts'
         if 'time_conflict' in h and (w := stated_hours(h['title'] + ' . ' + (h.get('text') or ''))):
             h['stated_hours'] = w   # the provider's own window; shown, never counted in medians
             if x := window_text(h['title'] + ' . ' + (h.get('text') or ''), written): h['stated_window'] = x
