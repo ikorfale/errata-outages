@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T00:13Z",
+ "checked": "2027-01-02T00:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -117,7 +117,7 @@
    "status": "monitoring",
    "started": "2027-01-01T05:58Z",
    "url": "https://stspg.io/n74xxg3v0j91",
-   "text": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available.",
+   "text": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
    "posted": "2027-01-01T05:58Z"
   },
   {
@@ -1284,7 +1284,8 @@
    "ended": "2026-12-23T07:30Z",
    "end_source": "provider",
    "posted": "2026-12-23T03:12Z",
-   "hours": 4.3
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.7
   },
   {
    "key": "sp:cloudflare:h3h17rt2ph5g",
@@ -1430,7 +1431,8 @@
    "ended": "2026-12-21T18:22Z",
    "end_source": "provider",
    "posted": "2026-12-21T14:27Z",
-   "hours": 3.9
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.27
   },
   {
    "key": "sp:vercel:zg1kbyd1497s",
@@ -1446,7 +1448,8 @@
    "ended": "2026-12-21T13:52Z",
    "end_source": "provider",
    "posted": "2026-12-21T13:38Z",
-   "hours": 0.2
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 3.0
   },
   {
    "key": "sp:klarna:4427v02yw4fl",
@@ -1576,7 +1579,8 @@
    "ended": "2026-12-20T23:29Z",
    "end_source": "provider",
    "posted": "2026-12-20T20:19Z",
-   "hours": 3.2
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.35
   },
   {
    "key": "sp:wise:m69z44c7k0gj",
@@ -2470,7 +2474,8 @@
    "ended": "2026-12-31T08:13Z",
    "end_source": "provider",
    "posted": "2026-12-17T11:21Z",
-   "hours": 332.9
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.12
   },
   {
    "key": "sp:twilio:31mqh59ts0ml",
@@ -4539,7 +4544,8 @@
    "ended": "2026-12-08T17:22Z",
    "end_source": "provider",
    "posted": "2026-12-08T15:00Z",
-   "hours": 2.4
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.43
   },
   {
    "key": "sp:twilio:q55gr9tqd0ny",
@@ -9533,7 +9539,8 @@
    "ended": "2026-11-17T23:43Z",
    "end_source": "provider",
    "posted": "2026-11-17T20:36Z",
-   "hours": 3.1
+   "time_conflict": "the outage window in the provider text ends before the record starts: start and end here are the life of the status post",
+   "stated_hours": 0.17
   },
   {
    "key": "sp:cloudflare:gcn9xop0f7zm",
