@@ -6,6 +6,8 @@ Kept: fiat rails (ACH, Interac, SEPA, cards, banks) and items that start with th
 ("Deposits delayed"), which can be exchange-wide.
 """
 import re
+WAR_WORDS = re.compile(r'\b(war|military|missile|drone|strike|attack|russia|ukrain|israel|iran|gaza|sanction)'
+                 r'|(войн|военн|ракет|беспилот|бпла|дрон|удар|атак|обстрел|сво\b|санкц|мобилиз)', re.I)   # RU words: Selectel (02.12)
 
 ADVISORY = re.compile(r'security advisory|vulnerability|deprecation notice', re.I)  # 'deprecation notice': Kraken API naming change, 24.11
 # Back-office items, not service outages (Scaleway, added 29.11): "[Support] Delays in ticket processing", "[BILLING] - No invoice update"

@@ -11,13 +11,11 @@ End time = the provider's last 'resolved' post (tools/outage_ends.py, end_source
 the first 15-min check at which the incident had left the open list (end_source 'check': an inference, late by up to 15 min)."""
 import ast, json, os, re, datetime as dt
 from zoneinfo import ZoneInfo
-from outage_noise import is_noise
+from outage_noise import is_noise, WAR_WORDS as WAR
 
 W = os.environ.get('OUTAGES_DIR', 'outages')   # the collector's log: events.jsonl, open.json, posted.json, ends.json
 OUT = os.environ.get('OUTAGES_OUT', 'data/outages.json')
-WAR = re.compile(r'\b(war|military|missile|drone|strike|attack|russia|ukrain|israel|iran|gaza|sanction)'
-                 r'|(войн|военн|ракет|беспилот|бпла|дрон|удар|атак|обстрел|сво\b|санкц|мобилиз)', re.I)   # RU words: Selectel (02.12)
-KEEP = ('source', 'sector', 'title', 'impact', 'status', 'started', 'url', 'text', 'posted_after', 'posted', 'updated')
+KEEP = ('source', 'sector', 'title', 'impact', 'status', 'started', 'url', 'text', 'posted_after', 'posted', 'updated', 'war_tied')
 
 SINCE = '2026-11-17'   # first day of the log
 
@@ -179,7 +177,9 @@ def main():
         if e['key'].startswith('aws:https://'): continue   # RSS era: one row per update, four rows for one incident (28.12); the same incident is in the log under its ARN
         if e['change'] == 'backfilled' and e['started'] < SINCE: continue   # a wide backfill reaches before the log began (22.12)
         h = inc.setdefault(e['key'], {'key': e['key'], 'first_seen': e['first_seen']})
+        first = h.get('started')
         h.update({k: e[k] for k in KEEP if e.get(k) is not None})
+        if first and e['source'] == 'Microsoft Azure': h['started'] = min(first, h['started'], key=iso)   # its RSS moves pubDate with every update (DNS 14.12: 14:33 became 15:46)
         if e['change'] == 'gone':
             x = ends.get(e['key']) or {}
             known = x.get('closed') if x.get('gone') == e['ts'] else None
@@ -194,7 +194,7 @@ def main():
         if is_noise(h.get('title', ''), h.get('sector')):
             noise += 1
             continue
-        if WAR.search(h.get('title', '') + ' ' + h.get('text', '')):
+        if h.pop('war_tied', None) or WAR.search(h.get('title', '') + ' ' + h.get('text', '')):
             dropped += 1
             continue
         s = iso(h['started'])

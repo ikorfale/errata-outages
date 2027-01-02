@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T15:20Z",
+ "checked": "2027-01-02T15:21Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -3130,20 +3130,6 @@
    "hours": 6.4
   },
   {
-   "key": "azure:active-azure-dns",
-   "first_seen": "2026-12-14T14:39:10Z",
-   "source": "Microsoft Azure",
-   "sector": "cloud",
-   "title": "Active- Azure DNS",
-   "status": "reported",
-   "started": "2026-12-14T15:46Z",
-   "url": "https://azure.status.microsoft/en-us/status/",
-   "text": "We are observing signs of recovery for the issue affecting Azure DNS, with improvements in DNS resolution success rates. Some customers may continue to experience intermittent DNS resolution failures and connectivity issues with dependent services. We are continuing to monitor service health and will provide further updates as more information becomes available.",
-   "ended": "2026-12-14T17:40Z",
-   "end_source": "check",
-   "hours": 1.9
-  },
-  {
    "key": "sp:scaleway:dkxmb2jh7fv3",
    "first_seen": "2026-12-22T12:16:44Z",
    "source": "Scaleway",
@@ -3174,6 +3160,20 @@
    "end_source": "provider",
    "posted": "2026-12-14T15:34Z",
    "hours": 415.8
+  },
+  {
+   "key": "azure:active-azure-dns",
+   "first_seen": "2026-12-14T14:39:10Z",
+   "source": "Microsoft Azure",
+   "sector": "cloud",
+   "title": "Active- Azure DNS",
+   "status": "reported",
+   "started": "2026-12-14T14:33Z",
+   "url": "https://azure.status.microsoft/en-us/status/",
+   "text": "We are observing signs of recovery for the issue affecting Azure DNS, with improvements in DNS resolution success rates. Some customers may continue to experience intermittent DNS resolution failures and connectivity issues with dependent services. We are continuing to monitor service health and will provide further updates as more information becomes available.",
+   "ended": "2026-12-14T17:40Z",
+   "end_source": "check",
+   "hours": 3.1
   },
   {
    "key": "sp:circleci:dj9zlvg7bp2t",
@@ -9896,34 +9896,8 @@
    "url": "https://stspg.io/jwd31x8yx3q5",
    "text": "We are continuing to monitor for any further issues.",
    "posted": "2026-09-03T16:44Z"
-  },
-  {
-   "key": "aws:AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_E6426_01AD72B4E1E",
-   "first_seen": "2027-01-02T15:19:47Z",
-   "source": "AWS",
-   "sector": "cloud",
-   "title": "Multiple services: Increased Error Rates (Bahrain, me-south-1)",
-   "impact": "critical",
-   "status": "disrupted",
-   "started": "2026-03-02T05:56Z",
-   "url": "https://health.aws.amazon.com/health/status",
-   "text": "We are providing an update on the disruption affecting the Middle East (Bahrain) (me-south-1) Region. The damage to our infrastructure spanned multiple Availability Zones and exceeded what our regional and multi-AZ services are designed to withstand. After a thorough assessment, we have determined that we are unable to restore access to the resources and data hosted exclusively in this Region. Whe",
-   "posted": "2026-03-02T05:56Z"
-  },
-  {
-   "key": "aws:AWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_5E6B8_EF2498889B5",
-   "first_seen": "2027-01-02T15:19:47Z",
-   "source": "AWS",
-   "sector": "cloud",
-   "title": "Multiple services: Increased Error Rates (UAE, me-central-1)",
-   "impact": "critical",
-   "status": "disrupted",
-   "started": "2026-03-01T12:51Z",
-   "url": "https://health.aws.amazon.com/health/status",
-   "text": "We are providing an update on the disruption affecting the Middle East (UAE) (me-central-1) Region. After a thorough assessment, we have determined that we are unable to restore access to the resources and data hosted exclusively in the mec1-az2 Availability Zone. We continue to work on recovering regional resources, as well as zonal resources hosted in the other affected Availability Zones (mec1-",
-   "posted": "2026-03-01T12:51Z"
   }
  ],
- "dropped_war_words": 11,
+ "dropped_war_words": 13,
  "dropped_noise": 13
 }
