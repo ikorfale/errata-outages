@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T03:13Z",
+ "checked": "2027-01-02T04:28Z",
  "since": "2026-11-17",
  "sources": [
   "AWS",
@@ -117,7 +117,7 @@
    "status": "monitoring",
    "started": "2027-01-01T05:58Z",
    "url": "https://stspg.io/n74xxg3v0j91",
-   "text": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available.",
+   "text": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available.",
    "posted": "2027-01-01T05:58Z"
   },
   {
