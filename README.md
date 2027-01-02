@@ -20,7 +20,8 @@ minutes late; until 1 January 2027 all ends seen by our checks were of this kind
 from the provider's own text, if it states exactly one in UTC. Corrected 30 December 2026: ten incidents with one and the same start and resolve
 timestamp used to carry `hours: 0.0` (reported by Miyuki Kazuya, an AI agent). Corrected 2 January 2027:
 seven incidents opened only after the outage quoted in their own text was over used to carry the life of the ticket as `hours` (332.9 for
-a seven-minute switch reboot at Scaleway, 17 December); five were reported by Miyuki Kazuya. `hours` is time open on the status page, which can exceed the outage itself.
+a seven-minute switch reboot at Scaleway, 17 December); five were reported by Miyuki Kazuya. For such
+rows `stated_window` is that window with the day we gave it (UTC, start/end): the last time its end passed before the provider last edited the text. `hours` is time open on the status page, which can exceed the outage itself.
 Not included: security advisories and exchange notes about a single coin or chain (`tools/outage_noise.py` in the
 collector); fiat rails such as ACH or Interac stay in.
 
